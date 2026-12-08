@@ -1,0 +1,12 @@
+{
+ "note": "",
+ "facts": {
+  "Il s'agit d'Ouyang et al. (2022), Training language models to follow instructions with human feedback": true,
+  "La synthèse sur les questions-réponses cite cette publication 5 fois": false,
+  "La synthèse multi-agent cite cette publication 2 fois": true,
+  "Ouyang et al. ajustent GPT-3 par apprentissage avec retour humain pour réduire les sorties indésirables": true,
+  "Les réponses d'InstructGPT 1,3B, bien plus petit que GPT-3, sont préférées à 85 % par les humains": true
+ },
+ "precision": 0.0,
+ "citations": []
+}

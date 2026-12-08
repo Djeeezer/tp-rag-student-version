@@ -1,0 +1,85 @@
+{
+ "note": "# Note de synthèse – Bandes de fréquences : article RIS ferroviaire et brevet EP0600143\n\n## Identification des documents\n\nL'article de synthèse identifié est « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey », qui traite des surfaces intelligentes reconfigurables (RIS) appliquées aux communications ferroviaires [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Aucun brevet du corpus ne portant sur les RIS ferroviaires n'a été trouvé ; le seul brevet avec contenu textuel détaillé est EP0600143, qui concerne un moniteur de radiation électromagnétique personnel, sans lien avec les surfaces intelligentes reconfigurables ni avec le transport ferroviaire [brevet:EP0600143].\n\n## Bandes de fréquences ciblées\n\nL'article vise les ondes millimétriques (mmWave), avec des fréquences spécifiques mentionnées incluant 28 GHz et 73 GHz pour la modélisation de canaux, ainsi que des références à la bande sub-6 GHz [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. Le brevet EP0600143 couvre une plage de fréquences de 0,5 GHz à 40 GHz [brevet:EP0600143].\n\n## Objectifs des bandes\n\nL'objectif de l'article est de répondre à la demande croissante de débits élevés (vidéo en streaming, IoT) et de doubler la capacité des réseaux ferroviaires existants tout en augmentant la qualité de service globale [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Les RIS sont proposées pour pallier la forte perte de pénétration et la sensibilité aux blocages du mmWave dans les environnements ferroviaires complexes, notamment pour les trains à grande vitesse (HSR) [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]. Le brevet EP0600143 a pour objet la surveillance personnelle de la radiation électromagnétique, et non une application ferroviaire ou RIS [brevet:EP0600143].\n\n## Recouvrement des bandes\n\nLe recouvrement entre les deux documents est partiel : la plage du brevet EP0600143 (0,5 GHz à 40 GHz) englobe la bande sub-6 GHz mentionnée dans l'article [brevet:EP0600143]. En revanche, les fréquences mmWave spécifiques citées dans l'article à savoir 28 GHz et 73 GHz ne sont que partiellement couvertes par le brevet : 28 GHz tombe dans la plage 0,5–40 GHz du brevet [brevet:EP0600143], tandis que 73 GHz excède la borne supérieure de 40 GHz et ne se recouvre donc pas avec le brevet [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. Aucune mention explicite d'un partage de spectre avec d'autres services n'est trouvée dans l'article [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n\n## Information manquante\n\nLe corpus ne contient aucun brevet relatif aux RIS pour le ferroviaire ; il est donc impossible d'établir une comparaison pertinente entre un article RIS ferroviaire et un brevet RIS ferroviaire sur le plan des bandes de fréquences [brevet:EP0600143].",
+ "facts": {
+  "La bande des ondes millimétriques (mmWave) va de 30 à 300 GHz": false,
+  "Les RIS servent à étendre la couverture, en particulier quand le lien direct est bloqué": true,
+  "Le brevet EP0600143 décrit un détecteur de rayonnement électromagnétique qui alerte d'un niveau dangereux": false,
+  "Le brevet indique une plage de fonctionnement de 0,5 à 40 GHz": true,
+  "Les deux bandes se recouvrent entre 30 et 40 GHz": false
+ },
+ "precision": 0.6666666666666666,
+ "citations": [
+  {
+   "phrase": "L'article de synthèse identifié est « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey », qui traite des surfaces intelligentes reconfigurables (RIS) appliquées aux communications ferroviaires.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le titre de l'article est bien « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey » et le résumé confirme qu'il s'agit d'un état de l'art (survey) sur les RIS appliquées aux communications ferroviaires dans un contexte mmWave."
+  },
+  {
+   "phrase": "Aucun brevet du corpus ne portant sur les RIS ferroviaires n'a été trouvé; le seul brevet avec contenu textuel détaillé est EP0600143, qui concerne un moniteur de radiation électromagnétique personnel, sans lien avec les surfaces intelligentes reconfigurables ni avec le transport ferroviaire.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source confirme qu'EP0600143 concerne un moniteur de radiation électromagnétique personnel (détecteur RF portable avec alarme sonore et visuelle), sans aucun contenu lié aux surfaces intelligentes reconfigurables ni au transport ferroviaire, ce qui corrobore l'affirmation."
+  },
+  {
+   "phrase": "L'article vise les ondes millimétriques (mmWave), avec des fréquences spécifiques mentionnées incluant 28 GHz et 73 GHz pour la modélisation de canaux, ainsi que des références à la bande sub-6 GHz.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte mentionne explicitement les fréquences 28 et 73 GHz pour le simulateur SimRIS, fait référence à la bande mmWave (30-300 GHz) comme opportunité pour les RIS, et mentionne également les fréquences sub-6 GHz (notamment dans le contexte de QuaDRiGa et des limitations de taille des RIS)."
+  },
+  {
+   "phrase": "Le brevet EP0600143 couvre une plage de fréquences de 0,5 GHz à 40 GHz.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement que 'The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz', ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "L'objectif de l'article est de répondre à la demande croissante de débits élevés (vidéo en streaming, IoT) et de doubler la capacité des réseaux ferroviaires existants tout en augmentant la qualité de service globale.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": false,
+   "reason": "Le texte mentionne explicitement la demande croissante de débits élevés (vidéo streaming, IoT) et le besoin de doubler la capacité des réseaux ferroviaires existants tout en augmentant la qualité de service globale, mais ces éléments sont présentés comme le contexte motivationnel du problème, non comme l'objectif de l'article lui-même, dont l'objectif stated est de fournir au lecteur les éléments de base pour comprendre RIS et son intérêt en environnement de communication ferroviaire."
+  },
+  {
+   "phrase": "Les RIS sont proposées pour pallier la forte perte de pénétration et la sensibilité aux blocages du mmWave dans les environnements ferroviaires complexes, notamment pour les trains à grande vitesse (HSR).",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4",
+   "supported": true,
+   "reason": "Le texte mentionne explicitement que les RIS sont proposées pour résoudre les problèmes de blocage (blockage problems) dans les communications mmWave, y compris dans les environnements ferroviaires et les trains à grande vitesse (HSR), ce qui correspond directement à l'affirmation."
+  },
+  {
+   "phrase": "Le brevet EP0600143 a pour objet la surveillance personnelle de la radiation électromagnétique, et non une application ferroviaire ou RIS.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source décrit exclusivement un moniteur personnel de radiation électromagnétique portatif (déTECTant les RF via des éléments thermoélectriques résistifs, avec alarme audible, LED, clip de ceinture, bouchons d'oreille) et un moniteur de zone à position fixe, sans mentionner d'application ferroviaire ou RIS."
+  },
+  {
+   "phrase": "Le recouvrement entre les deux documents est partiel : la plage du brevet EP0600143 (0,5 GHz à 40 GHz) englobe la bande sub-6 GHz mentionnée dans l'article.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source ne mentionne aucune plage de fréquences (ni 0,5 GHz à 40 GHz, ni bande sub-6 GHz) et ne fait aucune référence à un brevet EP0600143 ou à un article comparatif."
+  },
+  {
+   "phrase": "En revanche, les fréquences mmWave spécifiques citées dans l'article à savoir 28 GHz et 73 GHz ne sont que partiellement couvertes par le brevet : 28 GHz tombe dans la plage 0,5–40 GHz du brevet, tandis que 73 GHz excède la borne supérieure de 40 GHz et ne se recouvre donc pas avec le brevet.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source mentionne une plage de 2 GHz à 18 GHz et ne fait aucune référence à une plage de 0,5–40 GHz ni aux fréquences spécifiques de 28 GHz et 73 GHz, ce qui rend impossible la vérification de l'affirmation à partir de ce texte."
+  },
+  {
+   "phrase": "En revanche, les fréquences mmWave spécifiques citées dans l'article à savoir 28 GHz et 73 GHz ne sont que partiellement couvertes par le brevet : 28 GHz tombe dans la plage 0,5–40 GHz du brevet, tandis que 73 GHz excède la borne supérieure de 40 GHz et ne se recouvre donc pas avec le brevet.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": false,
+   "reason": "Le texte source mentionne bien les fréquences 28 GHz et 73 GHz dans le contexte du simulateur SimRIS, mais il ne contient aucune information sur un brevet ni sur une plage de fréquences de 0,5–40 GHz, rendant impossible la vérification de l'affirmation à partir du texte fourni."
+  },
+  {
+   "phrase": "Aucune mention explicite d'un partage de spectre avec d'autres services n'est trouvée dans l'article.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte mentionne la 'spectrum scarcity' (pénurie de spectre) et l'utilisation des bandes mmWave comme opportunité, mais ne mentionne effectivement aucun partage de spectre avec d'autres services, ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "Le corpus ne contient aucun brevet relatif aux RIS pour le ferroviaire; il est donc impossible d'établir une comparaison pertinente entre un article RIS ferroviaire et un brevet RIS ferroviaire sur le plan des bandes de fréquences.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source concerne exclusivement des brevets relatifs à des moniteurs de radiation électromagnétique (personnels et de zone) et à des dispositifs de mesure RF, sans aucune mention de RIS (Radar Imagerie par Synthese d'Ouverture) ni d'applications ferroviaires, ce qui confirme l'absence de contenu pertinent pour une telle comparaison."
+  }
+ ]
+}

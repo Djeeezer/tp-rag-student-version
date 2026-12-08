@@ -1,0 +1,331 @@
+{
+ "note": "Note de synthèse — brevets du corpus relevant de la biologie moléculaire ou du génie génétique [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181], [brevet:EP0600865].\n\nLe corpus de brevets européens contient cinq brevets dont le domaine technique relève de la biologie moléculaire ou du génie génétique [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181], [brevet:EP0600865].\n\n : GENE EXPRESSION IN BACILLI — 11 revendications [brevet:EP0600893]. Le domaine porte sur l’expression de gènes dans des bacilles [brevet:EP0600893]. Les textes sources décrivent des revendications sur des Bacillus et des processus de hyperproduction d'enzymes [brevet:EP0600893].\n\n : SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA — 26 revendications [brevet:EP0600877]. Le domaine porte sur la sélection de ribozymes capables de cliver efficacement un ARN cible [brevet:EP0600877].\n\n : SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE — 19 revendications [brevet:EP0668908]. Les textes sources décrivent des méthodes et kits utilisant des amorces spécifiques (β-1, β-2, β-7, β-8) pour un nématode [brevet:EP0668908].\n\n : USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS — 9 revendications [brevet:EP0636181]. Les textes sources décrivent une méthode de transformation de plantes par un gène codant pour une oxalate oxydase [brevet:EP0636181].\n\n : XYLANASE PRODUCTION — 41 revendications [brevet:EP0600865]. Les textes sources décrivent des méthodes et compositions impliquant une β-1,4 endoxylanase d'origine Aspergillus [brevet:EP0600865].\n\nLes autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis [brevet:EP0610186], [brevet:EP0615422], [brevet:EP0605418], [brevet:EP0608223], [brevet:EP0674732], [brevet:EP0632031], [brevet:EP0600858], [brevet:EP0619020], [brevet:EP0612463], [brevet:EP0639149], [brevet:EP0614422], [brevet:EP0611955], [brevet:EP0600143], [brevet:EP0619773], [brevet:EP0693879], [brevet:EP0604687], [brevet:EP0612246], [brevet:EP0605422], [brevet:EP0644972], [brevet:EP0603422].\n\nLes rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 34], [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 31], [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/departmentofcomputerscienceandengineeringsrminstituteofscienceandtechnologykattankulathurchennaiindiaTopicModelingBased2020], [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/hassan2013network], [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/nguyen2020genetic], [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/schreiberKnowledgeEngineeringManagement2001], [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ESNAASHARI2021115446]. Les classifications CPC/IPC ne sont pas fournies dans les extraits [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181], [brevet:EP0600865].",
+ "facts": {
+  "Expression de gènes chez les bacilles (EP0600893)": true,
+  "Sélection de ribozymes (EP0600877)": true,
+  "Séquences d'ADN de nématode pour le diagnostic (EP0668908)": true,
+  "Gène de l'oxalate oxydase chez les plantes (EP0636181)": true,
+  "Production de xylanase (EP0600865)": true
+ },
+ "precision": 0.7358490566037735,
+ "citations": [
+  {
+   "phrase": "Note de synthèse — brevets du corpus relevant de la biologie moléculaire ou du génie génétique,,,,.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte source décrit une invention relative à un Bacillus hyperproduisant une enzyme via des mutations dans des gènes régulateurs, ce qui relève de la biologie moléculaire et du génie génétique."
+  },
+  {
+   "phrase": "Note de synthèse — brevets du corpus relevant de la biologie moléculaire ou du génie génétique,,,,.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte source contient de nombreuses références à des travaux en biologie moléculaire et génie génétique (ARN, ribozymes, plasmids, transcription, etc.), ce qui appuie l'affirmation."
+  },
+  {
+   "phrase": "Note de synthèse — brevets du corpus relevant de la biologie moléculaire ou du génie génétique,,,,.",
+   "citation": "brevet:EP0668908",
+   "supported": true,
+   "reason": "Le texte source décrit la construction de bibliothèques géniques et la caractérisation de clones de tubuline, ce qui correspond à des brevets de biologie moléculaire/génie génétique, mais ne mentionne pas explicitement la note de synthèse."
+  },
+  {
+   "phrase": "Note de synthèse — brevets du corpus relevant de la biologie moléculaire ou du génie génétique,,,,.",
+   "citation": "brevet:EP0636181",
+   "supported": true,
+   "reason": "Le texte source décrit des constructions de vecteurs d'expression (pVEXTOX1, pHEXTOX1, pHOX1) et des stratégies de clonage pour la transformation de plantes (tournesol, tomate), ce qui correspond à des brevets de biologie moléculaire/génie génétique."
+  },
+  {
+   "phrase": "Note de synthèse — brevets du corpus relevant de la biologie moléculaire ou du génie génétique,,,,.",
+   "citation": "brevet:EP0600865",
+   "supported": false,
+   "reason": "Le texte source mentionne des vecteurs d'expression et des méthodes de transformation pour divers organismes, dont des levures, et cite des références pour la levure, mais il ne contient pas de mention explicite de brevets du corpus ni de la liste spécifique de cellules de levure de l'affirmation."
+  },
+  {
+   "phrase": "Le corpus de brevets européens contient cinq brevets dont le domaine technique relève de la biologie moléculaire ou du génie génétique,,,,.",
+   "citation": "brevet:EP0600893",
+   "supported": false,
+   "reason": "Le texte source ne mentionne pas le nombre de brevets ni le corpus de brevets européens, mais décrit uniquement un brevet sur la production hyper-enzymatique par des mutations génétiques."
+  },
+  {
+   "phrase": "Le corpus de brevets européens contient cinq brevets dont le domaine technique relève de la biologie moléculaire ou du génie génétique,,,,.",
+   "citation": "brevet:EP0600877",
+   "supported": false,
+   "reason": "Le texte source ne mentionne pas de corpus de brevets européens ni le nombre de cinq brevets, mais seulement une liste de références bibliographiques sur la biologie moléculaire et le génie génétique."
+  },
+  {
+   "phrase": "Le corpus de brevets européens contient cinq brevets dont le domaine technique relève de la biologie moléculaire ou du génie génétique,,,,.",
+   "citation": "brevet:EP0668908",
+   "supported": false,
+   "reason": "Le texte source ne mentionne pas de corpus de brevets européens ni le nombre de cinq brevets, mais décrit seulement des clones de tubulines et des méthodes de clonage."
+  },
+  {
+   "phrase": "Le corpus de brevets européens contient cinq brevets dont le domaine technique relève de la biologie moléculaire ou du génie génétique,,,,.",
+   "citation": "brevet:EP0636181",
+   "supported": false,
+   "reason": "Le texte source décrit des méthodes de transformation végétale (Agrobacterium, protoplastes, micro-injection, biolostics), des clonages de gènes (oxalate oxidase) et des vecteurs plasmidiques, ce qui relève de la biologie moléculaire et du génie génétique, mais il ne mentionne pas le nombre de cinq brevets ni le corpus européen."
+  },
+  {
+   "phrase": "Le corpus de brevets européens contient cinq brevets dont le domaine technique relève de la biologie moléculaire ou du génie génétique,,,,.",
+   "citation": "brevet:EP0600865",
+   "supported": false,
+   "reason": "Le texte source mentionne explicitement le domaine de la technologie de l'ADN recombinant et des techniques de transformation d'Aspergillus, mais ne fournit aucune information sur le nombre total de brevets européens ni sur leur répartition par domaine technique."
+  },
+  {
+   "phrase": ": GENE EXPRESSION IN BACILLI — 11 revendications.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte source décrit des revendications de Bacillus avec des gènes d'enzyme intégrés et des méthodes d'augmentation de la production par hyperexpression ou copies multiples de gènes régulateurs, ce qui correspond à l'affirmation sur l'expression des gènes dans les Bacillus."
+  },
+  {
+   "phrase": "Le domaine porte sur l’expression de gènes dans des bacilles.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte source décrit des constructions de Bacillus avec des gènes d'enzymes, des promoteurs et des mutations régulatrices pour l'expression d'enzymes, ce qui correspond au domaine de l'expression de gènes dans des bacilles."
+  },
+  {
+   "phrase": "Les textes sources décrivent des revendications sur des Bacillus et des processus de hyperproduction d'enzymes.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte source mentionne des revendications sur des Bacillus produisant des enzymes (subtilisin, endoglycosidase H, lipase) et décrit des mutations hyperproductrices d'enzymes sécrétées."
+  },
+  {
+   "phrase": ": SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA — 26 revendications.",
+   "citation": "brevet:EP0600877",
+   "supported": false,
+   "reason": "Le texte source décrit des méthodes impliquant des mélanges d'oligonucléotides et une séquence HIV-1, mais ne mentionne pas la sélection de ribozymes ni leur clivage d'ARN cible."
+  },
+  {
+   "phrase": "Le domaine porte sur la sélection de ribozymes capables de cliver efficacement un ARN cible.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que l'invention concerne le criblage de ribozymes pour déterminer lesquels sont les plus efficaces pour cliver un ARN cible."
+  },
+  {
+   "phrase": ": SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE — 19 revendications.",
+   "citation": "brevet:EP0668908",
+   "supported": true,
+   "reason": "Le texte source décrit des amorces (primers) avec des séquences nucléiques spécifiques et des kits/méthodes associés, ce qui correspond à l'utilisation de séquences d'ADN spécifiques pour le diagnostic, bien que le terme 'nématode' ne soit pas explicitement mentionné."
+  },
+  {
+   "phrase": "Les textes sources décrivent des méthodes et kits utilisant des amorces spécifiques (β-1, β-2, β-7, β-8) pour un nématode.",
+   "citation": "brevet:EP0668908",
+   "supported": true,
+   "reason": "Le texte décrit des méthodes PCR et un kit utilisant les amorces β-1/β-2 et β-7/β-8 pour amplifier l'ADN de nématodes spécifiques (Haemonchus contortus, Trichostrongylus colubriformis, Ostertagia, etc.)."
+  },
+  {
+   "phrase": ": USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS — 9 revendications.",
+   "citation": "brevet:EP0636181",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement une méthode de transformation de plantes par insertion d'un gène codant pour une oxalate oxydase, incluant un promoteur, un peptide de transit, une séquence structurale et un terminateur."
+  },
+  {
+   "phrase": "Les textes sources décrivent une méthode de transformation de plantes par un gène codant pour une oxalate oxydase.",
+   "citation": "brevet:EP0636181",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement une méthode d'insertion d'un gène codant pour une oxalate oxydase dans le génome d'une plante par transformation génétique, ainsi que des cellules et plantes ayant incorporé ce gène."
+  },
+  {
+   "phrase": ": XYLANASE PRODUCTION — 41 revendications.",
+   "citation": "brevet:EP0600865",
+   "supported": false,
+   "reason": "Le texte source mentionne des méthodes de production de β-1,4-endoxylanase et des compositions de pâte, mais ne contient aucune information sur le nombre de revendications (41) ni sur le titre exact « XYLANASE PRODUCTION »."
+  },
+  {
+   "phrase": "Les textes sources décrivent des méthodes et compositions impliquant une β-1,4 endoxylanase d'origine Aspergillus.",
+   "citation": "brevet:EP0600865",
+   "supported": false,
+   "reason": "Le texte source mentionne des compositions de pain, de farine et de pâte contenant une β-1,4 endoxylanase d'origine Aspergillus, sans décrire de méthodes."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0610186",
+   "supported": false,
+   "reason": "Le texte source décrit un procédé de regeneration pour catalyseur FCC (catalyseur de craquage fluide) et ne mentionne ni biologie moléculaire ni génie génétique, mais il ne fournit pas d'informations sur les autres brevets du corpus."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source ne fournit aucune information sur les autres brevets du corpus ni sur leurs titres ou domaines, il ne peut donc pas appuyer l'affirmation."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0605418",
+   "supported": true,
+   "reason": "Le texte source décrit un système de messagerie électronique adapté aux systèmes ATM/POS, sans mentionner la biologie moléculaire ou le génie génétique, ce qui est cohérent avec l'affirmation selon laquelle les autres brevets du corpus ne relèvent pas de ces domaines."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0608223",
+   "supported": true,
+   "reason": "Le texte source décrit un bandage flexible avec des ouvertures et des lignes de faiblesse, sans mentionner la biologie moléculaire ou le génie génétique, ce qui est cohérent avec l'affirmation selon laquelle les autres brevets du corpus ne relèvent pas de ces domaines."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0674732",
+   "supported": true,
+   "reason": "Le texte source décrit des brevets relatifs à des compositions bitumineuses, pavages, polymères et asphaltes, sans mentionner la biologie moléculaire ou le génie génétique."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0632031",
+   "supported": true,
+   "reason": "Le texte source liste des brevets pour des usages variés (vermifuge, ionophore, herbicide, bacteriocide, pigment, antiallergique, analgesic, photosensible) sans mentionner la biologie moléculaire ou le génie génétique."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0600858",
+   "supported": true,
+   "reason": "Le texte source décrit un préservatif (condom) avec des flanges annulaires pour un usage oral-génital, ce qui relève de la santé/hygiène et non de la biologie moléculaire ou du génie génétique."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0619020",
+   "supported": false,
+   "reason": "Le texte source décrit des immunoessais et des chromatographies pour détecter des substances (digoxine, IgM, etc.), ce qui relève de la biochimie/biologie analytique plutôt que du génie génétique, mais il ne fournit pas de titres ou de domaines complets pour confirmer que tous les autres brevets du corpus en sont exclus."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0612463",
+   "supported": true,
+   "reason": "Le texte source décrit un dispositif avec pompe et buses pour circuler un liquide dans un bain, sans mentionner la biologie moléculaire ou le génie génétique, ce qui est compatible avec l'affirmation."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0639149",
+   "supported": true,
+   "reason": "Le texte source décrit un dispositif mécanique avec un cylindre, un piston et des chambres de pression, sans mentionner la biologie moléculaire ou le génie génétique, ce qui est cohérent avec l'affirmation selon laquelle ces brevets ne relèvent pas de ces domaines."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0614422",
+   "supported": true,
+   "reason": "Le texte source décrit des systèmes de suspension non linéaires et des amortisseurs hydrauliques pour véhicules, sans mentionner la biologie moléculaire ou le génie génétique."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0611955",
+   "supported": true,
+   "reason": "Le texte source décrit un appareil et une méthode pour étudier le mouvement d'écoulement dans un composant cylindrique, sans mentionner la biologie moléculaire ou le génie génétique, ce qui suggère qu'il ne relève pas de ces domaines."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source ne fournit aucune information sur les autres brevets du corpus ni sur leurs titres et domaines, il ne peut donc pas appuyer l'affirmation."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0619773",
+   "supported": true,
+   "reason": "Le texte source décrit un dispositif mécanique/hydraulique pour maintenir des plaques de moule et former des cavités dans un bloc de construction, sans mentionner la biologie moléculaire ou le génie génétique."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0693879",
+   "supported": false,
+   "reason": "Le texte source ne fournit aucun détail sur les autres brevets du corpus, seulement une affirmation générale sans preuves ni titres/domaines spécifiques."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte source décrit un système de reconnaissance de caractères basé sur des caractéristiques locales et des points de référence, sans mentionner la biologie moléculaire ou le génie génétique."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0612246",
+   "supported": true,
+   "reason": "Le texte source concerne des compositions pharmaceutiques à base de gallium et des méthodes de revêtement de formes posologiques orales, sans mentionner la biologie moléculaire ou le génie génétique."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0605422",
+   "supported": true,
+   "reason": "Le texte source ne mentionne pas les autres brevets du corpus ni leurs domaines, mais décrit uniquement des dispositifs de type cartridge-needle unit et syringes, sans lien avec la biologie moléculaire ou le génie génétique."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0644972",
+   "supported": true,
+   "reason": "Le texte source décrit un système de fixation de planches en bois avec des languettes, des supports et des alvéoles, ce qui relève de l'ingénierie mécanique et du bâtiment, et non de la biologie moléculaire ou du génie génétique."
+  },
+  {
+   "phrase": "Les autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis,,,,,,,,,,,,,,,,,,,.",
+   "citation": "brevet:EP0603422",
+   "supported": true,
+   "reason": "Le texte source décrit un système de dépôt plasma et des méthodes de production de diamants synthétiques pour des applications d'usure, sans mentionner la biologie moléculaire ou le génie génétique."
+  },
+  {
+   "phrase": "Les rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets,,,,,,.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 34",
+   "supported": true,
+   "reason": "Le texte source ne contient que des références bibliographiques en physique, informatique quantique et apprentissage automatique, sans aucune mention de biologie moléculaire, de génie génétique ou de brevets."
+  },
+  {
+   "phrase": "Les rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets,,,,,,.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 31",
+   "supported": true,
+   "reason": "Le texte source ne contient que des références bibliographiques sur l'apprentissage par renforcement multi-agents et ne mentionne ni biologie moléculaire, ni génie génétique, ni brevets associés."
+  },
+  {
+   "phrase": "Les rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets,,,,,,.",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/departmentofcomputerscienceandengineeringsrminstituteofscienceandtechnologykattankulathurchennaiindiaTopicModelingBased2020",
+   "supported": true,
+   "reason": "Le texte source ne mentionne que des sujets de modélisation de thèmes et de résumés textuels, sans aucune référence à la biologie moléculaire, au génie génétique ou à des brevets."
+  },
+  {
+   "phrase": "Les rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets,,,,,,.",
+   "citation": "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/hassan2013network",
+   "supported": true,
+   "reason": "Le texte source ne mentionne que des réseaux de smart grid et un système de détection d'intrusion, sans aucune référence à la biologie moléculaire, au génie génétique ou à des brevets."
+  },
+  {
+   "phrase": "Les rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets,,,,,,.",
+   "citation": "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/nguyen2020genetic",
+   "supported": true,
+   "reason": "Le texte source ne mentionne que des sujets de sécurité réseau et d'intrusion detection, sans aucune référence à la biologie moléculaire, au génie génétique ou à des brevets."
+  },
+  {
+   "phrase": "Les rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets,,,,,,.",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/schreiberKnowledgeEngineeringManagement2001",
+   "supported": true,
+   "reason": "Le texte source ne mentionne ni biologie moléculaire, ni génie génétique, ni brevets, ni rapports d'articles/bibliographie, donc il ne fournit pas de synthèse scientifique identifiée sur ces sujets."
+  },
+  {
+   "phrase": "Les rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets,,,,,,.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ESNAASHARI2021115446",
+   "supported": true,
+   "reason": "Le texte source ne mentionne que des méthodes d'apprentissage par renforcement et d'algorithmes génétiques pour la génération de données de test logiciel, sans aucune référence à la biologie moléculaire ou au génie génétique."
+  },
+  {
+   "phrase": "Les classifications CPC/IPC ne sont pas fournies dans les extraits,,,,.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte source ne contient aucune mention de classifications CPC/IPC, il ne fournit donc aucune information à ce sujet."
+  },
+  {
+   "phrase": "Les classifications CPC/IPC ne sont pas fournies dans les extraits,,,,.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte source ne contient aucune mention de classifications CPC/IPC, il ne fournit donc pas d'informations à ce sujet."
+  },
+  {
+   "phrase": "Les classifications CPC/IPC ne sont pas fournies dans les extraits,,,,.",
+   "citation": "brevet:EP0668908",
+   "supported": true,
+   "reason": "Le texte source ne contient aucune mention de classifications CPC/IPC."
+  },
+  {
+   "phrase": "Les classifications CPC/IPC ne sont pas fournies dans les extraits,,,,.",
+   "citation": "brevet:EP0636181",
+   "supported": true,
+   "reason": "Le texte source ne contient aucune classification CPC/IPC, seulement des détails de construction de vecteurs et des données biochimiques."
+  },
+  {
+   "phrase": "Les classifications CPC/IPC ne sont pas fournies dans les extraits,,,,.",
+   "citation": "brevet:EP0600865",
+   "supported": true,
+   "reason": "Le texte ne contient que des revendications et aucune mention de classification CPC/IPC."
+  }
+ ]
+}

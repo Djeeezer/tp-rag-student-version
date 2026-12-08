@@ -1,0 +1,124 @@
+{
+ "note": "Le corpus contient bien un article et un brevet sur la mesure de la pression dans le corps humain [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1] [brevet:EP0615422].\n\nL’article porte sur la pression artérielle, présentée comme un signe vital important pour la santé cardiovasculaire et utilisée en prévention, diagnostic, traitement et gestion [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1]. Il décrit les mesures non invasives, qui déterminent la pression artérielle sans blessure physique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le périmètre de l’enquête porte sur les méthodes à brassard, car les méthodes sans brassard sont surtout utilisées en recherche et peu courantes en études cliniques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Les dispositifs commerciaux à brassard comprennent un manomètre (numérique ou analogique), une pompe à pression (manuelle ou automatique) et un brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le principe est d’appliquer une pression suffisante aux extrémités (bras, poignet ou jambe) pour bloquer temporairement le flux sanguin dans l’artère, puis de dégonfler lentement le brassard jusqu’à ce que le sang recommence à circuler [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. À ce stade, la pression dans le brassard correspond à la pression artérielle systolique (SBP), c’est-à-dire le pic de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\nLe brevet porte sur la pression moyenne de l’oreillette gauche, mesurée par une sonde de détection avec un ballon gonflable inséré dans l’œsophage adjacent à l’oreillette gauche [brevet:EP0615422]. Il mesure la pression du ballon lorsque l’amplitude des oscillations de pression du ballon, provoquées par la pression de l’oreillette gauche, est à un pic, afin de déterminer la pression moyenne de l’oreillette gauche [brevet:EP0615422]. Le ballon est initialement évacué à environ -1 kPa à -1,2 kPa (-10 à -12 cm d’eau), puis progressivement gonflé avec de l’air, un gaz inerte comme l’azote, ou un liquide tel que l’eau [brevet:EP0615422]. Le brevet décrit aussi un filtrage des oscillations de pression du ballon pour éliminer les oscillations de fréquence inférieure à environ 0,8 Hertz et comparer les oscillations passées avec un électrocardiogramme cutané [brevet:EP0615422]. Il mentionne aussi une variante avec un autre ballon positionné sur le cathéter, à une distance correspondant à la distance adulte entre la jonction œsophagogastrique et l’oreillette gauche, et un transducteur de pression différentielle [brevet:EP0615422].\n\nComparaison : l’article mesure la pression artérielle, notamment la pression systolique, par une méthode non invasive à brassard sur les extrémités [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le brevet mesure la pression moyenne de l’oreillette gauche, par une sonde œsophagienne avec ballon gonflable et analyse des oscillations de pression [brevet:EP0615422]. L’article se concentre sur les technologies commerciales non invasives à brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3], tandis que le brevet décrit un dispositif invasif de mesure œsophagienne de la pression de l’oreillette gauche [brevet:EP0615422]. Les paramètres diffèrent : pression artérielle systolique/pic de pression artérielle dans l’article [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3], pression moyenne de l’oreillette gauche dans le brevet [brevet:EP0615422]. Les méthodes diffèrent aussi : dégonflage progressif d’un brassard et détection du retour du flux sanguin dans l’article [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p.",
+ "facts": {
+  "La synthèse porte sur la mesure de la pression artérielle et ses biais": true,
+  "Le brevet EP0615422 porte sur un appareil de mesure de la pression auriculaire (atrial pressure)": true
+ },
+ "precision": 0.6842105263157895,
+ "citations": [
+  {
+   "phrase": "Le corpus contient bien un article et un brevet sur la mesure de la pression dans le corps humain.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1",
+   "supported": false,
+   "reason": "Le texte source ne contient qu'un article de revue sur les sources de biais dans les technologies de mesure de la pression artérielle, sans mentionner de brevet."
+  },
+  {
+   "phrase": "Le corpus contient bien un article et un brevet sur la mesure de la pression dans le corps humain.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit un dispositif avec un ballon et des moyens de détection de position pour mesurer la pression dans le corps humain, ce qui correspond à un brevet sur la mesure de pression."
+  },
+  {
+   "phrase": "L’article porte sur la pression artérielle, présentée comme un signe vital important pour la santé cardiovasculaire et utilisée en prévention, diagnostic, traitement et gestion.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1",
+   "supported": true,
+   "reason": "Le texte indique que la pression artérielle est un signe vital important pour la santé cardiovasculaire et qu'elle joue un rôle critique en prévention, diagnostic, traitement et gestion."
+  },
+  {
+   "phrase": "Il décrit les mesures non invasives, qui déterminent la pression artérielle sans blessure physique.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que les techniques de mesure non invasive déterminent la pression artérielle sans aucune blessure physique au corps."
+  },
+  {
+   "phrase": "Le périmètre de l’enquête porte sur les méthodes à brassard, car les méthodes sans brassard sont surtout utilisées en recherche et peu courantes en études cliniques.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que les méthodes sans brassard sont surtout utilisées pour la recherche et peu courantes en études cliniques, et que le périmètre de l'enquête porte sur les méthodes à brassard."
+  },
+  {
+   "phrase": "Les dispositifs commerciaux à brassard comprennent un manomètre (numérique ou analogique), une pompe à pression (manuelle ou automatique) et un brassard.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique explicitement que tous les dispositifs commerciaux à brassard comprennent un manomètre (numérique ou analogique), une pompe à pression (manuelle ou automatique) et un brassard."
+  },
+  {
+   "phrase": "Le principe est d’appliquer une pression suffisante aux extrémités (bras, poignet ou jambe) pour bloquer temporairement le flux sanguin dans l’artère, puis de dégonfler lentement le brassard jusqu’à ce que le sang recommence à circuler.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique explicitement que le principe est d’appliquer une pression suffisante aux extrémités pour bloquer temporairement le flux sanguin dans l’artère, puis de dégonfler lentement le brassard jusqu’à reprise du flux."
+  },
+  {
+   "phrase": "À ce stade, la pression dans le brassard correspond à la pression artérielle systolique (SBP), c’est-à-dire le pic de la pression artérielle.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique explicitement que lorsque le sang commence à circuler, la pression dans le brassard est égale à la pression artérielle systolique (SBP), ou le pic de la pression artérielle."
+  },
+  {
+   "phrase": "Le brevet porte sur la pression moyenne de l’oreillette gauche, mesurée par une sonde de détection avec un ballon gonflable inséré dans l’œsophage adjacent à l’oreillette gauche.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte décrit un appareil pour déterminer la pression moyenne de l'oreillette gauche via une sonde avec un ballon gonflable inséré dans l'œsophage adjacent à l'oreillette gauche."
+  },
+  {
+   "phrase": "Il mesure la pression du ballon lorsque l’amplitude des oscillations de pression du ballon, provoquées par la pression de l’oreillette gauche, est à un pic, afin de déterminer la pression moyenne de l’oreillette gauche.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte indique que la pression moyenne de l'oreillette gauche est déterminée à partir de la pression moyenne du ballon lorsque les oscillations de pression du ballon, provoquées par la pression de l'oreillette gauche, atteignent leur amplitude maximale (pic)."
+  },
+  {
+   "phrase": "Le ballon est initialement évacué à environ -1 kPa à -1,2 kPa (-10 à -12 cm d’eau), puis progressivement gonflé avec de l’air, un gaz inerte comme l’azote, ou un liquide tel que l’eau.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source indique bien que le ballon est initialement évacué à environ -1 kPa à -1,2 kPa (-10 à -12 cm d'eau) puis progressivement gonflé avec de l'air, de l'azote ou un liquide tel que l'eau."
+  },
+  {
+   "phrase": "Le brevet décrit aussi un filtrage des oscillations de pression du ballon pour éliminer les oscillations de fréquence inférieure à environ 0,8 Hertz et comparer les oscillations passées avec un électrocardiogramme cutané.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source indique que le filtrage élimine les oscillations de fréquence supérieure à environ 0,8 Hertz (et non inférieure), et que les oscillations passées sont comparées à un électrocardiogramme cutané."
+  },
+  {
+   "phrase": "Il mentionne aussi une variante avec un autre ballon positionné sur le cathéter, à une distance correspondant à la distance adulte entre la jonction œsophagogastrique et l’oreillette gauche, et un transducteur de pression différentielle.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit bien une variante avec un autre ballon (200) positionné sur le cathéter à une distance correspondant à la distance adulte entre la jonction œsophagogastrique et l'oreillette gauche, ainsi qu'un transducteur de pression différentielle pour annuler les oscillations de respiration et sortir le signal lié à l'oreillette gauche."
+  },
+  {
+   "phrase": "Comparaison : l’article mesure la pression artérielle, notamment la pression systolique, par une méthode non invasive à brassard sur les extrémités.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que les méthodes non invasives à brassard appliquent une pression sur les extrémités (bras, poignet ou jambe) pour mesurer la pression artérielle, notamment la pression systolique."
+  },
+  {
+   "phrase": "Le brevet mesure la pression moyenne de l’oreillette gauche, par une sonde œsophagienne avec ballon gonflable et analyse des oscillations de pression.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte décrit un appareil avec une sonde œsophagienne contenant un ballon gonflable, utilisé pour mesurer la pression moyenne de l'oreillette gauche via l'analyse des oscillations de pression."
+  },
+  {
+   "phrase": "L’article se concentre sur les technologies commerciales non invasives à brassard, tandis que le brevet décrit un dispositif invasif de mesure œsophagienne de la pression de l’oreillette gauche.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": false,
+   "reason": "Le texte source indique que le champ de l'enquête porte sur les méthodes non invasives à brassard, mais il ne mentionne pas de brevet ni de dispositif invasif de mesure œsophagienne de la pression de l'oreillette gauche."
+  },
+  {
+   "phrase": "L’article se concentre sur les technologies commerciales non invasives à brassard, tandis que le brevet décrit un dispositif invasif de mesure œsophagienne de la pression de l’oreillette gauche.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source décrit un dispositif non invasif (sans ponction d'artère) mais qui nécessite l'insertion d'un ballon dans l'œsophage, et non une technologie commerciale à brassard."
+  },
+  {
+   "phrase": "Les paramètres diffèrent : pression artérielle systolique/pic de pression artérielle dans l’article, pression moyenne de l’oreillette gauche dans le brevet.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": false,
+   "reason": "Le texte source mentionne la pression artérielle systolique (SBP) comme le pic de pression artérielle, mais ne fait aucune référence à la pression moyenne de l'oreillette gauche."
+  },
+  {
+   "phrase": "Les paramètres diffèrent : pression artérielle systolique/pic de pression artérielle dans l’article, pression moyenne de l’oreillette gauche dans le brevet.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source compare des mesures de pression moyenne de l'oreillette gauche (brevet) avec des mesures de pression moyenne de l'oreillette droite et de pression diastolique de l'artère pulmonaire (article), et non avec la pression artérielle systolique ou le pic de pression artérielle."
+  }
+ ]
+}

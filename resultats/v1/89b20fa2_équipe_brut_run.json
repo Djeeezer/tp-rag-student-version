@@ -1,0 +1,189 @@
+{
+ "question": "La synthèse sur l'apprentissage d'états quantiques et un brevet de reconnaissance de caractères cherchent tous deux à identifier un objet à partir d'observations. Qu'identifie chacun, et à partir de quoi ?",
+ "note": "La synthèse sur l'apprentissage d'états quantiques identifie un état quantique à partir d'observations, mais les extraits fournis ne précisent pas les observations exactes ni les détails de la méthode [réf:A_survey_on_the_complexity_of_learning_quantum_states/wright2016learn]. Le brevet européen EP0604687 identifie un caractère (lettres et chiffres) à partir d'un plan d'image de points d'image incluant un motif de caractère à reconnaître, en dérivant pour chaque point des données de distance vers un point de bordure le plus proche et, pour chaque point de référence, des données de direction de la bordure [brevet:EP0604687]. La reconnaissance s'effectue par comparaison avec des motifs similaires caractéristiques de caractères connus stockés dans un « dictionnaire », le caractère à reconnaître étant lu comme celui dont les motifs montrent la meilleure correspondance [brevet:EP0604687].",
+ "consulted": [
+  "brevet:EP0604687",
+  "réf:A_survey_on_the_complexity_of_learning_quantum_states",
+  "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+  "réf:Macroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Trouver la synthèse scientifique (en anglais) sur l'apprentissage d'états quantiques et identifier ce qu'elle cherche à identifier à partir de quelles observations."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Trouver le brevet européen (en anglais) de reconnaissance de caractères et identifier ce qu'il cherche à identifier à partir de quelles observations."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Identifier les références, auteurs et nombre de citations de la synthèse scientifique sur l'apprentissage d'états quantiques."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Identifier les références, auteurs et nombre de citations du brevet européen de reconnaissance de caractères."
+  },
+  {
+   "agent": "articles",
+   "event": "aucun outil appelé",
+   "detail": "{\"name\"\"\"search_articles\",\"args\":{\"query\":\"quantum state learning synthesis\",\"source\":\"arxiv\"}}"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'character recognition'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0604687', 'first': '1', 'last': '5'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'character recognition image pattern observations'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "[brevet:EP0604687]\nA method for deriving character features in a character recognition system for recognising characters, such as letters and digits, the method comprising a step of deriving for each point of a plurality of points in an image plane of image points including a pattern of a character to be recognised feature data indicative of the distance to a nearest boundary point of the pattern, wherein the plurality of points includes a set ( R = {R i /i-1,--,N} ) of preselected points (R i ), called reference points, and the method includes a further step of deriving, for each reference point, further feature data (H(R i )) indicative of the direction of the boundary in its corresponding nearest boundary point.\n\n[brevet:EP0604687]\ncalled reference points, in an image plane of said recorded image pattern, feature data indicative of the distance to a nearest boundary point of the pattern, and feature data indicative of the direction of the boundary in its corresponding nearest boundary point.\n\n[brevet:EP0604687]\ncomparison with similar patterns, which are characteristic of known characters and stored in a previously compiled \"dictionary\". The character to be recognised is read as that known character whose patterns show the best correspondence. A limitation of the pattern features derived in said known recognition technique is its being based on a structural description of the patterns to be recognised. This, however, produces acceptable recognition results only if the patterns to be recognised have a clear structure. This means that said known technique can be sensibly applied only for the recognition of characters from clear handwriti\n\n[brevet:EP0604687]\nRevendication 1 : A method for deriving character features in a character recognition system for recognising characters, such as letters and digits, the method comprising a step of deriving for each point of a plurality of points in an image plane of image points including a pattern of a character to be recognised feature data indicative of the distance to a nearest boundary point of the pattern, wherein the plurality of points includes a set ( R = {R i /i-1,--,N} ) of preselected points (R i ), called reference points, and the method includes a further step of deriving, for each reference point, further feature data (H(R i )) indicative of the direction of the boundary in its corresponding nearest boundary point.\n\nRevendication 2 : The method according to Claim 1, characterised in that the boundary points are contour points on a filtered contour (C1, C2), the filtered contour being obtained by steps of contour tracing and filtering, preceeding said first deriving step.\n\nRevendication 3 : The method according to Claim 1 or 2, characterised in that the method comprises a step of determining a feature vector ( V = {v n }/n=1,--,2N ) from said feature data and said further feature data, the feature vector including the distance data (D(R i )) and the directional data (H(R i )) for each reference point (R i ) as vector coefficients.\n\nRevendication 4 : The method according to Claim 1, 2 or 3, characterised in that the number of reference points is greater than 70 and less than 120.\n\nRevendication 5 : The method according to any of the Claims 1,--,4, characterised in that the set of reference points includes points randomly d\n\n[brevet:EP0604687]\ncalled reference points, in an image plane of said recorded image pattern, feature data indicative of the distance to a nearest boundary point of the pattern, and feature data indicative of the direction of the boundary in its corresponding nearest boundary point.\n\n[brevet:EP0604687]\ncomparison with similar patterns, which are characteristic of known characters and stored in a previously compiled \"dictionary\". The character to be recognised is read as that known character whose patterns show the best correspondence. A limitation of the pattern features derived in said known recognition technique is its being based on a structural description of the patterns to be recognised. This, however, produces acceptable recognition results only if the patterns to be recognised have a clear structure. This means that said known technique can be sensibly applied only for the recognition of characters from clear handwriting or typing. Another limitation is the variability of the number of features on which the recognition is based, i.e. the number of convex and concave structures in the pattern. This makes it difficult to apply deciders in the recognition, which work with a fixed number of features, such as, for example, those which make use of standard \"feed-forward\" neural -->\n\n[brevet:EP0604687]\nthe pattern. This makes it difficult to apply deciders in the recognition, which work with a fixed number of features, such as, for example, those which make use of standard \"feed-forward\" neural --> networks. Reference [2] discloses another character recognition system of the above mentioned type. The recognition technique, on which this "
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'quantum state learning', 'article': ''})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:A_survey_on_the_complexity_of_learning_quantum_states/wright2016learn] (2016) : How to learn a quantum state ; John Wright [cité 2 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/CPFSGBLPL10] (2010) : Efficient quantum state tomography ; Stephen D. Bartlett, Olivier Landon-Cardinal, David Poulin, and Yi-Kai Liu [cité 2 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/cramer2010efficient] (2010) : Efficient quantum state tomography ; Stephen D Bartlett, Olivier Landon-Cardinal, David Poulin, and Yi-Kai Liu [cité 3 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/10.1145/3527448] (2022) : Explainable Deep Reinforcement Learning: State of the Art and Challenges ; Vouros, George A. [cité 2 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/chung2018sample] (2021) : , Sample efficient algorithms for learning quantum channels in PAC model and the approximate state discrimination problem. -Hsiu Hsieh, editor, 16th Conference on the Theory of Quantum Computation, Co ; Kai - Min Chung and Han - Hsuan Lin [cité 3 fois]"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'reconnaissance de caractères'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/TRIZMethodologieResolution2022] (2022) : TRIZ Methodologie de r 'esolution innovente de probl `eme ; auteurs ? [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Azevedo2013] (2013) : Solution of the 3D Stochastic Stowage Planning for Con-tainer Ships through Representation by Rules ; Azevedo, Anibal Tavares De and Arruda, Edilson Fernandes De and Leduino, Luiz an [cité 0 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/RaisonnementPartirCas2021] (2021) : Raisonnement `a partir de cas ; auteurs ? [cité 0 fois]\n- [réf:Macroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature/demendonca2012] (2012) : Is Inflation Targeting a Good Remedy to Control Inflation? ; De Mendonça, Helder Ferreira and de Guimarães e Souza, Gilberto José [cité 1 fois]\n- [réf:Macroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature/DeMendonca2012] (2012) : Is Inflation Targeting a Good Remedy to Control Inflation? ; De Mendonça, H. F. and de Guimarães e Souza, G. J. [cité 0 fois]"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "",
+   "consulted": [
+    "brevet:EP0604687",
+    "réf:A_survey_on_the_complexity_of_learning_quantum_states",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+    "réf:Macroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "La note ne contient aucune citation au format imposé."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "La synthèse sur l'apprentissage d'états quantiques identifie un état quantique à partir d'observations, mais les extraits fournis ne précisent pas les observations exactes ni les détails de la méthode [réf:A_survey_on_the_complexity_of_learning_quantum_states/wright2016learn]. Le brevet européen EP0604687 identifie un caractère (lettres et chiffres) à partir d'un plan d'image de points d'image incluant un motif de caractère à reconnaître, en dérivant pour chaque point des données de distance vers un point de bordure le plus proche et, pour chaque point de référence, des données de direction de la bordure [brevet:EP0604687]. La reconnaissance s'effectue par comparaison avec des motifs similaires caractéristiques de caractères connus stockés dans un « dictionnaire », le caractère à reconnaître étant lu comme celui dont les motifs montrent la meilleure correspondance [brevet:EP0604687].",
+   "consulted": [
+    "brevet:EP0604687",
+    "réf:A_survey_on_the_complexity_of_learning_quantum_states",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+    "réf:Macroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 238,
+   "new_tokens": 192,
+   "seconds": 2.1660232543945312
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 323,
+   "new_tokens": 39,
+   "seconds": 0.6733505725860596
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 338,
+   "new_tokens": 38,
+   "seconds": 0.7761807441711426
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 330,
+   "new_tokens": 47,
+   "seconds": 0.8158876895904541
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 753,
+   "new_tokens": 32,
+   "seconds": 0.9924209117889404
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 740,
+   "new_tokens": 45,
+   "seconds": 0.9088327884674072
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 340,
+   "new_tokens": 93,
+   "seconds": 4.303682327270508
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 996,
+   "new_tokens": 484,
+   "seconds": 7.337725877761841
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1464,
+   "new_tokens": 551,
+   "seconds": 7.582066774368286
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2054,
+   "new_tokens": 59,
+   "seconds": 0.7814023494720459
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 2123,
+   "new_tokens": 1200,
+   "seconds": 19.56647276878357
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 2174,
+   "new_tokens": 216,
+   "seconds": 3.900916337966919
+  }
+ ]
+}

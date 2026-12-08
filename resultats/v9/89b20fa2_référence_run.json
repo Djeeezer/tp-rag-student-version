@@ -1,0 +1,50 @@
+{
+ "question": "La synthèse sur l'apprentissage d'états quantiques et un brevet de reconnaissance de caractères cherchent tous deux à identifier un objet à partir d'observations. Qu'identifie chacun, et à partir de quoi ?",
+ "note": "**Note de synthèse : Identification d'objets en apprentissage quantique et reconnaissance de caractères**\n\n**Objet de l'étude comparative**\nCette note compare les approches d'identification décrites dans un article scientifique sur l'apprentissage d'états quantiques et dans un brevet relatif à la reconnaissance de caractères. Bien que les domaines diffèrent, les deux systèmes visent à identifier un objet inconnu (un état physique ou un caractère graphique) à partir d'observations et de mesures spécifiques [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2] [brevet:EP0604687].\n\n**1. Apprentissage d'états quantiques**\n*   **Ce qui est identifié :** L'objectif est de déterminer une description suffisamment précise d'un état quantique inconnu [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2].\n*   **À partir de quoi :** L'identification repose sur la réception de nombreuses copies indépendantes de l'état quantique inconnu [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. L'algorithme d'apprentissage extrait ensuite l'information nécessaire en effectuant des mesures quantiques sur ces copies [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2].\n\n**2. Reconnaissance de caractères (Brevet EP0604687)**\n*   **Ce qui est identifié :** Le système vise à reconnaître des caractères, tels que des lettres et des chiffres, en les identifiant par rapport à un dictionnaire de motifs connus [brevet:EP0604687].\n*   **À partir de quoi :** L'identification est basée sur l'analyse d'un motif d'image enregistré sur un plan image [brevet:EP0604687]. Le procédé dérive des données caractéristiques pour des points de référence pré-sélectionnés, spécifiquement la distance au point de frontière (contour) le plus proche et la direction de cette frontière [brevet:EP0604687]. Ces données sont ensuite compilées en un vecteur de caractéristiques pour la reconnaissance [brevet:EP0604687].\n\n**Synthèse des différences**\nAlors que l'apprentissage quantique identifie un état physique via des mesures sur des copies statistiques [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2], la méthode de reconnaissance de caractères identifie une forme graphique en extrayant des caractéristiques géométriques locales (distances et directions de contour) à partir de points de référence spécifiques sur une image [brevet:EP0604687].",
+ "consulted": [
+  "article:A_survey_on_the_complexity_of_learning_quantum_states",
+  "brevet:EP0604687"
+ ],
+ "trace": [
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'learning quantum states identification'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_patents({'query': 'character recognition identification'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0604687', 'first': '1', 'last': '3'})"
+  },
+  {
+   "agent": "référence",
+   "event": "note",
+   "detail": "**Note de synthèse : Identification d'objets en apprentissage quantique et reconnaissance de caractères**\n\n**Objet de l'étude comparative**\nCette note compare les approches d'identification décrites dans un article scientifique sur l'apprentissage d'états quantiques et dans un brevet relatif à la reconnaissance de caractères. Bien que les domaines diffèrent, les deux systèmes visent à identifier un objet inconnu (un état physique ou un caractère graphique) à partir d'observations et de mesures spécifiques [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2] [brevet:EP0604687].\n\n**1. Apprentissage d'états quantiques**\n*   **Ce qui est identifié :** L'objectif est de déterminer une description suffisamment précise d'un état quantique inconnu [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2].\n*   **À partir de quoi :** L'identification repose sur la réception de nombreuses copies indépendantes de l'état quantique inconnu [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. L'algorithme d'apprentissage extrait ensuite l'information nécessaire en effectuant des mesures quantiques sur ces copies [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2].\n\n**2. Reconnaissance de caractères (Brevet EP0604687)**\n*   **Ce qui est identifié :** Le système vise à reconnaître des caractères, tels que des lettres et des chiffres, en les identifiant par rapport à un dictionnaire de motifs connus [brevet:EP0604687].\n*   **À partir de quoi :** L'identification est basée sur l'analyse d'un motif d'image enregistré sur un plan image [brevet:EP0604687]. Le procédé dérive des données caractéristiques pour des points de référence pré-sélectionnés, spécifiquement la distance au point de frontière (contour) le plus proche et la direction de cette frontière [brevet:EP0604687]. Ces données sont ensuite compilées en un vecteur de caractéristiques pour la reconnaissance [brevet:EP0604687].\n\n**Synthèse des différences**\nAlors que l'apprentissage quantique identifie un état physique via des mesures sur des copies statistiques [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2], la méthode de reconnaissance de caractères identifie une forme graphique en extrayant des caractéristiques géométriques locales (distances et directions de contour) à partir de points de référence spécifiques sur une image [brevet:EP0604687]."
+  }
+ ],
+ "usage": [
+  {
+   "agent": "référence",
+   "prompt_tokens": 1167,
+   "new_tokens": 55,
+   "seconds": 1.034611463546753
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 2758,
+   "new_tokens": 83,
+   "seconds": 1.228818655014038
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 3127,
+   "new_tokens": 590,
+   "seconds": 3.1065969467163086
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "note": "<tool_call>\n<function=search_articles><parameter=query>learning quantum states</parameter></tool_call>",
+ "facts": {
+  "L'apprenant quantique reçoit des copies d'un état quantique inconnu et en produit une description": true,
+  "Pour un état quelconque de n qubits, le nombre de copies nécessaire est exponentiel en n": true,
+  "Le brevet EP0604687 reconnaît des caractères manuscrits ou imprimés": false,
+  "Le brevet calcule la distance de points de référence au point de contour le plus proche": false,
+  "Le brevet utilise aussi la direction du contour en ce point": true
+ },
+ "precision": 0.0,
+ "citations": []
+}

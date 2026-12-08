@@ -1,0 +1,85 @@
+{
+ "note": "## Note de synthèse — Mesure de la pression artérielle : références, étalon-or et principe oscillométrique\n\nLa synthèse examinée est l'article « Sources of Bias in Blood Pressure Measurement Technologies » [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 2].\n\n**Référence la plus citée.** Parmi les entrées bibliographiques fournies, la référence la plus citée est Kumar et al. (2020), « Past, present and future of blood pressure measuring instruments and their calibration », comptant 21 citations [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Kumar2021-em]. Viennent ensuite Muntner et al. (2019) avec 15 citations [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/muntner2019measurement] et Ogedegbe & Pickering (2010) avec 14 citations [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/ogedegbe2010principles].\n\n**Étalon-or.** La méthode auscultatoire est identifiée comme l'étalon-or pour la validation des nouvelles méthodes de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Elle repose sur les sons de Korotkoff, produits par le flux turbulent du sang à travers l'artère comprimée lors du déflate du brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\n**Principe oscillométrique dans la synthèse.** La synthèse mentionne que les appareils oscillométriques commerciaux utilisent des algorithmes différents et généralement propriétaires pour estimer la pression artérielle à partir des mesures [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5]. Cela constitue une source intrinsèque de biais entre fabricants [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5].\n\n**Brevet utilisant le principe oscillométrique.** Le brevet EP0615422 met en œuvre le principe oscillométrique pour déterminer la pression auriculaire gauche moyenne [brevet:EP0615422]. L'invention vise une technique moins invasive ne nécessitant pas de ponction artérielle [brevet:EP0615422]. Un ballonnet est inséré dans l'œsophage, positionné à proximité de l'oreillette gauche, puis gonflé progressivement ; la pression moyenne du ballonnet est mesurée lorsque l'amplitude des oscillations de pression du ballonnet, induites par la pression auriculaire gauche, atteint un pic [brevet:EP0615422]. Ce pic d'amplitude indique une résonance du ballonnet à une pression correspondant à la pression auriculaire gauche moyenne, conformément au principe oscillométrique [brevet:EP0615422].",
+ "facts": {
+  "La référence la plus citée est Kumar et al., Past, present and future of blood pressure measuring instruments and their calibration": true,
+  "La méthode auscultatoire est l'étalon-or pour valider les nouvelles méthodes": true,
+  "La méthode oscillométrique est la technologie la plus répandue des tensiomètres automatiques": false,
+  "Le brevet EP0615422 utilise le principe oscillométrique": true,
+  "Le brevet EP0615422 mesure la pression auriculaire gauche avec un ballonnet placé dans l'œsophage": true
+ },
+ "precision": 0.8333333333333334,
+ "citations": [
+  {
+   "phrase": "La synthèse examinée est l'article « Sources of Bias in Blood Pressure Measurement Technologies ».",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 2",
+   "supported": true,
+   "reason": "Le titre du texte source est explicitement « SOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES », ce qui confirme que l'article examiné porte bien sur ce sujet."
+  },
+  {
+   "phrase": "(2020), « Past, present and future of blood pressure measuring instruments and their calibration », comptant 21 citations.",
+   "citation": "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Kumar2021-em",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement le titre « Past, present and future of blood pressure measuring instruments and their calibration », les auteurs correspondants, l'année 2020 et le compteur de 21 citations, ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "(2019) avec 15 citations  et Ogedegbe & Pickering (2010) avec 14 citations.",
+   "citation": "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/muntner2019measurement",
+   "supported": false,
+   "reason": "Le texte source ne mentionne que Muntner et al. (2019) avec 15 citations, mais ne contient aucune information sur Ogedegbe & Pickering (2010) ni sur le nombre de ses citations."
+  },
+  {
+   "phrase": "(2019) avec 15 citations  et Ogedegbe & Pickering (2010) avec 14 citations.",
+   "citation": "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/ogedegbe2010principles",
+   "supported": false,
+   "reason": "Le texte source indique qu'Ogedegbe & Pickering (2010) est cité 14 fois, ce qui correspond à la seconde partie de l'affirmation, mais il ne contient aucune information sur un travail de 2019 avec 15 citations, rendant l'affirmation complète non vérifiable."
+  },
+  {
+   "phrase": "**Étalon-or.** La méthode auscultatoire est identifiée comme l'étalon-or pour la validation des nouvelles méthodes de mesure de la pression artérielle.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la méthode auscultatoire « remains the gold standard for validating novel BP measurement methods », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Elle repose sur les sons de Korotkoff, produits par le flux turbulent du sang à travers l'artère comprimée lors du déflate du brassard.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la méthode auscultatoire est basée sur les sons de Korotkoff, produits par le flux turbulent du sang à travers l'artère comprimée lorsque la pression du brassard est lentement relâchée, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "**Principe oscillométrique dans la synthèse.** La synthèse mentionne que les appareils oscillométriques commerciaux utilisent des algorithmes différents et généralement propriétaires pour estimer la pression artérielle à partir des mesures.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que « commercial oscillometric devices use different (and commonly proprietary) algorithms to estimate BP from the measurements », ce qui confirme directement l'affirmation."
+  },
+  {
+   "phrase": "Cela constitue une source intrinsèque de biais entre fabricants.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les appareils oscillométriques commerciaux utilisent des algorithmes différents (et souvent propriétaires) pour estimer la pression artérielle, ce qui constitue 'une source intrinsèque de biais dans la mesure de la pression artérielle entre différents fabricants'."
+  },
+  {
+   "phrase": "**Brevet utilisant le principe oscillométrique.** Le brevet EP0615422 met en œuvre le principe oscillométrique pour déterminer la pression auriculaire gauche moyenne.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement à plusieurs reprises l'utilisation du 'oscillometric principle' pour déterminer la pression auriculaire gauche moyenne (mean left atrial pressure), ce qui confirme que le brevet met en œuvre ce principe."
+  },
+  {
+   "phrase": "L'invention vise une technique moins invasive ne nécessitant pas de ponction artérielle.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement que l'invention vise à fournir une technique moins invasive sans nécessiter de ponction artérielle (\"the invention aims to provide a less invasive technique (without requiring puncturing of an artery) for monitoring mean left atrial pressure\")."
+  },
+  {
+   "phrase": "Un ballonnet est inséré dans l'œsophage, positionné à proximité de l'oreillette gauche, puis gonflé progressivement; la pression moyenne du ballonnet est mesurée lorsque l'amplitude des oscillations de pression du ballonnet, induites par la pression auriculaire gauche, atteint un pic.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement qu'un ballonnet de détection est gonflé progressivement à proximité de l'oreillette gauche, et que la pression moyenne du ballonnet approxime la pression moyenne de l'oreillette gauche lorsque l'amplitude des oscillations de pression (induites par la pression auriculaire gauche) atteint un pic, conformément au principe oscillométrique."
+  },
+  {
+   "phrase": "Ce pic d'amplitude indique une résonance du ballonnet à une pression correspondant à la pression auriculaire gauche moyenne, conformément au principe oscillométrique.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les oscillations d'amplitude maximale (peak amplitude) du ballonnet correspondent au moment où la pression moyenne du ballonnet approxime la pression auriculaire gauche moyenne, conformément au principe oscillométrique."
+  }
+ ]
+}

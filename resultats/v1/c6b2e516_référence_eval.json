@@ -1,0 +1,11 @@
+{
+ "note": "<tool_call>\n<function=search_articles><parameter=query>[4]</parameter><parameter=source>Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey</parameter></function>\n</tool_call>",
+ "facts": {
+  "La référence la plus citée est Alfattani et al., Link budget analysis for reconfigurable smart surfaces in aerial platforms": true,
+  "Cette référence est citée 5 fois": true,
+  "Cette référence porte sur des plateformes aériennes": false,
+  "La synthèse s'appuie sur elle pour distinguer la réflexion spéculaire de la réflexion diffuse (scattering)": true
+ },
+ "precision": 0.0,
+ "citations": []
+}

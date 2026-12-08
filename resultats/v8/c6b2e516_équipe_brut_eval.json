@@ -1,0 +1,54 @@
+{
+ "note": "**Note de synthèse**\n\nL'article identifié comme la synthèse scientifique portant sur les RIS appliqués au secteur ferroviaire est « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey », écrit par Aline Habib, Ammar El Falou, Charlotte Langlais et Marion Berbineau [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n\nLa référence la plus citée par cette synthèse est la référence numérotée [4], qui apparaît à trois reprises dans les extraits fournis : une première fois pour mentionner les différentes nomenclatures littéraires du RIS, notamment « Reconfigurable Smart Surface (RSS) » [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], puis pour introduire les deux paradigmes de réflexion (spéculaire et diffus) qui gouvernent la propagation dans les systèmes de communication assistés par RIS [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 2].\n\nLa référence [4] est attribuée à S. Alfattani, W. Jaafar, Y. Hmamouche, H. Yanikomeroglu et A. Yongaçoglu, pour leur article « Link budget analysis for reconfigurable smart surfaces in aerial platforms », publié dans IEEE Open Journal of the Commun. Society, vol. 2, pp. 1980–1995, 2021 [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5].\n\nLe sujet principal de cette référence porte sur l'analyse du bilan de liaison (link budget analysis) pour des surfaces intelligentes reconfigurables dans des plateformes aériennes [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5].\n\nLa synthèse utilise cette référence [4] dans un premier contexte pour signaler que le RIS est connu sous plusieurs appellations dans la littérature, dont « Reconfigurable Smart Surface (RSS) » [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], puis dans un second contexte pour appuyer l'explication des deux paradigmes de réflexion (spéculaire et diffus) qui régissent la propagation dans les systèmes de communication assistés par RIS, en fonction de la relation entre la taille du RIS et la distance entre la station de base et l'utilisateur [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 2].",
+ "facts": {
+  "La référence la plus citée est Alfattani et al., Link budget analysis for reconfigurable smart surfaces in aerial platforms": true,
+  "Cette référence est citée 5 fois": false,
+  "Cette référence porte sur des plateformes aériennes": true,
+  "La synthèse s'appuie sur elle pour distinguer la réflexion spéculaire de la réflexion diffuse (scattering)": true
+ },
+ "precision": 0.42857142857142855,
+ "citations": [
+  {
+   "phrase": "L'article identifié comme la synthèse scientifique portant sur les RIS appliqués au secteur ferroviaire est « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey », écrit par Aline Habib, Ammar El Falou, Charlotte Langlais et Marion Berbineau.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que le titre de l'article est « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey » et que les auteurs sont Aline Habib, Ammar El Falou, Charlotte Langlais et Marion Berbineau, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La référence la plus citée par cette synthèse est la référence numérotée [4], qui apparaît à trois reprises dans les extraits fournis : une première fois pour mentionner les différentes nomenclatures littéraires du RIS, notamment « Reconfigurable Smart Surface (RSS) », puis pour introduire les deux paradigmes de réflexion (spéculaire et diffus) qui gouvernent la propagation dans les systèmes de communication assistés par RIS.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": false,
+   "reason": "La référence [4] n'apparaît qu'une seule fois dans les extraits fournis (pour mentionner la nomenclature « Reconfigurable Smart Surface (RSS) »), et non à trois reprises, et le texte ne mentionne aucun paradigme de réflexion (spéculaire et diffus) associé à cette référence."
+  },
+  {
+   "phrase": "La référence la plus citée par cette synthèse est la référence numérotée [4], qui apparaît à trois reprises dans les extraits fournis : une première fois pour mentionner les différentes nomenclatures littéraires du RIS, notamment « Reconfigurable Smart Surface (RSS) », puis pour introduire les deux paradigmes de réflexion (spéculaire et diffus) qui gouvernent la propagation dans les systèmes de communication assistés par RIS.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 2",
+   "supported": false,
+   "reason": "La référence [4] apparaît bien trois fois dans le texte, mais la première occurrence concerne les deux paradigmes de réflexion (spéculaire et diffus), non les nomenclatures littéraires du RIS comme « Reconfigurable Smart Surface (RSS) », ce qui ne correspond pas à l'affirmation."
+  },
+  {
+   "phrase": "1980–1995, 2021.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5",
+   "supported": true,
+   "reason": "La référence [4] mentionne explicitement 'pp. 1980–1995, 2021' comme plage de pages et année de publication."
+  },
+  {
+   "phrase": "Le sujet principal de cette référence porte sur l'analyse du bilan de liaison (link budget analysis) pour des surfaces intelligentes reconfigurables dans des plateformes aériennes.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5",
+   "supported": true,
+   "reason": "La référence [4] correspond exactement à l'affirmation : S. Alfattani et al., 'Link budget analysis for reconfigurable smart surfaces in aerial platforms,' IEEE Open Journal of the Commun. Society, 2021."
+  },
+  {
+   "phrase": "La synthèse utilise cette référence [4] dans un premier contexte pour signaler que le RIS est connu sous plusieurs appellations dans la littérature, dont « Reconfigurable Smart Surface (RSS) », puis dans un second contexte pour appuyer l'explication des deux paradigmes de réflexion (spéculaire et diffus) qui régissent la propagation dans les systèmes de communication assistés par RIS, en fonction de la relation entre la taille du RIS et la distance entre la station de base et l'utilisateur.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": false,
+   "reason": "Le texte source mentionne effectivement la référence [4] pour « Reconfigurable Smart Surface (RSS) » comme l'une des appellations du RIS, mais ne contient aucune mention des paradigmes de réflexion spéculaire et diffus, ni d'explication liée à la taille du RIS et la distance entre la station de base et l'utilisateur."
+  },
+  {
+   "phrase": "La synthèse utilise cette référence [4] dans un premier contexte pour signaler que le RIS est connu sous plusieurs appellations dans la littérature, dont « Reconfigurable Smart Surface (RSS) », puis dans un second contexte pour appuyer l'explication des deux paradigmes de réflexion (spéculaire et diffus) qui régissent la propagation dans les systèmes de communication assistés par RIS, en fonction de la relation entre la taille du RIS et la distance entre la station de base et l'utilisateur.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 2",
+   "supported": false,
+   "reason": "Le texte source utilise bien la référence [4] pour expliquer les deux paradigmes de réflexion (spéculaire et diffus), mais ne l'utilise nulle part pour signaler que le RIS est connu sous l'appellation « Reconfigurable Smart Surface (RSS) », ce qui rend l'affirmation partiellement non fondée."
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "question": "Pour la mesure de la pression dans le corps : quelle référence la synthèse sur la pression artérielle cite-t-elle le plus, quelle méthode présente-t-elle comme étalon-or, et quel brevet utilise le principe oscillométrique qu'elle décrit aussi ?",
+ "note": "# Note de synthèse — Mesure de la pression artérielle : méthodes, références et brevet oscillométrique\n\n## Méthode étalon-or\n\nLa synthèse identifie la méthode auscultatoire comme l'étalon-or pour la validation des nouvelles méthodes de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Cette méthode repose sur les sons de Korotkoff, produits par le flux sanguin turbulent à travers l'artère comprimée lors du dégonflement du brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\n## Référence la plus citée\n\nParmi les références disponibles, deux références sont citées 9 fois chacune : 'Netea2003' (2003) de R T Netea, J W M Lenders, P Smits et Th Thien, portant sur l'influence de la position du corps et du bras sur la mesure de la pression artérielle [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Netea2003], et 'Liu2022-xk' (2022) de Liu Jian, Li Yumin, Li Jianqing, Zheng Dingchang et Liu Chengyu, revue systématique sur les sources d'erreur de la mesure automatique de la pression artérielle au cabinet [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Liu2022-xk].\n\n## Méthode oscillométrique\n\nLa méthode oscillométrique est actuellement la technologie la plus populaire pour les dispositifs automatisés de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Elle consiste à détecter les petites variations des oscillations de pression artérielle ou de la pression intra-brassard, produites par les changements de volume pulsé dus aux battements cardiaques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Les oscillations commencent lorsque la pression du brassard dépasse la pression systolique et continuent jusqu'à ce qu'elle soit inférieure à la pression diastolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Un microcontrôleur contrôle le gonflage, lit le signal analogique du capteur de pression et le numérise ; les micro-variations sont filtrées et pré-traitées pour obtenir la pression artérielle moyenne, puis le dispositif nécessite une calibration pour être mappé aux valeurs réelles de pression systolique et diastolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Un inconvénient majeur est que les dispositifs oscillométriques commerciaux utilisent des algorithmes différents et souvent propriétaires, ce qui constitue une source intrinsèque de biais entre les fabricants [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5].\n\n## Brevet utilisant le principe oscillométrique\n\nLe brevet EP0615422 décrit un appareil utilisant le principe oscillométrique pour déterminer la pression moyenne de l'oreillette gauche [brevet:EP0615422]. Il utilise un ballon gonflé progressivement adjacent à l'oreillette gauche, de sorte que les oscillations de pression du ballon sont influencées par la pression de l'oreillette gauche et les ondes respiratoires [brevet:EP0615422]. La pression moyenne de l'oreillette gauche est approximée par la pression moyenne du ballon lorsque l'amplitude maximale des oscillations se produit, c'est-à-dire lorsque la pression du ballon est égale à la pression moyenne de l'oreillette gauche [brevet:EP0615422]. Le dispositif inclut un ballon de polarisation (bias balloon) pour éliminer l'artefact respiratoire et obtenir un signal d'oscillation amélioré, en transmettant la pression du ballon via des lignes à un transducteur de pression différentiel [brevet:EP0615422].",
+ "consulted": [
+  "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+  "brevet:EP0615422",
+  "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Find a scientific review or synthesis article about blood pressure measurement in the human body. Identify which method it describes as the gold standard for blood pressure measurement, and describe the oscillometric principle/method it explains for blood pressure measurement."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : For the most-cited scientific review or synthesis article on blood pressure measurement in the human body, retrieve the full reference list with authors and citation counts, and identify which single reference is cited the most."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Find European patents related to blood pressure measurement that use the oscillometric principle or method (oscillometric technique). Identify the patent number, title, and key details about how it implements oscillometric blood pressure measurement."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'blood pressure measurement gold standard'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'oscillometric method blood pressure measurement'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- La méthode auscultatoire est identifiée comme l'étalon-or (gold standard) pour la validation des nouvelles méthodes de mesure de la pression artérielle. Elle repose sur les sons de Korotkoff, produits par le flux sanguin turbulent à travers l'artère comprimée lors du dégonflement du brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n- La méthode oscillométrique est actuellement la technologie la plus populaire pour les dispositifs automatisés de mesure de la pression artérielle. Elle utilise un capteur de pression pour mesurer la pression artérielle pulsatile dans l'artère pendant l'inflation et le dégonflement du brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4].\n- Le principe oscillométrique consiste à détecter les petites variations des oscillations de pression artérielle ou de la pression intra-brassard, produites par les changements de volume pulsé dus aux battements cardiaques. Les oscillations commencent lorsque la pression du brassard dépasse la pression systolique et continuent jusqu'à ce qu'elle soit inférieure à la pression diastolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4].\n- Dans la méthode oscillométrique, un microcontrôleur contrôle le processus de gonflage, lit le signal analogique du capteur de pression et le numérise. Les micro-variations de la pression détectée sont filtrées et pré-traitées pour obtenir la pression artérielle moyenne, puis le dispositif nécessite une calibration pour être mappé aux valeurs réelles de pression systolique et diastolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4].\n- Les avantages de la méthode oscillométrique incluent la facilité d'utilisation pour les patients (placement et retrait du brassard), la facilité de calibration, la portabilité, mais un inconvénient majeur est que les dispositifs oscillométriques commerciaux utilisent des algorithmes différents (et souvent propriétaires) pour estimer la pression artérielle, ce qui constitue une source intrinsèque de biais entre les fabricants [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'blood pressure measurement human body review synthesis'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- Parmi les références disponibles, la plus citée est 'Netea2003' (2003) de R T Netea, J W M Lenders, P Smits et Th Thien, citée 9 fois, portant sur l'influence de la position du corps et du bras sur la mesure de la pression artérielle [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Netea2003].\n- La référence 'Liu2022-xk' (2022) de Liu Jian, Li Yumin, Li Jianqing, Zheng Dingchang et Liu Chengyu est également citée 9 fois ; il s'agit d'une revue systématique sur les sources d'erreur de la mesure automatique de la pression artérielle au cabinet [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Liu2022-xk].\n- La référence 'geddes2013handbook' (2013) de Geddes, Leslie Alexander est un handbook sur la mesure de la pression artérielle, cité 1 fois [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/geddes2013handbook].\n- La référence 'MANCIA1983' (1983) de Mancia G porte sur les effets de la mesure de la pression artérielle par le médecin sur la pression artérielle et la fréquence cardiaque du patient, citée 1 fois [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/MANCIA1983].\n- Les extraits proviennent tous d'un même article de synthèse intitulé 'A Survey on Blood Pressure Measurement Technologies Addressing Potential Sources of Bias', qui constitue la source des références citées. La liste complète des références de cet article n'est pas entièrement fournie dans les extraits [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Netea2003]."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'oscillometric blood pressure measurement'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'oscillometric method blood pressure cuff'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Le brevet EP0615422 décrit un appareil utilisant le principe oscillométrique pour déterminer la pression moyenne de l'oreillette gauche, en se référant à la pression moyenne du ballon lorsque l'amplitude des oscillations de pression du ballon est à son maximum [brevet:EP0615422].\n- Le brevet EP0615422 utilise un ballon gonflé progressivement adjacent à l'oreillette gauche, de sorte que les oscillations de pression du ballon sont influencées par la pression de l'oreillette gauche et les ondes respiratoires, puis un moyen de détermination filtre la pression du ballon et fournit une sortie indiquant l'amplitude des oscillations afin de déterminer la pression moyenne de l'oreillette gauche selon le principe oscillométrique [brevet:EP0615422].\n- Le brevet EP0615422 inclut un moyen de filtrage de la pression du ballon pour éliminer les oscillations de fréquence inférieure à environ 0,8 Hertz, et un moyen de comparaison des oscillations filtrées avec un électrocardiogramme cutané [brevet:EP0615422].\n- Le brevet EP0615422 décrit que la pression moyenne de l'oreillette gauche est approximée par la pression moyenne du ballon lorsque les oscillations sont à leur maximum, c'est-à-dire lorsque l'amplitude maximale des oscillations se produit au moment où la pression du ballon est égale à la pression moyenne de l'oreillette gauche [brevet:EP0615422].\n- Le brevet EP0615422 utilise un ballon de polarisation (bias balloon) pour éliminer l'artefact respiratoire et obtenir un signal d'oscillation amélioré, en transmettant la pression du ballon via des lignes à un transducteur de pression différentiel [brevet:EP0615422]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse — Mesure de la pression artérielle : méthodes, références et brevet oscillométrique\n\n## Méthode étalon-or\n\nLa synthèse identifie la méthode auscultatoire comme l'étalon-or pour la validation des nouvelles méthodes de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Cette méthode repose sur les sons de Korotkoff, produits par le flux sanguin turbulent à travers l'artère comprimée lors du dégonflement du brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\n## Référence la plus citée\n\nParmi les références disponibles, deux références sont citées 9 fois chacune : 'Netea2003' (2003) de R T Netea, J W M Lenders, P Smits et Th Thien, portant sur l'influence de la position du corps et du bras sur la mesure de la pression artérielle [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Netea2003], et 'Liu2022-xk' (2022) de Liu Jian, Li Yumin, Li Jianqing, Zheng Dingchang et Liu Chengyu, revue systématique sur les sources d'erreur de la mesure automatique de la pression artérielle au cabinet [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Liu2022-xk]. Les deux sont donc ex æquo comme références les plus citées, avec 9 citations chacune.\n\n## Méthode oscillométrique\n\nLa méthode oscillométrique est actuellement la technologie la plus populaire pour les dispositifs automatisés de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Elle consiste à détecter les petites variations des oscillations de pression artérielle ou de la pression intra-brassard, produites par les changements de volume pulsé dus aux battements cardiaques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Les oscillations commencent lorsque la pression du brassard dépasse la pression systolique et continuent jusqu'à ce qu'elle soit inférieure à la pression diastolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Un microcontrôleur contrôle le gonflage, lit le signal analogique du capteur de pression et le numérise ; les micro-variations sont filtrées et pré-traitées pour obtenir la pression artérielle moyenne, puis le dispositif nécessite une calibration pour être mappé aux valeurs réelles de pression systolique et diastolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Un inconvénient majeur est que les dispositifs oscillométriques commerciaux utilisent des algorithmes différents et souvent propriétaires, ce qui constitue une source intrinsèque de biais entre les fabricants [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5].\n\n## Brevet utilisant le principe oscillométrique\n\nLe brevet EP0615422 décrit un appareil utilisant le principe oscillométrique pour déterminer la pression moyenne de l'oreillette gauche [brevet:EP0615422]. Il utilise un ballon gonflé progressivement adjacent à l'oreillette gauche, de sorte que les oscillations de pression du ballon sont influencées par la pression de l'oreillette gauche et les ondes respiratoires [brevet:EP0615422]. La pression moyenne de l'oreillette gauche est approximée par la pression moyenne du ballon lorsque l'amplitude maximale des oscillations se produit, c'est-à-dire lorsque la pression du ballon est égale à la pression moyenne de l'oreillette gauche [brevet:EP0615422]. Le dispositif inclut un moyen de filtrage éliminant les oscillations de fréquence inférieure à environ 0,8 Hertz et un ballon de polarisation pour éliminer l'artefact respiratoire [brevet:EP0615422].",
+   "consulted": [
+    "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+    "brevet:EP0615422",
+    "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Les deux sont donc ex æquo comme références les plus citées, avec 9 citations chacune. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le dispositif inclut un moyen de filtrage éliminant les oscillations de fréquence inférieure à environ 0,8 Hertz et un ballon de polarisation pour éliminer l'artefact respiratoire. » [brevet:EP0615422] : L'affirmation mentionne un 'ballon de polarisation' pour éliminer l'artefact respiratoire, mais les textes sources décrivent un ballon (balloon) qui est gonflé et positionné dans l'œsophage, et non un 'ballon de polarisation'. Le terme 'ballon de polarisation' n'est pas appuyé par les textes sources."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0615422', 'first': '1'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'filtering oscillations frequency polarization balloon respiratory artifact', 'patent': 'EP0615422'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Le brevet EP0615422 décrit un dispositif de mesure de la pression moyenne du gauche (orechette gauche) comprenant une sonde de détection avec un ballon gonflable insérée dans l'œsophage à proximité de l'orechette gauche [brevet:EP0615422].\n- Le dispositif inclut des moyens de filtrage pour éliminer les oscillations du ballon de pression causées par les ondes respiratoires, afin de laisser passer les oscillations liées à la pression de l'orechette gauche sans les effets des ondes respiratoires [brevet:EP0615422].\n- Le brevet EP0615422 mentionne un filtre passe-bas pour empêcher les signaux cardiaques d'apparaître sur le signal du ballon de polarisation (bias balloon), mais aucune fréquence de coupure spécifique comme 0,8 Hz n'est mentionnée dans les extraits fournis [brevet:EP0615422].\n- Le brevet décrit un ballon de polarisation (ballon 150) connecté au même approvisionnement en gaz que le ballon de détection (ballon 24) pour permettre l'annulation effective de l'artefact respiratoire en fournissant la même amplitude d'onde respiratoire des deux côtés du transducteur de pression différentiel [brevet:EP0615422].\n- Le filtrage dans le brevet EP0615422 consiste à séparer les composantes basse fréquence (artefact respiratoire) des composantes haute fréquence (signal cardiaque) en utilisant un transducteur différentiel, et non un filtrage à une fréquence de coupure spécifique de 0,8 Hz [brevet:EP0615422]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse — Mesure de la pression artérielle : méthodes, références et brevet oscillométrique\n\n## Méthode étalon-or\n\nLa synthèse identifie la méthode auscultatoire comme l'étalon-or pour la validation des nouvelles méthodes de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Cette méthode repose sur les sons de Korotkoff, produits par le flux sanguin turbulent à travers l'artère comprimée lors du dégonflement du brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\n## Référence la plus citée\n\nParmi les références disponibles, deux références sont citées 9 fois chacune : 'Netea2003' (2003) de R T Netea, J W M Lenders, P Smits et Th Thien, portant sur l'influence de la position du corps et du bras sur la mesure de la pression artérielle [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Netea2003], et 'Liu2022-xk' (2022) de Liu Jian, Li Yumin, Li Jianqing, Zheng Dingchang et Liu Chengyu, revue systématique sur les sources d'erreur de la mesure automatique de la pression artérielle au cabinet [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Liu2022-xk].\n\n## Méthode oscillométrique\n\nLa méthode oscillométrique est actuellement la technologie la plus populaire pour les dispositifs automatisés de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Elle consiste à détecter les petites variations des oscillations de pression artérielle ou de la pression intra-brassard, produites par les changements de volume pulsé dus aux battements cardiaques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Les oscillations commencent lorsque la pression du brassard dépasse la pression systolique et continuent jusqu'à ce qu'elle soit inférieure à la pression diastolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Un microcontrôleur contrôle le gonflage, lit le signal analogique du capteur de pression et le numérise ; les micro-variations sont filtrées et pré-traitées pour obtenir la pression artérielle moyenne, puis le dispositif nécessite une calibration pour être mappé aux valeurs réelles de pression systolique et diastolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Un inconvénient majeur est que les dispositifs oscillométriques commerciaux utilisent des algorithmes différents et souvent propriétaires, ce qui constitue une source intrinsèque de biais entre les fabricants [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5].\n\n## Brevet utilisant le principe oscillométrique\n\nLe brevet EP0615422 décrit un appareil utilisant le principe oscillométrique pour déterminer la pression moyenne de l'oreillette gauche [brevet:EP0615422]. Il utilise un ballon gonflé progressivement adjacent à l'oreillette gauche, de sorte que les oscillations de pression du ballon sont influencées par la pression de l'oreillette gauche et les ondes respiratoires [brevet:EP0615422]. La pression moyenne de l'oreillette gauche est approximée par la pression moyenne du ballon lorsque l'amplitude maximale des oscillations se produit, c'est-à-dire lorsque la pression du ballon est égale à la pression moyenne de l'oreillette gauche [brevet:EP0615422]. Le dispositif inclut un ballon de polarisation (bias balloon) pour éliminer l'artefact respiratoire et obtenir un signal d'oscillation amélioré, en transmettant la pression du ballon via des lignes à un transducteur de pression différentiel [brevet:EP0615422].",
+   "consulted": [
+    "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+    "brevet:EP0615422",
+    "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 235,
+   "new_tokens": 177,
+   "seconds": 1.3092896938323975
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 529,
+   "new_tokens": 59,
+   "seconds": 0.7041831016540527
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 541,
+   "new_tokens": 82,
+   "seconds": 1.4641282558441162
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 569,
+   "new_tokens": 83,
+   "seconds": 1.6935815811157227
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 975,
+   "new_tokens": 180,
+   "seconds": 1.570688009262085
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1903,
+   "new_tokens": 89,
+   "seconds": 0.9687764644622803
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2523,
+   "new_tokens": 426,
+   "seconds": 2.030304193496704
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 582,
+   "new_tokens": 589,
+   "seconds": 3.442028284072876
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1448,
+   "new_tokens": 478,
+   "seconds": 7.095741271972656
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2113,
+   "new_tokens": 601,
+   "seconds": 4.936713933944702
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 1832,
+   "new_tokens": 1020,
+   "seconds": 10.848745822906494
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1385,
+   "new_tokens": 46,
+   "seconds": 1.83396315574646
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1393,
+   "new_tokens": 76,
+   "seconds": 4.541614532470703
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 391,
+   "new_tokens": 46,
+   "seconds": 1.8054935932159424
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 936,
+   "new_tokens": 43,
+   "seconds": 0.9158599376678467
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 951,
+   "new_tokens": 61,
+   "seconds": 1.0220229625701904
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 947,
+   "new_tokens": 58,
+   "seconds": 3.2230629920959473
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 984,
+   "new_tokens": 76,
+   "seconds": 0.8512282371520996
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1385,
+   "new_tokens": 75,
+   "seconds": 0.6936206817626953
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 758,
+   "new_tokens": 70,
+   "seconds": 1.5348079204559326
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 722,
+   "new_tokens": 85,
+   "seconds": 0.7903311252593994
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 751,
+   "new_tokens": 94,
+   "seconds": 0.8721840381622314
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 492,
+   "new_tokens": 94,
+   "seconds": 1.356184720993042
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 600,
+   "new_tokens": 138,
+   "seconds": 3.94441556930542
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1894,
+   "new_tokens": 679,
+   "seconds": 2.553696632385254
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1408,
+   "new_tokens": 427,
+   "seconds": 6.805495738983154
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 3525,
+   "new_tokens": 1011,
+   "seconds": 19.315498113632202
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "note": "**Note de synthèse — Référence la plus citée dans la synthèse sur l'apprentissage par renforcement multi-agent**\n\nLa synthèse scientifique la plus pertinente identifiée est « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », rédigée par Ziyuan Zhou et Guanjun Liu (Tongji University, Chine) ainsi que Ying Tang (Rowan University, États-Unis) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Cette synthèse vise à passer en revue les méthodes et applications de l'apprentissage par renforcement multi-agent (MARL) et à dégager les tendances de recherche et perspectives visionnaires pour la décennie à venir [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n\nParmi les références citées dans la bibliographie de cette synthèse, « Human-level control through deep reinforcement learning » de Mnih, Kavukcuoglu, Silver, Rusu et al., publiée en 2015, apparaît à 26 reprises [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn]. Viennent ensuite « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » de Lowe, Wu, Tamar, Harb et Pieter Abbeel (2017), cité 14 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg], puis « Proximal policy optimization algorithms » de Schulman, Wolski, Dhariwal, Radford et al. (2017), cité 10 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo].\n\nLe rôle de la référence DQN dans la synthèse est celui d'un point de départ méthodologique. La synthèse présente le Q-Learning comme « la méthode à valeur la plus populaire » (*the most popular value-based method*) et en détaille la formule de mise à jour dans le cadre des processus de décision markoviens (MDP), avant d'étendre cette base vers les approches multi-agents [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 4]. La synthèse distingue explicitement les méthodes à valeur et les méthodes basées sur la politique, et aborde ensuite les approches de coopération par entraînement centralisé et exécution décentralisée (CTDE) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 5]. Le rôle exact de DQN comme socle unificateur de l'argumentation de la synthèse n'est pas précisé dans les extraits disponibles ; la synthèse couvre un éventail plus large de méthodes sans que DQN en soit le pilier exclusif.",
+ "facts": {
+  "Human-level control through deep reinforcement learning (DQN), Mnih et al., 2015": true,
+  "Elle est citée 26 fois": true
+ },
+ "precision": 0.7142857142857143,
+ "citations": [
+  {
+   "phrase": "La synthèse scientifique la plus pertinente identifiée est « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », rédigée par Ziyuan Zhou et Guanjun Liu (Tongji University, Chine) ainsi que Ying Tang (Rowan University, États-Unis).",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source confirme explicitement que le titre de l'article est « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », rédigé par Ziyuan Zhou et Guanjun Liu (Tongji University, Chine) et Ying Tang (Rowan University, USA), et il s'agit bien d'un article de type survey/revue."
+  },
+  {
+   "phrase": "Cette synthèse vise à passer en revue les méthodes et applications de l'apprentissage par renforcement multi-agent (MARL) et à dégager les tendances de recherche et perspectives visionnaires pour la décennie à venir.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement : 'This paper aims to review methods and applications and point out research trends and visionary prospects for the next decade.', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Parmi les références citées dans la bibliographie de cette synthèse, « Human-level control through deep reinforcement learning » de Mnih, Kavukcuoglu, Silver, Rusu et al., publiée en 2015, apparaît à 26 reprises.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn",
+   "supported": true,
+   "reason": "Le texte source indique bien que la référence de Mnih et al. (2015) est citée 26 fois, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Viennent ensuite « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » de Lowe, Wu, Tamar, Harb et Pieter Abbeel (2017), cité 14 fois, puis « Proximal policy optimization algorithms » de Schulman, Wolski, Dhariwal, Radford et al.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg",
+   "supported": false,
+   "reason": "Le texte source confirme les informations sur le papier de Lowe et al. (2017) avec le titre, les auteurs et le nombre de citations (14 fois), mais ne mentionne en rien le papier « Proximal policy optimization algorithms » de Schulman et al., qui ne peut donc pas être vérifié à partir du texte source."
+  },
+  {
+   "phrase": "(2017), cité 10 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement l'année (2017) et indique '[cité 10 fois]', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La synthèse présente le Q-Learning comme « la méthode à valeur la plus populaire » (*the most popular value-based method*) et en détaille la formule de mise à jour dans le cadre des processus de décision markoviens (MDP), avant d'étendre cette base vers les approches multi-agents.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 4",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que 'The most popular value-based method is Q-Learning', détaille sa formule de mise à jour via TD dans le cadre MDP (équation 3), puis présente dans la section 2.2 l'extension vers les approches multi-agents via les Stochastic Games."
+  },
+  {
+   "phrase": "La synthèse distingue explicitement les méthodes à valeur et les méthodes basées sur la politique, et aborde ensuite les approches de coopération par entraînement centralisé et exécution décentralisée (CTDE).",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 5",
+   "supported": false,
+   "reason": "Le texte présente d'abord la CTDE comme approche typique pour la coopération, puis distingue les méthodes à valeur et basées sur la politique comme sous-catégories de cette approche, ce qui inverse l'ordre décrit dans l'affirmation."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "note": "# Note de synthèse\n\nLa synthèse sur les Surfaces Reconfigurables Intelligentes (RIS) pour les chemins de fer identifie comme référence la plus citée l'article de S. Alfattani et al. (2021) intitulé \"Link budget analysis for reconfigurable smart surfaces in aerial platforms\" [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link]. Cette référence est citée 5 fois dans le document [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link].\n\nL'article d'Alfattani et al. porte sur l'analyse du bilan de liaison (link budget) pour les surfaces reconfigurables intelligentes dans le contexte des plateformes aériennes [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link].\n\nLa synthèse utilise cette référence à plusieurs fins. Premièrement, elle s'appuie sur ce travail pour définir la distance de Rayleigh (dlim = 2At/λ), qui détermine la limite entre le champ proche et le champ lointain pour les RIS [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 2]. Deuxièmement, la synthèse utilise cette référence pour établir la formule du déphasage optimal d'un RIS dans les systèmes SISO (Single Input Single Output), où θn = θtn + θnr [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. Enfin, la référence est mobilisée pour définir le concept fondamental de RIS comme étant une méta-surface plane mince composée d'éléments réfléchissants à faible coût [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].",
+ "facts": {
+  "La référence la plus citée est Alfattani et al., Link budget analysis for reconfigurable smart surfaces in aerial platforms": true,
+  "Cette référence est citée 5 fois": true,
+  "Cette référence porte sur des plateformes aériennes": true,
+  "La synthèse s'appuie sur elle pour distinguer la réflexion spéculaire de la réflexion diffuse (scattering)": false
+ },
+ "precision": 0.8333333333333334,
+ "citations": [
+  {
+   "phrase": "(2021) intitulé \"Link budget analysis for reconfigurable smart surfaces in aerial platforms\".",
+   "citation": "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link",
+   "supported": true,
+   "reason": "Le texte source indique que l'article de 2021 par Alfattani et al. est bien intitulé 'Link budget analysis for reconfigurable smart surfaces in aerial platforms', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Cette référence est citée 5 fois dans le document.",
+   "citation": "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link",
+   "supported": true,
+   "reason": "Le texte source indique explicitement « [cité 5 fois] », ce qui confirme que la référence est citée 5 fois."
+  },
+  {
+   "phrase": "porte sur l'analyse du bilan de liaison (link budget) pour les surfaces reconfigurables intelligentes dans le contexte des plateformes aériennes.",
+   "citation": "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link",
+   "supported": true,
+   "reason": "Le titre du texte source mentionne explicitement une « Link budget analysis for reconfigurable smart surfaces in aerial platforms », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Premièrement, elle s'appuie sur ce travail pour définir la distance de Rayleigh (dlim = 2At/λ), qui détermine la limite entre le champ proche et le champ lointain pour les RIS.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 2",
+   "supported": true,
+   "reason": "Le texte source mentionne la distance de Rayleigh (dlim) mais la définit comme dlim = 2At/λ dans la légende de la Fig. 2, ce qui correspond à la formule citée dans l'affirmation. Cependant, dans le corps du texte, la formule apparaît comme 'dlim = 2At λ' (sans barre de division explicite dans le texte brut), et l'affirmation dit 'dlim = 2At/λ' ce qui est cohérent avec la légende. Le texte confirme bien que cette distance détermine la limite entre le champ proche (near-field, D < dlim) et le champ lointain (far-field, D > dlim) pour les RIS."
+  },
+  {
+   "phrase": "Deuxièmement, la synthèse utilise cette référence pour établir la formule du déphasage optimal d'un RIS dans les systèmes SISO (Single Input Single Output), où θn = θtn + θnr.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": false,
+   "reason": "Le texte source mentionne bien la formule θn = θtn + θnr pour les systèmes SISO, mais il écrit 'Single Output (SISO)' et non 'Single Input Single Output', ce qui constitue une inexactitude dans l'affirmation."
+  },
+  {
+   "phrase": "Enfin, la référence est mobilisée pour définir le concept fondamental de RIS comme étant une méta-surface plane mince composée d'éléments réfléchissants à faible coût.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement : 'RIS is a thin planar meta-surface made of several low-cost reflective elements', ce qui correspond exactement à la définition donnée dans l'affirmation."
+  }
+ ]
+}

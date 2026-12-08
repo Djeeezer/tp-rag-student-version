@@ -1,0 +1,85 @@
+{
+ "note": "# Note de synthèse — Bandes de fréquences ciblées par les surfaces reconfigurables (RIS) ferroviaires et le brevet EP0600143\n\n## Article de synthèse sur les RIS ferroviaires\n\nL'article de synthèse sur les RIS ferroviaires indique que l'exploration de la bande des ondes millimétriques (mmWave) est une technologie clé pour répondre à la demande croissante en très haut débit [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'objectif est de doubler la capacité des réseaux ferroviaires existants et d'augmenter la qualité de service globale, avec des échanges de données à haut débit et faible latence entre les différents acteurs du système ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'utilisation des bandes mmWave est présentée comme ouvrant de nouvelles opportunités dans un contexte de raréfaction du spectre [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. La technologie RIS est proposée comme une solution prometteuse, efficace et à faible coût pour pallier la forte sensibilité des ondes mmWave au blocage, qui limite leur couverture [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Aucun chiffre de fréquence exact (en GHz) n'est explicitement mentionné dans les extraits disponibles ; seule la dénomination générique « mmWave » est utilisée [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n\n## Brevet EP0600143\n\nLe brevet EP0600143 décrit un moniteur de radiation électromagnétique de zone, dont la plage de fréquences de fonctionnement est de 0,5 GHz à 40 GHz [brevet:EP0600143]. Son objectif est de surveiller la puissance RF et de déclencher une alarme audible lorsque cette puissance dépasse un seuil prédéterminé [brevet:EP0600143]. Le dispositif comprend un capteur de radiation électromagnétique, un écran conducteur et un revêtement en matériau dissipatif à conductivité progressive, ainsi qu'un bouchon d'oreille non conducteur pour empêcher que l'énergie RF ne soit reçue par l'assemblage et rayée vers la tête du porteur [brevet:EP0600143]. Il s'agit d'un instrument de mesure et de protection contre le rayonnement électromagnétique ; aucun système RIS n'est mentionné dans les extraits du brevet [brevet:EP0600143].\n\n## Recouvrement des bandes\n\nLes extraits de l'article de synthèse ne fournissent pas de bornes numériques précises pour la bande mmWave, ce qui empêche de déterminer avec certitude un recouvrement exact avec la plage 0,5 GHz – 40 GHz du brevet [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Il n'en reste pas moins que les deux documents traitent d'ondes radio dans des plages potentiellement chevauchantes, mais avec des finalités radicalement différentes : l'article vise la **communication** à très haut débit pour le ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tandis que le brevet vise la **mesure et la protection** contre l'exposition aux radiations électromagnétiques [brevet:EP0600143].",
+ "facts": {
+  "La bande des ondes millimétriques (mmWave) va de 30 à 300 GHz": false,
+  "Les RIS servent à étendre la couverture, en particulier quand le lien direct est bloqué": true,
+  "Le brevet EP0600143 décrit un détecteur de rayonnement électromagnétique qui alerte d'un niveau dangereux": true,
+  "Le brevet indique une plage de fonctionnement de 0,5 à 40 GHz": true,
+  "Les deux bandes se recouvrent entre 30 et 40 GHz": false
+ },
+ "precision": 0.8333333333333334,
+ "citations": [
+  {
+   "phrase": "L'article de synthèse sur les RIS ferroviaires indique que l'exploration de la bande des ondes millimétriques (mmWave) est une technologie clé pour répondre à la demande croissante en très haut débit.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement dans l'abstract que « the exploration of millimeter waves (mmWave) band is a key technology to meet this demand », en lien direct avec la demande croissante en très haut débit des passagers ferroviaires."
+  },
+  {
+   "phrase": "L'objectif est de doubler la capacité des réseaux ferroviaires existants et d'augmenter la qualité de service globale, avec des échanges de données à haut débit et faible latence entre les différents acteurs du système ferroviaire.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement : « The need to double the capacity of the existing rail networks and, at the same time to increase the overall quality of service is leading to a drastic increase in the need for high data rates and robust and low latency data exchange between the different actors in the rail system », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "L'utilisation des bandes mmWave est présentée comme ouvrant de nouvelles opportunités dans un contexte de raréfaction du spectre.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte indique explicitement que la multiplication des besoins de transmission conduit à des problèmes de raréfaction du spectre et que, dans ce contexte, l'utilisation des bandes mmWave ouvre de nouvelles opportunités."
+  },
+  {
+   "phrase": "La technologie RIS est proposée comme une solution prometteuse, efficace et à faible coût pour pallier la forte sensibilité des ondes mmWave au blocage, qui limite leur couverture.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement : « One promising, efficient, and low-cost solution is the reconfigurable intelligent surface (RIS) » en lien avec la forte sensibilité des mmWave au blocage qui limite leur couverture, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Aucun chiffre de fréquence exact (en GHz) n'est explicitement mentionné dans les extraits disponibles; seule la dénomination générique « mmWave » est utilisée.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte mentionne exclusivement le terme générique « millimeter waves (mmWave) » et « mmWave bands » sans jamais spécifier de valeur numérique en GHz pour la fréquence."
+  },
+  {
+   "phrase": "Le brevet EP0600143 décrit un moniteur de radiation électromagnétique de zone, dont la plage de fréquences de fonctionnement est de 0,5 GHz à 40 GHz.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement que 'The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz' et décrit un 'area (fixed position) electromagnetic radiation monitor 100', ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "Son objectif est de surveiller la puissance RF et de déclencher une alarme audible lorsque cette puissance dépasse un seuil prédéterminé.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte décrit explicitement un moniteur personnel de radiation électromagnétique qui détecte l'énergie RF, déclenche une alarme audible au-delà d'un seuil prédéfini, et mentionne l'objectif de surveiller la puissance RF et d'émettre un avertissement lorsque la puissance dépasse un seuil."
+  },
+  {
+   "phrase": "Le dispositif comprend un capteur de radiation électromagnétique, un écran conducteur et un revêtement en matériau dissipatif à conductivité progressive, ainsi qu'un bouchon d'oreille non conducteur pour empêcher que l'énergie RF ne soit reçue par l'assemblage et rayée vers la tête du porteur.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement un moniteur de radiation électromagnétique comprenant un capteur (44; 121), un écran conducteur (48; 101), un revêtement en matériau dissipatif à conductivité progressive (46; 118, 119, 120) interposé entre le capteur et l'écran, ainsi qu'un bouchon d'oreille (20) électriquement non conducteur conçu pour empêcher que l'énergie RF ne soit reçue par l'assemblage et rayée vers la tête du porteur."
+  },
+  {
+   "phrase": "Il s'agit d'un instrument de mesure et de protection contre le rayonnement électromagnétique; aucun système RIS n'est mentionné dans les extraits du brevet.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Les extraits décrivent un instrument de mesure de rayonnement électromagnétique (détecteur à large bande, antennes, chambre de mesure), mais ne mentionnent aucun système RIS (Réseau d'Information Spatiale ou autre système désigné par cet acronyme), ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "Les extraits de l'article de synthèse ne fournissent pas de bornes numériques précises pour la bande mmWave, ce qui empêche de déterminer avec certitude un recouvrement exact avec la plage 0,5 GHz – 40 GHz du brevet.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source mentionne les ondes millimétriques (mmWave) sans jamais spécifier de bornes numériques précises pour cette bande, ce qui confirme qu'il est impossible d'établir un recouvrement exact avec la plage 0,5 GHz – 40 GHz à partir de ce seul document."
+  },
+  {
+   "phrase": "Il n'en reste pas moins que les deux documents traitent d'ondes radio dans des plages potentiellement chevauchantes, mais avec des finalités radicalement différentes : l'article vise la **communication** à très haut débit pour le ferroviaire, tandis que le brevet vise la **mesure et la protection** contre l'exposition aux radiations électromagnétiques.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": false,
+   "reason": "Le texte source traite exclusivement de la communication ferroviaire à très haut débit avec des ondes millimétriques et des surfaces intelligentes reconfigurables (RIS), et ne mentionne à aucun point la mesure ou la protection contre l'exposition aux radiations électromagnétiques, ni aucun brevet comparatif."
+  },
+  {
+   "phrase": "Il n'en reste pas moins que les deux documents traitent d'ondes radio dans des plages potentiellement chevauchantes, mais avec des finalités radicalement différentes : l'article vise la **communication** à très haut débit pour le ferroviaire, tandis que le brevet vise la **mesure et la protection** contre l'exposition aux radiations électromagnétiques.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source confirme que le brevet concerne la mesure et la protection contre les radiations électromagnétiques (détecteurs portables, alarmes, monitoring d'exposition), mais ne contient aucune information sur un article relatif à la communication à très haut débit pour le ferroviaire, rendant impossible la vérification de la comparaison établie dans l'affirmation."
+  }
+ ]
+}

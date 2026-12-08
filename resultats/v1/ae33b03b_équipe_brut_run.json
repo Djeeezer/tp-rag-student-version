@@ -1,0 +1,309 @@
+{
+ "question": "Le corpus contient-il à la fois un article et un brevet sur la mesure de la pression dans le corps humain ? Comparez ce qu'ils mesurent et comment.",
+ "note": "Le corpus contient bien un article et un brevet sur la mesure de la pression dans le corps humain [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1] [brevet:EP0615422].\n\nL’article porte sur la pression artérielle, présentée comme un signe vital important pour la santé cardiovasculaire et utilisée en prévention, diagnostic, traitement et gestion [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1]. Il décrit les mesures non invasives, qui déterminent la pression artérielle sans blessure physique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le périmètre de l’enquête porte sur les méthodes à brassard, car les méthodes sans brassard sont surtout utilisées en recherche et peu courantes en études cliniques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Les dispositifs commerciaux à brassard comprennent un manomètre (numérique ou analogique), une pompe à pression (manuelle ou automatique) et un brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le principe est d’appliquer une pression suffisante aux extrémités (bras, poignet ou jambe) pour bloquer temporairement le flux sanguin dans l’artère, puis de dégonfler lentement le brassard jusqu’à ce que le sang recommence à circuler [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. À ce stade, la pression dans le brassard correspond à la pression artérielle systolique (SBP), c’est-à-dire le pic de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\nLe brevet porte sur la pression moyenne de l’oreillette gauche, mesurée par une sonde de détection avec un ballon gonflable inséré dans l’œsophage adjacent à l’oreillette gauche [brevet:EP0615422]. Il mesure la pression du ballon lorsque l’amplitude des oscillations de pression du ballon, provoquées par la pression de l’oreillette gauche, est à un pic, afin de déterminer la pression moyenne de l’oreillette gauche [brevet:EP0615422]. Le ballon est initialement évacué à environ -1 kPa à -1,2 kPa (-10 à -12 cm d’eau), puis progressivement gonflé avec de l’air, un gaz inerte comme l’azote, ou un liquide tel que l’eau [brevet:EP0615422]. Le brevet décrit aussi un filtrage des oscillations de pression du ballon pour éliminer les oscillations de fréquence inférieure à environ 0,8 Hertz et comparer les oscillations passées avec un électrocardiogramme cutané [brevet:EP0615422]. Il mentionne aussi une variante avec un autre ballon positionné sur le cathéter, à une distance correspondant à la distance adulte entre la jonction œsophagogastrique et l’oreillette gauche, et un transducteur de pression différentielle [brevet:EP0615422].\n\nComparaison : l’article mesure la pression artérielle, notamment la pression systolique, par une méthode non invasive à brassard sur les extrémités [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le brevet mesure la pression moyenne de l’oreillette gauche, par une sonde œsophagienne avec ballon gonflable et analyse des oscillations de pression [brevet:EP0615422]. L’article se concentre sur les technologies commerciales non invasives à brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3], tandis que le brevet décrit un dispositif invasif de mesure œsophagienne de la pression de l’oreillette gauche [brevet:EP0615422]. Les paramètres diffèrent : pression artérielle systolique/pic de pression artérielle dans l’article [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3], pression moyenne de l’oreillette gauche dans le brevet [brevet:EP0615422]. Les méthodes diffèrent aussi : dégonflage progressif d’un brassard et détection du retour du flux sanguin dans l’article [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p.",
+ "consulted": [
+  "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+  "brevet:EP0615422"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Dans le corpus des synthèses scientifiques, repérer l'article portant sur la mesure de la pression dans le corps humain et décrire ce qu'il mesure (type de pression, site/organe, paramètres) et comment (méthodes, capteurs, protocoles)."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Dans le corpus des brevets européens, repérer le brevet portant sur la mesure de la pression dans le corps humain et décrire ce qu'il mesure (type de pression, site/organe, paramètres) et comment (dispositifs, capteurs, principes techniques)."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Pour l'article identifié dans la tâche articles, fournir sa bibliographie : références complètes, auteurs, nombre de citations, afin de situer sa portée et de vérifier la complémentarité avec le brevet."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({'source': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'blood pressure measurement technologies', 'source': 'A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "Erreur lors de l'appel à list_articles : list_articles() got an unexpected keyword argument 'source'\n\nA_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 pages\nA_survey_on_algebraic_dilatations : 33 pages\nA_survey_on_the_complexity_of_learning_quantum_states : 39 pages\nComplex_QA_and_language_models_hybrid_architectures_Survey : 47 pages\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 56 pages\nMacroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature : 109 pages\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 43 pages\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 5 pages\nSketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey : 9 pages\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\nthe catheter’s end B. Noninvasive blood pressure measurement Noninvasive blood pressure measurement techniques determine the BP without any physical injury to the body. This technique is classified into two groups: cuff-based and cuffless methods. Cuff-less methods are mainly used for research and are commonly not common in clinical studies. Therefore, the scope of the current survey is on cuff-based methods. All commercially available cuff-based blood pressure measurement technologies consist of a manometer (digital or analog), a pressure pump (manual or automatic), and a cuff. The basic principle of these devices is to apply sufficient pressure to the extremities (arm, wrist or leg) to temporarily block the blood flow through the artery. The cuff is then slowly deflated and the pressure is reduced until the blood begins to flow through the artery. At this point, the pressure in the cuff is equal to the systolic blood pressure (SBP) (Stage 3 in Fig. 2), or the peak of the BP. Since\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1]\nSOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES 1 A Survey on Blood Pressure Measurement Technologies: Addressing Potential Sources of Bias Seyedeh Somayyeh Mousavi and Reza Sameni* Abstract—Blood pressure is a vital sign that offers important insights into overall health, particularly cardiovascular wellbeing. It plays a critical role in medical settings and homes for disease prevention, diagnosis, treatment, and management. Physicians hea"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'human body pressure measurement'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0615422', 'first': '1', 'last': '10'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0615422', 'first': '10', 'last': '15'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "[brevet:EP0615422]\nApparatus according to Claim 5, 6 or 7, wherein said balloon position sensing means (84,21) comprises means (72) for filtering balloon pressure to remove oscillations thereof having a frequency less than about 0.8 Hertz and means (84) for comparing oscillations passed by said filtering with a skin electrocardiogram. -->\n\n[brevet:EP0615422]\nhas been accomplished, sensing balloon 24 is initially evacuated to perhaps - 1 kPa to - 1.2 kPa (-10 to -12 cm of water) pressure, less than the minimum expected pressure to be measured, using syringe 58, with the stop cock 96 open thereto. This purges the system of any gas, prior to beginning a measurement, to insure consistency, accuracy, and reliability of pressure measurements. The system is similarly also purged of any residual gases between measurements. After the balloon 24 has been properly placed adjacent the left atrium 28 and evacuated, it is gradually inflated with air or another suitable inert gas such as, for example, nitrogen gas or a suitable liquid such as, for example, water for the purpose of determining mean left atrial pressure as hereinafter described. The use of a liquid may provide enhanced gain. If a liquid is used, it may be provided to line 60 by means of a liquid-filled syringe to which is attached a suitable mechanical or hydraulic pressurization device.\n\n[brevet:EP0615422]\nApparatus according to Claim 5 or 6 wherein said balloon position sensing means (84,21) comprises another balloon (200) positioned on said catheter (20) so that the distance between said balloons (24,200) is equal to about the distance in an adult between the esophagogastric junction a\n\n[brevet:EP0615422]\nRevendication 1 : Apparatus for determining mean left atrial pressure comprising a sensing probe (24) including an inflatable balloon (24), means (20) for inserting said sensing probe (24) into an esophagus (26) adjacent the left atrium (28), and determining means (56) comprising inflation means (58) for inflating said balloon (24) and means (68) for measuring the balloon pressure when the amplitude of balloon pressure oscillations effected by the left atrial pressure when the balloon (24) is adjacent the left atrium (28) is at a peak to determine mean left atrial pressure from the effect of left atrial pressure on said probe (24).\n\nRevendication 2 : Apparatus according to Claim 1, further including filtering means (72) for filtering the balloon pressure to remove oscillations thereof effected by respiratory waves whereby oscillations effected by the left atrial pressure may be passed substantially free of the effects of respiratory waves.\n\nRevendication 3 : Apparatus according to Claim 1 or Claim 2, wherein the inflation means (96,100,102,104,106) is adapted to gradually inflate said balloon (24) while the balloon (24) is adjacent the left atrium (28) so that balloon pressure oscillations are effected by left atrial pressure and respiratory waves as said balloon (24) is inflated and said determining means (56) is adapted to filter the balloon pressure and provide an output indicating the amplitude of oscillations effected by the left atrial pressure so that the mean left atrial pressure may be determined, in accordance with the oscillometric principle, from the mean balloon pressure when the indicated amplitude of the \n\n[brevet:EP0615422]\nRevendication 10 : Apparatus according to any preceding claim wherein said balloon (24) is provided in association with one catheter (20) and the balloon pressure measuring means (68) includes another catheter (210) which includes another balloon (200) insertable into an esophagus for positioning said another balloon intermediate the left atrium and the entrance of said another catheter to the esophagus, a differential pressure transducer means, and means for transmitting the pressures in said balloons to respectively opposite sides of said differential transducer means so that respiration effected pressure oscillations are substantially cancelled and a signal of balloon pressure oscillations effected by left atrial pressure may be outputted.\n\nRevendication 11 : Apparatus according to any of the preceding claims further comprising means (130) for exhausting fluid from said sensing probe for slowing rapid pressure rises of said probe.\n\nRevendication 12 : Apparatus according to any preceding claim wherein said balloon (24) has an inflated diameter which is between about 0.9 and 1.5 cm, and is preferably about 1 cm.\n\nRevendication 13 : Apparatus according to any preceding claim, wherein said balloon (24) has an inflated length which is between about 3 and 4 cm."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "aucun outil appelé",
+   "detail": ""
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "Le corpus contient bien un article et un brevet sur la mesure de la pression dans le corps humain.\n\nL’article porte sur la pression artérielle, présentée comme un signe vital important pour la santé cardiovasculaire et utilisée en prévention, diagnostic, traitement et gestion [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1]. Il décrit les mesures non invasives, qui déterminent la pression artérielle sans blessure physique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le périmètre de l’enquête porte sur les méthodes à brassard, car les méthodes sans brassard sont surtout utilisées en recherche et peu courantes en études cliniques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Les dispositifs commerciaux à brassard comprennent un manomètre (numérique ou analogique), une pompe à pression (manuelle ou automatique) et un brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le principe est d’appliquer une pression suffisante aux extrémités (bras, poignet ou jambe) pour bloquer temporairement le flux sanguin dans l’artère, puis de dégonfler lentement le brassard jusqu’à ce que le sang recommence à circuler [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. À ce stade, la pression dans le brassard correspond à la pression artérielle systolique (SBP), c’est-à-dire le pic de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\nLe brevet porte sur la pression moyenne de l’oreillette gauche, mesurée par une sonde de détection avec un ballon gonflable inséré dans l’œsophage adjacent à l’oreillette gauche [brevet:EP0615422]. Il mesure la pression du ballon lorsque l’amplitude des oscillations de pression du ballon, provoquées par la pression de l’oreillette gauche, est à un pic, afin de déterminer la pression moyenne de l’oreillette gauche [brevet:EP0615422]. Le ballon est initialement évacué à environ -1 kPa à -1,2 kPa (-10 à -12 cm d’eau), puis progressivement gonflé avec de l’air, un gaz inerte comme l’azote, ou un liquide tel que l’eau [brevet:EP0615422]. Le brevet décrit aussi un filtrage des oscillations de pression du ballon pour éliminer les oscillations de fréquence inférieure à environ 0,8 Hertz et comparer les oscillations passées avec un électrocardiogramme cutané [brevet:EP0615422]. Il mentionne aussi une variante avec un autre ballon positionné sur le cathéter, à une distance correspondant à la distance adulte entre la jonction œsophagogastrique et l’oreillette gauche, et un transducteur de pression différentielle [brevet:EP0615422].\n\nComparaison : l’article mesure la pression artérielle, notamment la pression systolique, par une méthode non invasive à brassard sur les extrémités [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le brevet mesure la pression moyenne de l’oreillette gauche, par une sonde œsophagienne avec ballon gonflable et analyse des oscillations de pression [brevet:EP0615422]. L’article se concentre sur les technologies commerciales non invasives à brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3], tandis que le brevet décrit un dispositif invasif de mesure œsophagienne de la pression de l’oreillette gauche [brevet:EP0615422]. Les paramètres diffèrent : pression artérielle systolique/pic de pression artérielle dans l’article [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3], pression moyenne de l’oreillette gauche dans le brevet [brevet:EP0615422]. Les méthodes diffèrent aussi : dégonflage progressif d’un brassard et détection du retour du flux sanguin dans l’article [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p.",
+   "consulted": [
+    "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+    "brevet:EP0615422"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "phrases non vérifiées",
+   "detail": "['Le brevet mesure la pression moyenne de l’oreillette gauche, par une sonde œsophagienne avec ballon gonflable et analyse des oscillations de pression.', 'L’article se concentre sur les technologies commerciales non invasives à brassard, tandis que le brevet décrit un dispositif invasif de mesure œsophagienne de la pression de l’oreillette gauche.', 'Les paramètres diffèrent : pression artérielle systolique/pic de pression artérielle dans l’article, pression moyenne de l’oreillette gauche dans le brevet.']"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Le corpus contient bien un article et un brevet sur la mesure de la pression dans le corps humain. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Les méthodes diffèrent aussi : dégonflage progressif d’un brassard et détection du retour du flux sanguin dans l’article [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le brevet décrit aussi un filtrage des oscillations de pression du ballon pour éliminer les oscillations de fréquence inférieure à environ 0,8 Hertz et comparer les oscillations passées avec un électrocardiogramme cutané. » [brevet:EP0615422] : Le texte décrit un filtrage pour passer la composante basse fréquence (incluant l'artefact respiratoire) et exclure la haute fréquence, et les revendications indiquent que le filtrage élimine les oscillations supérieures à environ 0,8 Hz, pas celles inférieures."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'filtering oscillations of balloon pressure below 0.8 Hz comparing with skin electrocardiogram', 'patent': 'EP0615422'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0615422', 'first': '1', 'last': '7'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'skin electrocardiogram balloon pressure filtering 0.8 Hertz', 'patent': 'EP0615422'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "[brevet:EP0615422]\nApparatus according to Claim 5, 6 or 7, wherein said balloon position sensing means (84,21) comprises means (72) for filtering balloon pressure to remove oscillations thereof having a frequency less than about 0.8 Hertz and means (84) for comparing oscillations passed by said filtering with a skin electrocardiogram. -->\n\n[brevet:EP0615422]\n20 at the nose until a typical left atrial pressure wave form, illustrated at 88 in Fig. 7, is seen on the pressure trace from the first signal processor 84. As previously discussed, this wave form 88 comprises the balloon pressure signal with the lower frequency respiratory wave form filtered out. This wave form 88 may be confirmed as being a typical left atrial pressure wave form by comparison with a simultaneous esophageal electrocardiogram, illustrated at 140 in Fig. 8, which is recorded by a conventional electrocardiograph, illustrated at 92 in Fig. 6. Electrocardiogram 140 is obtained by the use of a stainless steel electrode, illustrated at 21, which is suitably attached to the catheter 20 just above the balloon 24. However, the electrode 21 may be --> otherwise adjacent the balloon 24. For example, an electrode for this purpose could comprise conductive material on the surface of the balloon. An electrical lead 25 is attached to the electrode and extends within a second\n\n[brevet:EP0615422]\ngradual increase in balloon pressure provided by gas supply valve 98. The mean balloon pressure wave form is shown at 110 in Fig. --> 10. By \"mean balloon pressure\" is meant, for the purposes of this specification and the claims, the balloon pressure at the mean of each of the high frequency\n\n[brevet:EP0615422]\nRevendication 1 : Apparatus for determining mean left atrial pressure comprising a sensing probe (24) including an inflatable balloon (24), means (20) for inserting said sensing probe (24) into an esophagus (26) adjacent the left atrium (28), and determining means (56) comprising inflation means (58) for inflating said balloon (24) and means (68) for measuring the balloon pressure when the amplitude of balloon pressure oscillations effected by the left atrial pressure when the balloon (24) is adjacent the left atrium (28) is at a peak to determine mean left atrial pressure from the effect of left atrial pressure on said probe (24).\n\nRevendication 2 : Apparatus according to Claim 1, further including filtering means (72) for filtering the balloon pressure to remove oscillations thereof effected by respiratory waves whereby oscillations effected by the left atrial pressure may be passed substantially free of the effects of respiratory waves.\n\nRevendication 3 : Apparatus according to Claim 1 or Claim 2, wherein the inflation means (96,100,102,104,106) is adapted to gradually inflate said balloon (24) while the balloon (24) is adjacent the left atrium (28) so that balloon pressure oscillations are effected by left atrial pressure and respiratory waves as said balloon (24) is inflated and said determining means (56) is adapted to filter the balloon pressure and provide an output indicating the amplitude of oscillations effected by the left atrial pressure so that the mean left atrial pressure may be determined, in accordance with the oscillometric principle, from the mean balloon pressure when the indicated amplitude of the \n\n[brevet:EP0615422]\nApparatus according to Claim 5, 6 or 7, wherein said balloon position sensing means (84,21) comprises means (72) for filtering balloon pressure to remove oscillations thereof having a frequency less than about 0.8 Hertz and means (84) for comparing oscillations passed by said filtering with a skin electrocardiogram. -->\n\n[brevet:EP0615422]\nwith principles commonly known to those of ordinary skill in the art to which this invention pertains, the balloon pressure wave is filtered to selectively pass the lower frequency component, which includes respiratory artifact, through line 76 and valve 78 to the other side 80 of the differential transducer 68, and the higher frequency component is excluded. This in effect allows the respiratory artifact arriving almost in phase on both sides of the transducer diaphragm 86 to cancel itself out so that the cardiac wave form is recovered and outputted as an electrical signal through line 82 to the first signal processor 84. With the balloon inflated, it is precisely positioned adjacent the left atrium 28 by moving it up or down the esophagus 26 by withdrawing or inserting the catheter 20 at the nose until a typical left atrial pressure wave form, illustrated at 88 in Fig. 7, is seen on the pressure trace from the first signal processor 84. As previously discussed, this wave form 88\n\n[brevet:EP0615422]\nlines 61 and 155 connect line 60 to line 154 for inflation of balloon 150. In order to prevent the cardiac signals from appearing on the bias balloon signal, a suitable low pass filter 157, which may be similar to filter 72, is connected so that line 61 extends from line 60 to input press"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "Le corpus contient bien un article et un brevet sur la mesure de la pression dans le corps humain [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1] [brevet:EP0615422].\n\nL’article porte sur la pression artérielle, présentée comme un signe vital important pour la santé cardiovasculaire et utilisée en prévention, diagnostic, traitement et gestion [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1]. Il décrit les mesures non invasives, qui déterminent la pression artérielle sans blessure physique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le périmètre de l’enquête porte sur les méthodes à brassard, car les méthodes sans brassard sont surtout utilisées en recherche et peu courantes en études cliniques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Les dispositifs commerciaux à brassard comprennent un manomètre (numérique ou analogique), une pompe à pression (manuelle ou automatique) et un brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le principe est d’appliquer une pression suffisante aux extrémités (bras, poignet ou jambe) pour bloquer temporairement le flux sanguin dans l’artère, puis de dégonfler lentement le brassard jusqu’à ce que le sang recommence à circuler [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. À ce stade, la pression dans le brassard correspond à la pression artérielle systolique (SBP), c’est-à-dire le pic de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\nLe brevet porte sur la pression moyenne de l’oreillette gauche, mesurée par une sonde de détection avec un ballon gonflable inséré dans l’œsophage adjacent à l’oreillette gauche [brevet:EP0615422]. Il mesure la pression du ballon lorsque l’amplitude des oscillations de pression du ballon, provoquées par la pression de l’oreillette gauche, est à un pic, afin de déterminer la pression moyenne de l’oreillette gauche [brevet:EP0615422]. Le ballon est initialement évacué à environ -1 kPa à -1,2 kPa (-10 à -12 cm d’eau), puis progressivement gonflé avec de l’air, un gaz inerte comme l’azote, ou un liquide tel que l’eau [brevet:EP0615422]. Le brevet décrit aussi un filtrage des oscillations de pression du ballon pour éliminer les oscillations de fréquence inférieure à environ 0,8 Hertz et comparer les oscillations passées avec un électrocardiogramme cutané [brevet:EP0615422]. Il mentionne aussi une variante avec un autre ballon positionné sur le cathéter, à une distance correspondant à la distance adulte entre la jonction œsophagogastrique et l’oreillette gauche, et un transducteur de pression différentielle [brevet:EP0615422].\n\nComparaison : l’article mesure la pression artérielle, notamment la pression systolique, par une méthode non invasive à brassard sur les extrémités [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le brevet mesure la pression moyenne de l’oreillette gauche, par une sonde œsophagienne avec ballon gonflable et analyse des oscillations de pression [brevet:EP0615422]. L’article se concentre sur les technologies commerciales non invasives à brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3], tandis que le brevet décrit un dispositif invasif de mesure œsophagienne de la pression de l’oreillette gauche [brevet:EP0615422]. Les paramètres diffèrent : pression artérielle systolique/pic de pression artérielle dans l’article [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3], pression moyenne de l’oreillette gauche dans le brevet [brevet:EP0615422]. Les méthodes diffèrent aussi : dégonflage progressif d’un brassard et détection du retour du flux sanguin dans l’article [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p.",
+   "consulted": [
+    "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+    "brevet:EP0615422"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 228,
+   "new_tokens": 600,
+   "seconds": 7.3797101974487305
+  },
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 228,
+   "new_tokens": 224,
+   "seconds": 2.1653449535369873
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 367,
+   "new_tokens": 35,
+   "seconds": 0.9469518661499023
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 365,
+   "new_tokens": 40,
+   "seconds": 1.062981128692627
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 424,
+   "new_tokens": 92,
+   "seconds": 1.9738125801086426
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 968,
+   "new_tokens": 200,
+   "seconds": 2.8860983848571777
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 716,
+   "new_tokens": 158,
+   "seconds": 2.7548446655273438
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2063,
+   "new_tokens": 155,
+   "seconds": 2.6517558097839355
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2257,
+   "new_tokens": 59,
+   "seconds": 0.6875097751617432
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1633,
+   "new_tokens": 141,
+   "seconds": 3.2551889419555664
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 351,
+   "new_tokens": 1200,
+   "seconds": 10.996671676635742
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 2066,
+   "new_tokens": 1200,
+   "seconds": 10.321016550064087
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1300,
+   "new_tokens": 57,
+   "seconds": 0.7526049613952637
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1405,
+   "new_tokens": 41,
+   "seconds": 0.9832987785339355
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1424,
+   "new_tokens": 60,
+   "seconds": 2.802945613861084
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1422,
+   "new_tokens": 63,
+   "seconds": 2.537916660308838
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1447,
+   "new_tokens": 92,
+   "seconds": 2.083189010620117
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1426,
+   "new_tokens": 77,
+   "seconds": 4.955144643783569
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 692,
+   "new_tokens": 70,
+   "seconds": 1.0831706523895264
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 725,
+   "new_tokens": 75,
+   "seconds": 1.0057432651519775
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 671,
+   "new_tokens": 91,
+   "seconds": 4.3697004318237305
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 486,
+   "new_tokens": 79,
+   "seconds": 6.533050298690796
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 606,
+   "new_tokens": 77,
+   "seconds": 1.5501151084899902
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1420,
+   "new_tokens": 65,
+   "seconds": 2.3748321533203125
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 384,
+   "new_tokens": 195,
+   "seconds": 2.71209454536438
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1046,
+   "new_tokens": 59,
+   "seconds": 0.7691540718078613
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1974,
+   "new_tokens": 62,
+   "seconds": 0.8455324172973633
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2644,
+   "new_tokens": 59,
+   "seconds": 2.138151168823242
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 4713,
+   "new_tokens": 1200,
+   "seconds": 7.2930638790130615
+  }
+ ]
+}

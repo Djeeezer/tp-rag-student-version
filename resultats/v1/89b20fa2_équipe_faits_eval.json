@@ -1,0 +1,49 @@
+{
+ "note": "La synthèse scientifique sur l'apprentissage d'états quantiques identifie le vecteur des paramètres µ1, . . . , µm (ou les paramètres µ1, . . . , µm) à partir des attentes de trace (le vecteur (f1, f2, . . . , fm)), qui forment le gradient de la fonction log partition [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 9]. Elle décrit également que les algorithmes d'apprentissage pour les classes de concepts (parités, juntas, DNF formulas, sparse functions) passent par Fourier sampling [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 22]. La classification via les méthodes de noyaux quantiques mappe chaque point de données non-linéairement vers un état quantique puis le classe par un classificateur linéaire [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 23]. Le brevet européen de reconnaissance de caractères décrit une méthode pour la reconnaissance de caractères tels que des lettres et des chiffres [brevet:EP0604687]. Cette identification repose sur des données de caractéristiques indiquant la distance à un point de bordure le plus proche du motif et la direction de la bordure au point de bordure le plus proche correspondant [brevet:EP0604687]. Ces données sont dérivées pour des points de référence présélectionnés dans un plan d'image incluant un motif de caractère à reconnaître [brevet:EP0604687].",
+ "facts": {
+  "L'apprenant quantique reçoit des copies d'un état quantique inconnu et en produit une description": true,
+  "Pour un état quelconque de n qubits, le nombre de copies nécessaire est exponentiel en n": false,
+  "Le brevet EP0604687 reconnaît des caractères manuscrits ou imprimés": true,
+  "Le brevet calcule la distance de points de référence au point de contour le plus proche": true,
+  "Le brevet utilise aussi la direction du contour en ce point": true
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": ", fm)), qui forment le gradient de la fonction log partition.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 9",
+   "supported": true,
+   "reason": "Le texte indique explicitement que le vecteur (f1, f2, ..., fm) des trace expectations forme le gradient de la fonction log partition."
+  },
+  {
+   "phrase": "Elle décrit également que les algorithmes d'apprentissage pour les classes de concepts (parités, juntas, DNF formulas, sparse functions) passent par Fourier sampling.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 22",
+   "supported": true,
+   "reason": "Le texte indique explicitement que les algorithmes d'apprentissage pour les parités, juntas, DNF formulas et sparse functions passent par Fourier sampling [AdW17]."
+  },
+  {
+   "phrase": "La classification via les méthodes de noyaux quantiques mappe chaque point de données non-linéairement vers un état quantique puis le classe par un classificateur linéaire.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 23",
+   "supported": true,
+   "reason": "Le texte indique que les méthodes de noyaux quantiques proposent d'obtenir un gain via un espace de caractéristiques quantique où chaque point de données est mappé non-linéairement vers un état quantique puis classé par un classificateur linéaire."
+  },
+  {
+   "phrase": "Le brevet européen de reconnaissance de caractères décrit une méthode pour la reconnaissance de caractères tels que des lettres et des chiffres.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que l'invention concerne une méthode pour la reconnaissance de caractères tels que des lettres et des chiffres."
+  },
+  {
+   "phrase": "Cette identification repose sur des données de caractéristiques indiquant la distance à un point de bordure le plus proche du motif et la direction de la bordure au point de bordure le plus proche correspondant.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les points de référence incluent des données de caractéristiques indiquant la distance au point de bordure le plus proche et la direction de la bordure au point de bordure le plus proche correspondant."
+  },
+  {
+   "phrase": "Ces données sont dérivées pour des points de référence présélectionnés dans un plan d'image incluant un motif de caractère à reconnaître.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte indique que les points de référence sont présélectionnés dans un plan d'image et que les données de caractéristiques sont dérivées pour ces points dans le contexte d'un motif à reconnaître."
+  }
+ ]
+}

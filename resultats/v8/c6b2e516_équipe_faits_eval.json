@@ -1,0 +1,78 @@
+{
+ "note": "# Note de synthèse\n\n## Identification de la référence la plus citée\n\nLa synthèse disponible sur les RIS (Reconfigurable Intelligent Surface) appliqués au ferroviaire est un survey intitulé « Reconfigurable Intelligent Surface Assisted Railway Communications », qui traite des communications ferroviaires et non des méthodes d'évaluation des risques et de sécurité au sens classique [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]. L'affirmation selon laquelle la référence [32] apparaît au moins deux fois dans la bibliographie n'est pas confirmée par les extraits fournis : seule une occurrence de [32] est visible, et la référence [33] visible correspond à un tout autre article (J. Xu and B. Ai) [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5]. La référence [32] est attribuée à M. Berbineau, R. Behaegel, J. M. Garcia-Loygorri, R. Torrego, R. DErrico, A. Sabra, Y. Yan, and J. Soler, et non à Sabra, Yan et Soler seuls, Berbineau étant le premier auteur [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5]. Aucune référence dans la bibliographie de cet article ne contient la plage de pages « 45 903–45 918 » [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5]. Par conséquent, l'identification précise de la référence la plus citée dans ce survey n'est pas établie de manière certaine à partir des extraits disponibles.\n\n## Objet de la référence\n\nLa référence [32] est citée en lien avec les impairments des systèmes MIMO dans les tunnels ferroviaires, notamment la corrélation spatiale et le phénomène de « Key holes » [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. L'article examine la propagation radio dans les tunnels ferroviaires, modélisée à l'aide d'outils de Ray tracing, et note que la performance des systèmes MIMO dans les tunnels est soumise à des impairments liés à la corrélation spatiale et au phénomène de Key holes [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. Il convient de noter que la modélisation par ray tracing en tunnel renvoie dans le texte aux références [30] et [31], et non à [32] [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. L'article étudie plus largement le problème des impairments radio sévères dans les environnements ferroviaires, causés par des obstacles tels que les pylônes supportant la caténaire et les transitions rapides entre différents scénarios (coupe/tunnel, coupe/viaduct), ainsi que par les effets Doppler et les interférences dues à la haute tension de la caténaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3].\n\n## Rôle dans l'argumentation de la synthèse\n\nLa référence [32] est mobilisée dans le contexte des caractéristiques de propagation radio dans les environnements ferroviaires, en lien avec la dégradation des performances des systèmes MIMO due à la corrélation spatiale et au phénomène de Key holes dans les tunnels [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. Le survey dans son ensemble couvre les caractéristiques des environnements ferroviaires, les travaux récents sur l'utilisation des RIS dans les trains à grande vitesse, et propose des directions futures pour les communications ferroviaires assistées par RIS [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]. Les extraits disponibles ne contiennent aucune section explicitement liée aux « Risk and Safety Assessment Methods » au sens ferroviaire classique ; le contenu porte principalement sur les communications sans fil, la couverture mmWave, les RIS et la modélisation de canaux dans les environnements ferroviaires [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3].",
+ "facts": {
+  "La référence la plus citée est Alfattani et al., Link budget analysis for reconfigurable smart surfaces in aerial platforms": false,
+  "Cette référence est citée 5 fois": false,
+  "Cette référence porte sur des plateformes aériennes": false,
+  "La synthèse s'appuie sur elle pour distinguer la réflexion spéculaire de la réflexion diffuse (scattering)": false
+ },
+ "precision": 0.8181818181818182,
+ "citations": [
+  {
+   "phrase": "La synthèse disponible sur les RIS (Reconfigurable Intelligent Surface) appliqués au ferroviaire est un survey intitulé « Reconfigurable Intelligent Surface Assisted Railway Communications », qui traite des communications ferroviaires et non des méthodes d'évaluation des risques et de sécurité au sens classique.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4",
+   "supported": true,
+   "reason": "Le texte source est effectivement un survey sur les RIS (Reconfigurable Intelligent Surface) appliqués aux communications ferroviaires en bande mmWave, et non sur l'évaluation des risques et sécurité au sens classique, ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "Ai).",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5",
+   "supported": false,
+   "reason": "L'affirmation est incomplète ('Ai).') et le texte source se limite à une liste de références bibliographiques sans contenir d'affirmation ou de résultat spécifique pouvant être évalué."
+  },
+  {
+   "phrase": "Soler, et non à Sabra, Yan et Soler seuls, Berbineau étant le premier auteur.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5",
+   "supported": false,
+   "reason": "Le texte source est une liste de références bibliographiques et ne contient aucune information sur les auteurs 'Soler', 'Yan', 'Sabra' ou 'Berbineau', ni sur leur ordre d'appartenance dans un article."
+  },
+  {
+   "phrase": "Aucune référence dans la bibliographie de cet article ne contient la plage de pages « 45 903–45 918 ».",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5",
+   "supported": true,
+   "reason": "Après examen de toutes les références [1] à [27], aucune ne mentionne la plage de pages « 45 903–45 918 »."
+  },
+  {
+   "phrase": "La référence [32] est citée en lien avec les impairments des systèmes MIMO dans les tunnels ferroviaires, notamment la corrélation spatiale et le phénomène de « Key holes ».",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte mentionne explicitement que 'MIMO system performance in tunnels is subject to possible impairments depending on spatial correlation in the tunnel and also Key holes phenomenon [32]', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "L'article examine la propagation radio dans les tunnels ferroviaires, modélisée à l'aide d'outils de Ray tracing, et note que la performance des systèmes MIMO dans les tunnels est soumise à des impairments liés à la corrélation spatiale et au phénomène de Key holes.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement que la propagation dans les tunnels est modélisée à l'aide d'outils de Ray tracing et que la performance MIMO dans les tunnels est soumise à des impairments liés à la corrélation spatiale et au phénomène de Key holes."
+  },
+  {
+   "phrase": "Il convient de noter que la modélisation par ray tracing en tunnel renvoie dans le texte aux références [30] et [31], et non à [32].",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte indique explicitement que la modélisation par ray tracing en tunnel fait référence aux travaux [30] et [31], tandis que la référence [32] est associée au phénomène de 'Key holes' et à la corrélation spatiale dans les tunnels, ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "L'article étudie plus largement le problème des impairments radio sévères dans les environnements ferroviaires, causés par des obstacles tels que les pylônes supportant la caténaire et les transitions rapides entre différents scénarios (coupe/tunnel, coupe/viaduct), ainsi que par les effets Doppler et les interférences dues à la haute tension de la caténaire.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte source décrit effectivement les environnements ferroviaires comme complexes avec des obstacles (pylônes de caténaire, transitions rapides entre scénarios), des effets Doppler et des interférences dues à la haute tension de la caténaire, ce qui correspond exactement aux éléments de l'affirmation."
+  },
+  {
+   "phrase": "La référence [32] est mobilisée dans le contexte des caractéristiques de propagation radio dans les environnements ferroviaires, en lien avec la dégradation des performances des systèmes MIMO due à la corrélation spatiale et au phénomène de Key holes dans les tunnels.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte mentionne explicitement la référence [32] dans la phrase : 'MIMO system performance in tunnels is subject to possible impairments depending on spatial correlation in the tunnel and also Key holes phenomenon [32]', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Le survey dans son ensemble couvre les caractéristiques des environnements ferroviaires, les travaux récents sur l'utilisation des RIS dans les trains à grande vitesse, et propose des directions futures pour les communications ferroviaires assistées par RIS.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4",
+   "supported": true,
+   "reason": "La conclusion du texte déclare explicitement que le papier présente un survey sur les communications RIS pour les applications ferroviaires, qu'il détaille les caractéristiques des environnements ferroviaires, les travaux récents sur l'utilisation des RIS dans les trains à grande vitesse, et propose des directions futures pour les communications ferroviaires assistées par RIS."
+  },
+  {
+   "phrase": "Les extraits disponibles ne contiennent aucune section explicitement liée aux « Risk and Safety Assessment Methods » au sens ferroviaire classique; le contenu porte principalement sur les communications sans fil, la couverture mmWave, les RIS et la modélisation de canaux dans les environnements ferroviaires.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte source traite exclusivement des technologies de communication sans fil (RIS, mmWave, modélisation de canaux) dans les environnements ferroviaires, sans aborder les méthodes d'évaluation des risques et de sécurité ferroviaires."
+  }
+ ]
+}

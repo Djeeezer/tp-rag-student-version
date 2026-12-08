@@ -1,0 +1,115 @@
+{
+ "note": "**Note de synthèse**\n\n**Objet de la question.** Cette note compare ce qu'identifient l'apprentissage d'états quantiques et le brevet de reconnaissance de caractères, et à partir de quelles observations.\n\n**Apprentissage d'états quantiques.** L'objet identifié est un état quantique inconnu, et la description produite est une estimation suffisamment précise de cet état [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. L'algorithme d'apprentissage reçoit de nombreuses copies indépendantes d'un état quantique inconnu, garanti d'appartenir à une classe d'états connue de l'apprenant [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Les observations proviennent de mesures quantiques appliquées à ces copies, par lesquelles l'apprenant extrait de l'information sur l'état inconnu [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Le cadre général repose sur trois notions définissantes : la classe d'états, le type de mesure effectuée par l'apprenant et la métrique de précision [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. La complexité associée est la complexité d'échantillonnage quantique, définie comme le nombre de copies de l'état inconnu utilisées par l'algorithme, et la complexité en temps quantique, définie comme le nombre total de portes utilisé par l'algorithme [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Dans le cadre de la tomographie, un opérateur de mesure est appliqué sur une copie de l'état inconnu et les feuilles de l'arbre de décision sont constituées de chaînes de bits classiques correspondant aux étiquettes de mesure ; à partir de la sortie classique des feuilles, l'algorithme produit un état hypothèse σ [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 4]. Les résultats couvrent la tomographie quantique, l'apprentissage d'états quantiques physiques, des modèles d'apprentissage alternatifs à la tomographie et l'apprentissage de fonctions classiques encodées comme états quantiques [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 1].\n\n**Reconnaissance de caractères.** L'objet identifié est un caractère, tel qu'une lettre ou un chiffre [brevet:EP0604687]. Le système enregistre un motif d'image d'un caractère à reconnaître sur la surface d'un support [brevet:EP0604687]. Les observations sont des données de caractéristiques dérivées pour un nombre de caractéristiques du caractère à partir du motif d'image enregistré [brevet:EP0604687]. Pour chaque point d'un ensemble de points présélectionnés, dits points de référence, dans un plan d'image du motif enregistré, on dérive des données de caractéristiques indicatives de la distance au point de frontière le plus proche du motif [brevet:EP0604687]. Pour chaque point de référence, on dérive en outre des données de caractéristiques indicatives de la direction de la frontière au point de frontière correspondant [brevet:EP0604687]. Les données de caractéristiques dérivées sont vérifiées par comparaison avec des résultats obtenus précédemment sur un ensemble de caractères connus [brevet:EP0604687]. La décision repose sur les résultats de cette vérification pour déterminer quel caractère connu correspond au caractère à reconnaître [brevet:EP0604687]. Le caractère à reconnaître est lu comme étant le caractère connu dont les motifs présentent la meilleure correspondance avec ceux d'un dictionnaire précompilé [brevet:EP0604687].\n\n**Comparaison.** Dans les deux cas, un objet est identifié à partir d'observations : l'état quantique inconnu est identifié à partir de mesures sur des copies [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2], tandis que le caractère à reconnaître est identifié à partir de distances et de directions de frontière mesurées sur un motif d'image [brevet:EP0604687].",
+ "facts": {
+  "L'apprenant quantique reçoit des copies d'un état quantique inconnu et en produit une description": true,
+  "Pour un état quelconque de n qubits, le nombre de copies nécessaire est exponentiel en n": false,
+  "Le brevet EP0604687 reconnaît des caractères manuscrits ou imprimés": false,
+  "Le brevet calcule la distance de points de référence au point de contour le plus proche": true,
+  "Le brevet utilise aussi la direction du contour en ce point": true
+ },
+ "precision": 0.8235294117647058,
+ "citations": [
+  {
+   "phrase": "**Apprentissage d'états quantiques.** L'objet identifié est un état quantique inconnu, et la description produite est une estimation suffisamment précise de cet état.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement un algorithme d'apprentissage qui reçoit des copies d'un état quantique inconnu et produit une description suffisamment précise de cet état, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "L'algorithme d'apprentissage reçoit de nombreuses copies indépendantes d'un état quantique inconnu, garanti d'appartenir à une classe d'états connue de l'apprenant.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement : 'A learning algorithm receives many independent copies of an unknown quantum state - guaranteed to be within a class of states (known to the learner)', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les observations proviennent de mesures quantiques appliquées à ces copies, par lesquelles l'apprenant extrait de l'information sur l'état inconnu.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2",
+   "supported": true,
+   "reason": "Le texte source indique explicitement : 'Using quantum measurements, the learner extracts information about the unknown state', ce qui confirme que les observations proviennent de mesures quantiques appliquées aux copies de l'état inconnu."
+  },
+  {
+   "phrase": "Le cadre général repose sur trois notions définissantes : la classe d'états, le type de mesure effectuée par l'apprenant et la métrique de précision.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement : 'We stress on the three defining notions in this general framework: the class of states, the type of measurement done by the learner and the metric for accuracy.'"
+  },
+  {
+   "phrase": "La complexité associée est la complexité d'échantillonnage quantique, définie comme le nombre de copies de l'état inconnu utilisées par l'algorithme, et la complexité en temps quantique, définie comme le nombre total de portes utilisé par l'algorithme.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement : 'The complexity metric associated with these learning models is the quantum sample complexity, defined as the number of copies of the unknown state used by the learning algorithm and quantum time complexity, defined as the total number of gates used by the algorithm', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Dans le cadre de la tomographie, un opérateur de mesure est appliqué sur une copie de l'état inconnu et les feuilles de l'arbre de décision sont constituées de chaînes de bits classiques correspondant aux étiquettes de mesure; à partir de la sortie classique des feuilles, l'algorithme produit un état hypothèse σ.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 4",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement le 'learning-tree framework' où chaque nœud correspond à un opérateur de mesure appliqué sur une copie de l'état inconnu, les feuilles sont des chaînes de bits classiques correspondant aux étiquettes de mesure, et l'algorithme produit un état hypothèse σ basé sur la sortie classique des feuilles."
+  },
+  {
+   "phrase": "Les résultats couvrent la tomographie quantique, l'apprentissage d'états quantiques physiques, des modèles d'apprentissage alternatifs à la tomographie et l'apprentissage de fonctions classiques encodées comme états quantiques.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 1",
+   "supported": true,
+   "reason": "L'affirmation reprend exactement le contenu de l'extrait du résumé qui liste ces quatre sujets : 'quantum tomography, learning physical quantum states, alternate learning models to tomography and learning classical functions encoded as quantum states'."
+  },
+  {
+   "phrase": "**Reconnaissance de caractères.** L'objet identifié est un caractère, tel qu'une lettre ou un chiffre.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement un système de reconnaissance de caractères pour la reconnaissance de caractères tels que des lettres et des chiffres ('a character recognition system for recognising characters, such as letters and digits')."
+  },
+  {
+   "phrase": "Le système enregistre un motif d'image d'un caractère à reconnaître sur la surface d'un support.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement « means for recording an image pattern of a character to be recognised on the surface of a carrier », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les observations sont des données de caractéristiques dérivées pour un nombre de caractéristiques du caractère à partir du motif d'image enregistré.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement des 'feature derivation means for deriving feature data for a number of character features of the character to be recognised from said recorded image pattern', ce qui confirme que les observations sont des données de caractéristiques dérivées pour un nombre de caractéristiques du caractère à partir du motif d'image enregistré."
+  },
+  {
+   "phrase": "Pour chaque point d'un ensemble de points présélectionnés, dits points de référence, dans un plan d'image du motif enregistré, on dérive des données de caractéristiques indicatives de la distance au point de frontière le plus proche du motif.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement des 'reference points' dans un 'image plane' et des 'feature data indicative of the distance to a nearest boundary point of the pattern', ce qui correspond directement à l'affirmation."
+  },
+  {
+   "phrase": "Pour chaque point de référence, on dérive en outre des données de caractéristiques indicatives de la direction de la frontière au point de frontière correspondant.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement 'feature data indicative of the direction of the boundary in its corresponding nearest boundary point', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les données de caractéristiques dérivées sont vérifiées par comparaison avec des résultats obtenus précédemment sur un ensemble de caractères connus.",
+   "citation": "brevet:EP0604687",
+   "supported": false,
+   "reason": "Le texte décrit l'utilisation d'un ensemble d'entraînement de caractères connus pour dériver les caractéristiques et teste le système sur un ensemble de test, mais ne mentionne pas une vérification par comparaison avec des résultats obtenus précédemment ; il s'agit plutôt d'une évaluation de performance (taux de reconnaissance) et non d'une validation par comparaison avec des résultats antérieurs."
+  },
+  {
+   "phrase": "La décision repose sur les résultats de cette vérification pour déterminer quel caractère connu correspond au caractère à reconnaître.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte source décrit que le feature checker détermine un vecteur de scores S dont chaque coefficient s_m mesure dans quelle mesure le vecteur de caractéristiques correspond au m-ième caractère, et que le sélecteur de maximum détermine le plus grand coefficient pour identifier le caractère reconnu, ce qui confirme que la décision repose sur les résultats de la vérification."
+  },
+  {
+   "phrase": "Le caractère à reconnaître est lu comme étant le caractère connu dont les motifs présentent la meilleure correspondance avec ceux d'un dictionnaire précompilé.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte source indique que le caractère à reconnaître est lu comme le caractère connu dont les motifs présentent la meilleure correspondance avec des motifs similaires stockés dans un dictionnaire précompilé, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "**Comparaison.** Dans les deux cas, un objet est identifié à partir d'observations : l'état quantique inconnu est identifié à partir de mesures sur des copies, tandis que le caractère à reconnaître est identifié à partir de distances et de directions de frontière mesurées sur un motif d'image.",
+   "citation": "article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2",
+   "supported": false,
+   "reason": "Le texte source ne mentionne aucun élément lié à la reconnaissance de caractères, aux distances, aux directions de frontière ou aux motifs d'image ; il traite exclusivement de l'apprentissage de states quantiques par tomographie et complexité d'échantillonnage."
+  },
+  {
+   "phrase": "**Comparaison.** Dans les deux cas, un objet est identifié à partir d'observations : l'état quantique inconnu est identifié à partir de mesures sur des copies, tandis que le caractère à reconnaître est identifié à partir de distances et de directions de frontière mesurées sur un motif d'image.",
+   "citation": "brevet:EP0604687",
+   "supported": false,
+   "reason": "Le texte source décrit la reconnaissance de caractères à partir de distances et de directions de frontière, mais ne mentionne jamais la quantique, les mesures sur des copies ou l'identification d'états quantiques, rendant la comparaison avec l'identification d'états quantiques non fondée par le texte."
+  }
+ ]
+}

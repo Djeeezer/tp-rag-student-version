@@ -1,0 +1,84 @@
+{
+ "note": "# Note de synthèse — Référence la plus citée et décomposition du problème d'arrimage des conteneurs\n\nLa synthèse scientifique de référence sur le problème d'arrimage des conteneurs est l'article intitulé « Literature Survey on the Container Stowage Planning Problem » (CSPP) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\n## Référence la plus citée\n\nLa référence la plus citée dans cette synthèse est Pacino et al. (2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », citée 27 fois [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Les auteurs sont Pacino, Dario ; Delgado, Alberto ; Jensen, RM ; Bebbington, Tom [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Cette référence se distingue des autres par son nombre de citations, loin devant la deuxième plus citée, Larsen & Pacino (2021), créditée de 21 occurrences [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem]. Son rôle est de contribuer à la génération rapide de plans quasi optimaux pour le chargement éco-efficace des grands porte-conteneurs [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels].\n\n## Décomposition du problème d'arrimage\n\nLe problème d'arrimage (CSPP) est décomposé en une hiérarchie de deux sous-problèmes [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le premier, le Master Port Planning Problem (MPP), opère au niveau haut et regroupe les conteneurs par poids et types pour chaque bloc du navire [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le MPP traite les contraintes de haut niveau telles que la distribution globale du poids, l'utilisation des grues, les mouvements de couvercles de cales et la consolidation du fret [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le second, le Slot Planning Problem (SPP), opère au niveau bas et assigne chaque conteneur individuel à un slot précis dans le bloc [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le SPP traite les contraintes de bas niveau comme les règles d'empilement, les contraintes de capacité et les contraintes de surempilement (overstowage), produisant un plan de stowage complet multi-ports [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\n## Limites identifiées\n\nLes forces d'arrimage (lashing forces) constituent un aspect encore peu exploré du problème, et la simplification du calcul mécanique des forces d'arrimage est identifiée comme un champ de recherche non exploité [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35]. La référence spécifiquement dédiée au lashing, Lee et al. (2020), n'est citée qu'une seule fois dans la synthèse, indiquant une faible visibilité par rapport aux références générales sur le stowage planning [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Lee2020LashingContainerships].",
+ "facts": {
+  "La référence la plus citée est Pacino et al. (2011), Fast generation of near-optimal plans for eco-efficient stowage of large container vessels": true,
+  "La synthèse reprend de Pacino et al. (2011) la figure de la décomposition hiérarchique du problème": false,
+  "Le problème est décomposé en planification maîtresse (master planning) et planification des emplacements (slot planning)": true,
+  "La planification de l'arrimage est un problème NP-difficile": false
+ },
+ "precision": 0.8333333333333334,
+ "citations": [
+  {
+   "phrase": "La synthèse scientifique de référence sur le problème d'arrimage des conteneurs est l'article intitulé « Literature Survey on the Container Stowage Planning Problem » (CSPP).",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2",
+   "supported": false,
+   "reason": "Le texte source présente un article de synthèse bibliographique sur le CSPP, mais il ne prétend pas être 'la référence scientifique' sur le sujet ; cette qualification hiérarchique n'est pas établie dans le texte."
+  },
+  {
+   "phrase": "(2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », citée 27 fois.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels",
+   "supported": true,
+   "reason": "Le texte source mentionne bien le titre « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », l'année 2011, et le fait qu'il est cité 27 fois, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les auteurs sont Pacino, Dario; Delgado, Alberto; Jensen, RM; Bebbington, Tom.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels",
+   "supported": true,
+   "reason": "Le texte source liste explicitement les auteurs comme Pacino, Dario; Delgado, Alberto; Jensen, RM; Bebbington, Tom, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Cette référence se distingue des autres par son nombre de citations, loin devant la deuxième plus citée, Larsen & Pacino (2021), créditée de 21 occurrences.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem",
+   "supported": false,
+   "reason": "L'affirmation se contredit elle-même : elle prétend que la référence se distingue des autres par un nombre de citations 'loin devant la deuxième plus citée', mais elle désigne ensuite cette même référence (Larsen & Pacino, 2021, 21 citations) comme étant la 'deuxième plus citée', ce qui est incohérent et non soutenu par le texte source."
+  },
+  {
+   "phrase": "Son rôle est de contribuer à la génération rapide de plans quasi optimaux pour le chargement éco-efficace des grands porte-conteneurs.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels",
+   "supported": true,
+   "reason": "Le titre de l'article mentionne explicitement 'Fast generation of near-optimal plans for eco-efficient stowage of large container vessels', ce qui correspond directement à l'affirmation sur la génération rapide de plans quasi optimaux pour le chargement éco-efficace des grands porte-conteneurs."
+  },
+  {
+   "phrase": "Le problème d'arrimage (CSPP) est décomposé en une hiérarchie de deux sous-problèmes.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte décrit explicitement la décomposition hiérarchique du CSPP en deux sous-problèmes : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP), introduite par Wilson and Roach (2000)."
+  },
+  {
+   "phrase": "Le premier, le Master Port Planning Problem (MPP), opère au niveau haut et regroupe les conteneurs par poids et types pour chaque bloc du navire.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "L'affirmation omet le fait que le MPP regroupe les conteneurs par poids et types pour l'ensemble du voyage (tous les ports), et non 'pour chaque bloc du navire' comme suggéré ; de plus, le texte utilise le terme 'Master Planning Problem' et non 'Master Port Planning Problem', et la description est globalement fidèle au texte qui indique bien que le MPP opère au niveau haut et regroupe les conteneurs par poids et types."
+  },
+  {
+   "phrase": "Le MPP traite les contraintes de haut niveau telles que la distribution globale du poids, l'utilisation des grues, les mouvements de couvercles de cales et la consolidation du fret.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que le MPP adresse les contraintes de haut niveau telles que la distribution globale du poids, l'utilisation des grues, les mouvements de couvercles de cales et la consolidation du fret."
+  },
+  {
+   "phrase": "Le second, le Slot Planning Problem (SPP), opère au niveau bas et assigne chaque conteneur individuel à un slot précis dans le bloc.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que le SPP assigne les conteneurs individuels aux slots dans le bloc et qu'il ne traite que des contraintes de bas niveau (stacking rules, capacity constraints, overstowage constraints), ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Le SPP traite les contraintes de bas niveau comme les règles d'empilement, les contraintes de capacité et les contraintes de surempilement (overstowage), produisant un plan de stowage complet multi-ports.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que le SPP assigne les conteneurs individuels aux slots en respectant uniquement les contraintes de bas niveau (stacking rules, capacity constraints, overstowage constraints) et que cela aboutit à un plan de stowage complet multi-ports."
+  },
+  {
+   "phrase": "Les forces d'arrimage (lashing forces) constituent un aspect encore peu exploré du problème, et la simplification du calcul mécanique des forces d'arrimage est identifiée comme un champ de recherche non exploité.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35",
+   "supported": true,
+   "reason": "Le texte affirme explicitement que les lashing forces sont un aspect peu exploré ('little knowledge is currently available') et que la simplification du calcul mécanique des forces d'arrimage est un champ non exploité ('a field yet unexplored')."
+  },
+  {
+   "phrase": "(2020), n'est citée qu'une seule fois dans la synthèse, indiquant une faible visibilité par rapport aux références générales sur le stowage planning.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Lee2020LashingContainerships",
+   "supported": true,
+   "reason": "Le texte source indique bien que la référence Lee et al. (2020) est citée une fois ([cité 1 fois]), ce qui confirme l'affirmation quant à sa faible visibilité par rapport aux références générales sur le stowage planning."
+  }
+ ]
+}

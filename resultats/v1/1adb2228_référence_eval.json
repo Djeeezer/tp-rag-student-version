@@ -1,0 +1,11 @@
+{
+ "note": "<tool_call>\n<function=search_articles><parameter=query>non-stationarity scalability trustworthy MARL</parameter></function>\n</tool_call>",
+ "facts": {
+  "Aucun brevet du corpus ne porte sur l'apprentissage par renforcement": true,
+  "Le passage à l'échelle est un défi de l'apprentissage par renforcement multi-agent": true,
+  "La non-stationnarité est un défi de l'apprentissage par renforcement multi-agent": true,
+  "La fiabilité (trustworthiness) est un défi de l'apprentissage par renforcement multi-agent": true
+ },
+ "precision": 0.0,
+ "citations": []
+}

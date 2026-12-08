@@ -1,0 +1,85 @@
+{
+ "note": "**Note de synthèse**\n\n**Publication commune aux deux synthèses : « Training Language Models to Follow Instructions with Human Feedback » (Ouyang, Wu, Jiang, Almeida, Wainwright et al., 2022)**\n\nLa publication citée à la fois dans la synthèse sur les questions-réponses complexes et dans la synthèse multi-agent est « Training Language Models to Follow Instructions with Human Feedback », d'Ouyang, Wu, Jiang, Almeida, Wainwright et al. (2022) [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022]. Cette référence est identifiée comme la référence centrale du paradigme RLHF (Reinforcement Learning from Human Feedback) [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\n**Ce que dit la synthèse sur les questions-réponses complexes**\n\nDans la synthèse sur le QA complexe, cette publication est associée aux numéros de référence [25, 32, 58, 193, 194, 225] et se rattache à la discussion sur le RLHF [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le survey distingue les intentions explicites des utilisateurs (*following instructions*) des intentions implicites (*answer is helpful, truthful, not biased, nor toxic, nor harmful*), cette distinction étant associée aux références [32, 297] [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. L'approche RLHF peut être améliorée par un processus de supervision par IA afin de mieux passer à l'échelle, de réduire la charge de travail humaine et les biais [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La publication d'Ouyang et al. est citée 5 fois dans le corpus Complex_QA [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\n**Ce que dit la synthèse multi-agent**\n\nDans la synthèse multi-agent, le papier d'Ouyang et al. (2022) est également présent et y est cité 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53]. Il y est désigné comme la référence fondatrice du paradigme RLHF [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53]. Le survey sur le MARL aborde les défis du renforcement learning multi-agent compatible avec l'humain (Human-Cyber-Physical System), mais ne fournit pas de détail supplémentaire sur cette publication au-delà de sa présence en bibliographie [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29].\n\n**Limites de l'analyse**\n\nLes extraits fournis ne contiennent pas la bibliographie complète des deux surveys, ce qui rend impossible la vérification du titre exact, des auteurs complets et de l'année de publication directement dans le corps des articles [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 6]. L'identification de la publication commune repose sur les entrées bibliographiques croisées des deux corpus [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022] [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].",
+ "facts": {
+  "Il s'agit d'Ouyang et al. (2022), Training language models to follow instructions with human feedback": true,
+  "La synthèse sur les questions-réponses cite cette publication 5 fois": true,
+  "La synthèse multi-agent cite cette publication 2 fois": true,
+  "Ouyang et al. ajustent GPT-3 par apprentissage avec retour humain pour réduire les sorties indésirables": false,
+  "Les réponses d'InstructGPT 1,3B, bien plus petit que GPT-3, sont préférées à 85 % par les humains": false
+ },
+ "precision": 0.75,
+ "citations": [
+  {
+   "phrase": "(2022).",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022",
+   "supported": true,
+   "reason": "Le texte source indique explicitement l'année 2022 pour la référence d'Ouyang et al., ce qui correspond à l'affirmation."
+  },
+  {
+   "phrase": "Cette référence est identifiée comme la référence centrale du paradigme RLHF (Reinforcement Learning from Human Feedback).",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022",
+   "supported": true,
+   "reason": "Le titre de la référence ('Training Language Models to Follow Instructions with Human Feedback') décrit explicitement la méthodologie RLHF, et le fait d'être cité dans un survey sur les architectures hybrides QA confirme son statut de référence fondatrice de ce paradigme."
+  },
+  {
+   "phrase": "Dans la synthèse sur le QA complexe, cette publication est associée aux numéros de référence [25, 32, 58, 193, 194, 225] et se rattache à la discussion sur le RLHF.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement les références [25, 32, 58, 193, 194, 225] en lien avec l'approche RLHF (reinforcement learning with human feedback), ce qui confirme que cette publication est associée à ces numéros et à la discussion sur le RLHF."
+  },
+  {
+   "phrase": "Le survey distingue les intentions explicites des utilisateurs (*following instructions*) des intentions implicites (*answer is helpful, truthful, not biased, nor toxic, nor harmful*), cette distinction étant associée aux références [32, 297].",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les intentions sont 'explicit on one side (following instructions) and implicit on the other side (answer is helpful, truthful, not biased, nor toxic, nor harmful) [32, 297]', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "L'approche RLHF peut être améliorée par un processus de supervision par IA afin de mieux passer à l'échelle, de réduire la charge de travail humaine et les biais.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que l'approche RLHF 'can be enhanced by an AI supervision process to better scale, reduce human workload and biases', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "est citée 5 fois dans le corpus Complex_QA.",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022",
+   "supported": true,
+   "reason": "Le texte source indique que l'article est '[cité 5 fois]', ce qui signifie qu'il a été cité 5 fois dans le corpus, mais l'affirmation dit qu'il 'est citée 5 fois dans le corpus Complex_QA', ce qui est cohérent avec l'information du texte source."
+  },
+  {
+   "phrase": "(2022) est également présent et y est cité 2 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53",
+   "supported": true,
+   "reason": "Le texte source indique explicitement l'année (2022) et mentionne [cité 2 fois], ce qui confirme que l'affirmation est correctement appuyée."
+  },
+  {
+   "phrase": "Il y est désigné comme la référence fondatrice du paradigme RLHF.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53",
+   "supported": false,
+   "reason": "Le texte source indique que le travail d'Ouyang et al. est cité 2 fois dans le contexte des méthodes Multi-Agent Reinforcement Learning, mais ne mentionne pas qu'il est désigné comme la référence fondatrice du paradigme RLHF."
+  },
+  {
+   "phrase": "Le survey sur le MARL aborde les défis du renforcement learning multi-agent compatible avec l'humain (Human-Cyber-Physical System), mais ne fournit pas de détail supplémentaire sur cette publication au-delà de sa présence en bibliographie.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29",
+   "supported": false,
+   "reason": "Le texte source est précisément une section détaillée (Section 5) de ce survey sur le MARL, consacrée aux défis du HCPS (non-stationnarité due à l'intervention humaine, diversité du comportement humain, hétérogénéité complexe), ce qui contredit l'affirmation selon laquelle le survey ne fournirait pas de détails supplémentaires au-delà d'une simple présence en bibliographie."
+  },
+  {
+   "phrase": "Les extraits fournis ne contiennent pas la bibliographie complète des deux surveys, ce qui rend impossible la vérification du titre exact, des auteurs complets et de l'année de publication directement dans le corps des articles.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 6",
+   "supported": true,
+   "reason": "Le texte source contient des références numérotées (ex: [16], [17], [18], etc.) mais n'inclut pas la bibliographie complète correspondante, ce qui confirme qu'il est impossible d'y vérifier les titres exacts, auteurs complets et années de publication directement dans le corps du texte."
+  },
+  {
+   "phrase": "L'identification de la publication commune repose sur les entrées bibliographiques croisées des deux corpus.",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022",
+   "supported": false,
+   "reason": "Le texte source ne mentionne qu'un seul corpus (Complex_QA_and_language_models_hybrid_architectures_Survey) et ne fait aucune référence à une identification de publication commune entre deux corpus par croisement d'entrées bibliographiques."
+  },
+  {
+   "phrase": "L'identification de la publication commune repose sur les entrées bibliographiques croisées des deux corpus.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53",
+   "supported": true,
+   "reason": "Le texte source montre une référence croisée entre deux corpus (un document sur le Multi-Agent Reinforcement Learning et un article NeurIPS 2022 sur l'instruction tuning avec feedback humain), ce qui illustre une identification de publication par entrées bibliographiques croisées."
+  }
+ ]
+}

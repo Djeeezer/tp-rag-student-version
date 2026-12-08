@@ -1,0 +1,20 @@
+{
+ "question": "Quelle publication sur le suivi d'instructions grâce au retour humain est citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent, et qu'en dit chacune ?",
+ "note": "",
+ "consulted": [],
+ "trace": [
+  {
+   "agent": "référence",
+   "event": "note",
+   "detail": ""
+  }
+ ],
+ "usage": [
+  {
+   "agent": "référence",
+   "prompt_tokens": 592,
+   "new_tokens": 167,
+   "seconds": 4.368295907974243
+  }
+ ]
+}

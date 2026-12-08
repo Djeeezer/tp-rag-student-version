@@ -1,0 +1,43 @@
+{
+ "note": "Voici la note de synthèse :\n\n**Brevets relevant de la biologie moléculaire ou du génie génétique dans le corpus**\n\nPlusieurs brevets du corpus relèvent explicitement de la biologie moléculaire ou du génie génétique. Le brevet EP0600893 concerne l'expression de gènes chez des Bacillus, notamment pour l'hyperproduction d'enzymes [brevet:EP0600893]. Le brevet EP0600877 décrit une méthode de criblage de ribozymes capables de cliver de l'ARN, utilisant des vecteurs et des cellules [brevet:EP0600877]. Le brevet EP0668908 porte sur des séquences d'ADN spécifiques de nématodes utilisées pour le diagnostic d'infection, en particulier le gène de la β-tubuline [brevet:EP0668908]. Le brevet EP0636181 concerne l'utilisation d'un gène codant pour l'oxalate oxydase dans la transformation génétique de plantes [brevet:EP0636181]. Enfin, le brevet EP0600865 décrit la production de xylanases, incluant un matériel recombinant d'ADN encodant une β-1,4 endoxylanase [brevet:EP0600865]. Ces brevets couvrent des domaines variés tels que l'expression génétique, le diagnostic moléculaire, la transformation végétale et la production d'enzymes par génie génétique.",
+ "facts": {
+  "Expression de gènes chez les bacilles (EP0600893)": true,
+  "Sélection de ribozymes (EP0600877)": true,
+  "Séquences d'ADN de nématode pour le diagnostic (EP0668908)": true,
+  "Gène de l'oxalate oxydase chez les plantes (EP0636181)": true,
+  "Production de xylanase (EP0600865)": true
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "Le brevet EP0600893 concerne l'expression de gènes chez des Bacillus, notamment pour l'hyperproduction d'enzymes.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement l'invention concernant des gènes, vecteurs et Bacillus transformés utiles dans l'hyperproduction d'enzymes, ce qui correspond directement à l'affirmation."
+  },
+  {
+   "phrase": "Le brevet EP0600877 décrit une méthode de criblage de ribozymes capables de cliver de l'ARN, utilisant des vecteurs et des cellules.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement une méthode de criblage (screening) de ribozymes pour leur efficacité à cliver l'ARN, utilisant des vecteurs et des cellules, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Le brevet EP0668908 porte sur des séquences d'ADN spécifiques de nématodes utilisées pour le diagnostic d'infection, en particulier le gène de la β-tubuline.",
+   "citation": "brevet:EP0668908",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement l'utilisation de séquences d'ADN de tubuline (α et β) de H. contortus, un nématode, pour le diagnostic du génotype sensible ou résistant aux benzimidazoles, ce qui correspond à l'affirmation."
+  },
+  {
+   "phrase": "Le brevet EP0636181 concerne l'utilisation d'un gène codant pour l'oxalate oxydase dans la transformation génétique de plantes.",
+   "citation": "brevet:EP0636181",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement une méthode consistant à insérer dans le génome d'une plante, par transformation génétique, un gène codant pour l'oxalate oxydase, ce qui correspond directement à l'affirmation."
+  },
+  {
+   "phrase": "Enfin, le brevet EP0600865 décrit la production de xylanases, incluant un matériel recombinant d'ADN encodant une β-1,4 endoxylanase.",
+   "citation": "brevet:EP0600865",
+   "supported": true,
+   "reason": "Le texte source décrit un brevet concernant un matériel recombinant d'ADN encodant une β-1,4 endoxylanase et un procédé de production de cette enzyme, ce qui correspond à l'affirmation, bien que le numéro de brevet EP0600865 ne soit pas explicitement mentionné dans le texte source."
+  }
+ ]
+}

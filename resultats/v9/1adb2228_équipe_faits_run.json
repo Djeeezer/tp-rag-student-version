@@ -1,0 +1,355 @@
+{
+ "question": "Le corpus contient-il un brevet fondé sur l'apprentissage par renforcement, la technique étudiée par la synthèse multi-agent ? Quels défis cette synthèse met-elle en avant ?",
+ "note": "# Note de synthèse\n\n## Présence d'un brevet sur l'apprentissage par renforcement dans le corpus\n\nLe corpus de brevets européens ne contient aucun brevet dont le sujet principal soit l'apprentissage par renforcement [brevet:EP0604687]. Le brevet EP0604687 concerne une méthode de dérivation de caractéristiques pour un système de reconnaissance de caractères basé sur la distance aux points de frontière les plus proches et la direction de la frontière, sans mentionner de réseau de neurones ni d'algorithme de rétropropagation [brevet:EP0604687]. Le brevet EP0600877 porte sur une méthode de criblage (*screening*) de ribozymes impliquant la création de vecteurs encodant des ribozymes, leur introduction dans des cellules et la sélection des cellules survivantes, sans lien avec l'apprentissage par renforcement [brevet:EP0600877]. Le brevet EP0610186 décrit un procédé de régénération de catalyseur avec contrôle de la quantité de coke brûlé, sans rapport avec l'apprentissage par renforcement [brevet:EP0610186]. Le brevet EP0612463 décrit un dispositif de translation de plaques pour la formation de films liquides, sans lien avec l'apprentissage par renforcement [brevet:EP0612463]. Aucun numéro de brevet lié à l'apprentissage par renforcement n'est identifié dans la bibliographie de la synthèse scientifique examinée [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/niBuildLinksProblems2020].\n\n## Synthèse scientifique sur l'apprentissage par renforcement multi-agent\n\nLa synthèse identifiée est « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », un survey de 43 pages publié par des chercheurs de Tongji University (Chine) et Rowan University (États-Unis) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Les défis majeurs mis en avant concernent la scalabilité, la non-stationnarité et la fiabilité (*trustworthiness*) du MARL, qui doivent être adressés dans les études et applications actuelles [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. La synthèse souligne que les méthodes de MARL présentent des limitations en matière de sécurité, robustesse, généralisation et contraintes éthiques qui doivent être résolues pour les applications pratiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Les auteurs prédisent que le MARL fiable deviendra un sujet de recherche majeur dans la décennie à venir, et que la prise en compte de l'interaction humaine est essentielle [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Parmi les défis liés à l'apprentissage par renforcement multi-agent compatible avec l'humain figurent la diversité, la complexité, l'hétérogénéité et l'interaction fiable homme-machine [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3]. Dans la section relative aux perspectives visionnaires sur l'apprentissage sous contrainte éthique, les auteurs identifient la confidentialité, l'équité et la transparence comme enjeux à adresser [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3].",
+ "consulted": [
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "brevet:EP0600877",
+  "brevet:EP0604687",
+  "brevet:EP0610186",
+  "brevet:EP0612463",
+  "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Identifie la synthèse scientifique qui traite de l'apprentissage par renforcement dans un contexte multi-agent (multi-agent reinforcement learning). Résume les défis et problèmes majeurs mis en avant par cette synthèse."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Cherche dans le corpus de brevets européens s'il existe un brevet dont le sujet principal est l'apprentissage par renforcement (reinforcement learning). Si un tel brevet est trouvé, indique son titre, son numéro et un résumé de son contenu."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Pour la synthèse scientifique sur l'apprentissage par renforcement multi-agent, examine sa bibliographie : liste les références citées qui concernent des brevets ou des dépôts de brevet, et indique les auteurs, titres et éventuels numéros de brevet mentionnés."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'multi-agent reinforcement learning'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- La synthèse identifiée est « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », un survey de 43 pages publié par des chercheurs de Tongji University (Chine) et Rowan University (États-Unis) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n- Les défis majeurs mis en avant par la synthèse concernent la scalabilité, la non-stationnarité et la fiabilité (trustworthiness) du MARL, qui doivent être adressés dans les études et applications actuelles [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n- La synthèse souligne que les méthodes de MARL présentent des limitations en matière de sécurité, robustesse, généralisation et contraintes éthiques qui doivent être résolues pour les applications pratiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n- Les auteurs prédisent que le MARL fiable (trustworthy MARL) deviendra un sujet de recherche majeur dans la décennie à venir, et que la prise en compte de l'interaction humaine est essentielle [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n- Parmi les défis supplémentaires identifiés dans le plan du survey figurent la diversité, la complexité, l'hétérogénéité, l'interaction fiable homme-machine, la confidentialité, l'équité et la transparence [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3]."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reinforcement learning'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reinforcement learning agent reward policy'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reinforcement learning neural network training'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reinforcement learning'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "Aucun des extraits fournis ne concerne l'apprentissage par renforcement (reinforcement learning). Les brevets européens présents dans le corpus portent sur des sujets différents : la reconnaissance de caractères (EP0604687), les ribozymes et la résistance aux antibiotiques (EP0600877), la régénération de catalyseurs (EP0610186) et la formation de films liquides (EP0612463). [N/A]"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Le brevet EP0604687 concerne une méthode de dérivation de caractéristiques pour un système de reconnaissance de caractères (lettres et chiffres), utilisant des points de référence dans un plan d'image et un réseau de neurones avec un algorithme de rétropropagation, mais ce n'est pas de l'apprentissage par renforcement [brevet:EP0604687].\n- Le brevet EP0600877 porte sur l'expression de ribozymes dans des cellules bactériennes pour conférer une résistance aux antibiotiques MLS, sans lien avec l'apprentissage par renforcement [brevet:EP0600877].\n- Le brevet EP0610186 décrit un procédé de régénération de catalyseur avec contrôle de la quantité de coke brûlé, sans rapport avec l'apprentissage par renforcement [brevet:EP0610186].\n- Le brevet EP0612463 décrit un dispositif de translation de plaques pour la formation de films liquides, sans lien avec l'apprentissage par renforcement [brevet:EP0612463]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'patent'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'multi-agent reinforcement learning'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- La référence [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/niBuildLinksProblems2020] (2020) de Ni, Xin, Samet, Ahmed et Cavallucci, Denis, intitulée « Build Links Between Problems and Solutions in the Patent », concerne les brevets et les dépôts de brevet, en se concentrant sur l'établissement de liens entre problèmes et solutions dans le contexte des brevets. Aucun numéro de brevet n'est mentionné dans l'extrait [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/niBuildLinksProblems2020]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse\n\n## Présence d'un brevet sur l'apprentissage par renforcement dans le corpus\n\nLe corpus de brevets européens ne contient aucun brevet dont le sujet principal soit l'apprentissage par renforcement. Le brevet EP0604687 concerne une méthode de dérivation de caractéristiques pour un système de reconnaissance de caractères utilisant un réseau de neurones avec un algorithme de rétropropagation, mais ne relève pas de l'apprentissage par renforcement [brevet:EP0604687]. Le brevet EP0600877 porte sur l'expression de ribozymes dans des cellules bactériennes, sans lien avec l'apprentissage par renforcement [brevet:EP0600877]. Le brevet EP0610186 décrit un procédé de régénération de catalyseur, sans rapport avec cette technique [brevet:EP0610186]. Le brevet EP0612463 décrit un dispositif de translation de plaques pour la formation de films liquides, également sans lien avec l'apprentissage par renforcement [brevet:EP0612463]. Aucun numéro de brevet lié à l'apprentissage par renforcement n'est non plus identifié dans la bibliographie de la synthèse scientifique examinée [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/niBuildLinksProblems2020].\n\n## Synthèse scientifique sur l'apprentissage par renforcement multi-agent\n\nLa synthèse identifiée est « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », un survey de 43 pages publié par des chercheurs de Tongji University (Chine) et Rowan University (États-Unis) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Les défis majeurs mis en avant concernent la scalabilité, la non-stationnarité et la fiabilité (*trustworthiness*) du MARL, qui doivent être adressés dans les études et applications actuelles [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. La synthèse souligne en outre que les méthodes de MARL présentent des limitations en matière de sécurité, robustesse, généralisation et contraintes éthiques qui doivent être résolues pour les applications pratiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Les auteurs prédisent que le MARL fiable deviendra un sujet de recherche majeur dans la décennie à venir, et que la prise en compte de l'interaction humaine est essentielle [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Parmi les défis supplémentaires identifiés figurent la diversité, la complexité, l'hétérogénéité, l'interaction fiable homme-machine, la confidentialité, l'équité et la transparence [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3].",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "brevet:EP0600877",
+    "brevet:EP0604687",
+    "brevet:EP0610186",
+    "brevet:EP0612463",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Le corpus de brevets européens ne contient aucun brevet dont le sujet principal soit l'apprentissage par renforcement. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le brevet EP0604687 concerne une méthode de dérivation de caractéristiques pour un système de reconnaissance de caractères utilisant un réseau de neurones avec un algorithme de rétropropagation, mais ne relève pas de l'apprentissage par renforcement. » [brevet:EP0604687] : Les textes sources ne mentionnent pas le brevet EP0604687, ne décrivent pas un algorithme de rétropropagation, et ne parlent pas d'apprentissage par renforcement ; l'affirmation ne peut donc pas être vérifiée à partir de ces extraits."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le brevet EP0600877 porte sur l'expression de ribozymes dans des cellules bactériennes, sans lien avec l'apprentissage par renforcement. » [brevet:EP0600877] : Les textes sources décrivent des ribozymes exprimés dans des cellules bactériennes (E. coli) pour cibler l'ARNm de l'ermC, mais ne mentionnent jamais le brevet EP0600877 ni n'excluent explicitement tout lien avec l'apprentissage par renforcement ; l'affirmation attribue une identification de brevet qui n'est pas contenue dans les textes fournis."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le brevet EP0610186 décrit un procédé de régénération de catalyseur, sans rapport avec cette technique. » [brevet:EP0610186] : L'affirmation prétend que le brevet décrit un procédé de régénération 'sans rapport avec cette technique', alors que les textes sources décrivent précisément un procédé de régénération de catalyseur dans une unité FCC, en discutant des niveaux de CCR, de la combustion de CO, des modifications mécaniques du régénérateur et des émissions de NOx — ce qui montre qu'il s'agit bien d'une technique liée au domaine de la régénération de catalyseur FCC."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le brevet EP0612463 décrit un dispositif de translation de plaques pour la formation de films liquides, également sans lien avec l'apprentissage par renforcement. » [brevet:EP0612463] : Les textes sources décrivent un dispositif (10) avec des mécanismes (21)(22) déterminant une translation continue de plaques (20) pour former un film (43) sur les parois de petits trous, et rien dans les textes ne mentionne l'apprentissage par renforcement, mais l'affirmation attribue le brevet à EP0612463 alors que ce numéro de brevet n'est jamais mentionné dans les textes sources, ce qui ne peut être vérifié."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Aucun numéro de brevet lié à l'apprentissage par renforcement n'est non plus identifié dans la bibliographie de la synthèse scientifique examinée. » [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/niBuildLinksProblems2020] : La source mentionnée est une référence bibliographique générique (Ni, Xin et al., 2020) sans contenu détaillé permettant de confirmer qu'aucun numéro de brevet lié à l'apprentissage par renforcement n'a été identifié dans la bibliographie d'une synthèse scientifique donnée."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Parmi les défis supplémentaires identifiés figurent la diversité, la complexité, l'hétérogénéité, l'interaction fiable homme-machine, la confidentialité, l'équité et la transparence. » [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3] : L'affirmation mélange des éléments issus de deux sections distinctes du document : les défis (diversité, complexité, hétérogénéité, interaction fiable homme-machine) proviennent de la section 'Challenges on Human-Compatible Multi-agent Reinforcement Learning', tandis que la confidentialité, l'équité et la transparence proviennent de la section 'Learning with Ethical Constraint' sous les 'Visionary Prospects', et non des défis identifiés."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0604687'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Le brevet EP0604687 concerne une méthode de dérivation de caractéristiques dans un système de reconnaissance de caractères, ce qui confirme la partie de l'affirmation relative au sujet général [brevet:EP0604687].\n- La revendication 1 décrit une méthode de dérivation de caractéristiques pour la reconnaissance de caractères (lettres et chiffres) basée sur la distance aux points de frontière les plus proches et la direction de la frontière, mais ne mentionne aucun réseau de neurones ni algorithme de rétropropagation [brevet:EP0604687].\n- L'affirmation selon laquelle le brevet utilise un réseau de neurones avec un algorithme de rétropropagation n'est pas corroborée par les revendications du brevet, qui décrivent une approche géométrique (distance et direction aux points de contour) plutôt qu'une approche par réseau de neurones [brevet:EP0604687].\n- La revendication 3 mentionne la construction d'un vecteur de caractéristiques à partir des données de distance et de direction pour chaque point de référence, ce qui est une approche de traitement du signal/image et non une méthode d'apprentissage [brevet:EP0604687].\n- Aucune des revendications du brevet EP0604687 ne fait référence à l'apprentissage par renforcement, ce qui confirme cette partie de l'affirmation [brevet:EP0604687]."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0600877'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Le brevet EP0600877 porte effectivement sur les ribozymes, mais il ne s'agit pas simplement de leur « expression dans des cellules bactériennes ». Il s'agit d'une méthode de criblage (screening) de ribozymes pour leur efficacité à cliver de l'ARN [brevet:EP0600877].\n- La revendication 1 décrit une méthode de screening de ribozymes impliquant la création de vecteurs encodant des ribozymes aux séquences différentes, leur introduction dans des cellules, leur culture et la sélection des cellules survivantes [brevet:EP0600877].\n- La revendication 2 précise que les cellules exprimant un ARN messager contenant la séquence cible survivent lorsque le ribozyme cleve cet ARN messager, permettant l'expression d'un polypeptide nécessaire à la survie [brevet:EP0600877].\n- La revendication 3 décrit un criblage de ribozymes mutants liés à la structure secondaire de l'ARN messager (boupe épinglette, site de liaison du ribosome), ce qui n'a aucun rapport avec l'apprentissage par renforcement [brevet:EP0600877].\n- L'affirmation selon laquelle le brevet n'a « pas de lien avec l'apprentissage par renforcement » est correcte : le brevet concerne exclusivement le criblage de ribozymes et ne mentionne aucune notion d'apprentissage par renforcement [brevet:EP0600877]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse\n\n## Présence d'un brevet sur l'apprentissage par renforcement dans le corpus\n\nLe corpus de brevets européens ne contient aucun brevet dont le sujet principal soit l'apprentissage par renforcement [brevet:EP0604687]. Le brevet EP0604687 concerne une méthode de dérivation de caractéristiques pour un système de reconnaissance de caractères basé sur la distance aux points de frontière les plus proches et la direction de la frontière, sans mentionner de réseau de neurones ni d'algorithme de rétropropagation [brevet:EP0604687]. Le brevet EP0600877 porte sur une méthode de criblage (*screening*) de ribozymes impliquant la création de vecteurs encodant des ribozymes, leur introduction dans des cellules et la sélection des cellules survivantes, sans lien avec l'apprentissage par renforcement [brevet:EP0600877]. Le brevet EP0610186 décrit un procédé de régénération de catalyseur avec contrôle de la quantité de coke brûlé, sans rapport avec l'apprentissage par renforcement [brevet:EP0610186]. Le brevet EP0612463 décrit un dispositif de translation de plaques pour la formation de films liquides, sans lien avec l'apprentissage par renforcement [brevet:EP0612463]. Aucun numéro de brevet lié à l'apprentissage par renforcement n'est identifié dans la bibliographie de la synthèse scientifique examinée [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/niBuildLinksProblems2020].\n\n## Synthèse scientifique sur l'apprentissage par renforcement multi-agent\n\nLa synthèse identifiée est « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », un survey de 43 pages publié par des chercheurs de Tongji University (Chine) et Rowan University (États-Unis) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Les défis majeurs mis en avant concernent la scalabilité, la non-stationnarité et la fiabilité (*trustworthiness*) du MARL, qui doivent être adressés dans les études et applications actuelles [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. La synthèse souligne que les méthodes de MARL présentent des limitations en matière de sécurité, robustesse, généralisation et contraintes éthiques qui doivent être résolues pour les applications pratiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Les auteurs prédisent que le MARL fiable deviendra un sujet de recherche majeur dans la décennie à venir, et que la prise en compte de l'interaction humaine est essentielle [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Parmi les défis liés à l'apprentissage par renforcement multi-agent compatible avec l'humain figurent la diversité, la complexité, l'hétérogénéité et l'interaction fiable homme-machine [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3]. Dans la section relative aux perspectives visionnaires sur l'apprentissage sous contrainte éthique, les auteurs identifient la confidentialité, l'équité et la transparence comme enjeux à adresser [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3].",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "brevet:EP0600877",
+    "brevet:EP0604687",
+    "brevet:EP0610186",
+    "brevet:EP0612463",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 220,
+   "new_tokens": 192,
+   "seconds": 1.117616891860962
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 578,
+   "new_tokens": 28,
+   "seconds": 0.7650871276855469
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 526,
+   "new_tokens": 71,
+   "seconds": 1.0093817710876465
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 555,
+   "new_tokens": 95,
+   "seconds": 1.6720588207244873
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 996,
+   "new_tokens": 92,
+   "seconds": 0.8426413536071777
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2297,
+   "new_tokens": 31,
+   "seconds": 0.6696038246154785
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1021,
+   "new_tokens": 410,
+   "seconds": 4.188638925552368
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1970,
+   "new_tokens": 444,
+   "seconds": 4.415509939193726
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 601,
+   "new_tokens": 151,
+   "seconds": 2.757453680038452
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1610,
+   "new_tokens": 405,
+   "seconds": 2.3796119689941406
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1711,
+   "new_tokens": 518,
+   "seconds": 9.6962411403656
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1200,
+   "new_tokens": 427,
+   "seconds": 3.2499499320983887
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 1133,
+   "new_tokens": 687,
+   "seconds": 8.010066270828247
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1080,
+   "new_tokens": 75,
+   "seconds": 1.365685224533081
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 551,
+   "new_tokens": 101,
+   "seconds": 1.0471928119659424
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 794,
+   "new_tokens": 115,
+   "seconds": 1.6458370685577393
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 572,
+   "new_tokens": 121,
+   "seconds": 1.5213313102722168
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 188,
+   "new_tokens": 75,
+   "seconds": 1.0976967811584473
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1089,
+   "new_tokens": 60,
+   "seconds": 0.6543221473693848
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1080,
+   "new_tokens": 50,
+   "seconds": 0.7073094844818115
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1073,
+   "new_tokens": 65,
+   "seconds": 3.5602166652679443
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1073,
+   "new_tokens": 70,
+   "seconds": 0.9628591537475586
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 776,
+   "new_tokens": 107,
+   "seconds": 1.4087953567504883
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 592,
+   "new_tokens": 63,
+   "seconds": 0.820432186126709
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 612,
+   "new_tokens": 76,
+   "seconds": 0.8633549213409424
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 998,
+   "new_tokens": 125,
+   "seconds": 1.530116081237793
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 965,
+   "new_tokens": 625,
+   "seconds": 4.579481601715088
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 574,
+   "new_tokens": 440,
+   "seconds": 3.697939157485962
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 541,
+   "new_tokens": 368,
+   "seconds": 3.4138081073760986
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 3607,
+   "new_tokens": 811,
+   "seconds": 5.67341160774231
+  }
+ ]
+}

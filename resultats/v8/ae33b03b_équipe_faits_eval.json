@@ -1,0 +1,106 @@
+{
+ "note": "# Note de synthèse — Mesure de la pression dans le corps humain : comparaison entre article scientifique et brevet\n\n## Présence des deux types de sources dans le corpus\n\nLe corpus contient bien un article scientifique et un brevet portant sur la mesure de la pression dans le corps humain, tous deux liés à la mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3] [brevet:EP0615422].\n\n## Ce qu'ils mesurent\n\nL'article mentionne que les transducteurs de pression peuvent mesurer les pressions intracrânienne et intra-abdominale, mais précise qu'ils sont le plus fréquemment utilisés pour la surveillance invasive de la pression artérielle et veineuse [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. L'extrait fourni se concentre principalement sur la pression artérielle systolique et diastolique ; la pression artérielle moyenne (MAP) n'est pas explicitement listée comme type de pression couvert dans les textes disponibles [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Le brevet décrit un appareil pour mesurer la pression artérielle moyenne de l'oreillette gauche (*mean left atrial blood pressure*) de manière non invasive [brevet:EP0615422]. Le brevet fait également référence à la pression transmoyenne de l'oreillette gauche et mentionne que des perfectionnements futurs pourraient permettre de déterminer d'autres valeurs de pression de l'oreillette gauche, telles que les valeurs diastolique et systolique [brevet:EP0615422].\n\n## Comment ils mesurent\n\nL'article décrit plusieurs méthodes. La mesure invasive par cathéter artériel utilise un transducteur de pression à diaphragme sensible inséré dans un vaisseau, dont la résistance varie avec les changements de pression [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La méthode auscultatoire, reposant sur les sons de Korotkoff lors du dégonflement du brassard, constitue la méthode de référence depuis la fin du XVIIIe siècle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La méthode oscillométrique, aujourd'hui la plus populaire pour les dispositifs automatisés, mesure les variations pulsatile de la pression artérielle dans l'artère pendant le gonflement et le dégonflement du brassard, mais nécessite un étalonnage pour être associée à la pression artérielle réelle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Les méthodes de mesure par brassard présentent plusieurs limitations : le processus est chronophage, inconfortable pour les patients, ne peut pas être utilisé pour une mesure continue en unité chirurgicale cardiaque ou en cas de brûlures aiguës, et un temps suffisant est requis entre deux mesures successives [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 13]. Les méthodes sans brassard (tonométrie, volume clamps, PWV) sont présentées dans l'article comme alternatives aux méthodes par brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\nLe brevet décrit une approche différente : l'insertion d'une sonde à ballon gonflable dans l'œsophage, en contact direct avec la paroi externe de l'oreillette gauche [brevet:EP0615422]. Le ballon est gonflé progressivement avec de l'air, de l'azote ou un liquide pour déterminer la pression moyenne de l'oreillette gauche [brevet:EP0615422]. L'appareil intègre un filtrage des oscillations de pression dues aux ondes respiratoires (fréquence inférieure à environ 0,8 Hz) afin de ne conserver que les oscillations liées à la pression de l'oreillette gauche [brevet:EP0615422]. Des électrodes adjacentes au ballon permettent en outre de confirmer le positionnement correct par électrocardiogramme œsophagien [brevet:EP0615422].\n\n## Comparaison synthétique\n\nL'article offre un panorama de méthodes variées (invasives et non invasives) pour des pressions multiples, tandis que le brevet propose une technique ciblée et non invasive pour une pression cardique spécifique, contournant la ponction artérielle grâce à la proximité anatomique entre l'œsophage et l'oreillette gauche [brevet:EP0615422]. Les limites des méthodes par brassard décrites dans l'article — processus chronophage, inconfort, impossibilité de mesure continue en unité chirurgicale cardiaque, délai nécessaire entre mesures — sont énumérées, et l'article présente les méthodes sans brassard comme alternatives, sans toutefois mentionner le brevet [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources",
+ "facts": {
+  "La synthèse porte sur la mesure de la pression artérielle et ses biais": false,
+  "Le brevet EP0615422 porte sur un appareil de mesure de la pression auriculaire (atrial pressure)": true
+ },
+ "precision": 0.75,
+ "citations": [
+  {
+   "phrase": "Le corpus contient bien un article scientifique et un brevet portant sur la mesure de la pression dans le corps humain, tous deux liés à la mesure de la pression artérielle.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": false,
+   "reason": "Le texte source est un article scientifique (revue/survey) sur les méthodes de mesure de la pression artérielle, mais il ne contient aucun brevet ni aucune référence à un brevet, ce qui rend l'affirmation partiellement fausse."
+  },
+  {
+   "phrase": "Le corpus contient bien un article scientifique et un brevet portant sur la mesure de la pression dans le corps humain, tous deux liés à la mesure de la pression artérielle.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source provient d'un brevet portant sur un dispositif de positionnement d'un ballon sur un cathéter pour mesurer la pression dans le corps humain (notamment la pression auriculaire gauche), mais il ne s'agit pas d'un article scientifique et il ne traite pas de la mesure de la pression artérielle au sens strict."
+  },
+  {
+   "phrase": "L'article mentionne que les transducteurs de pression peuvent mesurer les pressions intracrânienne et intra-abdominale, mais précise qu'ils sont le plus fréquemment utilisés pour la surveillance invasive de la pression artérielle et veineuse.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte source indique explicitement : « Although pressure transducers can measure intracranial and intra-abdominal pressures, they are most frequently used for invasive monitoring of arterial and venous blood pressure », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "L'extrait fourni se concentre principalement sur la pression artérielle systolique et diastolique; la pression artérielle moyenne (MAP) n'est pas explicitement listée comme type de pression couvert dans les textes disponibles.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte mentionne exclusivement la pression artérielle systolique (SBP) et diastolique (DBP) dans les tableaux de normes et les méthodes de mesure, sans jamais aborder ni définir la pression artérielle moyenne (MAP)."
+  },
+  {
+   "phrase": "Le brevet décrit un appareil pour mesurer la pression artérielle moyenne de l'oreillette gauche (*mean left atrial blood pressure*) de manière non invasive.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement un appareil permettant de déterminer la pression artérielle moyenne de l'oreillette gauche (mean left atrial pressure) de manière non invasive, en utilisant un ballon inserted dans l'œsophage adjacent à l'oreillette gauche."
+  },
+  {
+   "phrase": "Le brevet fait également référence à la pression transmoyenne de l'oreillette gauche et mentionne que des perfectionnements futurs pourraient permettre de déterminer d'autres valeurs de pression de l'oreillette gauche, telles que les valeurs diastolique et systolique.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement que la pression transmoyenne de l'oreillette gauche peut être déterminée et que des perfectionnements futurs pourraient permettre de déterminer d'autres valeurs de pression de l'oreillette gauche telles que les pressions diastolique et systolique."
+  },
+  {
+   "phrase": "La mesure invasive par cathéter artériel utilise un transducteur de pression à diaphragme sensible inséré dans un vaisseau, dont la résistance varie avec les changements de pression.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la mesure invasive utilise un cathéter inséré dans un vaisseau avec un transducteur de pression à diaphragme sensible dont la résistance varie avec les moindre changements de pression, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La méthode auscultatoire, reposant sur les sons de Korotkoff lors du dégonflement du brassard, constitue la méthode de référence depuis la fin du XVIIIe siècle.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que la méthode auscultatoire date de la fin du XVIIIe siècle, repose sur les sons de Korotkoff produits lors du dégonflement du brassard, et qu'elle reste le gold standard pour valider les nouvelles méthodes de mesure de la pression artérielle, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La méthode oscillométrique, aujourd'hui la plus populaire pour les dispositifs automatisés, mesure les variations pulsatile de la pression artérielle dans l'artère pendant le gonflement et le dégonflement du brassard, mais nécessite un étalonnage pour être associée à la pression artérielle réelle.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4",
+   "supported": true,
+   "reason": "Le texte source confirme que la méthode oscillométrique est la plus populaire pour les dispositifs automatisés, qu'elle mesure les variations pulsatile de la pression artérielle pendant le gonflement et le dégonflement du brassard, et qu'elle nécessite un étalonnage (calibration) pour être associée aux valeurs réelles de la pression artérielle systolique et diastolique."
+  },
+  {
+   "phrase": "Les méthodes de mesure par brassard présentent plusieurs limitations : le processus est chronophage, inconfortable pour les patients, ne peut pas être utilisé pour une mesure continue en unité chirurgicale cardiaque ou en cas de brûlures aiguës, et un temps suffisant est requis entre deux mesures successives.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 13",
+   "supported": true,
+   "reason": "Le texte source énumère explicitement les quatre limitations mentionnées dans l'affirmation : le processus chronophage (1), l'inconfort pour les patients (2), l'impossibilité d'utilisation pour une mesure continue en unité chirurgicale cardiaque et en cas de brûlures aiguës (3), et la nécessité d'un temps suffisant entre deux mesures successives (4)."
+  },
+  {
+   "phrase": "Les méthodes sans brassard (tonométrie, volume clamps, PWV) sont présentées dans l'article comme alternatives aux méthodes par brassard.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": false,
+   "reason": "Le texte mentionne brièvement l'existence de méthodes sans brassard (cuffless) mais précise qu'elles sont principalement utilisées pour la recherche et non courantes en clinique, et que la revue se concentre sur les méthodes par brassard ; il ne les présente pas comme des alternatives à part entière et ne cite ni la tonométrie, ni le volume clamp, ni la PWV."
+  },
+  {
+   "phrase": "Le brevet décrit une approche différente : l'insertion d'une sonde à ballon gonflable dans l'œsophage, en contact direct avec la paroi externe de l'oreillette gauche.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement l'insertion d'un ballon (balloon 24) dans l'œsophage 26, dont la paroi externe est en contact direct avec la paroi externe de l'oreillette gauche (left atrium 28), permettant ainsi de mesurer la pression de l'oreillette gauche de manière non invasive."
+  },
+  {
+   "phrase": "Le ballon est gonflé progressivement avec de l'air, de l'azote ou un liquide pour déterminer la pression moyenne de l'oreillette gauche.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que le ballon est 'gradually inflated with air or another suitable inert gas such as, for example, nitrogen gas or a suitable liquid such as, for example, water for the purpose of determining mean left atrial pressure', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "L'appareil intègre un filtrage des oscillations de pression dues aux ondes respiratoires (fréquence inférieure à environ 0,8 Hz) afin de ne conserver que les oscillations liées à la pression de l'oreillette gauche.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte décrit explicitement un filtre passe-bas (filter 72) qui élimine les oscillations à basse fréquence dues aux ondes respiratoires (0.1-0.8 Hz) pour ne conserver que les composantes à plus haute fréquence liées à la pression de l'oreillette gauche (1.5-9.0 Hz), ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Des électrodes adjacentes au ballon permettent en outre de confirmer le positionnement correct par électrocardiogramme œsophagien.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que l'électrode 21 permet de confirmer la forme d'onde distinctive (confirmed by use of electrode 21) et que la revendication 5 décrit des moyens électrodes (21) sur le cathéter (20) adjacents au ballon (24) pour obtenir un électrocardiogramme œsophagien de l'oreillette gauche, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "L'article offre un panorama de méthodes variées (invasives et non invasives) pour des pressions multiples, tandis que le brevet propose une technique ciblée et non invasive pour une pression cardique spécifique, contournant la ponction artérielle grâce à la proximité anatomique entre l'œsophage et l'oreillette gauche.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source décrit effectivement une technique non invasive ciblant la pression moyenne de l'oreillette gauche via un ballon œsophagien, contournant la ponction artérielle grâce à la proximité anatomique entre l'œsophage et l'oreillette gauche, mais il ne présente pas un 'panorama de méthodes variées pour des pressions multiples' — il se limite à mentionner brièvement l'existence de méthodes invasives connues et un brevet antérieur (US-A-4,409,986) sans en faire un panorama."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "note": "# Note de synthèse : La référence la plus citée dans la littérature sur l'arrimage des conteneurs\n\nLa référence la plus citée par l'article de synthèse sur le problème de planification de l'arrimage des conteneurs (Container Stowage Planning Problem, CSPP) est l'article de Pacino et al. (2011) intitulé \"Fast generation of near-optimal plans for eco-efficient stowage of large container vessels\" [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Cette référence est citée 27 fois dans le texte de la synthèse [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels].\n\nLe rôle principal de cette référence est d'introduire une décomposition hiérarchique du problème d'arrimage, qui est devenue une approche fondamentale dans le domaine [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Cette décomposition divise le problème en deux sous-problèmes interdépendants : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP) [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\nLe Master Planning Problem (MPP) constitue le premier niveau de cette décomposition et s'occupe de l'assignation de groupes de conteneurs aux zones de stockage du navire (blocks) [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Ce sous-problème traite les contraintes et objectifs de haut niveau, notamment la distribution globale du poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Les conteneurs y sont souvent regroupés par poids et types, et un plan maître est créé pour tous les ports du voyage [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\nLe Slot Planning Problem (SPP) constitue le second niveau et utilise la solution du MPP comme entrée [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Étant donné l'assignation des groupes de conteneurs à chaque block, le SPP assigne les conteneurs individuels aux emplacements spécifiques dans le block pour chaque port séparément [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Ce sous-problème ne satisfait que les contraintes de bas niveau, telles que les règles d'empilement, les contraintes de capacité et les contraintes de overstowage [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\nLa formulation mathématique de Pacino et al. (2011) est basée sur un ensemble principal de variables de décision indiquant le nombre de conteneurs d'un type spécifique à stower dans un block pendant un segment de transport [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 43]. Cette approche par assignation (assignment-based formulation) est devenue une référence pour la résolution du MPP et est utilisée dans de nombreuses études ultérieures [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 16].\n\nCette décomposition hiérarchique a été largement adoptée dans la communauté de recherche et est utilisée pour réduire la complexité du problème d'arrimage, qui est reconnu comme étant NP-hard [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].",
+ "facts": {
+  "La référence la plus citée est Pacino et al. (2011), Fast generation of near-optimal plans for eco-efficient stowage of large container vessels": true,
+  "La synthèse reprend de Pacino et al. (2011) la figure de la décomposition hiérarchique du problème": false,
+  "Le problème est décomposé en planification maîtresse (master planning) et planification des emplacements (slot planning)": true,
+  "La planification de l'arrimage est un problème NP-difficile": true
+ },
+ "precision": 0.07692307692307693,
+ "citations": [
+  {
+   "phrase": "(2011) intitulé \"Fast generation of near-optimal plans for eco-efficient stowage of large container vessels\".",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels",
+   "supported": true,
+   "reason": "Le texte source indique bien que le titre de l'article de Pacino et al. (2011) est 'Fast generation of near-optimal plans for eco-efficient stowage of large container vessels', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Cette référence est citée 27 fois dans le texte de la synthèse.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels",
+   "supported": false,
+   "reason": "Le texte source indique que la référence est citée 27 fois, mais il s'agit du nombre de citations de l'article dans la littérature scientifique (citation count), et non du nombre de fois où elle apparaît dans le texte de la synthèse en cours de rédaction."
+  },
+  {
+   "phrase": "Le rôle principal de cette référence est d'introduire une décomposition hiérarchique du problème d'arrimage, qui est devenue une approche fondamentale dans le domaine.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": false,
+   "reason": "source introuvable"
+  },
+  {
+   "phrase": "Cette décomposition divise le problème en deux sous-problèmes interdépendants : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP).",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": false,
+   "reason": "source introuvable"
+  },
+  {
+   "phrase": "Le Master Planning Problem (MPP) constitue le premier niveau de cette décomposition et s'occupe de l'assignation de groupes de conteneurs aux zones de stockage du navire (blocks).",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": false,
+   "reason": "source introuvable"
+  },
+  {
+   "phrase": "Ce sous-problème traite les contraintes et objectifs de haut niveau, notamment la distribution globale du poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": false,
+   "reason": "source introuvable"
+  },
+  {
+   "phrase": "Les conteneurs y sont souvent regroupés par poids et types, et un plan maître est créé pour tous les ports du voyage.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": false,
+   "reason": "source introuvable"
+  },
+  {
+   "phrase": "Le Slot Planning Problem (SPP) constitue le second niveau et utilise la solution du MPP comme entrée.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": false,
+   "reason": "source introuvable"
+  },
+  {
+   "phrase": "Étant donné l'assignation des groupes de conteneurs à chaque block, le SPP assigne les conteneurs individuels aux emplacements spécifiques dans le block pour chaque port séparément.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": false,
+   "reason": "source introuvable"
+  },
+  {
+   "phrase": "Ce sous-problème ne satisfait que les contraintes de bas niveau, telles que les règles d'empilement, les contraintes de capacité et les contraintes de overstowage.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": false,
+   "reason": "source introuvable"
+  },
+  {
+   "phrase": "(2011) est basée sur un ensemble principal de variables de décision indiquant le nombre de conteneurs d'un type spécifique à stower dans un block pendant un segment de transport.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 43",
+   "supported": false,
+   "reason": "source introuvable"
+  },
+  {
+   "phrase": "Cette approche par assignation (assignment-based formulation) est devenue une référence pour la résolution du MPP et est utilisée dans de nombreuses études ultérieures.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 16",
+   "supported": false,
+   "reason": "source introuvable"
+  },
+  {
+   "phrase": "Cette décomposition hiérarchique a été largement adoptée dans la communauté de recherche et est utilisée pour réduire la complexité du problème d'arrimage, qui est reconnu comme étant NP-hard.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2",
+   "supported": false,
+   "reason": "source introuvable"
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "question": "Le corpus contient-il un brevet fondé sur l'apprentissage par renforcement, la technique étudiée par la synthèse multi-agent ? Quels défis cette synthèse met-elle en avant ?",
+ "note": "# Note de synthèse : Apprentissage par renforcement multi-agent dans le corpus\n\n## Présence d'un brevet sur l'apprentissage par renforcement\n\nLe brevet EP0604687 porte sur un procédé de dérivation de caractéristiques basé sur la distance à un point de frontière le plus proche et la direction de la frontière, pour des points de référence pré-sélectionnés dans un plan d'image [brevet:EP0604687]. Ce brevet comporte 8 revendications, couvrant à la fois un procédé (revendications 1-6) et un système de reconnaissance de caractères (revendications 7-8) [brevet:EP0604687]. Aucun des extraits du corpus de brevets européens fournis ne mentionne l'apprentissage par renforcement (reinforcement learning) comme technologie sous-jacente [brevet:EP0604687]. Le corpus fourni couvre des domaines variés (catalyse, dispositifs médicaux, biotechnologie, reconnaissance de caractères) sans qu'aucun ne soit lié à l'apprentissage par renforcement [brevet:EP0610186].\n\n## Défis majeurs identifiés par la synthèse scientifique\n\nLa synthèse « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges » met en avant trois défis généraux : la scalabilité, la non-stationnarité et la fiabilité (trustworthiness) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. La fiabilité se décompose en quatre aspects : la sécurité, la robustesse, la généralisation et l'apprentissage avec des contraintes éthiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. Les contraintes éthiques englobent notamment la vie privée, l'équité et la transparence [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3]. La synthèse aborde également les problèmes de transfert Sim2Real dans le cadre du MARL [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3].\n\nPour le MARL appliqué à l'interaction homme-machine, la synthèse identifie quatre défis supplémentaires : le caractère non-markovien dû à l'intervention humaine, la diversité des comportements humains, l'hétérogénéité complexe et la scalabilité multi-humains/multi-machines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. La non-stationnarité causée par l'intervention humaine constitue un obstacle majeur : elle désigne les changements dynamiques de l'environnement ou du comportement des agents au fil du temps, aggravés par les interactions entre humains, systèmes physiques et systèmes informatiques dans le contexte des HCPS [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29].\n\n## Références bibliographiques pertinentes\n\nParmi les références citées par la synthèse, la plus citée sur le reinforcement learning est « Deep reinforcement learning with double q-learning » (Van Hasselt, Guez et Silver, 2016), citée 4 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/doubleq]. Trois références sont citées 3 fois chacune : « Optimizing market making using multi-agent reinforcement learning » (Patel, 2018) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing], « Attention based multi-agent intrusion detection systems using reinforcement learning » (Sethi et al., 2021) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/SETHI2021102923] et « Social Recommendation System Based on Multi-agent Deep Reinforcement Learning » (Yinggang Li et Xiangrong Tong, 2022) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/10016386]. Enfin, « Actor-Attention-Critic for Multi-Agent Reinforcement Learning » (Iqbal et Sha, 2019) est citée 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maac].",
+ "consulted": [
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "brevet:EP0600877",
+  "brevet:EP0604687",
+  "brevet:EP0612463",
+  "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Identifie la synthèse scientifique portant sur l'apprentissage par renforcement multi-agent (multi-agent reinforcement learning). Résume les défis et obstacles majeurs que cette synthèse met en avant pour cette technique."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Cherche dans le corpus de brevets européens s'il existe un brevet dont le sujet principal ou une composante essentielle est l'apprentissage par renforcement (reinforcement learning). Si un tel brevet est trouvé, résume son contenu, son objet et ses revendications principales."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Parmi les références bibliographiques des synthèses scientifiques du corpus, identifie celles qui portent sur l'apprentissage par renforcement (reinforcement learning) ou les systèmes multi-agents. Indique les auteurs, le titre et le nombre de citations de chaque référence pertinente."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'multi-agent reinforcement learning survey challenges'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- La synthèse identifiée est « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », qui passe en revue les méthodes, applications et perspectives du MARL, et met en avant la scalabilité, la non-stationnarité et la fiabilité (trustworthiness) comme défis majeurs [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n- Parmi les défis liés à la fiabilité du MARL, la synthèse distingue quatre aspects : la sécurité, la robustesse, la généralisation et l'apprentissage avec des contraintes éthiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2].\n- Pour le MARL appliqué à l'interaction homme-machine, la synthèse identifie quatre défis supplémentaires : le caractère non-markovien dû à l'intervention humaine, la diversité des comportements humains, l'hétérogénéité complexe et la scalabilité multi-humains/multi-machines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2].\n- La non-stationnarité causée par l'intervention humaine est un obstacle majeur : elle désigne les changements dynamiques de l'environnement ou du comportement des agents au fil du temps, aggravés par les interactions entre humains, systèmes physiques et systèmes informatiques dans le contexte des HCPS [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29].\n- La synthèse aborde également les défis liés aux contraintes éthiques (vie privée, équité, transparence) et les problèmes de transfert Sim2Real dans le cadre du MARL [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3]."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reinforcement learning'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reinforcement learning machine learning agent policy reward'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reinforcement learning'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'Q-learning neural network training reward policy agent'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "Aucun des brevets du corpus ne mentionne explicitement l'apprentissage par renforcement (reinforcement learning) comme sujet principal ou composante essentielle. Les brevets couvrent des domaines variés : reconnaissance de caractères, biologie moléculaire, catalyse, dispositifs médicaux, etc. [N/A]"
+  },
+  {
+   "agent": "brevets",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "Parmi les brevets listés dans le corpus, aucun titre ni description ne fait référence à l'apprentissage par renforcement, à la politique d'actions (policy), à la fonction de récompense (reward function) ou à tout autre concept central du reinforcement learning. [N/A]"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Le brevet EP0604687 utilise un algorithme d'entraînement par rétropropagation (« back propagation training algorithm ») pour un réseau de neurones destiné à la reconnaissance de caractères, mais il s'agit d'apprentissage supervisé, non d'apprentissage par renforcement [brevet:EP0604687].\n- Le brevet EP0604687 décrit un système de reconnaissance de caractères utilisant un réseau de neurones multicouche avec des perceptrons, un vecteur de pondération et une fonction sigmoïde, mais sans composante d'apprentissage par renforcement [brevet:EP0604687].\n- Les techniques d'apprentissage automatique présentes dans le corpus se limitent à la rétropropagation pour des réseaux de neurones artificiels (brevet EP0604687), ce qui relève de l'apprentissage supervisé et non de l'apprentissage par renforcement [brevet:EP0604687]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'reinforcement learning'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'multi-agent systems'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'search_references', 'arguments': {'query': 'reinforcement learning'}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'search_references', 'arguments': {'query': 'multi-agent systems'}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'deep reinforcement learning'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'multi-agent reinforcement learning'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- La référence « Deep reinforcement learning with double q-learning » (2016) de Van Hasselt, Guez et Silver est citée 4 fois, ce qui en fait la plus citée du corpus sur le reinforcement learning [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/doubleq].\n- La référence « Optimizing market making using multi-agent reinforcement learning » (2018) de Patel, citée 3 fois, porte spécifiquement sur les systèmes multi-agents appliqués au market making [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing].\n- La référence « Attention based multi-agent intrusion detection systems using reinforcement learning » (2021) de Sethi et al., citée 3 fois, combine attention et systèmes multi-agents avec reinforcement learning [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/SETHI2021102923].\n- La référence « Social Recommendation System Based on Multi-agent Deep Reinforcement Learning » (2022) de Yinggang Li et Xiangrong Tong, citée 3 fois, applique le deep reinforcement learning multi-agent aux systèmes de recommandation [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/10016386].\n- La référence « Actor-Attention-Critic for Multi-Agent Reinforcement Learning » (2019) de Iqbal et Sha, citée 2 fois, propose une architecture de reinforcement learning multi-agent basée sur l'attention [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maac]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse : Apprentissage par renforcement multi-agent dans le corpus\n\n## Présence d'un brevet sur l'apprentissage par renforcement\n\nLe corpus de brevets européens ne contient aucun brevet fondé sur l'apprentissage par renforcement [brevet:EP0604687]. Le seul brevet identifié, EP0604687, porte sur un système de reconnaissance de caractères utilisant un réseau de neurones multicouche avec des perceptrons, un vecteur de pondération et une fonction sigmoïde [brevet:EP0604687]. L'algorithme d'entraînement employé est la rétropropagation (« back propagation training algorithm »), qui relève de l'apprentissage supervisé et non de l'apprentissage par renforcement [brevet:EP0604687]. Les techniques d'apprentissage automatique présentes dans le corpus se limitent donc à ce paradigme supervisé [brevet:EP0604687]. Il n'existe ainsi aucune correspondance entre les brevets du corpus et la technique d'apprentissage par renforcement multi-agent étudiée par la synthèse scientifique.\n\n## Défis majeurs identifiés par la synthèse scientifique\n\nLa synthèse « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges » met en avant trois défis généraux : la scalabilité, la non-stationnarité et la fiabilité (trustworthiness) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. La fiabilité se décompose en quatre aspects : la sécurité, la robustesse, la généralisation et l'apprentissage avec des contraintes éthiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. Les contraintes éthiques englobent notamment la vie privée, l'équité et la transparence, ainsi que les problèmes de transfert Sim2Real [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3].\n\nPour le MARL appliqué à l'interaction homme-machine, la synthèse identifie quatre défis supplémentaires : le caractère non-markovien dû à l'intervention humaine, la diversité des comportements humains, l'hétérogénéité complexe et la scalabilité multi-humains/multi-machines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. La non-stationnarité causée par l'intervention humaine constitue un obstacle majeur : elle désigne les changements dynamiques de l'environnement ou du comportement des agents au fil du temps, aggravés par les interactions entre humains, systèmes physiques et systèmes informatiques dans le contexte des HCPS [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29].\n\n## Références bibliographiques pertinentes\n\nParmi les références citées par la synthèse, la plus citée sur le reinforcement learning est « Deep reinforcement learning with double q-learning » (Van Hasselt, Guez et Silver, 2016), citée 4 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/doubleq]. Trois références sont citées 3 fois chacune : « Optimizing market making using multi-agent reinforcement learning » (Patel, 2018) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing], « Attention based multi-agent intrusion detection systems using reinforcement learning » (Sethi et al., 2021) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/SETHI2021102923] et « Social Recommendation System Based on Multi-agent Deep Reinforcement Learning » (Yinggang Li et Xiangrong Tong, 2022) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/10016386]. Enfin, « Actor-Attention-Critic for Multi-Agent Reinforcement Learning » (Iqbal et Sha, 2019) est citée 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maac].",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "brevet:EP0600877",
+    "brevet:EP0604687",
+    "brevet:EP0612463",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Il n'existe ainsi aucune correspondance entre les brevets du corpus et la technique d'apprentissage par renforcement multi-agent étudiée par la synthèse scientifique. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le corpus de brevets européens ne contient aucun brevet fondé sur l'apprentissage par renforcement. » [brevet:EP0604687] : Les textes sources ne portent que sur la reconnaissance de caractères par des méthodes de distance et de direction, sans mentionner l'apprentissage par renforcement, mais ils ne constituent pas un corpus exhaustif de brevets européens, ce qui rend impossible de conclure à l'absence totale de brevets sur ce sujet."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le seul brevet identifié, EP0604687, porte sur un système de reconnaissance de caractères utilisant un réseau de neurones multicouche avec des perceptrons, un vecteur de pondération et une fonction sigmoïde. » [brevet:EP0604687] : L'affirmation est incorrecte sur plusieurs points : le texte mentionne des brevets américains (US 4,566,124 et US 3,999,161) et non le brevet EP0604687 ; la fonction mentionnée est une fonction non-linéaire générique (f) et non spécifiquement une fonction sigmoïde ; et le réseau multicouche est présenté comme une préférence ('preferably') et non comme une obligation."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« L'algorithme d'entraînement employé est la rétropropagation (« back propagation training algorithm »), qui relève de l'apprentissage supervisé et non de l'apprentissage par renforcement. » [brevet:EP0604687] : Le texte source mentionne l'algorithme de « back propagation containing algorithm » (probablement une OCR pour « training algorithm »), mais ne fait aucune distinction explicite entre apprentissage supervisé et apprentissage par renforcement."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Les techniques d'apprentissage automatique présentes dans le corpus se limitent donc à ce paradigme supervisé. » [brevet:EP0604687] : Les textes sources ne mentionnent pas de techniques d'apprentissage automatique de manière générale ni ne discutent de paradigmes d'apprentissage (supervisé ou non) ; ils décrivent des techniques de reconnaissance de caractères par comparaison de motifs et des réseaux neuronaux 'feed-forward' sans qualifier ces méthodes en termes de paradigme d'apprentissage."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Les contraintes éthiques englobent notamment la vie privée, l'équité et la transparence, ainsi que les problèmes de transfert Sim2Real. » [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3] : Le texte source liste bien la vie privée, l'équité et la transparence sous 'Learning with Ethical Constraint', mais le Sim2Real est listé sous la section 'Generalization in MARL', distincte des contraintes éthiques."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reinforcement learning', 'patent': 'EP0604687'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reinforcement learning'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Le brevet EP0604687 porte sur un système de reconnaissance de caractères (lettres et chiffres) utilisant des caractéristiques de distance aux points de frontière, et non sur l'apprentissage par renforcement [brevet:EP0604687].\n- Le brevet EP0604687 utilise un algorithme de rétropropagation (back propagation) pour l'entraînement d'un réseau de neurones, ce qui relève de l'apprentissage supervisé et non de l'apprentissage par renforcement [brevet:EP0604687].\n- Aucun des extraits du corpus de brevets européens fournis ne mentionne l'apprentissage par renforcement (reinforcement learning) comme technologie sous-jacente [brevet:EP0604687].\n- L'affirmation selon laquelle le corpus ne contient aucun brevet fondé sur l'apprentissage par renforcement est cohérente avec les extraits disponibles, mais la citation du brevet EP0604687 comme source de cette affirmation est inappropriée, car ce brevet traite de la reconnaissance de caractères et non de l'absence de brevets sur l'apprentissage par renforcement dans le corpus [brevet:EP0604687].\n- Le corpus fourni couvre des domaines variés (catalyse, dispositifs médicaux, biotechnologie, reconnaissance de caractères) sans qu'aucun ne soit lié à l'apprentissage par renforcement [brevet:EP0610186]."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0604687', 'first': '1', 'last': '8'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Le brevet EP0604687 porte sur un « Method for deriving character features in a character recognition system », c'est-à-dire un procédé de dérivation de caractéristiques de caractères dans un système de reconnaissance de caractères, et non sur un réseau de neurones multicouche avec perceptrons, vecteur de pondération et fonction sigmoïde comme l'affirme l'énoncé [brevet:EP0604687].\n- Le brevet EP0604687 comporte 8 revendications, couvrant à la fois un procédé (revendications 1-6) et un système de reconnaissance de caractères (revendications 7-8) [brevet:EP0604687].\n- La revendication 1 décrit un procédé de dérivation de caractéristiques basé sur la distance à un point de frontière le plus proche et la direction de la frontière, pour des points de référence pré-sélectionnés dans un plan d'image — aucune mention de réseau de neurones, perceptrons, vecteur de pondération ou fonction sigmoïde [brevet:EP0604687].\n- Le corpus contient 25 brevets au total, et EP0604687 est bien l'un d'entre eux, mais l'affirmation selon laquelle c'est le « seul brevet identifié » ne peut être vérifiée qu'en se limitant à ce corpus [brevet:EP0604687].\n- La revendication 7 décrit un système de reconnaissance de caractères comprenant des moyens d'enregistrement d'image, de dérivation de caractéristiques, de vérification et de décision, mais sans aucune référence à une architecture de réseau de neurones [brevet:EP0604687]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse : Apprentissage par renforcement multi-agent dans le corpus\n\n## Présence d'un brevet sur l'apprentissage par renforcement\n\nLe brevet EP0604687 porte sur un procédé de dérivation de caractéristiques basé sur la distance à un point de frontière le plus proche et la direction de la frontière, pour des points de référence pré-sélectionnés dans un plan d'image [brevet:EP0604687]. Ce brevet comporte 8 revendications, couvrant à la fois un procédé (revendications 1-6) et un système de reconnaissance de caractères (revendications 7-8) [brevet:EP0604687]. Aucun des extraits du corpus de brevets européens fournis ne mentionne l'apprentissage par renforcement (reinforcement learning) comme technologie sous-jacente [brevet:EP0604687]. Le corpus fourni couvre des domaines variés (catalyse, dispositifs médicaux, biotechnologie, reconnaissance de caractères) sans qu'aucun ne soit lié à l'apprentissage par renforcement [brevet:EP0610186].\n\n## Défis majeurs identifiés par la synthèse scientifique\n\nLa synthèse « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges » met en avant trois défis généraux : la scalabilité, la non-stationnarité et la fiabilité (trustworthiness) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. La fiabilité se décompose en quatre aspects : la sécurité, la robustesse, la généralisation et l'apprentissage avec des contraintes éthiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. Les contraintes éthiques englobent notamment la vie privée, l'équité et la transparence [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3]. La synthèse aborde également les problèmes de transfert Sim2Real dans le cadre du MARL [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3].\n\nPour le MARL appliqué à l'interaction homme-machine, la synthèse identifie quatre défis supplémentaires : le caractère non-markovien dû à l'intervention humaine, la diversité des comportements humains, l'hétérogénéité complexe et la scalabilité multi-humains/multi-machines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. La non-stationnarité causée par l'intervention humaine constitue un obstacle majeur : elle désigne les changements dynamiques de l'environnement ou du comportement des agents au fil du temps, aggravés par les interactions entre humains, systèmes physiques et systèmes informatiques dans le contexte des HCPS [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29].\n\n## Références bibliographiques pertinentes\n\nParmi les références citées par la synthèse, la plus citée sur le reinforcement learning est « Deep reinforcement learning with double q-learning » (Van Hasselt, Guez et Silver, 2016), citée 4 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/doubleq]. Trois références sont citées 3 fois chacune : « Optimizing market making using multi-agent reinforcement learning » (Patel, 2018) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing], « Attention based multi-agent intrusion detection systems using reinforcement learning » (Sethi et al., 2021) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/SETHI2021102923] et « Social Recommendation System Based on Multi-agent Deep Reinforcement Learning » (Yinggang Li et Xiangrong Tong, 2022) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/10016386]. Enfin, « Actor-Attention-Critic for Multi-Agent Reinforcement Learning » (Iqbal et Sha, 2019) est citée 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maac].",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "brevet:EP0600877",
+    "brevet:EP0604687",
+    "brevet:EP0612463",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 220,
+   "new_tokens": 197,
+   "seconds": 4.634960889816284
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 525,
+   "new_tokens": 74,
+   "seconds": 0.7616052627563477
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 583,
+   "new_tokens": 28,
+   "seconds": 0.9699716567993164
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 556,
+   "new_tokens": 79,
+   "seconds": 1.0822854042053223
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1363,
+   "new_tokens": 53,
+   "seconds": 1.023315191268921
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1001,
+   "new_tokens": 47,
+   "seconds": 1.0635931491851807
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2848,
+   "new_tokens": 61,
+   "seconds": 1.3310949802398682
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1457,
+   "new_tokens": 599,
+   "seconds": 3.5535736083984375
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1877,
+   "new_tokens": 53,
+   "seconds": 0.6417789459228516
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1757,
+   "new_tokens": 673,
+   "seconds": 4.961711883544922
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 3492,
+   "new_tokens": 516,
+   "seconds": 3.388803243637085
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1283,
+   "new_tokens": 460,
+   "seconds": 2.384779214859009
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1638,
+   "new_tokens": 441,
+   "seconds": 3.0268208980560303
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2428,
+   "new_tokens": 394,
+   "seconds": 3.698873281478882
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 1404,
+   "new_tokens": 979,
+   "seconds": 7.273076772689819
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1076,
+   "new_tokens": 77,
+   "seconds": 0.9135322570800781
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 910,
+   "new_tokens": 119,
+   "seconds": 1.1741328239440918
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 803,
+   "new_tokens": 58,
+   "seconds": 0.83717942237854
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 529,
+   "new_tokens": 88,
+   "seconds": 0.9916768074035645
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1083,
+   "new_tokens": 55,
+   "seconds": 1.1576178073883057
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 775,
+   "new_tokens": 91,
+   "seconds": 1.9572780132293701
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 764,
+   "new_tokens": 62,
+   "seconds": 1.0344467163085938
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 805,
+   "new_tokens": 75,
+   "seconds": 1.5761678218841553
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 868,
+   "new_tokens": 93,
+   "seconds": 2.463094472885132
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 206,
+   "new_tokens": 61,
+   "seconds": 0.912898063659668
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 393,
+   "new_tokens": 44,
+   "seconds": 1.0036273002624512
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 193,
+   "new_tokens": 61,
+   "seconds": 0.8908069133758545
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 608,
+   "new_tokens": 28,
+   "seconds": 0.6280391216278076
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 576,
+   "new_tokens": 63,
+   "seconds": 0.8980212211608887
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1870,
+   "new_tokens": 62,
+   "seconds": 1.3971691131591797
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1838,
+   "new_tokens": 88,
+   "seconds": 1.252370834350586
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2541,
+   "new_tokens": 30,
+   "seconds": 0.9834771156311035
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2673,
+   "new_tokens": 482,
+   "seconds": 2.9872241020202637
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2581,
+   "new_tokens": 392,
+   "seconds": 2.463409900665283
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2204,
+   "new_tokens": 433,
+   "seconds": 1.7582457065582275
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2321,
+   "new_tokens": 375,
+   "seconds": 4.357429504394531
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 3939,
+   "new_tokens": 1015,
+   "seconds": 7.91305136680603
+  }
+ ]
+}

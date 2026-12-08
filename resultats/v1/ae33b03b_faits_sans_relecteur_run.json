@@ -1,0 +1,549 @@
+{
+ "question": "Le corpus contient-il à la fois un article et un brevet sur la mesure de la pression dans le corps humain ? Comparez ce qu'ils mesurent et comment.",
+ "note": "Le corpus contient bien à la fois un article et un brevet sur la mesure de la pression dans le corps humain. L'article traite de la mesure de la pression artérielle (BP), qui est un signe vital essentiel pour évaluer la santé cardiovasculaire [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1]. Le brevet EP0615422 traite de la mesure de la pression artérielle moyenne dans l'oreillette gauche (left atrial pressure) [brevet:EP0615422].\n\nL'article décrit une mesure invasive utilisant des transducteurs de pression jetables pour une mesure précise et continue dans des unités spécialisées (laboratoires de cathétérisme cardiaque, unités de soins intensifs, salles d'opération) [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Il décrit également une mesure non invasive divisée en méthodes à brassard et sans brassard, déterminant la pression artérielle sans blessure physique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La méthode oscilloscopique, la plus populaire pour les appareils automatisés, utilise un capteur de pression pour mesurer la pression artérielle pulsatile dans l'artère pendant l'inflation et la déflation du brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Les sphygmomanomètres (mercure, anéroïde et hybrides) sont utilisés en clinique ; les hybrides automatisent la détection des sons de Korotkoff et affichent la pression systolique, diastolique et la fréquence cardiaque sur des moniteurs numériques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4].\n\nLe brevet EP0615422 localise le dispositif dans l'œsophage, adjacent à l'oreillette gauche (left atrium) [brevet:EP0615422]. Le principe de mesure consiste à insérer une sonde avec un ballonnet gonflable dans l'œsophage et à mesurer la pression du ballonnet lorsque l'amplitude des oscillations de pression est à son pic [brevet:EP0615422]. Le dispositif utilise un ballonnet gonflable (sensing balloon) inséré dans l'œsophage, gonflé avec de l'air, du gaz inerte ou un liquide, et des moyens de mesure de la pression du ballonnet [brevet:EP0615422]. Le système filtre les oscillations de pression du ballonnet (fréquence inférieure à 0,8 Hertz) et compare les oscillations passées par le filtre avec un électrocardiogramme cutané pour détecter la position du ballonnet [brevet:EP0615422].\n\nEn comparaison, l'article couvre la mesure de la pression artérielle dans un contexte général de santé cardiovasculaire, avec des méthodes invasives et non invasives, tandis que le brevet cible spécifiquement la pression artérielle moyenne dans l'oreillette gauche, via une sonde œsophagienne. L'article utilise des transducteurs de pression, des capteurs de pression et des sphygmomanomètres, tandis que le brevet utilise un ballonnet gonflable et un filtre de fréquence.",
+ "consulted": [
+  "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+  "brevet:EP0615422",
+  "réf:A_survey_on_algebraic_dilatations"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Trouvez les synthèses scientifiques (en anglais) du corpus qui traitent de la mesure de la pression dans le corps humain. Pour chacune, indiquez ce qu'elle mesure (type de pression, localisation, contexte) et comment (méthodes, capteurs, protocoles)."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Trouvez les brevets européens (en anglais) du corpus qui traitent de la mesure de la pression dans le corps humain. Pour chacun, indiquez ce qu'il mesure (type de pression, localisation, contexte) et comment (principe de mesure, capteurs, dispositifs)."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Pour les synthèses scientifiques identifiées, listez les références, auteurs et nombre de citations associées, afin de vérifier la couverture et la fiabilité des sources sur la mesure de la pression dans le corps humain."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Comparez les synthèses scientifiques et les brevets identifiés : ce qu'ils mesurent (pression artérielle, intra-abdominale, intracrânienne, etc.) et comment (capteurs, méthodes, dispositifs), en mettant en évidence les convergences et divergences."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({'source': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'human body pressure measurement'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'blood pressure measurement'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'intraocular pressure measurement'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'intracranial pressure measurement'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'intraocular pressure'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'body pressure'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'pressure in the human body'})"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'blood pressure'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'intracranial pressure'})"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intraocular pressure'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'cuff-based blood pressure measurement'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'cuffless blood pressure measurement'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'sphygmomanometer'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'oscillometric'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'intravascular extravascular'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'intracranial intra-abdominal pressure transducer'})"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'cuff-based blood pressure measurement'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'cuffless blood pressure measurement'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'sphygmomanometer'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'oscillometric'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intravascular extravascular'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intracranial intra-abdominal pressure transducer'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'cuff-based blood pressure measurement'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'cuffless blood pressure measurement'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'sphygmomanometer'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'oscillometric'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intravascular extravascular'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intracranial intra-abdominal pressure transducer'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'cuff-based blood pressure measurement'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'cuffless blood pressure measurement'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'sphygmomanometer'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'oscillometric'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intravascular extravascular'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intracranial intra-abdominal pressure transducer'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'cuff-based blood pressure measurement'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'cuffless blood pressure measurement'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'sphygmomanometer'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'oscillometric'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'intravascular extravascular'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- Le corpus contient une synthèse sur la mesure de la pression artérielle (BP), qui est un signe vital essentiel pour évaluer la santé cardiovasculaire [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1].\n- La mesure invasive de la pression artérielle utilise des transducteurs de pression jetables pour une mesure précise et continue dans des unités spécialisées (laboratoires de cathétérisme cardiaque, unités de soins intensifs, salles d'opération) [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n- La mesure non invasive est divisée en méthodes à brassard et sans brassard, et détermine la pression artérielle sans blessure physique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n- La méthode oscilloscopique, la plus populaire pour les appareils automatisés, utilise un capteur de pression pour mesurer la pression artérielle pulsatile dans l'artère pendant l'inflation et la déflation du brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4].\n- Les sphygmomanomètres (mercure, anéroïde et hybrides) sont utilisés en clinique ; les hybrides automatisent la détection des sons de Korotkoff et affichent la pression systolique, diastolique et la fréquence cardiaque sur des moniteurs numériques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'human body pressure measurement'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'left atrial pressure balloon esophagus'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Le brevet EP0615422 traite de la mesure de la pression artérielle moyenne dans l'oreillette gauche (left atrial pressure) [brevet:EP0615422].\n- La localisation du dispositif est l'œsophage, adjacent à l'oreillette gauche (left atrium) [brevet:EP0615422].\n- Le principe de mesure consiste à insérer une sonde avec un ballonnet gonflable dans l'œsophage et à mesurer la pression du ballonnet lorsque l'amplitude des oscillations de pression est à son pic [brevet:EP0615422].\n- Le dispositif utilise un ballonnet gonflable (sensing balloon) inséré dans l'œsophage, gonflé avec de l'air, du gaz inerte ou un liquide, et des moyens de mesure de la pression du ballonnet [brevet:EP0615422].\n- Le système filtre les oscillations de pression du ballonnet (fréquence inférieure à 0,8 Hertz) et compare les oscillations passées par le filtre avec un électrocardiogramme cutané pour détecter la position du ballonnet [brevet:EP0615422]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'mesure pression corps humain'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': \"F. Groupes r 'eductifs sur un corps local\"})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'search_references', 'arguments': {'query': \"F. Groupes r 'eductifs sur un corps local\"}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- Référence [réf:A_survey_on_algebraic_dilatations/BT72] (1972) : auteur F., citée 1 fois [réf:A_survey_on_algebraic_dilatations/BT72].\n- Référence [réf:A_survey_on_algebraic_dilatations/BT84] (1984) : auteur F., citée 4 fois [réf:A_survey_on_algebraic_dilatations/BT84].\n- Référence [réf:A_survey_on_algebraic_dilatations/Ner64] (1964) : auteur A. N'eron, citée 1 fois [réf:A_survey_on_algebraic_dilatations/Ner64].\n- Référence [réf:A_survey_on_algebraic_dilatations/Ana73] (année ?) : auteur S., citée 2 fois [réf:A_survey_on_algebraic_dilatations/Ana73].\n- Référence [réf:A_survey_on_algebraic_dilatations/serre68] (1968) : auteur J.-P. Serre, citée 1 fois [réf:A_survey_on_algebraic_dilatations/serre68]."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "L'extrait sur les technologies de mesure de la pression artérielle cible spécifiquement la pression artérielle et les sources de biais potentielles, ce qui le distingue des autres revues ne traitant pas de la physiologie. [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias]"
+  },
+  {
+   "agent": "articles",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "Aucune des autres revues fournies ne couvre la mesure de pression intracrânienne ou intra-abdominale ; elles traitent plutôt de réseaux électriques, de dilatations algébriques, d'apprentissage quantique, de langages, de conteneurs, d'inflation, de RL multi-agents, de communications ferroviaires et de pêche. [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques]"
+  },
+  {
+   "agent": "articles",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "La seule synthèse scientifique identifiée sur la pression artérielle est le texte de 20 pages sur les technologies de mesure et les biais ; les autres documents ne fournissent pas de données sur les capteurs ou dispositifs de mesure. [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1]"
+  },
+  {
+   "agent": "articles",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "Aucun brevet n'est identifié dans les extraits fournis ; la comparaison avec les brevets ne peut donc pas être réalisée à partir de ces sources. [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias]"
+  },
+  {
+   "agent": "articles",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "Les convergences entre les documents sont principalement thématiques (revues de synthèse) et ne concernent pas la mesure physiologique ; les divergences tiennent aux domaines d'étude, sans overlap sur la pression artérielle, intra-abdominale ou intracrânienne. [réf:Sketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey]"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "Le corpus contient bien à la fois un article et un brevet sur la mesure de la pression dans le corps humain. L'article traite de la mesure de la pression artérielle (BP), qui est un signe vital essentiel pour évaluer la santé cardiovasculaire [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1]. Le brevet EP0615422 traite de la mesure de la pression artérielle moyenne dans l'oreillette gauche (left atrial pressure) [brevet:EP0615422].\n\nL'article décrit une mesure invasive utilisant des transducteurs de pression jetables pour une mesure précise et continue dans des unités spécialisées (laboratoires de cathétérisme cardiaque, unités de soins intensifs, salles d'opération) [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Il décrit également une mesure non invasive divisée en méthodes à brassard et sans brassard, déterminant la pression artérielle sans blessure physique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La méthode oscilloscopique, la plus populaire pour les appareils automatisés, utilise un capteur de pression pour mesurer la pression artérielle pulsatile dans l'artère pendant l'inflation et la déflation du brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Les sphygmomanomètres (mercure, anéroïde et hybrides) sont utilisés en clinique ; les hybrides automatisent la détection des sons de Korotkoff et affichent la pression systolique, diastolique et la fréquence cardiaque sur des moniteurs numériques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4].\n\nLe brevet EP0615422 localise le dispositif dans l'œsophage, adjacent à l'oreillette gauche (left atrium) [brevet:EP0615422]. Le principe de mesure consiste à insérer une sonde avec un ballonnet gonflable dans l'œsophage et à mesurer la pression du ballonnet lorsque l'amplitude des oscillations de pression est à son pic [brevet:EP0615422]. Le dispositif utilise un ballonnet gonflable (sensing balloon) inséré dans l'œsophage, gonflé avec de l'air, du gaz inerte ou un liquide, et des moyens de mesure de la pression du ballonnet [brevet:EP0615422]. Le système filtre les oscillations de pression du ballonnet (fréquence inférieure à 0,8 Hertz) et compare les oscillations passées par le filtre avec un électrocardiogramme cutané pour détecter la position du ballonnet [brevet:EP0615422].\n\nEn comparaison, l'article couvre la mesure de la pression artérielle dans un contexte général de santé cardiovasculaire, avec des méthodes invasives et non invasives, tandis que le brevet cible spécifiquement la pression artérielle moyenne dans l'oreillette gauche, via une sonde œsophagienne. L'article utilise des transducteurs de pression, des capteurs de pression et des sphygmomanomètres, tandis que le brevet utilise un ballonnet gonflable et un filtre de fréquence.",
+   "consulted": [
+    "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+    "brevet:EP0615422",
+    "réf:A_survey_on_algebraic_dilatations"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 228,
+   "new_tokens": 317,
+   "seconds": 4.281764507293701
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 370,
+   "new_tokens": 40,
+   "seconds": 0.6814806461334229
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 372,
+   "new_tokens": 51,
+   "seconds": 0.8734800815582275
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 371,
+   "new_tokens": 35,
+   "seconds": 0.9197392463684082
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 973,
+   "new_tokens": 44,
+   "seconds": 0.6424431800842285
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 350,
+   "new_tokens": 39,
+   "seconds": 1.4884772300720215
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 647,
+   "new_tokens": 48,
+   "seconds": 0.5970182418823242
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1784,
+   "new_tokens": 27,
+   "seconds": 0.6755664348602295
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1112,
+   "new_tokens": 48,
+   "seconds": 0.5942809581756592
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 686,
+   "new_tokens": 244,
+   "seconds": 3.113907814025879
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 428,
+   "new_tokens": 1200,
+   "seconds": 3.9988455772399902
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2710,
+   "new_tokens": 39,
+   "seconds": 2.6558120250701904
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1035,
+   "new_tokens": 705,
+   "seconds": 5.097892761230469
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2393,
+   "new_tokens": 348,
+   "seconds": 2.914046287536621
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 898,
+   "new_tokens": 370,
+   "seconds": 3.672607898712158
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 495,
+   "new_tokens": 700,
+   "seconds": 9.153358459472656
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 495,
+   "new_tokens": 529,
+   "seconds": 5.038244009017944
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 12439,
+   "new_tokens": 1200,
+   "seconds": 3.6595511436462402
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 19826,
+   "new_tokens": 1200,
+   "seconds": 15.42039942741394
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2175,
+   "new_tokens": 511,
+   "seconds": 5.098064661026001
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 1377,
+   "new_tokens": 824,
+   "seconds": 6.225456237792969
+  }
+ ]
+}

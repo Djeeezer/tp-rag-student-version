@@ -1,0 +1,79 @@
+{
+ "note": "La synthèse scientifique sur les surfaces reconfigurables (RIS) pour le ferroviaire vise principalement les bandes mmWave (de 30 à 300 GHz), bien que des études soient nécessaires pour le terahertz et que les basses fréquences (< 6 GHz) soient inefficaces pour les RIS [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. L'objectif poursuivi est la communication ferroviaire, notamment pour maximiser l'efficacité spectrale et garantir un débit de données suffisant pour les passagers à l'intérieur des trains [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]. Les RIS sont utilisés pour résoudre les problèmes de blocage (blockage) dans les communications sans fil mmWave en milieu ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]. Le simulateur SimRIS proposé pour modéliser les canaux RIS fonctionne à des fréquences de 28 et 73 GHz [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3].\n\nLe brevet européen EP0600143 ne traite pas des surfaces reconfigurables (RIS) pour le ferroviaire, mais d'un moniteur de rayonnement électromagnétique [brevet:EP0600143]. La plage de fréquences de fonctionnement visée est de 0,5 Gigahertz à 40 Gigahertz [brevet:EP0600143]. L'objectif poursuivi est de fournir un moniteur de rayonnement électromagnétique que les personnes exposées à des niveaux potentiellement nocifs d'énergie électromagnétique peuvent porter [brevet:EP0600143]. Un autre objectif est de fournir un moniteur de rayonnement électromagnétique présentant des performances de fréquence large bande et une indépendance substantielle de la polarisation [brevet:EP0600143]. Un objectif supplémentaire est de fournir un moniteur de rayonnement électromagnétique de poche discret qui détecte avec précision le rayonnement RF et émet une alarme dès qu'il détecte que la puissance RF dépasse un seuil prédéterminé [brevet:EP0600143].\n\nCes bandes se recouvrent partiellement : la synthèse vise principalement 30–300 GHz (avec un simulateur à 28 et 73 GHz), tandis que le brevet couvre 0,5–40 GHz, ce qui crée un chevauchement dans la plage de 30 à 40 GHz [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3] [brevet:EP0600143].",
+ "facts": {
+  "La bande des ondes millimétriques (mmWave) va de 30 à 300 GHz": true,
+  "Les RIS servent à étendre la couverture, en particulier quand le lien direct est bloqué": true,
+  "Le brevet EP0600143 décrit un détecteur de rayonnement électromagnétique qui alerte d'un niveau dangereux": true,
+  "Le brevet indique une plage de fonctionnement de 0,5 à 40 GHz": true,
+  "Les deux bandes se recouvrent entre 30 et 40 GHz": true
+ },
+ "precision": 0.7272727272727273,
+ "citations": [
+  {
+   "phrase": "La synthèse scientifique sur les surfaces reconfigurables (RIS) pour le ferroviaire vise principalement les bandes mmWave (de 30 à 300 GHz), bien que des études soient nécessaires pour le terahertz et que les basses fréquences (< 6 GHz) soient inefficaces pour les RIS.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que l'implémentation la plus importante des RIS aujourd'hui est dans la bande mmWave, que les basses fréquences (< 6 GHz) sont inefficaces pour les RIS, et qu'une étude est nécessaire pour le terahertz."
+  },
+  {
+   "phrase": "L'objectif poursuivi est la communication ferroviaire, notamment pour maximiser l'efficacité spectrale et garantir un débit de données suffisant pour les passagers à l'intérieur des trains.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4",
+   "supported": true,
+   "reason": "Le texte mentionne explicitement l'optimisation de l'efficacité spectrale pour les trains à grande vitesse et l'extension de la couverture pour garantir un débit de données suffisant pour les passagers à l'intérieur des trains."
+  },
+  {
+   "phrase": "Les RIS sont utilisés pour résoudre les problèmes de blocage (blockage) dans les communications sans fil mmWave en milieu ferroviaire.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4",
+   "supported": true,
+   "reason": "Le texte indique que l'utilisation de RIS pour les communications ferroviaires est prometteuse pour résoudre les problèmes de blocage en mmWave, et que RIS offre une solution low-cost pour résoudre les problèmes de blocage dans les réseaux ferroviaires."
+  },
+  {
+   "phrase": "Le simulateur SimRIS proposé pour modéliser les canaux RIS fonctionne à des fréquences de 28 et 73 GHz.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que le simulateur SimRIS proposé dans [25] peut être utilisé dans des environnements intérieurs et extérieurs aux fréquences de 28 et 73 GHz."
+  },
+  {
+   "phrase": "Le brevet européen EP0600143 ne traite pas des surfaces reconfigurables (RIS) pour le ferroviaire, mais d'un moniteur de rayonnement électromagnétique.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source décrit un moniteur de rayonnement électromagnétique portatif avec des éléments thermocouples et une alarme, sans mentionner de surfaces reconfigurables (RIS) pour le ferroviaire."
+  },
+  {
+   "phrase": "La plage de fréquences de fonctionnement visée est de 0,5 Gigahertz à 40 Gigahertz.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que « The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz. »"
+  },
+  {
+   "phrase": "L'objectif poursuivi est de fournir un moniteur de rayonnement électromagnétique que les personnes exposées à des niveaux potentiellement nocifs d'énergie électromagnétique peuvent porter.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source indique explicitement : « It is an object of the present invention to provide an electromagnetic radiation monitor which may be worn by persons who may be exposed to potentially harmful levels of electromagnetic energy. »"
+  },
+  {
+   "phrase": "Un autre objectif est de fournir un moniteur de rayonnement électromagnétique présentant des performances de fréquence large bande et une indépendance substantielle de la polarisation.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source indique explicitement qu'un autre objectif est de fournir un moniteur de rayonnement électromagnétique présentant des performances de fréquence large bande et une indépendance substantielle de la polarisation."
+  },
+  {
+   "phrase": "Un objectif supplémentaire est de fournir un moniteur de rayonnement électromagnétique de poche discret qui détecte avec précision le rayonnement RF et émet une alarme dès qu'il détecte que la puissance RF dépasse un seuil prédéterminé.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source mentionne un objectif de fournir un moniteur de rayonnement électromagnétique de poche discret qui détecte avec précision le rayonnement RF et émet une alarme dès que le porteur entre dans une zone dangereuse, mais ne précise pas explicitement que l'alarme est déclenchée dès que la puissance RF dépasse un seuil prédéterminé."
+  },
+  {
+   "phrase": "Ces bandes se recouvrent partiellement : la synthèse vise principalement 30–300 GHz (avec un simulateur à 28 et 73 GHz), tandis que le brevet couvre 0,5–40 GHz, ce qui crée un chevauchement dans la plage de 30 à 40 GHz.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": false,
+   "reason": "Le texte mentionne le band mmWave de 30 à 300 GHz et un simulateur à 28 et 73 GHz, mais il ne mentionne pas de brevet couvrant 0,5–40 GHz, donc le chevauchement avec ce brevet n'est pas appuyé."
+  },
+  {
+   "phrase": "Ces bandes se recouvrent partiellement : la synthèse vise principalement 30–300 GHz (avec un simulateur à 28 et 73 GHz), tandis que le brevet couvre 0,5–40 GHz, ce qui crée un chevauchement dans la plage de 30 à 40 GHz.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source mentionne explicitement une plage de fréquence de 0,5 à 40 GHz, mais ne contient aucune information sur une synthèse ciblant 30–300 GHz ni sur un simulateur à 28 et 73 GHz."
+  }
+ ]
+}

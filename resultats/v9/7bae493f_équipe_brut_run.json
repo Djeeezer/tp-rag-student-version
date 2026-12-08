@@ -1,0 +1,280 @@
+{
+ "question": "Pour la mesure de la pression dans le corps : quelle référence la synthèse sur la pression artérielle cite-t-elle le plus, quelle méthode présente-t-elle comme étalon-or, et quel brevet utilise le principe oscillométrique qu'elle décrit aussi ?",
+ "note": "**Note de synthèse — Mesure de la pression artérielle : références, étalon-or et principe oscillométrique**\n\nLa synthèse examinée est un article de survey intitulé « A Survey on Blood Pressure Measurement Technologies: Addressing Potential Sources of Bias », qui traite de la pression artérielle comme signe vital offrant des informations importantes sur la santé cardiovasculaire [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1].\n\n**Référence la plus citée**\n\nParmi les références bibliographiques de cet article, la plus fréquemment citée est Kumar et al. (2020), « Past, present and future of blood pressure measuring instruments and their calibration », citée 21 fois [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Kumar2021-em]. Viennent ensuite Muntner et al. (2019), « Measurement of blood pressure in humans: a scientific statement from the American Heart Association », citée 15 fois [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/muntner2019measurement], puis Ogedegbe et Pickering (2010), « Principles and techniques of blood pressure measurement », citée 14 fois [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/ogedegbe2010principles].\n\n**Étalon-or : la méthode auscultatoire**\n\nL'article désigne la méthode auscultatoire comme étalon-or pour la validation des nouvelles méthodes de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Cette méthode, qui remonte à la fin du XVIIIe siècle, repose sur les bruits de Korotkoff, produits par le flux turbulent du sang à travers l'artère comprimée lorsque la pression du brassard est progressivement relâchée [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\n**Le principe oscillométrique et le brevet associé**\n\nL'article décrit la méthode oscillométrique, dont l'inconvénient majeur est que les dispositifs oscillométriques commerciaux utilisent des algorithmes différents et généralement propriétaires pour estimer la pression artérielle, ce qui constitue une source intrinsèque de biais entre fabricants [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5]. Le brevet EP0615422 utilise ce principe oscillométrique : il relate un dispositif de mesure de la pression artérielle dans lequel la pression moyenne de l'oreillette gauche est déterminée « in accordance with the oscillometric principle by reference to the mean balloon pressure when the amplitude of said balloon pressure oscillations effected by the left atrial pressure is at a peak » [brevet:EP0615422]. Ce brevet vise une technique moins invasive que les méthodes traditionnelles par ponction artérielle pour le monitoring de la pression auriculaire gauche [brevet:EP0615422].",
+ "consulted": [
+  "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+  "brevet:EP0615422",
+  "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Find a scientific review or synthesis article about blood pressure measurement in the human body. Identify which method it describes as the 'gold standard' for blood pressure measurement, and which measurement principle it describes (e.g., oscillometric method). Also note the most frequently cited reference mentioned in the article."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Search the bibliographies of scientific review articles about blood pressure measurement in the human body. Identify the most cited reference (by citation count) among those listed, and provide its full bibliographic details (authors, title, journal, year)."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Search European patents for devices or methods that use the oscillometric principle for measuring blood pressure in the human body. Identify the patent number, title, and key claims related to the oscillometric measurement technique."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'blood pressure measurement gold standard method'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'blood pressure measurement review oscillometric'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias', 'page': '1'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias', 'page': '6'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias', 'page': '7'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias', 'page': '8'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias', 'page': '9'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias', 'page': '10'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\nthe external-internal pressure balance points accurately [18]. These methods are: 1) Auscultatory: This method dates back to the late 18th century and remains the gold standard for validating novel BP measurement methods [35]. It is based on Korotkoff sounds, which are produced by the turbulent flow of blood through the compressed artery as the cuff pressure is slowly released,\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\nthe catheter’s end B. Noninvasi\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5]\nSOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES 5 training. The negative aspect of this method is that commercial oscillometric devices use different (and commonly proprietary) algorithms to estimate BP from the measurements [38]. This results in an intrinsic source of bias in BP measurement from different manufacturers. 3) Ultrasound: This technique is based on the Doppler effect [6]. Similar to the previous methods, cuff inflation blocks the blood flow in the artery. Then, as the cuff deflates, the ar\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1]\nSOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES 1 A Survey on Blood Pressure Measurement Technologies: Addressing Potential Sources of Bias Seyedeh Somayyeh Mousavi and Reza Sameni* Abstract—Blood pressure is a vital sign that offers important insights into overall health, particularly cardiovascular wellbeing. It plays a critical role in medical settings and homes for disease prevention, diagnosis, treatment, and management. Physicians heavily rely on blood pressure values for making crucial decisions.\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 6]\nSOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES 6 TABLE II: AHA recommendation for the appropriate cuff size per patient [35] Cuff Arm circumference (cm) Bladder width (cm) Bladder length (cm) Newborn < 6 3 6 Infant 6-15 5 15 Child 16-21 8 21 Small adult 22-26 10 24 Adult 27-34 13 30 Large adult 35-52 20 42 Adult thigh 45-52 20 42 Fig. 4: The basic principles and important standards of blood pressure measurement (Adapted from [43]) • Measuring blood pressure should be done using direct contact of the cu\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 7]\nSOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES 7 2) Consumables of blood pressure measurement devices: A list of the components required for measurement should be available to guarantee the devices’ usability. They may include batteries, rubber tubing, hoses, fittings, and various cuff sizes [6]. Each can be important if they are not in a convenient condition. For instance, weak batteries are one of the most common causes of bias. The cuff needs sufficient power to inflate and stop the blood flow. Cons\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 8]\nSOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES 8 TABLE III: The results of studies that have reported the blood pressure values based on sex. Ref. Total N Male Female N SBP DBP N SBP DBP [54] 20 10 126 ± 8 73 ± 5 10 122 ± 5 73 ± 5 [54] 26 13 117 ± 5 65 ± 7 13 103 ± 6 62 ± 8 [55] 37 22 121.2 ± 9.7 73.7 ± 8.5 15 117.4 ± 13.9 74.8 ± 12.2 [56] 39 24 122.9 ± 13.2 82.6 ± 10.1 15 110.5 ± 8.8 74.5 ± 7.3 [57] 40 20 128.2 ± 12.3 83.3 ± 5.8 20 117 ± 14.4 75.5 ± 12.3 [58] 45 23 119 ± 9.5 76 ± 4.7 22 111 ± 4.6 72 ±\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 9]\nSOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES 9 (a) Male (b) Female Fig. 5: The results of studies comparing blood pressure values based on sex (Male vs Female). Each ellipse represents the results of an individual study. The center of each ellipse is (mean SBP, mean DBP). Each ellipse’s horizontal and vertical radii are the standard deviations of the reported SBP and DBP, respectively. Also, it shows heat maps of blood pressure distribution. as clinic BP, exhibit this seasonal variation. Although con\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 10]\nSOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES 10 (a) DBP (b) SBP Fig. 6: The results of studies that compare the BP values based on BMI. Each ellipse represents the results of an individual study. The center of each ellipse is (mean BMI, mean BP). Each ellipse’s horizontal and vertical radii are the standard deviations of the reported blood pressure and BMI, respectively. Also, it shows heat maps of blood pressure distribution researchers have examined the effect of this issue. It seems that BP value"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'blood pressure measurement human body review'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'blood pressure measurement review article'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'A Survey on Blood Pressure Measurement Technologies Addressing Potential Sources of Bias', 'n': '10'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/netea2003both] (2003) : Both body and arm position significantly influence blood pressure measurement ; Netea, RT and Lenders, JWM and Smits, P and Thien, Th [cité 0 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Netea2003] (2003) : Both body and arm position significantly influence blood pressure measurement ; R T Netea and J W M Lenders and P Smits and Th Thien [cité 9 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Liu2022-xk] (2022) : Sources of automatic office blood pressure measurement error: a systematic review ; Liu, Jian and Li, Yumin and Li, Jianqing and Zheng, Dingchang and Liu, Chengyu [cité 9 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/geddes2013handbook] (2013) : Handbook of blood pressure measurement ; Geddes, Leslie Alexander [cité 1 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/MANCIA1983] (1983) : Effects of blood-pressure measurement by the doctor on patient's blood pressure and heart rate ; Mancia, G [cité 1 fois]\n\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Liu2022-xk] (2022) : Sources of automatic office blood pressure measurement error: a systematic review ; Liu, Jian and Li, Yumin and Li, Jianqing and Zheng, Dingchang and Liu, Chengyu [cité 9 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/geddes2013handbook] (2013) : Handbook of blood pressure measurement ; Geddes, Leslie Alexander [cité 1 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/MANCIA1983] (1983) : Effects of blood-pressure measurement by the doctor on patient's blood pressure and heart rate ; Mancia, G [cité 1 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/beard_ashton-cleary_2019] (2019) : Blood Pressure Measurement ; Beard, Laura and Ashton-Cleary, David [cité 0 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Palatini2018] (2018) : Cuff challenges in blood pressure measurement ; Paolo Palatini and Roland Asmar [cité 2 fois]\n\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Kumar2021-em] (2020) : Past, present and future of blood pressure measuring instruments and their calibration ; Kumar, Rahul and Dubey, P K and Zafer, Afaqul and Kumar, Ashok and Yadav, Sanjay [cité 21 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/muntner2019measurement] (2019) : Measurement of blood pressure in humans: a scientific statement from the American Heart Association ; Muntner, Paul and Shimbo, Daichi and Carey, Robert M and Charleston, Jeanne B an [cité 15 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/ogedegbe2010principles] (2010) : Principles and techniques of blood pressure measurement ; Ogedegbe, Gbenga and Pickering, Thomas [cité 14 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/bourgeois2017associations] (2017) : Associations between height and blood pressure in the United States population ; Bourgeois, Brianna and Watts, Krista and Thomas, Diana M and Carmichael, Owen an [cité 13 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Stergiou2021-fl] (2021) : 2021 European Society of Hypertension practice guidelines for office and out-of-office blood pressure measurement ; Stergiou, George S and Palatini, Paolo and Parati, Gianfranco and O'Brien, Eoin  [cité 12 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/worldtechnical] (2020) : WHO technical specificat"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'oscillometric blood pressure measurement device'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'oscillometric method measuring blood pressure human body'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'non-invasive blood pressure monitor oscillometric cuff'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "[brevet:EP0615422]\na frequency greater than about 0.8 Hertz effected by the left atrial pressure are converted to an electrical signal having a steady baseline by the differential transducer means (68) and whereby the mean left atrial pressure may be determined in accordance with the oscillometric principle by reference to the mean balloon pressure when the amplitude of said balloon pressure oscillations effected by the left atrial pressure is at a peak.\n\n[brevet:EP0615422]\nApparatus according to Claim 5, 6 or 7, wherein said balloon position sensing means (84,21) comprises means (72) for filtering balloon pressure to remove oscillations thereof having a frequency less than about 0.8 Hertz and means (84) for comparing oscillations passed by said filtering with a skin electrocardiogram. -->\n\n[brevet:EP0615422]\nApparatus according to Claim 1 or Claim 2, wherein the inflation means (96,100,102,104,106) is adapted to gradually inflate said balloon (24) while the balloon (24) is adjacent the left atrium (28) so that balloon pressure oscillations are effected by left atrial pressure and respiratory waves as said balloon (24) is inflated and said determining means (56) is adapted to filter the balloon pressure and provide an output indicating the amplitude of oscillations effected by the left atrial pressure so that the mean left atrial pressure may be determined, in accordance with the oscillometric principle, from the mean balloon pressure when the indicated amplitude of the oscillations effected by the left atrial pressure is at a peak.\n\n[brevet:EP0615422]\nThe present invention relates generally to the measurement of blood pressure and, more \n\n[brevet:EP0615422]\na frequency greater than about 0.8 Hertz effected by the left atrial pressure are converted to an electrical signal having a steady baseline by the differential transducer means (68) and whereby the mean left atrial pressure may be determined in accordance with the oscillometric principle by reference to the mean balloon pressure when the amplitude of said balloon pressure oscillations effected by the left atrial pressure is at a peak.\n\n[brevet:EP0615422]\nApparatus according to Claim 5, 6 or 7, wherein said balloon position sensing means (84,21) comprises means (72) for filtering balloon pressure to remove oscillations thereof having a frequency less than about 0.8 Hertz and means (84) for comparing oscillations passed by said filtering with a skin electrocardiogram. -->\n\n[brevet:EP0615422]\nApparatus according to Claim 1 or Claim 2, wherein the inflation means (96,100,102,104,106) is adapted to gradually inflate said balloon (24) while the balloon (24) is adjacent the left atrium (28) so that balloon pressure oscillations are effected by left atrial pressure and respiratory waves as said balloon (24) is inflated and said determining means (56) is adapted to filter the balloon pressure and provide an output indicating the amplitude of oscillations effected by the left atrial pressure so that the mean left atrial pressure may be determined, in accordance with the oscillometric principle, from the mean balloon pressure when the indicated amplitude of the oscillations effected by the left atrial pressure is at a peak.\n\n[brevet:EP0615422]\nto the driving pressure of the left atrium. By noting the peak resonant amplitude of th\n\n[brevet:EP0615422]\nThe present invention relates generally to the measurement of blood pressure and, more specifically, to the determination of mean left atrial blood pressure. Many invasive methods of determining mean left atrial pressure are known, but the invention aims to provide a less invasive technique (without requiring puncturing of an artery) for monitoring mean left atrial pressure. US-A-4,409,986 discloses an esophageal cardiac pulse probe for monitoring cardiac pulse wave forms. The apparatus is intended for monitoring sounds from the heart and lungs, but is not disclosed as being suitable for measuring mean left atrial pressure. The apparatus comprises a sensing probe including and inflatable balloon, means for inserting said sensing probe into an esophogus, and inflation means for inflating said ballon and means for measuring the balloon pressure. The invention provides apparatus as set out in Claim 1, Thus, the --> invention seeks to non-invasively and easily obtain a determination of a\n\n[brevet:EP0615422]\napproximated by reference to the absolute balloon pressure wave form 108. Thus, the relatively small amplitude of the high frequency oscillations on wave form 108 would permit one to estimate the mean balloon pressure from which an estimation of mean left atrial pressure may be obtained. It should be understood that it is not essential to the present invention that the wave forms in Figs. 9 to 12 be actually obtained in graph or tracing form. For example, an electronic peak detector may alternatively be used to sense the maximum or peak amplitude, and associated electronics may then determine and display the correspondin"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse — Mesure de la pression artérielle : références, étalon-or et principe oscillométrique**\n\nLa synthèse examinée est un article de survey intitulé « A Survey on Blood Pressure Measurement Technologies: Addressing Potential Sources of Bias », qui traite de la pression artérielle comme signe vital offrant des informations importantes sur la santé cardiovasculaire [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1].\n\n**Référence la plus citée**\n\nParmi les références bibliographiques de cet article, la plus fréquemment citée est Kumar et al. (2020), « Past, present and future of blood pressure measuring instruments and their calibration », citée 21 fois [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Kumar2021-em]. Viennent ensuite Muntner et al. (2019), « Measurement of blood pressure in humans: a scientific statement from the American Heart Association », citée 15 fois [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/muntner2019measurement], puis Ogedegbe et Pickering (2010), « Principles and techniques of blood pressure measurement », citée 14 fois [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/ogedegbe2010principles].\n\n**Étalon-or : la méthode auscultatoire**\n\nL'article désigne la méthode auscultatoire comme étalon-or pour la validation des nouvelles méthodes de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Cette méthode, qui remonte à la fin du XVIIIe siècle, repose sur les bruits de Korotkoff, produits par le flux turbulent du sang à travers l'artère comprimée lorsque la pression du brassard est progressivement relâchée [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\n**Le principe oscillométrique et le brevet associé**\n\nL'article décrit également la méthode oscillométrique, dont l'inconvénient majeur est que les dispositifs oscillométriques commerciaux utilisent des algorithmes différents et généralement propriétaires pour estimer la pression artérielle, ce qui constitue une source intrinsèque de biais entre fabricants [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5]. Le brevet EP0615422 utilise ce principe oscillométrique : il relate un dispositif de mesure de la pression artérielle dans lequel la pression moyenne de l'oreillette gauche est déterminée « in accordance with the oscillometric principle by reference to the mean balloon pressure when the amplitude of said balloon pressure oscillations effected by the left atrial pressure is at a peak » [brevet:EP0615422]. Ce brevet vise une technique moins invasive que les méthodes traditionnels par ponction artérielle pour le monitoring de la pression auriculaire gauche [brevet:EP0615422].",
+   "consulted": [
+    "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+    "brevet:EP0615422",
+    "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « **Note de synthèse — Mesure de la pression artérielle : références, étalon-or et principe oscillométrique** »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Parmi les références bibliographiques de cet article, la plus fréquemment citée est Kumar et al. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « **Le principe oscillométrique et le brevet associé** »"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse — Mesure de la pression artérielle : références, étalon-or et principe oscillométrique**\n\nLa synthèse examinée est un article de survey intitulé « A Survey on Blood Pressure Measurement Technologies: Addressing Potential Sources of Bias », qui traite de la pression artérielle comme signe vital offrant des informations importantes sur la santé cardiovasculaire [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1].\n\n**Référence la plus citée**\n\nParmi les références bibliographiques de cet article, la plus fréquemment citée est Kumar et al. (2020), « Past, present and future of blood pressure measuring instruments and their calibration », citée 21 fois [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Kumar2021-em]. Viennent ensuite Muntner et al. (2019), « Measurement of blood pressure in humans: a scientific statement from the American Heart Association », citée 15 fois [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/muntner2019measurement], puis Ogedegbe et Pickering (2010), « Principles and techniques of blood pressure measurement », citée 14 fois [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/ogedegbe2010principles].\n\n**Étalon-or : la méthode auscultatoire**\n\nL'article désigne la méthode auscultatoire comme étalon-or pour la validation des nouvelles méthodes de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Cette méthode, qui remonte à la fin du XVIIIe siècle, repose sur les bruits de Korotkoff, produits par le flux turbulent du sang à travers l'artère comprimée lorsque la pression du brassard est progressivement relâchée [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\n**Le principe oscillométrique et le brevet associé**\n\nL'article décrit la méthode oscillométrique, dont l'inconvénient majeur est que les dispositifs oscillométriques commerciaux utilisent des algorithmes différents et généralement propriétaires pour estimer la pression artérielle, ce qui constitue une source intrinsèque de biais entre fabricants [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5]. Le brevet EP0615422 utilise ce principe oscillométrique : il relate un dispositif de mesure de la pression artérielle dans lequel la pression moyenne de l'oreillette gauche est déterminée « in accordance with the oscillometric principle by reference to the mean balloon pressure when the amplitude of said balloon pressure oscillations effected by the left atrial pressure is at a peak » [brevet:EP0615422]. Ce brevet vise une technique moins invasive que les méthodes traditionnelles par ponction artérielle pour le monitoring de la pression auriculaire gauche [brevet:EP0615422].",
+   "consulted": [
+    "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+    "brevet:EP0615422",
+    "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 235,
+   "new_tokens": 196,
+   "seconds": 1.2603425979614258
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 567,
+   "new_tokens": 51,
+   "seconds": 0.832592248916626
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 543,
+   "new_tokens": 78,
+   "seconds": 1.107694387435913
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 548,
+   "new_tokens": 84,
+   "seconds": 1.1494510173797607
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1187,
+   "new_tokens": 34,
+   "seconds": 0.5379903316497803
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1380,
+   "new_tokens": 80,
+   "seconds": 0.7585046291351318
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1856,
+   "new_tokens": 36,
+   "seconds": 0.5896656513214111
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2333,
+   "new_tokens": 189,
+   "seconds": 1.0683059692382812
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2245,
+   "new_tokens": 33,
+   "seconds": 0.5389187335968018
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2363,
+   "new_tokens": 184,
+   "seconds": 1.2619976997375488
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 5330,
+   "new_tokens": 185,
+   "seconds": 1.4561827182769775
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 8224,
+   "new_tokens": 174,
+   "seconds": 1.63997220993042
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 4261,
+   "new_tokens": 739,
+   "seconds": 2.6151397228240967
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1284,
+   "new_tokens": 62,
+   "seconds": 1.389169454574585
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 213,
+   "new_tokens": 57,
+   "seconds": 0.8527395725250244
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 319,
+   "new_tokens": 43,
+   "seconds": 0.981203556060791
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1384,
+   "new_tokens": 36,
+   "seconds": 0.6019563674926758
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1409,
+   "new_tokens": 83,
+   "seconds": 0.7766697406768799
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1403,
+   "new_tokens": 64,
+   "seconds": 3.953063488006592
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 669,
+   "new_tokens": 90,
+   "seconds": 0.9001648426055908
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 703,
+   "new_tokens": 48,
+   "seconds": 0.8200457096099854
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 5116,
+   "new_tokens": 738,
+   "seconds": 2.8262581825256348
+  }
+ ]
+}

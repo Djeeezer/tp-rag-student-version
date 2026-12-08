@@ -1,0 +1,31 @@
+{
+ "note": "La synthèse sur l'apprentissage d'états quantiques identifie un état quantique à partir d'observations, mais les extraits fournis ne précisent pas les observations exactes ni les détails de la méthode [réf:A_survey_on_the_complexity_of_learning_quantum_states/wright2016learn]. Le brevet européen EP0604687 identifie un caractère (lettres et chiffres) à partir d'un plan d'image de points d'image incluant un motif de caractère à reconnaître, en dérivant pour chaque point des données de distance vers un point de bordure le plus proche et, pour chaque point de référence, des données de direction de la bordure [brevet:EP0604687]. La reconnaissance s'effectue par comparaison avec des motifs similaires caractéristiques de caractères connus stockés dans un « dictionnaire », le caractère à reconnaître étant lu comme celui dont les motifs montrent la meilleure correspondance [brevet:EP0604687].",
+ "facts": {
+  "L'apprenant quantique reçoit des copies d'un état quantique inconnu et en produit une description": false,
+  "Pour un état quelconque de n qubits, le nombre de copies nécessaire est exponentiel en n": false,
+  "Le brevet EP0604687 reconnaît des caractères manuscrits ou imprimés": false,
+  "Le brevet calcule la distance de points de référence au point de contour le plus proche": true,
+  "Le brevet utilise aussi la direction du contour en ce point": true
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "La synthèse sur l'apprentissage d'états quantiques identifie un état quantique à partir d'observations, mais les extraits fournis ne précisent pas les observations exactes ni les détails de la méthode.",
+   "citation": "réf:A_survey_on_the_complexity_of_learning_quantum_states/wright2016learn",
+   "supported": true,
+   "reason": "Le texte source ne fournit que le titre et l'auteur de l'article (« How to learn a quantum state »), sans détails sur les observations ni sur la méthode, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Le brevet européen EP0604687 identifie un caractère (lettres et chiffres) à partir d'un plan d'image de points d'image incluant un motif de caractère à reconnaître, en dérivant pour chaque point des données de distance vers un point de bordure le plus proche et, pour chaque point de référence, des données de direction de la bordure.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte décrit la dérivation de données de distance D(RQ) et de direction H(RQ) pour des points de référence dans un plan d'image, ce qui correspond à l'identification d'un caractère à partir de ces données."
+  },
+  {
+   "phrase": "La reconnaissance s'effectue par comparaison avec des motifs similaires caractéristiques de caractères connus stockés dans un « dictionnaire », le caractère à reconnaître étant lu comme celui dont les motifs montrent la meilleure correspondance.",
+   "citation": "brevet:EP0604687",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement la reconnaissance par comparaison avec des motifs similaires de caractères connus stockés dans un « dictionnaire », où le caractère est lu comme celui dont les motifs montrent la meilleure correspondance."
+  }
+ ]
+}

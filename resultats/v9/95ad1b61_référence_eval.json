@@ -1,0 +1,55 @@
+{
+ "note": "Voici une note de synthèse basée sur les recherches effectuées.\n\n### Note de synthèse : La publication d'Ouyang et al. (2022) citée par les deux synthèses\n\nLa publication commune citée par la synthèse sur les questions-réponses complexes et la synthèse multi-agent est l'article intitulé **\"Training language models to follow instructions with human feedback\"** (Entraîner des modèles de langage à suivre des instructions avec des retours humains), écrit par Long Ouyang et ses collègues en 2022 [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022] [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n\n**Dans la synthèse sur les questions-réponses complexes (Complex QA) :**\nCette synthèse cite le travail d'Ouyang et al. pour illustrer l'approche appelée RLHF (*Reinforcement Learning with Human Feedback*) [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Elle met en évidence la performance remarquable du modèle InstructGPT (1.3B paramètres), qui est préféré dans 85% des cas par les humains par rapport au modèle GPT-3 (175B paramètres), bien que ce dernier soit plus de 100 fois plus volumineux [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. L'article est présenté comme une méthode clé pour captiver les intentions explicites (suivi des instructions) et implicites (utilité, véracité, absence de toxicité) des utilisateurs via des boucles de rétroaction humaine [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\n**Dans la synthèse multi-agent (MARL) :**\nCette synthèse mentionne le travail d'Ouyang et al. dans le contexte du traitement du langage naturel (NLP) pour souligner l'importance de réduire les sorties indésirables ou fausses produites par les grands modèles de langage [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10]. Elle décrit l'utilisation du RL avec retour humain pour affiner le modèle GPT-3 afin de créer \"InstructGPT\", en notant que cette approche vise à rapprocher les sorties des modèles de langage des intentions humaines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10].",
+ "facts": {
+  "Il s'agit d'Ouyang et al. (2022), Training language models to follow instructions with human feedback": true,
+  "La synthèse sur les questions-réponses cite cette publication 5 fois": false,
+  "La synthèse multi-agent cite cette publication 2 fois": false,
+  "Ouyang et al. ajustent GPT-3 par apprentissage avec retour humain pour réduire les sorties indésirables": true,
+  "Les réponses d'InstructGPT 1,3B, bien plus petit que GPT-3, sont préférées à 85 % par les humains": true
+ },
+ "precision": 0.5714285714285714,
+ "citations": [
+  {
+   "phrase": "La publication commune citée par la synthèse sur les questions-réponses complexes et la synthèse multi-agent est l'article intitulé **\"Training language models to follow instructions with human feedback\"** (Entraîner des modèles de langage à suivre des instructions avec des retours humains), écrit par Long Ouyang et ses collègues en 2022.",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022",
+   "supported": false,
+   "reason": "Le texte source confirme que l'article 'Training Language Models to Follow Instructions with Human Feedback' de Long Ouyang et al. (2022) est cité dans la synthèse sur les QA complexes et les architectures hybrides, mais il ne mentionne aucune synthèse multi-agent, ni ne confirme que cet article y est également cité."
+  },
+  {
+   "phrase": "La publication commune citée par la synthèse sur les questions-réponses complexes et la synthèse multi-agent est l'article intitulé **\"Training language models to follow instructions with human feedback\"** (Entraîner des modèles de langage à suivre des instructions avec des retours humains), écrit par Long Ouyang et ses collègues en 2022.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53",
+   "supported": false,
+   "reason": "Le texte source mentionne effectivement l'article 'Training language models to follow instructions with human feedback' (2022) de Long Ouyang et al., mais il ne fournit aucune information indiquant que cette publication est citée par une synthèse sur les questions-réponses complexes ou une synthèse multi-agent, ni qu'il s'agit d'une publication commune entre ces deux synthèses."
+  },
+  {
+   "phrase": "pour illustrer l'approche appelée RLHF (*Reinforcement Learning with Human Feedback*).",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": false,
+   "reason": "Le texte source mentionne explicitement le terme RLHF (reinforcement learning with human feedback) et décrit cette approche dans la section 8.2, mais l'affirmation est incomplète (elle se termine par un astérisque sans énoncer ce que RLHF illustre), ce qui ne permet pas de vérifier une affirmation complète."
+  },
+  {
+   "phrase": "Elle met en évidence la performance remarquable du modèle InstructGPT (1.3B paramètres), qui est préféré dans 85% des cas par les humains par rapport au modèle GPT-3 (175B paramètres), bien que ce dernier soit plus de 100 fois plus volumineux.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte source confirme explicitement que les réponses d'InstructGPT 1.3B, construit avec RLHF, sont préférées dans 85% des cas par les humains par rapport à GPT-3 175B, et que ce dernier est plus de 100 fois plus volumineux."
+  },
+  {
+   "phrase": "L'article est présenté comme une méthode clé pour captiver les intentions explicites (suivi des instructions) et implicites (utilité, véracité, absence de toxicité) des utilisateurs via des boucles de rétroaction humaine.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement que les intentions des utilisateurs sont explicites (suivi des instructions) et implicites (réponse utile, véridique, non biaisée, non toxique, non nuisible), et que l'approche RLHF vise à capturer ces retours via des boucles de rétroaction humaine pour maximiser la satisfaction de ces intentions."
+  },
+  {
+   "phrase": "dans le contexte du traitement du langage naturel (NLP) pour souligner l'importance de réduire les sorties indésirables ou fausses produites par les grands modèles de langage.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10",
+   "supported": true,
+   "reason": "Le texte mentionne explicitement Ouyang et al. [140] qui introduisent le RLHF pour affiner GPT-3 afin de réduire les sorties indésirables ('unwanted outputs') produites par les grands modèles de langage, ce qui correspond directement à l'affirmation."
+  },
+  {
+   "phrase": "Elle décrit l'utilisation du RL avec retour humain pour affiner le modèle GPT-3 afin de créer \"InstructGPT\", en notant que cette approche vise à rapprocher les sorties des modèles de langage des intentions humaines.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement qu'Ouyang et al. [140] introduisent le RL avec retour humain pour affiner GPT-3, proposer InstructGPT, et soulignent l'importance d'utiliser le retour humain pour rapprocher les sorties des grands modèles de langage des intentions humaines."
+  }
+ ]
+}

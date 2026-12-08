@@ -1,0 +1,298 @@
+{
+ "question": "Quelle publication sur le suivi d'instructions grâce au retour humain est citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent, et qu'en dit chacune ?",
+ "note": "**Note de synthèse**\n\nLa synthèse sur les questions-réponses complexes identifie les intentions des utilisateurs comme étant explicites d'un côté (suivi d'instructions, *following instructions*) et implicites de l'autre (réponse utile, véridique, non biaisée, non toxique, non nuisible), en citant la référence [32] parmi les sources [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Cette approche est associée au RLHF (*reinforcement learning with human feedback*), décrit comme une méthode permettant de capturer le retour explicite et implicite des utilisateurs et de maximiser la satisfaction de leurs intentions via des techniques d'apprentissage par renforcement [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La référence [32] correspond à S. McCandlish, C. Olah, B. Mann et J. Kaplan, « Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback », avril 2022 [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35].\n\nLa synthèse souligne que, comparé à GPT-3 avec 175 milliards de paramètres, le modèle InstructGPT de 1,3 milliard — soit plus de 100 fois plus petit — produit des réponses dont 85 % sont préférées par les humains grâce au RLHF [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La synthèse identifie trois limites à l'apprentissage par retour humain : le coût élevé de l'étiquetage manuel, les biais des étiqueteurs (par exemple des opinions politiques renforcées après un entraînement RLHF prolongé) et le problème de l'expertise spécifique requise pour certaines questions [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Pour le suivi d'instructions par ajustement fin (*instruction fine-tuning*), la synthèse mentionne les travaux de Chung et al. [90], démontrant la capacité à accroître le nombre de tâches, les capacités de raisonnement et les performances globales [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 22].\n\nConcernant la synthèse multi-agent, les résultats de recherche disponibles ne contiennent pas d'extrait de corps de texte liant spécifiquement la publication [32] à cette section ; seuls les résultats de recherche sur la synthèse sur les questions-réponses complexes et la section de bibliographie ont été fournis, ce qui ne permet pas de déterminer le contexte précis de son invocation dans la synthèse multi-agent.",
+ "consulted": [
+  "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Search the complex question answering synthesis for any publication about instruction following with human feedback (e.g., RLHF, reinforcement learning from human feedback, instruction tuning). List the full citation details (authors, title, year) and quote or summarize what the synthesis says about this publication."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Search the multi-agent synthesis for any publication about instruction following with human feedback (e.g., RLHF, reinforcement learning from human feedback, instruction tuning). List the full citation details (authors, title, year) and quote or summarize what the synthesis says about this publication."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Search the bibliography of the complex question answering synthesis for any reference related to instruction following with human feedback (e.g., RLHF, reinforcement learning from human feedback, instruction tuning). Provide the full reference details including authors, title, year, and citation count."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Search the bibliography of the multi-agent synthesis for any reference related to instruction following with human feedback (e.g., RLHF, reinforcement learning from human feedback, instruction tuning). Provide the full reference details including authors, title, year, and citation count."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following with human feedback (e.g., RLHF, reinforcement learning from human feedback, instruction tuning)'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following with human feedback (e.g., RLHF, reinforcement learning from human feedback, instruction tuning)', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({'query': 'instruction following with human feedback (e.g., RLHF, reinforcement learning from human feedback, instruction tuning)'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\nfrom task definition or data creation, to final answer assessment. We focus on the QA feedback loops. Human can explicitly validate, rank, correct, provide guidance for improvement, or implicitly rate via click-through. The outcome of each question expect the answer to best fit with the user’s intention [296]. Those intentions are explicit on one side (following instructions) and implicit on the other side (answer is helpful, truthful, not biased, nor toxic, nor harmful) [32, 297]. We therefore need to: • capture user rich explicit and implicit feedback through different human-in-the-loop input feedback. • estimate and maximize user explicit and implicit intentions satisfaction for each answer and also in total through diverse reinforcement learning (RL) techniques. This approach is often called RLHF (reinforcement learning with human feedback) [25, 32, 58, 193, 194, 225], it can be enhanced by an AI supervision process to better scale, reduce human workload and biases, this is\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]\nor evaluation is indirect (later reward). Reinforcement learning with human feedback is a key technique used to improve answer alignment to human requester expectations and values. For example a QA dialog system can generate possible responses to a user request, and then a human moderator provides feedback on which response is the best. This feedback is then used to uncover best factors leading to expected result and update the system policy so that it produces better responses in the future. This key element of fu\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\noften called RLHF (reinforcement learning with human feedback) [25, 32, 58, 193, 194, 225], it can be enhanced by an AI supervision process to better scale, reduce human workload and biases, this is illustrated in the figure 4. When compared to GPT-3 with 175B parameters, best in class language model in 2022, to model InstructGPT 1.3B more than 100 times smaller, prompt answers from this small model built with RLHF are 85% preferred by humans [58] . However, learning from human expertise has limits: (1) scaling cost selection: manual labeling of data is slow and expensive so maybe restricted to some wealthy organizations or labeled with less expertise. To highly reduce this, Su et al. [284] proposes vote-k an unsupervised graph-based selective annotation method yielding to drast reduction and more robust learning, Anthropic et al [25] introduce different supervised and RL techniques (SL-CAI and RL-CAI summarized to RLAIF (RL with AI feedback)) which can learn from far fewer labelers\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\nfrom task definition or data creation, to final answer assessment. We focus on the QA feedback loops. Human can explicitly validate, rank, correct, provide guidance for improvement, or implicitly rate via click-through. The outcome of each question expect the answer to best fit with the user’s intention [296]. Those intentions are explicit on one side (following instructions) and implicit on the other side (answer is helpful, truthful, not biased, nor toxic, nor harmful) [32, 297]. We therefore need to: • capt\n\nErreur lors de l'appel à list_articles : list_articles() got an unexpected keyword argument 'query'"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following human feedback RLHF reinforcement learning from human feedback instruction tuning'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction tuning instruction following language model fine-tuning'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'RLHF reinforcement learning human feedback alignment'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following human feedback publication citation authors title year'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction tuning Chung et al instruction fine-tuning'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'RLHF reinforcement learning human feedback Anthropic OpenAI'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\nfrom task definition or data creation, to final answer assessment. We focus on the QA feedback loops. Human can explicitly validate, rank, correct, provide guidance for improvement, or implicitly rate via click-through. The outcome of each question expect the answer to best fit with the user’s intention [296]. Those intentions are explicit on one side (following instructions) and implicit on the other side (answer is helpful, truthful, not biased, nor toxic, nor harmful) [32, 297]. We therefore need to: • capture user rich explicit and implicit feedback through different human-in-the-loop input feedback. • estimate and maximize user explicit and implicit intentions satisfaction for each answer and also in total through diverse reinforcement learni\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 22]\ndifferent skills. 5.4.3 Instruction fine-tuning [90, 92, 94] Recent work from Chung et al [90], additional to multi-task learning, demonstrates the capacity to highly increase the number of tasks, the reasoning capabilities and global performance by finetuning a pre-trained multi-task model with example with instructions. 5.4.4 Transfer learning, knowledge & domain adaptation, continual learning Those techniques leverage an already trained model which captured expected knowledge and/or logic for my target domain or application, which we then fine-tune using techniques explained above. This enables faster adaptation to target usage and allows to address a task even when there is not enough data available. Transfer learning could be further divided \n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\nfrom task definition or data creation, to final answer assessment. We focus on the QA feedback loops. Human can explicitly validate, rank, correct, provide guidance for improvement, or implicitly rate via click-through. The outcome of each question expect the answer to best fit with the user’s intention [296]. Those intentions are explicit on one side (following instructions) and implicit on the other side (answer is helpful, truthful, not biased, nor toxic, nor harmful) [32, 297]. We therefore need to: • capture user rich explicit and implicit feedback through different human-in-the-loop input feedback. • estimate and maximize user explicit and implicit intentions satisfaction for each answer and also in total through diverse reinforcement learni\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35]\nS. McCandlish, C. Olah, B. Mann, and J. Kaplan, “Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback,” Apr. 2022. [33] K. Mahowald, A. A. Ivanova, I. A. Blank, N. Kanwisher, J. B. Tenenbaum, and E. Fedorenko, “Dissociating language and thought in large language models: A cognitive perspective,” Jan. 2023. [34] Z. Ji, N. Lee, R. Frieske, T. Yu, D. Su, Y. Xu, E. Ishii, Y. Bang, W. Dai, A. Madotto, and P. Fung, “Survey of Hallucination in Natural Language Generation,” ACM Computing Surveys, p. 3571730, Nov. 2022. [35] OpenAI, “GPT-4 Technical Report,” 2023. [36] W. X. Zhao, J. Liu, R. Ren, and J.-R. Wen, “Dense Text Retrieval based on Pretrained Language Models: A Survey,” Nov. 2022. , Vol. 1, No. 1, Article . Pu\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 22]\ndifferent skills. 5.4.3 Instruction fine-tuning [90, 92, 94] Recent work from Chung et al [90], additional to multi-task learning, demonstrates the capacity to highly increase the number of tasks, the reasoning capabilities and global performance by finetuning a pre-trained multi-task model with example with instructions. 5.4.4 Transfer learning, knowledge & domain adaptation, continual learning Those techniques leverage an already trained model which captured expected knowledge and/or logic for my target domain or application, which we then fine-tune using techniques explained above. This enables faster adaptation to target usage and allows to address a task even when there is not enough data available. Transfer learning could be further divided \n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\nand more robust learning, Anthropic et al [25] introduce different supervised and RL techniques (SL-CAI and RL-CAI summarized to RLAIF (RL with AI feedback)) which can learn from far fewer labelers and generate higher quality labeling. (2) labeler biases: longer RLHF training can bias language model with stronger political views (e.g. gun rights, immigration) and desires to pursue specific goals (e.g. resource acquisition) and their preservation [298]. AI supervision from Anthropic [25] driven by principles could allow more controllable and transparent feedback behaviors. (3) expertise problem: even if same questions are challenged by different persons and agreed with majority, some questions may require specific expertise to be correctly analyzed"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'reinforcement learning from human feedback RLHF instruction tuning', 'article': 'complex question answering'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'instruction following human feedback', 'article': 'complex question answering'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'reinforcement learning from human feedback RLHF instruction tuning', 'article': 'multi-agent synthesis'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'instruction following human feedback', 'article': 'multi-agent synthesis'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse**\n\nLa publication citée à la fois dans le contexte des questions-réponses complexes et dans celui du multi-agent est celle référencée sous le numéro [32], dont la référence complète est : S. McCandlish, C. Olah, B. Mann, and J. Kaplan, « Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback », avril 2022 [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35].\n\nDans la synthèse sur les questions-réponses complexes, cette publication est citée en lien avec les intentions explicites et implicites des utilisateurs : les intentions explicites concernent le suivi d'instructions (*following instructions*) et les intentions implicites portent sur le fait que la réponse soit utile, véridique, non biaisée, non toxique et non nuisible [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Elle est également associée à l'approche RLHF (*reinforcement learning with human feedback*), décrite comme une méthode permettant de capturer le retour explicite et implicite des utilisateurs et de maximiser la satisfaction de leurs intentions via des techniques d'apprentissage par renforcement [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\nDans la synthèse multi-agent, la même publication apparaît dans la bibliographie sans qu'un extrait de corps de texte spécifique ne soit fourni dans les résultats de recherche disponibles, ce qui ne permet pas de déterminer avec certitude le contexte précis de son invocation dans cette section [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35].\n\nEnfin, la synthèse sur les questions-réponses complexes souligne les limites de l'apprentissage à partir de l'expertise humaine dans le cadre du RLHF : le coût élevé de l'étiquetage manuel, les biais des étiqueteurs (par exemple des opinions politiques renforcées) et le problème de l'expertise spécifique requise pour certaines questions [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].",
+   "consulted": [
+    "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « La publication citée à la fois dans le contexte des questions-réponses complexes et dans celui du multi-agent est celle référencée sous le numéro [32], dont la référence complète est : S. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Dans la synthèse multi-agent, la même publication apparaît dans la bibliographie sans qu'un extrait de corps de texte spécifique ne soit fourni dans les résultats de recherche disponibles, ce qui ne permet pas de déterminer avec certitude le contexte précis de son invocation dans cette section. » [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35] : Le texte source ne contient que la bibliographie (références [10] à [36]) sans aucun corps de texte ni section de synthèse multi-agent, rendant impossible la vérification de cette affirmation."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'multi-agent synthesis publication bibliography without specific text excerpt search results context invocation section', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey', 'page': '35'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 46]\nJiang, Y. Choi, and C. Bhagavatula, “Reinforced Clarification Question Generation with Defeasibility Rewards for Disambiguating Social and Moral Situations,” Dec. 2022. [300] X. Hu, Z. Wen, Y. Wang, X. Li, and G. de Melo, “Interactive Question Clarification in Dialogue via Reinforcement Learning,” Dec. 2020. [301] P. R. Philipp, “Decision-Making with Multi-Step Expert Advice on the Web,” 2019. [302] M. Deng, J. Wang, C.-P. Hsieh, Y. Wang, H. Guo, T. Shu, M. Song, E. P. Xing, and Z. Hu, “RLPrompt: Optimizing Discrete Text Prompts with Reinforcement Learning,” Oct. 2022. [303] E. Brooks, L. Walls, R. L. Lewis, and S. Singh, “In-Context Policy Iteration,” Oct. 2022. [304] K. Lee, L. Smith, A. Dragan, and P. Abbeel, “B-Pref: Benchmarking Preference-Based Reinforcement Learning,” arXiv:2111.03026 [cs], Nov. 2021. [305] D. Ribeiro, S. Wang, X. Ma, R. Dong, X. Wei, H. Zhu, X. Chen, Z. Huang, P. Xu, A. Arnold, and D. Roth, “Entailment Tree Explanations via Iterative Retrieval-Generation\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 40]\n40 Xavier Daull, Patrice Bellot, Emmanuel Bruno, Vincent Martin, and Elisabeth Murisasco [133] C. Zhang, J. Sedoc, L. F. D’Haro, R. Banchs, and A. Rudnicky, “Automatic Evaluation and Moderation of Open-domain Dialogue Systems,” Dec. 2021. [134] T. Khot, K. Richardson, D. Khashabi, and A. Sabharwal, “Learning to Solve Complex Tasks by Talking to Agents,” arXiv:2110.08542 [cs], Oct. 2021. [135] H. Kim, J. Hessel, L. Jiang, X. Lu, Y. Yu, P. Zhou, R. L. Bras, M. Alikhani, G. Kim, M. Sap, and Y. Choi, “SODA: Million-scale Dialogue Distillation with Social Commonsense Contextualization,” Dec. 2022. [136] G. Karadzhov, T. Stafford, and A. Vlachos, “DeliData: A dataset for deliberation in multi-party problem solving,” May 2022. [137] V. Jeronymo, L. Bonifacio, H. Abonizio, M. Fadaee, R. Lotufo, J. Zavrel, and R. Nogueira, “InPars-v2: Large Language Models as Efficient Dataset Generators for Information Retrieval,” Jan. 2023. [138] K. Lee, M.-W. Chang, and K. Toutanova, “Latent Retrieval for\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 40]\nJ. Ni, J. Lu, A. Bakalov, K. Guu, K. B. Hall, and M.-W. Chang, “Promptagator: Few-shot Dense Retrieval From 8 Examples,” Sep. 2022. [142] Y. Yu, C. Xiong, S. Sun, C. Zhang, and A. Overwijk, “COCO-DR: Combating Distribution Shifts in Zero-Shot Dense Retrieval with Contrastive an\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35]\nComplex QA & language models hybrid architectures, Survey 35 [10] BigScience et al., “BLOOM: A 176B-Parameter Open-Access Multilingual Language Model,” Dec. 2022. [11] BIG et al., “Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models,” Jun. 2022. [12] P. Frensch and J. Funke, Complex Problem Solving—The European Perspective, Jan. 1995. [13] A. Rogers, M. Gardner, and I. Augenstein, “QA Dataset Explosion: A Taxonomy of NLP Resources for Question Answering and Reading Comprehension,” ACM Computing Surveys, p. 3560260, Sep. 2022. [14] Y. Hao, H. Song, L. Dong, S. Huang, Z. Chi, W. Wang, S. Ma, and F. Wei, “Language Models are General-Purpose Interfaces,” Jun. 2022. [15] P. K. Choubey, A. R. Fabbri, J. Vig, C.-S. Wu, W. Liu, and N. F. Rajani, “CaPE: Contrastive Parameter Ensembling for Reducing Hallucination in Abstractive Summarization,” May 2022. [16] D. Ferrucci, E. Brown, J. Chu-Carroll, J. Fan, D. Gondek, A. Kalyanpur, A. Lally, J. W. Murdock, E. Nyberg, J. Prager, N. Schlaefer, and C. Welty, “Building Watson: An Overview of the DeepQA Project,” AI Magazine, vol. 31, pp. 59–79, Sep. 2010. [17] T. Lewis, v. W. Leandro, and W. Thomas, Natural Language Processing with Transformers_ Building Language Applications with Hugging Face, 2022. [18] J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, “BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,” May 2019. [19] Y. Liu, M. Ott, N. Goyal, J. Du, M. Joshi, D. Chen, O. Levy, M. Lewis, L. Zettlemoyer, and V. Stoyanov, “RoBERTa: A Robustly Optimized BERT Pretraining Approach,” Jul. 2019. [20] M. Zong and B. Krishnamachari, “A survey on GPT-3,” Dec. 2022. [21] C. Raffel, N. Shazeer, A. Roberts, K. Lee, S. Narang, M. Matena, Y. Zhou, W. Li, and P. J. Liu, “Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer,” Jul. 2020. [22] M. Lewis, Y. Liu, N. Goyal, M. Ghazvininejad, A. Mohamed, O. Levy, V. Stoyanov, and L. Zettlemoyer, “BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension,” Oct. 2019. [23] M. Zaheer, G. Guruganesh, A. Dubey, J. Ainslie, C. Alberti, S. Ontanon, P. Pham, A. Ravula, Q. Wang, L. Yang, and A. Ahmed, “Big Bird: Transformers for Longer Sequences,” Jan. 2021. [24] S. Ullrich and M. Geierhos, “Using Bloom’s Taxonomy to Classify Question Complexity,” in Proceedings of the Fou"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse**\n\nLa synthèse sur les questions-réponses complexes identifie les intentions des utilisateurs comme étant explicites d'un côté (suivi d'instructions, *following instructions*) et implicites de l'autre (réponse utile, véridique, non biaisée, non toxique, non nuisible), en citant la référence [32] parmi les sources [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Cette approche est associée au RLHF (*reinforcement learning with human feedback*), décrit comme une méthode permettant de capturer le retour explicite et implicite des utilisateurs et de maximiser la satisfaction de leurs intentions via des techniques d'apprentissage par renforcement [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La référence [32] correspond à S. McCandlish, C. Olah, B. Mann et J. Kaplan, « Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback », avril 2022 [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35].\n\nLa synthèse souligne que, comparé à GPT-3 avec 175 milliards de paramètres, le modèle InstructGPT de 1,3 milliard — soit plus de 100 fois plus petit — produit des réponses dont 85 % sont préférées par les humains grâce au RLHF [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La synthèse identifie trois limites à l'apprentissage par retour humain : le coût élevé de l'étiquetage manuel, les biais des étiqueteurs (par exemple des opinions politiques renforcées après un entraînement RLHF prolongé) et le problème de l'expertise spécifique requise pour certaines questions [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Pour le suivi d'instructions par ajustement fin (*instruction fine-tuning*), la synthèse mentionne les travaux de Chung et al. [90], démontrant la capacité à accroître le nombre de tâches, les capacités de raisonnement et les performances globales [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 22].\n\nConcernant la synthèse multi-agent, les résultats de recherche disponibles ne contiennent pas d'extrait de corps de texte liant spécifiquement la publication [32] à cette section ; seuls les résultats de recherche sur la synthèse sur les questions-réponses complexes et la section de bibliographie ont été fournis, ce qui ne permet pas de déterminer le contexte précis de son invocation dans la synthèse multi-agent.",
+   "consulted": [
+    "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 224,
+   "new_tokens": 273,
+   "seconds": 1.738924264907837
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 540,
+   "new_tokens": 45,
+   "seconds": 0.836759090423584
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 539,
+   "new_tokens": 37,
+   "seconds": 1.3904023170471191
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 551,
+   "new_tokens": 115,
+   "seconds": 2.1005043983459473
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 552,
+   "new_tokens": 115,
+   "seconds": 2.5010712146759033
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1513,
+   "new_tokens": 67,
+   "seconds": 0.8295576572418213
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1522,
+   "new_tokens": 63,
+   "seconds": 0.8306770324707031
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 678,
+   "new_tokens": 95,
+   "seconds": 1.3538947105407715
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 677,
+   "new_tokens": 376,
+   "seconds": 2.149585485458374
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3383,
+   "new_tokens": 98,
+   "seconds": 1.8652091026306152
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2634,
+   "new_tokens": 43,
+   "seconds": 3.821794033050537
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2375,
+   "new_tokens": 19,
+   "seconds": 0.7030642032623291
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 6513,
+   "new_tokens": 78,
+   "seconds": 0.9068784713745117
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 2295,
+   "new_tokens": 462,
+   "seconds": 2.394150972366333
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 2221,
+   "new_tokens": 72,
+   "seconds": 1.718886137008667
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1113,
+   "new_tokens": 63,
+   "seconds": 1.9821395874023438
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1095,
+   "new_tokens": 87,
+   "seconds": 0.9045848846435547
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 2249,
+   "new_tokens": 55,
+   "seconds": 1.90348482131958
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1113,
+   "new_tokens": 123,
+   "seconds": 1.7333674430847168
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 577,
+   "new_tokens": 62,
+   "seconds": 1.103868007659912
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2287,
+   "new_tokens": 51,
+   "seconds": 0.7075200080871582
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 4017,
+   "new_tokens": 319,
+   "seconds": 6.330918550491333
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 4881,
+   "new_tokens": 582,
+   "seconds": 3.6870839595794678
+  }
+ ]
+}

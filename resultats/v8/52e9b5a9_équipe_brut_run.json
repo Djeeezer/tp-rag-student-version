@@ -1,0 +1,285 @@
+{
+ "question": "Quelle est la référence la plus citée par la synthèse sur l'arrimage des conteneurs, quel rôle joue-t-elle, et comment le problème est-il décomposé ?",
+ "note": "# Note de synthèse — Référence la plus citée et décomposition du problème d'arrimage des conteneurs\n\n## Identification de l'article de synthèse\n\nL'article de synthèse identifié est le *Literature Survey on the Container Stowage Planning Problem*, rédigé par Jaike van Twillera, Agnieszka Sivertsenb, Dario Pacinoc et Rune Møller Jensena, affiliés respectivement à l'IT University of Copenhagen, Roskilde University et la Technical University of Denmark [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\n## Référence la plus citée\n\nLa référence la plus citée dans la bibliographie de cette synthèse est Pacino et al. (2011), intitulée *Fast generation of near-optimal plans for eco-efficient stowage of large container vessels*, par Pacino, Dario, Delgado, Alberto, Jensen, RM et Bebbington, Tom, citée 27 fois [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels].\n\n## Rôle de la référence Pacino et al. (2011)\n\nCette référence est explicitement associée à la figure 3 de la synthèse, qui illustre la décomposition hiérarchique du stowage planning en deux sous-problèmes : le Master Planning et le Slot Planning [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\n## Décomposition du problème\n\nLe problème global d'arrimage des conteneurs est décomposé en deux sous-problèmes hiérarchiques [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10] :\n\n1. **Le Master Planning Problem (MPP)** : il traite les contraintes et objectifs de haut niveau, tels que la distribution globale des poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Les conteneurs y sont souvent regroupés par poids et par type, et un plan maître est créé pour l'ensemble des ports du voyage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\n2. **Le Slot Planning Problem (SPP)** : il utilise le MPP comme entrée et, étant donné l'attribution de groupes de conteneurs à chaque bloc, assigne les conteneurs individuels aux emplacements (slots) du bloc pour chaque port séparément [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Cette assignation satisfait uniquement des contraintes de bas niveau, telles que les règles d'empilement, les contraintes de capacité et les contraintes de sur-stowage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. L'ensemble produit un plan d'arrimage complet pour le voyage multi-ports [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\nEn conclusion, la synthèse propose une définition représentative du problème fondée sur plusieurs années de collaborations académiques et industrielles, et formule une agenda de recherche pour chaque branche majeure : single-port planning, multi-port planning, master planning et slot planning [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36].",
+ "consulted": [
+  "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+  "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Find the scientific review or synthesis paper about container stowage (arrimage des conteneurs / container stowage planning). Identify the paper, its authors, and how the container stowage problem is decomposed into sub-problems or components."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Retrieve the bibliography of the scientific review on container stowage (container stowage planning / container loading). List the most cited references with their citation counts, authors, and titles, to identify which reference has the highest number of citations."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : For the most cited reference in the container stowage review's bibliography, provide full details: title, authors, year, journal or conference, and the exact citation count."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : In the container stowage review, identify which specific reference is described as the most cited or most important foundational work, and explain what role it plays in the context of the stowage problem (e.g., does it propose a model, an algorithm, a classification, or a benchmark?)."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container stowage planning problem decomposition'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container stowage planning review'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container stowage planning problem decomposition sub-problems', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]\nof the vessel (blocks). The idea is to address highlevel constraints and objectives, such as overall weight distribution, crane utilization, hatch cover moves, and cargo consolidation. Containers in the MPP are often grouped by their weights and types, and a master plan is created for all the ports in the voyage. The second sub-problem is called the Slot Planning Problem (SPP), which uses the MPP as input. Given the assignment of groups of containers to each block, the SPP assigns individual containers to slots in the block for every port separately. The assignment fulfills only low-level constraints, such as stacking rules, capacity constraints, and overstowage constraints. This results in a complete (multi-port) stowage plan. Figure 3: Hierarchical decomposition of stowage planning into master and slot planning from Pacino et al. (2011). Considering the above decomposition, we grouped the publications as follows: publications treating the full CSPP and publications focusing only on\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]\nLiterature Survey on the Container Stowage Planning Problem Jaike van Twillera, Agnieszka Sivertsenb, Dario Pacinoc,∗, Rune Møller Jensena aIT University of Copenhagen, Rued Langgaards Vej 7, Copenhagen, 2300, Denmark bRoskilde University, Universitetsvej 1, Roskilde, 4000, Denmark cTechnical University of Denmark, Bygningstorvet 116B, Kgs. Lyngby, 2800, Denmark Abstract Container shipping drives the global economy and is an eco-friendly mode of transportation. A key objective is to maximize the utilization \n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36]\nquay crane assignment and scheduling and container sequencing. 6. Conclusion This paper provides a review of the literature that studies the Container Stowage Planning Problem. The studies are summarized according to a classification scheme that outlines the fundamental characteristics of the problem and the applied solution approaches. As there is a lack of a common understanding of the problem characteristics, this paper provided a description of a representative problem definition based on several years of academic and industrial collaborations. In light of this definition, a research agenda is proposed for each of the major branches of research in the Container Stowage Planning Problem (single-port planning, multi-port planning, master planning, and slot planning). Moreover, this paper identifies, and in one case, provides publicly available benchmark sets in the hope that future research will make use of them as a reference point and a way to compare results. Where possible, these\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]\nLiterature Survey on the Container Stowage Planning Problem Jaike van Twillera, Agnieszka Sivertsenb, Dario Pacinoc,∗, Rune Møller Jensena aIT University of Copenhagen, Rued Langgaards Vej 7, Copenhagen, 2300, Denmark bRoskilde University, Universitetsvej 1, Roskilde, 4000, Denmark cTechnical University of Denmark, Bygningstorvet 116B, Kgs. Lyngby, 2800, Denmark Abstract Container shipping drives the global economy and is an eco-friendly mode of transportation. A key objective is to maximize the utilizatio\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]\nof the vessel (blocks). The idea is to address highlevel constraints and objectives, such as overall weight distribution, crane utilization, hatch cover moves, and cargo consolidation. Containers in the MPP are often grouped by their weights and types, and a master plan is created for all the ports in the voyage. The second sub-problem is called the Slot Planning Problem (SPP), which uses the MPP as input. Given the assignment of groups of containers to each block, the SPP assigns individual containers to slots in the block for every port separately. The assignment fulfills only low-level constraints, such as stacking rules, capacity constraints, and overstowage constraints. This results in a complete (multi-port) stowage plan. Figure 3: Hierarchical decomposition of stowage planning into master and slot planning from Pacino et al. (2011). Considering the above decomposition, we grouped the publications as follows: publications treating the full CSPP and publications focusing only on\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]\nLiterature Survey on the Container Stowage Planning Problem Jaike van Twillera, Agnieszka Sivertsenb, Dario Pacinoc,∗, Rune Møller Jensena aIT University of Copenhagen, Rued Langgaards Vej 7, Copenhagen, 2300, Denmark bRoskilde University, Universitetsvej 1, Roskilde, 4000, Denmark cTechnical University of Denmark, Bygningstorvet 116B, Kgs. Lyngby, 2800, Denmark Abstract Container shipping drives the global economy and is an eco-friendly mode of transportation. A key objective is to maximize the utilization "
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container stowage planning review'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Literature Survey on the Container Stowage Planning Problem', 'n': '10'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Franzkeit2020StowageReview] (2020) : Stowage Planning for Inland Container Vessels: A Literature Review ; Franzkeit, Janna and Schwientek, Anne and Jahn, Carlos [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Guilbert2010ContainerPlanning] (2010) : Container vessel stowage planning ; Guilbert, Nicolas and Paquin, Benoit [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Nugroho2004Case-basedShips] (2004) : Case-based stowage planning for container ships ; Nugroho, Setyo [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kaisar2006ATRANSPORTATION] (2006) : A STOWAGE PLANNING MODEL FOR MULTIPORT CONTAINER TRANSPORTATION ; Kaisar, Evangelos I. [cité 6 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Nan2011ContainerA1-250] (2011) : Container Stowage Planning for Mobile Harbor A1-250 ; Nan, Chunhua [cité 0 fois]\n\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels] (2011) : Fast generation of near-optimal plans for eco-efficient stowage of large container vessels ; Pacino, Dario and Delgado, Alberto and Jensen, RM and Bebbington, Tom [cité 27 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem] (2021) : A heuristic and a benchmark for the stowage planning problem ; Larsen, Rune and Pacino, Dario [cité 21 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm] (2021) : Solving the generalized multi-port container stowage planning problem by a matheuristic algorithm ; Parre n o-Torres, Consuelo and C alık, Hatice and Alvarez-Valdes, Ramon and Ruiz [cité 13 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays] (2012) : A Constraint Programming model for fast optimal stowage of container vessel bays ; Delgado, Alberto and Jensen, Rune Møller and Janstrup, Kira and Rose, Trine Høye [cité 12 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Ambrosino2004StowingProblem] (2004) : Stowing a containership: the master bay plan problem ; Ambrosino, Daniela and Sciomachen, Anna and Tanfani, Elena [cité 12 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation] (2002) : Stowage planning in maritime container transportation ; Kang, J-G and Kim, Y-D [cité 12 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Roberti2018APlans] (2018) : A decomposition method for finding optimal container stowage plans ; Roberti, R. and Pacino, D. [cité 11 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Avriel1998StowageShifts] (1998) : Stowage planning for container ships to reduce the number of shifts ; Avriel, Mordecai and Penn, Michal and Shpirer, Naomi and Witteboon, Smadar [cité 11 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno2016AProblem] (2016) : A GRASP algorithm for the container stowage slot planning problem ; Parre n o, Francisco and Pacino, Dario and Alvarez-Valdes, Ramon [cité 11 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Chao2021] (2021) : Minimizing overstowage in master bay plans of large container ships ; Chao, Shih Liang and Lin, Pi Hung [cité 11 fois]"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container stowage review'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Literature Survey on the Container Stowage Planning Problem', 'n': '10'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Franzkeit2020StowageReview] (2020) : Stowage Planning for Inland Container Vessels: A Literature Review ; Franzkeit, Janna and Schwientek, Anne and Jahn, Carlos [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Guilbert2010ContainerPlanning] (2010) : Container vessel stowage planning ; Guilbert, Nicolas and Paquin, Benoit [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Nugroho2004Case-basedShips] (2004) : Case-based stowage planning for container ships ; Nugroho, Setyo [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Nan2011ContainerA1-250] (2011) : Container Stowage Planning for Mobile Harbor A1-250 ; Nan, Chunhua [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Wei2009AStowage] (2009) : A new algorithm for container ship's stowage ; Wei, Jia Jun [cité 0 fois]\n\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels] (2011) : Fast generation of near-optimal plans for eco-efficient stowage of large container vessels ; Pacino, Dario and Delgado, Alberto and Jensen, RM and Bebbington, Tom [cité 27 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem] (2021) : A heuristic and a benchmark for the stowage planning problem ; Larsen, Rune and Pacino, Dario [cité 21 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm] (2021) : Solving the generalized multi-port container stowage planning problem by a matheuristic algorithm ; Parre n o-Torres, Consuelo and C alık, Hatice and Alvarez-Valdes, Ramon and Ruiz [cité 13 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays] (2012) : A Constraint Programming model for fast optimal stowage of container vessel bays ; Delgado, Alberto and Jensen, Rune Møller and Janstrup, Kira and Rose, Trine Høye [cité 12 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Ambrosino2004StowingProblem] (2004) : Stowing a containership: the master bay plan problem ; Ambrosino, Daniela and Sciomachen, Anna and Tanfani, Elena [cité 12 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation] (2002) : Stowage planning in maritime container transportation ; Kang, J-G and Kim, Y-D [cité 12 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Roberti2018APlans] (2018) : A decomposition method for finding optimal container stowage plans ; Roberti, R. and Pacino, D. [cité 11 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Avriel1998StowageShifts] (1998) : Stowage planning for container ships to reduce the number of shifts ; Avriel, Mordecai and Penn, Michal and Shpirer, Naomi and Witteboon, Smadar [cité 11 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno2016AProblem] (2016) : A GRASP algorithm for the container stowage slot planning problem ; Parre n o, Francisco and Pacino, Dario and Alvarez-Valdes, Ramon [cité 11 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Chao2021] (2021) : Minimizing overstowage in master bay plans of large container ships ; Chao, Shih Liang and Lin, Pi Hung [cité 11 fois]"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container stowage review most cited foundational work'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Botter and Brinati 1992 mathematical model origin stowage', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Avriel et al 1998 stowage planning model algorithm', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 pages\nA_survey_on_algebraic_dilatations : 33 pages\nA_survey_on_the_complexity_of_learning_quantum_states : 39 pages\nComplex_QA_and_language_models_hybrid_architectures_Survey : 47 pages\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 56 pages\nMacroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature : 109 pages\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 43 pages\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 5 pages\nSketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey : 9 pages\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36]\nquay crane assignment and scheduling and container sequencing. 6. Conclusion This paper provides a review of the literature that studies the Container Stowage Planning Problem. The studies are summarized according to a classification scheme that outlines the fundamental characteristics of the problem and the applied solution approaches. As there is a lack of a common understanding of the problem characteristics, this paper provided a description of a representative problem definition based on several years of academic and industrial collaborations. In light of this definition, a research agenda is proposed for each of the major branches of research in the Container Stowage Planning Problem (single-port planning, multi-port planning, master planning, and slot planning). Moreover, this paper identifies, and in one case, provides publicly available benchmark sets in the hope that future research will make use of them as a reference point and a way to compare results. Where possible, these\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 55]\nI., Roach, P., Ware, J., 2001. Container stowage pre-planning: using search to generate soluti\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 48]\nMoretti, A.C., 2018. Solving the 3D stowage planning problem integrated with the quay crane scheduling problem by representation by rules and genetic algorithm. Applied Soft Computing Journal 65, 495–516. doi:10.1016/j.asoc.2018. 01.006. Bilican, M.S., Evren, R., Karatas, M., 2020. A Mathematical Model and Two-Stage Heuristic for the Container Stowage Planning Problem with Stability Parameters. IEEE Access 8, 113392–113413. doi:10.1109/ ACCESS.2020.3003557. Botter, R., Brinati, M., 1992. Stowage container planning: a model for getting an optimal solution. Computer Applications in Automation of Shipyard Operation and Ship Design VII, 217–228. Chang, Y., Hamedi, M., Haghani, A., 2022. Solving integrated problem of stowage planning with crane split by an improved genetic algorithm based on novel encoding mode. Measurement and Control URL: , doi:10.1177/ 00202940221097981. Chao, S.L., Lin, P.H., 2021. Minimizing overstowage in master bay plans of large container ships. Maritime Economics\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 30]\nthe effects of different lashing models are yet to be investigated. In addition, a substantial b\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 48]\nAvriel, M., Penn, M., Shpirer, N., Witteboon, S., 1998. Stowage planning for container ships to reduce the number of shifts. Annals of Operations Research 76, 55–71. URL: . Aye, W.C., Low, M.Y.H., Ying, H.S., Jing, H.W., Fan, L., Min, Z., 2010. Visualization and simulation tool for automated stowage plan generation system. Proceedings of the International MultiConference of Engineers and Computer Scientists 2010, IMECS 2010 II, 1013–1019. Azevedo, A., Cassilda Maria, R., de Sena, G.J., Chaves, A.A., Neto, L.L.S., Moretti, A.C., 2014. Solving the 3D container ship loading planning problem by representation by rules and meta-heuristics. International Journal of Data Analysis Techniques and Strategies 6, 228–260. doi:10.1504/IJDATS.2014.063060. Azevedo, A.T., de Salles Neto, L.L., Chaves, A.A., Moretti, A.C., 2018. Solving the 3D stowage planning problem integrated with the quay crane scheduling problem by representation by rules and genetic algorithm. Applied Soft Computing Journal 65,\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 16]\nrestows (e.g., Avriel et al. (1998); Ding and Chou (2015); Roberti and Pacino (2018)), and not a"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse — Référence la plus citée et décomposition du problème d'arrimage des conteneurs\n\n## Identification de l'article de synthèse\n\nL'article de synthèse identifié est le *Literature Survey on the Container Stowage Planning Problem*, rédigé par Jaike van Twillera, Agnieszka Sivertsenb, Dario Pacinoc et Rune Møller Jensenena, affiliés respectivement à l'IT University of Copenhagen, Roskilde University et la Technical University of Denmark [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\n## Référence la plus citée\n\nLa référence la plus citée dans la bibliographie de cette synthèse est Pacino et al. (2011), intitulée *Fast generation of near-optimal plans for eco-efficient stowage of large container vessels*, par Pacino, Dario, Delgado, Alberto, Jensen, RM et Bebbington, Tom, citée 27 fois [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels].\n\n## Rôle de la référence Pacino et al. (2011)\n\nCette référence joue un rôle fondamental dans la décomposition hiérarchique du problème d'arrimage. Elle est explicitement associée à la figure 3 de la synthèse, qui illustre la décomposition hiérarchique du stowage planning en deux sous-problèmes : le Master Planning et le Slot Planning [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\n## Décomposition du problème\n\nLe problème global d'arrimage des conteneurs est décomposé en deux sous-problèmes hiérarchiques [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10] :\n\n1. **Le Master Planning Problem (MPP)** : il traite les contraintes et objectifs de haut niveau, tels que la distribution globale des poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Les conteneurs y sont souvent regroupés par poids et par type, et un plan maître est créé pour l'ensemble des ports du voyage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\n2. **Le Slot Planning Problem (SPP)** : il utilise le MPP comme entrée et, étant donné l'attribution de groupes de conteneurs à chaque bloc, assigne les conteneurs individuels aux emplacements (slots) du bloc pour chaque port séparément [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Cette assignation satisfait uniquement des contraintes de bas niveau, telles que les règles d'empilement, les contraintes de capacité et les contraintes de sur-stowage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. L'ensemble produit un plan d'arrimage complet pour le voyage multi-ports [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\nEn conclusion, la synthèse propose une définition représentative du problème fondée sur plusieurs années de collaborations académiques et industrielles, et formule une agenda de recherche pour chaque branche majeure : single-port planning, multi-port planning, master planning et slot planning [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36].",
+   "consulted": [
+    "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+    "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « La référence la plus citée dans la bibliographie de cette synthèse est Pacino et al. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Cette référence joue un rôle fondamental dans la décomposition hiérarchique du problème d'arrimage. »"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse — Référence la plus citée et décomposition du problème d'arrimage des conteneurs\n\n## Identification de l'article de synthèse\n\nL'article de synthèse identifié est le *Literature Survey on the Container Stowage Planning Problem*, rédigé par Jaike van Twillera, Agnieszka Sivertsenb, Dario Pacinoc et Rune Møller Jensena, affiliés respectivement à l'IT University of Copenhagen, Roskilde University et la Technical University of Denmark [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\n## Référence la plus citée\n\nLa référence la plus citée dans la bibliographie de cette synthèse est Pacino et al. (2011), intitulée *Fast generation of near-optimal plans for eco-efficient stowage of large container vessels*, par Pacino, Dario, Delgado, Alberto, Jensen, RM et Bebbington, Tom, citée 27 fois [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels].\n\n## Rôle de la référence Pacino et al. (2011)\n\nCette référence est explicitement associée à la figure 3 de la synthèse, qui illustre la décomposition hiérarchique du stowage planning en deux sous-problèmes : le Master Planning et le Slot Planning [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\n## Décomposition du problème\n\nLe problème global d'arrimage des conteneurs est décomposé en deux sous-problèmes hiérarchiques [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10] :\n\n1. **Le Master Planning Problem (MPP)** : il traite les contraintes et objectifs de haut niveau, tels que la distribution globale des poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Les conteneurs y sont souvent regroupés par poids et par type, et un plan maître est créé pour l'ensemble des ports du voyage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\n2. **Le Slot Planning Problem (SPP)** : il utilise le MPP comme entrée et, étant donné l'attribution de groupes de conteneurs à chaque bloc, assigne les conteneurs individuels aux emplacements (slots) du bloc pour chaque port séparément [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Cette assignation satisfait uniquement des contraintes de bas niveau, telles que les règles d'empilement, les contraintes de capacité et les contraintes de sur-stowage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. L'ensemble produit un plan d'arrimage complet pour le voyage multi-ports [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\nEn conclusion, la synthèse propose une définition représentative du problème fondée sur plusieurs années de collaborations académiques et industrielles, et formule une agenda de recherche pour chaque branche majeure : single-port planning, multi-port planning, master planning et slot planning [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36].",
+   "consulted": [
+    "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+    "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 221,
+   "new_tokens": 256,
+   "seconds": 1.6731739044189453
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 536,
+   "new_tokens": 56,
+   "seconds": 0.729961633682251
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 536,
+   "new_tokens": 60,
+   "seconds": 0.8661558628082275
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 911,
+   "new_tokens": 46,
+   "seconds": 0.6125655174255371
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 544,
+   "new_tokens": 77,
+   "seconds": 1.6969518661499023
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1756,
+   "new_tokens": 286,
+   "seconds": 1.4087750911712646
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 549,
+   "new_tokens": 51,
+   "seconds": 4.610193729400635
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 935,
+   "new_tokens": 45,
+   "seconds": 0.9978733062744141
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2344,
+   "new_tokens": 60,
+   "seconds": 0.5927820205688477
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2197,
+   "new_tokens": 176,
+   "seconds": 1.4385766983032227
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 4789,
+   "new_tokens": 145,
+   "seconds": 1.46970796585083
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3321,
+   "new_tokens": 611,
+   "seconds": 4.259401082992554
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1782,
+   "new_tokens": 1125,
+   "seconds": 8.057256937026978
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 5162,
+   "new_tokens": 798,
+   "seconds": 3.9383907318115234
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 540,
+   "new_tokens": 65,
+   "seconds": 0.907656192779541
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 231,
+   "new_tokens": 54,
+   "seconds": 0.7616469860076904
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 630,
+   "new_tokens": 64,
+   "seconds": 1.8027355670928955
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 612,
+   "new_tokens": 68,
+   "seconds": 1.3392231464385986
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 629,
+   "new_tokens": 66,
+   "seconds": 0.8727307319641113
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 615,
+   "new_tokens": 50,
+   "seconds": 0.7444226741790771
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 642,
+   "new_tokens": 80,
+   "seconds": 1.6100397109985352
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 620,
+   "new_tokens": 53,
+   "seconds": 0.6782388687133789
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 603,
+   "new_tokens": 50,
+   "seconds": 2.1552956104278564
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 408,
+   "new_tokens": 66,
+   "seconds": 1.8024840354919434
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 6053,
+   "new_tokens": 777,
+   "seconds": 13.912441968917847
+  }
+ ]
+}

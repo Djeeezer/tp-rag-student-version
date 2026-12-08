@@ -1,0 +1,80 @@
+{
+ "question": "Quels brevets du corpus relèvent de la biologie moléculaire ou du génie génétique ?",
+ "note": "# Note de synthèse : Brevets du corpus relevant de la biologie moléculaire ou du génie génétique\n\nParmi les 25 brevets du corpus, cinq relèvent explicitement de la biologie moléculaire ou du génie génétique.\n\n**1. EP0600893 – « Gene expression in Bacilli »**\nCe brevet concerne l'expression génique chez les bactéries du genre *Bacillus*. Il utilise des vecteurs d'expression, définis comme des constructions en ADN contenant une séquence d'ADN liée à des séquences de contrôle [brevet:EP0600893]. Le brevet mentionne les techniques du génie génétique permettant de cloner et d'exprimer un gène d'une autre espèce dans *B. subtilis* [brevet:EP0600893]. L'invention repose sur des combinaisons synergiques de mutations dans des gènes régulateurs pour augmenter l'expression d'enzymes [brevet:EP0600893].\n\n**2. EP0600877 – « Selection of ribozymes that efficiently cleave target RNA »**\nCe brevet décrit une méthode de sélection de ribozymes, c'est-à-dire des ARN catalytiques capables de cliver des ARN messagers [brevet:EP0600877]. La méthode implique des vecteurs encodant des ribozymes mutants et une sélection cellulaire basée sur la survie dépendante du clivage de la structure en épingle à cheveux de l'ARN messager [brevet:EP0600877]. Le processus mimique l'évolution des gènes dans la nature par des cycles successifs de mutation et de sélection [brevet:EP0600877].\n\n**3. EP0668908 – « Specific DNA sequences of a nematode... »**\nCe brevet porte sur des séquences d'ADN spécifiques de nématodes utilisées pour le diagnostic d'infection [brevet:EP0668908]. Il revendique l'utilisation du gène de la β-tubuline ou d'une partie de ce gène comme sonde oligonucléotidique et/ou amorce [brevet:EP0668908]. La méthode comprend des étapes d'amplification de l'ADN de nématode et d'hybridation sur membrane de nylon [brevet:EP0668908].\n\n**4. EP0636181 – « Use of a gene encoding oxalate oxidase for the transformation of plants »**\nCe brevet concerne le génie génétique végétal. Il décrit une méthode pour conférer à une plante la capacité de dégrader l'oxalate par insertion dans le génome de la plante, par transformation génétique, d'un gène codant une oxalate oxydase [brevet:EP0636181]. Le brevet revendique également une plante ou une cellule végétale ayant intégré de manière stable ce gène dans son génome par transformation [brevet:EP0636181].\n\n**5. EP0600865 – « Xylanase production »**\nCe brevet traite de la production de xylanase par génie génétique. Il revendique du matériel ADN recombinant comprenant une séquence nucléotidique encodant au moins une forme de maturation de xylanase [brevet:EP0600865]. Le brevet couvre des cellules transformées capables d'exprimer ce matériel ADN recombinant et de sécréter la xylanase mature [brevet:EP0600865].\n\nCes cinq brevets partagent des éléments communs du génie génétique : l'usage de vecteurs ou d'ADN recombinant, des techniques de transformation cellulaire, et des séquences d'ADN spécifiques codant des protéines ou ARN d'intérêt.",
+ "consulted": [
+  "brevet:EP0600865",
+  "brevet:EP0600877",
+  "brevet:EP0600893",
+  "brevet:EP0619020",
+  "brevet:EP0636181",
+  "brevet:EP0668908"
+ ],
+ "trace": [
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_patents({'query': 'gene expression recombinant DNA vector', 'patent': 'EP0600893'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_patents({'query': 'ribozyme RNA cleavage selection', 'patent': 'EP0600877'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_patents({'query': 'DNA sequence nematode diagnosis', 'patent': 'EP0668908'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_patents({'query': 'gene oxalate oxidase plant transformation', 'patent': 'EP0636181'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_patents({'query': 'xylanase production recombinant', 'patent': 'EP0600865'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_patents({'query': 'recombinant DNA expression vector host cell', 'patent': 'EP0619020'})"
+  },
+  {
+   "agent": "référence",
+   "event": "note",
+   "detail": "# Note de synthèse : Brevets du corpus relevant de la biologie moléculaire ou du génie génétique\n\nParmi les 25 brevets du corpus, cinq relèvent explicitement de la biologie moléculaire ou du génie génétique.\n\n**1. EP0600893 – « Gene expression in Bacilli »**\nCe brevet concerne l'expression génique chez les bactéries du genre *Bacillus*. Il utilise des vecteurs d'expression, définis comme des constructions en ADN contenant une séquence d'ADN liée à des séquences de contrôle [brevet:EP0600893]. Le brevet mentionne les techniques du génie génétique permettant de cloner et d'exprimer un gène d'une autre espèce dans *B. subtilis* [brevet:EP0600893]. L'invention repose sur des combinaisons synergiques de mutations dans des gènes régulateurs pour augmenter l'expression d'enzymes [brevet:EP0600893].\n\n**2. EP0600877 – « Selection of ribozymes that efficiently cleave target RNA »**\nCe brevet décrit une méthode de sélection de ribozymes, c'est-à-dire des ARN catalytiques capables de cliver des ARN messagers [brevet:EP0600877]. La méthode implique des vecteurs encodant des ribozymes mutants et une sélection cellulaire basée sur la survie dépendante du clivage de la structure en épingle à cheveux de l'ARN messager [brevet:EP0600877]. Le processus mimique l'évolution des gènes dans la nature par des cycles successifs de mutation et de sélection [brevet:EP0600877].\n\n**3. EP0668908 – « Specific DNA sequences of a nematode... »**\nCe brevet porte sur des séquences d'ADN spécifiques de nématodes utilisées pour le diagnostic d'infection [brevet:EP0668908]. Il revendique l'utilisation du gène de la β-tubuline ou d'une partie de ce gène comme sonde oligonucléotidique et/ou amorce [brevet:EP0668908]. La méthode comprend des étapes d'amplification de l'ADN de nématode et d'hybridation sur membrane de nylon [brevet:EP0668908].\n\n**4. EP0636181 – « Use of a gene encoding oxalate oxidase for the transformation of plants »**\nCe brevet concerne le génie génétique végétal. Il décrit une méthode pour conférer à une plante la capacité de dégrader l'oxalate par insertion dans le génome de la plante, par transformation génétique, d'un gène codant une oxalate oxydase [brevet:EP0636181]. Le brevet revendique également une plante ou une cellule végétale ayant intégré de manière stable ce gène dans son génome par transformation [brevet:EP0636181].\n\n**5. EP0600865 – « Xylanase production »**\nCe brevet traite de la production de xylanase par génie génétique. Il revendique du matériel ADN recombinant comprenant une séquence nucléotidique encodant au moins une forme de maturation de xylanase [brevet:EP0600865]. Le brevet couvre des cellules transformées capables d'exprimer ce matériel ADN recombinant et de sécréter la xylanase mature [brevet:EP0600865].\n\nCes cinq brevets partagent des éléments communs du génie génétique : l'usage de vecteurs ou d'ADN recombinant, des techniques de transformation cellulaire, et des séquences d'ADN spécifiques codant des protéines ou ARN d'intérêt."
+  }
+ ],
+ "usage": [
+  {
+   "agent": "référence",
+   "prompt_tokens": 1144,
+   "new_tokens": 15,
+   "seconds": 2.151805877685547
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 2406,
+   "new_tokens": 448,
+   "seconds": 2.952759265899658
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 5528,
+   "new_tokens": 56,
+   "seconds": 1.5041089057922363
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 5922,
+   "new_tokens": 877,
+   "seconds": 8.224582433700562
+  }
+ ]
+}

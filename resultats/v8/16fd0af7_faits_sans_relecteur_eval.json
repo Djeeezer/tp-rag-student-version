@@ -1,0 +1,43 @@
+{
+ "note": "# Note de synthèse — Brevets relevant de la biologie moléculaire ou du génie génétique\n\nCinq brevets du corpus ont été identifiés comme relevant de la biologie moléculaire ou du génie génétique.\n\n**1. EP0600893 — « GENE EXPRESSION IN BACILLI »**\nCe brevet porte sur l'expression de gènes dans des bactéries du genre *Bacillus*, ce qui relève directement de la biologie moléculaire et du génie génétique [brevet:EP0600893].\n\n**2. EP0600877 — « SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA »**\nCe brevet concerne la sélection de ribozymes capables de cliver de l'ARN cible, un sujet central de la biologie moléculaire involving catalyse ARN et ARN recombinant [brevet:EP0600877].\n\n**3. EP0668908 — « SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE »**\nCe brevet décrit des séquences d'ADN spécifiques utilisées pour le diagnostic d'infection par un nématode, relevant du séquençage d'ADN et de la biologie moléculaire appliquée [brevet:EP0668908].\n\n**4. EP0636181 — « USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS »**\nCe brevet traite de l'utilisation d'un gène encodant l'oxalate oxydase pour la transformation de plantes, ce qui relève du génie génétique et de la transgenèse végétale [brevet:EP0636181].\n\n**5. EP0600865 — « XYLANASE PRODUCTION »**\nCe brevet concerne la production de xylanase, une enzyme dont la production implique typiquement des techniques d'expression de gènes ou de biologie moléculaire pour la production protéique [brevet:EP0600865].\n\n**Remarque :** Le corpus ne comporte pas d'information supplémentaire (titrulaires, revendications détaillées, dates de dépôt) permettant d'enrichir cette analyse au-delà des éléments résumés ci-dessus.",
+ "facts": {
+  "Expression de gènes chez les bacilles (EP0600893)": true,
+  "Sélection de ribozymes (EP0600877)": true,
+  "Séquences d'ADN de nématode pour le diagnostic (EP0668908)": true,
+  "Gène de l'oxalate oxydase chez les plantes (EP0636181)": true,
+  "Production de xylanase (EP0600865)": true
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "Ce brevet porte sur l'expression de gènes dans des bactéries du genre *Bacillus*, ce qui relève directement de la biologie moléculaire et du génie génétique.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte décrit explicitement une invention concernant un Bacillus capable de hyperproduire une enzyme grâce à des gènes régulateurs mutés, des vecteurs et des séquences d'expression, ce qui relève directement de la biologie moléculaire et du génie génétique."
+  },
+  {
+   "phrase": "Ce brevet concerne la sélection de ribozymes capables de cliver de l'ARN cible, un sujet central de la biologie moléculaire involving catalyse ARN et ARN recombinant.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement un brevet portant sur le criblage (screening) de ribozymes pour déterminer lesquels sont les plus efficaces pour cliver un ARN cible, ce qui correspond directement à la sélection de ribozymes capables de cliver l'ARN cible, relevant de la catalyse ARN et des techniques de biologie moléculaire."
+  },
+  {
+   "phrase": "Ce brevet décrit des séquences d'ADN spécifiques utilisées pour le diagnostic d'infection par un nématode, relevant du séquençage d'ADN et de la biologie moléculaire appliquée.",
+   "citation": "brevet:EP0668908",
+   "supported": true,
+   "reason": "Le texte source décrit des primers (séquences d'ADN) ciblant la β-tubuline de H. contortus (un nématode parasitaire), ce qui correspond à l'utilisation de séquences d'ADN spécifiques pour le diagnostic d'infection par un nématode, relevant du séquençage d'ADN et de la biologie moléculaire appliquée."
+  },
+  {
+   "phrase": "Ce brevet traite de l'utilisation d'un gène encodant l'oxalate oxydase pour la transformation de plantes, ce qui relève du génie génétique et de la transgenèse végétale.",
+   "citation": "brevet:EP0636181",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement une méthode consistant à insérer par transformation génétique dans le génome d'une plante un gène encodant l'oxalate oxydase, ce qui correspond précisément au génie génétique et à la transgenèse végétale mentionnés dans l'affirmation."
+  },
+  {
+   "phrase": "Ce brevet concerne la production de xylanase, une enzyme dont la production implique typiquement des techniques d'expression de gènes ou de biologie moléculaire pour la production protéique.",
+   "citation": "brevet:EP0600865",
+   "supported": true,
+   "reason": "Le texte décrit explicitement l'identification et le clonage du gène xylA encodant une xylanase, la transformation de cellules hôtes pour l'expression de ce gène, et l'utilisation de matériel ADN recombinant pour produire la xylanase à échelle commerciale, ce qui relève bien des techniques d'expression génique et de biologie moléculaire pour la production protéique."
+  }
+ ]
+}

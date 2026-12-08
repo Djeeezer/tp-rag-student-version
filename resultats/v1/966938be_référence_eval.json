@@ -1,0 +1,12 @@
+{
+ "note": "<tool_call>\n<function=search_articles><parameter=query>controller attacks SD-SG defense</parameter><parameter=source>A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques</parameter></function>\n</tool_call>",
+ "facts": {
+  "Les attaques par déni de service distribué (DDoS) menacent ces réseaux": true,
+  "L'injection de fausses données menace ces réseaux": true,
+  "Le contrôleur SDN est un point de défaillance unique": true,
+  "Le brevet EP0605418 contrôle l'accès avec une carte lisible par machine et un code secret (PIN) ou un mot de passe": false,
+  "Rehmani et al. ont publié une synthèse sur la communication des réseaux intelligents fondée sur le SDN": true
+ },
+ "precision": 0.0,
+ "citations": []
+}

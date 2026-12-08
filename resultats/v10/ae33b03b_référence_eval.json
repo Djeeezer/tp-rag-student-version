@@ -1,0 +1,58 @@
+{
+ "note": "Oui, le corpus contient à la fois un article et un brevet qui traitent de la mesure de la pression dans le corps humain.\n\nL'article, \"A Survey on Blood Pressure Measurement Technologies\", se concentre sur les technologies de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 2]. Il décrit des méthodes invasives, où un capteur est inséré dans un vaisseau sanguin via un cathéter pour mesurer la pression artérielle ou veineuse, ainsi que des méthodes non invasives, principalement par l'utilisation d'un brassard (cuff) appliqué sur une extrémité du corps (bras, poignet ou jambe) pour bloquer temporairement le flux sanguin, puis dégonflé lentement pour déterminer la pression systolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\nLe brevet, EP0615422, décrit spécifiquement un appareil pour déterminer la pression moyenne de l'oreillette gauche (left atrial pressure) [brevet:EP0615422]. Pour ce faire, il utilise une sonde munie d'un ballonnet gonflable (inflatable balloon) qui est insérée dans l'œsophage, un organe situé juste à côté de l'oreillette gauche du cœur [brevet:EP0615422]. Le principe repose sur le fait que la paroi externe de l'oreillette gauche est en contact direct avec la paroi externe de l'œsophage [brevet:EP0615422]. Le ballonnet est progressivement gonflé et l'appareil mesure les oscillations de la pression au sein du ballonnet provoquées par les battements de l'oreillette gauche [brevet:EP0615422]. La pression moyenne de l'oreillette gauche est déterminée lorsque l'amplitude de ces oscillations atteint un pic, selon un principe oscillométrique [brevet:EP0615422]. De plus, l'appareil peut filtrer les oscillations causées par la respiration pour ne conserver que celles liées à la pression cardiaque [brevet:EP0615422].\n\nEn résumé, si l'article couvre de manière générale la mesure de la pression artérielle (via des cathéters intravasaux/extra-vasculaires ou des brassards externes), le brevet se focalise sur une méthode non invasive mais interne, utilisant un ballonnet œsophagien pour capter mécaniquement la pression cardiaque de l'oreillette gauche par détection d'oscillations.",
+ "facts": {
+  "La synthèse porte sur la mesure de la pression artérielle et ses biais": true,
+  "Le brevet EP0615422 porte sur un appareil de mesure de la pression auriculaire (atrial pressure)": true
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "L'article, \"A Survey on Blood Pressure Measurement Technologies\", se concentre sur les technologies de mesure de la pression artérielle.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 2",
+   "supported": true,
+   "reason": "Le titre du texte mentionne explicitement 'SOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES' et le contenu aborde la physiologie de la pression artérielle et les technologies de mesure, ce qui est cohérent avec un article intitulé 'A Survey on Blood Pressure Measurement Technologies' se concentrant sur les technologies de mesure de la pression artérielle."
+  },
+  {
+   "phrase": "Il décrit des méthodes invasives, où un capteur est inséré dans un vaisseau sanguin via un cathéter pour mesurer la pression artérielle ou veineuse, ainsi que des méthodes non invasives, principalement par l'utilisation d'un brassard (cuff) appliqué sur une extrémité du corps (bras, poignet ou jambe) pour bloquer temporairement le flux sanguin, puis dégonflé lentement pour déterminer la pression systolique.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte décrit effectivement les méthodes invasives (cathéter inséré dans un vaisseau, capteur intravasculaire ou extravasculaire pour mesurer la pression artérielle et veineuse) et les méthodes non invasives par brassard appliqué sur une extrémité (bras, poignet ou jambe) pour bloquer temporairement le flux sanguin puis dégonflé lentement pour déterminer la pression systolique et diastolique."
+  },
+  {
+   "phrase": "Le brevet, EP0615422, décrit spécifiquement un appareil pour déterminer la pression moyenne de l'oreillette gauche (left atrial pressure).",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement l'invention comme portant sur la détermination de la pression moyenne de l'oreillette gauche (mean left atrial blood pressure) et mentionne un dispositif à balloon œsophagien, ce qui correspond à l'affirmation."
+  },
+  {
+   "phrase": "Pour ce faire, il utilise une sonde munie d'un ballonnet gonflable (inflatable balloon) qui est insérée dans l'œsophage, un organe situé juste à côté de l'oreillette gauche du cœur.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement une sonde de détection (24) comprenant un ballonnet gonflable (inflatable balloon) insérée dans l'œsophage (26) adjacent l'oreillette gauche (left atrium 28), ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Le principe repose sur le fait que la paroi externe de l'oreillette gauche est en contact direct avec la paroi externe de l'œsophage.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que « the outer wall of the left atrium 28 is adjacent and essentially in direct contact with the outer wall of the esophagus 26 », ce qui confirme que le principe repose sur ce contact direct entre les parois externes de l'oreillette gauche et de l'œsophage."
+  },
+  {
+   "phrase": "Le ballonnet est progressivement gonflé et l'appareil mesure les oscillations de la pression au sein du ballonnet provoquées par les battements de l'oreillette gauche.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement que le ballonnet est progressivement gonflé et que les oscillations de pression au sein du ballonnet sont provoquées par la pression de l'oreillette gauche (ainsi que par les ondes respiratoires), ce qui correspond à l'affirmation."
+  },
+  {
+   "phrase": "La pression moyenne de l'oreillette gauche est déterminée lorsque l'amplitude de ces oscillations atteint un pic, selon un principe oscillométrique.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la pression moyenne de l'oreillette gauche est déterminée selon le principe oscillométrique ('in accordance with the oscillometric principle') lorsque l'amplitude des oscillations atteint un pic ('when the oscillations of wave form 112 are at a peak' / 'when the amplitude of said balloon pressure oscillations... is at a peak')."
+  },
+  {
+   "phrase": "De plus, l'appareil peut filtrer les oscillations causées par la respiration pour ne conserver que celles liées à la pression cardiaque.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit un filtrage des oscillations respiratoires pour éliminer l'artefact respiratoire afin de récupérer le signal de pression cardiaque, ce qui correspond à l'affirmation selon laquelle on filtre les oscillations respiratoires pour ne conserver que celles liées à la pression cardiaque."
+  }
+ ]
+}

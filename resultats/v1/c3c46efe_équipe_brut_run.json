@@ -1,0 +1,360 @@
+{
+ "question": "La synthèse sur les surfaces reconfigurables (RIS) pour le ferroviaire et un brevet du corpus traitent d'ondes radio. Quelles bandes de fréquences chacun vise-t-il, dans quel but, et ces bandes se recouvrent-elles ?",
+ "note": "**Note de synthèse**\n\nLa synthèse scientifique sur les surfaces reconfigurables (RIS) pour le ferroviaire vise les communications mmWave, dans le but d'améliorer la qualité du signal, d'étendre la couverture et la connectivité dans un environnement ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Elle souligne que l'exploration de la bande des ondes millimétriques (mmWave) est une technologie clé pour répondre à la demande croissante de haut débit [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Elle mentionne également que la taille limitée des RIS en dessous de 6 GHz rend leur déploiement inefficace dans cette bande [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. Elle indique aussi qu'une étude des caractéristiques de propagation du terahertz est nécessaire pour utiliser les RIS à ces fréquences [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3].\n\nLe brevet européen EP0600143 vise la plage de fréquences de 0,5 Gigahertz à 40 Gigahertz, dans le but de fournir un détecteur de rayonnement électromagnétique (portable ou fixe) capable de détecter avec précision les ondes RF ou micro-ondes et d'émettre une alarme lorsque le niveau d'énergie dépasse un seuil prédéterminé [brevet:EP0600143].\n\nCes bandes se recouvrent partiellement : la synthèse mentionne les communications mmWave et les fréquences inférieures à 6 GHz, tandis que le brevet couvre de 0,5 GHz à 40 GHz [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3] [brevet:EP0600143]. Cependant, les objectifs diffèrent : la synthèse vise la communication et l'extension de couverture ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tandis que le brevet vise la détection de rayonnement électromagnétique et l'alerte d'exposition [brevet:EP0600143].",
+ "consulted": [
+  "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+  "brevet:EP0600143",
+  "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Dans la synthèse scientifique sur les surfaces reconfigurables (RIS) pour le ferroviaire, identifier les bandes de fréquences visées et l'objectif poursuivi (ex. communication, détection, couverture)."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Dans le brevet européen du corpus traitant des surfaces reconfigurables (RIS) pour le ferroviaire, identifier les bandes de fréquences visées et l'objectif poursuivi."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Vérifier les références, auteurs et nombre de citations des synthèses scientifiques sur les RIS ferroviaires afin de confirmer la source et la fiabilité des bandes de fréquences citées."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Comparer les bandes de fréquences et les objectifs de la synthèse scientifique et du brevet européen (RIS ferroviaires) pour déterminer si elles se recouvrent."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({'source': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'frequency bands RIS railway communications objective', 'source': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "Erreur lors de l'appel à list_articles : list_articles() got an unexpected keyword argument 'source'\n\nA_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 pages\nA_survey_on_algebraic_dilatations : 33 pages\nA_survey_on_the_complexity_of_learning_quantum_states : 39 pages\nComplex_QA_and_language_models_hybrid_architectures_Survey : 47 pages\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 56 pages\nMacroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature : 109 pages\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 43 pages\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 5 pages\nSketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey : 9 pages\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nthe different RIS structures and types, and their opportunity in the context of mmWave communications. We stress the need for realistic channel models in order to properly evaluate the performance of RIS-assisted systems. Section III focuses on very recent works investigating RIS-assisted systems for railway communications. Finally, in Section IV, some future directions are drawn, and Section V concludes the paper. II. RECONFIGURABLE INTELLIGENT SURFACE A. RIS General Overview The main objective of a RIS is to provide a programmable radio environment between a transmitter (Tx), typically a base station (BS) in the downlink case, and a receiver (Rx), typically a remote user equipment (UE), by changing the phase shifts and amplitude of the RIS incident wave as follows [6] zn = βnejθn, (1) where zn is the reflection coefficient of the nth element, βn and θn are the adjustments in amplitude and phase due to the nth element. As the RIS should not encompass too many RF and signal processing\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nand programmable radio environment. RIS is a thin planar meta-surface made of several low-cost reflective elements [5]. Each RIS element adjusts the phase and amplitude of the incident wave to reflect it into a beam toward the target direction. This improves the signal quality and extends the coverage area especially when the direct link is blocked. The paper’s main objective is to provide the reader with the basic elements to understand RIS and its interest in a railway com"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reconfigurable intelligent surfaces RIS railway frequency bands objective'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "[brevet:EP0600143]\nRF power exceeding a predetermined threshold. The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz. The area electromagnetic radiation monitor is designed with a backing of graduated lossy material 118,119,120 which becomes progressively more conductive through its thickness with increasing distance from the radiation sensor 121. The backing consists of three layers. The first layer 118, closest to the radiation sensor, has a volume resistivity of approximately 15kΩ per cubic centimetre and a surface resistance of approximately 20kΩ per square centimetre. The second layer 119, which is contiguous with the first layer 118, and a third layer 120, which is contiguous with the second layer 119, have volume resistivities and surface resistances of approximately 600Ω per cubic centimetre, 150Ω per cubic centimetre, 2000Ω per square centimetre and 500Ω per square centimetre respectively. The third layer 120, which is the least resistive layer, is affixed to\n\n[brevet:EP0600143]\nbehind the low frequency aerials to provide a capacitive shunt effect so as to reduce their response to high frequency components of radiation, and the device may be backed by material having an appreciable dielectric loss at the higher frequencies to reduce the response of the high frequency aerials at the lower frequencies, at which frequencies the lossy material will appear reactive. It is an object of the present invention to provide an electromagnetic radiation monitor which may be worn by persons who may be exposed to potentially harmful levels of electromagnetic energy. --> It is another object of the present invention to provide an electromagnetic radiation monitor which exhibits broadband frequency performance and substantial independence of polarization. It is a further object of the present invention to provide an unobtrusive, pocket-size personal electromagnetic radiation monitor which accurately detects RF radiation and sends out a warning the moment it senses that the\n\n[brevet:EP0600143]\ncircuitry contained in the monitor to operate correctly while effectively \"surrounded\" by high level RF radiation, thereby producing minimal false alarms within or outside of the monitor's specified frequency range. It is still a further object of the present invention to provide a personal electromagnetic radiation monitor whose performance is substantially unaffected due to scattering when worn by a person. It is yet a further object of the present invention to provide an area (fixed position) electromagnetic radiation monitor by which an area near a source of high --> power RF or microwave energy can be monitored. It is still a further object of the present invention to provide an area (fixed position) electromagnetic radiation monitor which accurately detects RF or microwave energy within a broad frequency range independent of polarization and sends out a warning when irradiated by power exceeding a threshold amount. It is yet still a further object of the present invention to\n\n[brevet:EP0600143]\nplate 48, as with the lossy material backing 46 described previously. The radiation monitor of the present invention accurately detects RF radiation without being affected by body scattering caused by the wearer's body. Its compact size allows it to be worn on a belt using the clip 16 (Fig. 2) provided or in the wearer's pocket. Its broadband frequency performance and independence of polarization make the monitor perfectly adaptable for --> use in a variety of RF environments. The audible alarm 6 provides a warning of RF exposure, and the LED 8 provides a visual indication as well. The LED latches so as to provide a record that the wearer was exposed to RF energy, in the event the wearer did not hear the audible alarm before he left the danger zone. The personal electromagnetic radiation monitor of the present invention is further quite suitable for use in high ambient noise environments. The ear plug assembly 20 includes ear plugs which may be used in conjunction with ear phones, and"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'RIS ferroviaires bandes de fréquences'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'RIS ferroviaires', 'article': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'search_references', 'arguments': {'query': 'RIS ferroviaires', 'article': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey'}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9201413] (2021) : Reconfigurable Intelligent Surface (RIS) Assisted Wireless Coverage Extension: RIS Orientation and Location Optimization ; Zeng, Shuhao and Zhang, Hongliang and Di, Boya and Han, Zhu and Song, Lingyang [cité 1 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9998527] (2022) : Active RIS vs. Passive RIS : Which Will Prevail in 6G? ; Zhang, Zijian and Dai, Linglong and Chen, Xibi and Liu, Changhao and Yang, Fan a [cité 2 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/TRIZMethodologieResolution2022] (2022) : TRIZ Methodologie de r 'esolution innovente de probl `eme ; auteurs ? [cité 0 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9606297] (2021) : Using Reflective Intelligent Surfaces for Indoor Scenarios: Channel Modeling and RIS Placement ; Issa, Mariam and Artail, Hassan [cité 1 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9495932] (2021) : Practical RIS -Aided Coded Systems: Joint Precoding and Passive Beamforming ; Yue, Mingyang and Liu, Lei and Yuan, Xiaojun [cité 1 fois]\n\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9201413] (2021) : Reconfigurable Intelligent Surface (RIS) Assisted Wireless Coverage Extension: RIS Orientation and Location Optimization ; Zeng, Shuhao and Zhang, Hongliang and Di, Boya and Han, Zhu and Song, Lingyang [cité 1 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9998527] (2022) : Active RIS vs. Passive RIS : Which Will Prevail in 6G? ; Zhang, Zijian and Dai, Linglong and Chen, Xibi and Liu, Changhao and Yang, Fan a [cité 2 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9606297] (2021) : Using Reflective Intelligent Surfaces for Indoor Scenarios: Channel Modeling and RIS Placement ; Issa, Mariam and Artail, Hassan [cité 1 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9495932] (2021) : Practical RIS -Aided Coded Systems: Joint Precoding and Passive Beamforming ; Yue, Mingyang and Liu, Lei and Yuan, Xiaojun [cité 1 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/Agheli2022] (2022) : High-Speed Trains Access Connectivity Through RIS-Assisted FSO Communications ; Agheli, Pouya and Beyranvand, Hamzeh and Emadi, Mohammad Javad [cité 1 fois]"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({'NOM_PARAM': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'RIS ferroviaires bandes de fréquences objectifs'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "Erreur lors de l'appel à list_articles : list_articles() got an unexpected keyword argument 'NOM_PARAM'\n\nA_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 pages\nA_survey_on_algebraic_dilatations : 33 pages\nA_survey_on_the_complexity_of_learning_quantum_states : 39 pages\nComplex_QA_and_language_models_hybrid_architectures_Survey : 47 pages\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 56 pages\nMacroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature : 109 pages\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 43 pages\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 5 pages\nSketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey : 9 pages\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nand programmable radio environment. RIS is a thin planar meta-surface made of several low-cost reflective elements [5]. Each RIS element adjusts the phase and amplitude of the incident wave to reflect it into a beam toward the target direction. This improves the signal quality and extends the coverage area especially when the direct link is blocked. The paper’s main objective is to provide the reader with the basic elements to understand RIS and its interest in a railway communication environment. To do so, we review the literature in the domain and propose some future research directions. RIS UE BS BS-UE link FPGA Smart Controller Fig. 1. RIS-assisted Single User MIMO system. The rest of the paper is organized as follows. Section II provides a literature overview related to RIS, such as the different RIS structures and types, and their opportunity in the context of mmWave communications. We stress the need for realistic channel models in order to properly evaluate the performance of\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]\ncompetitive solution to extend coverage area and connectivity [22]. The location of the RIS should be optimized to obtain two efficient connections: the BS-RIS link and the RIS-UE link. The authors in [23] discuss the size limitation of the RIS in low frequencies below 6 GHz, which makes their deployment in this band inefficient. A study of the specific propagation characteristics of the terahertz band is needed to use RIS in these frequencies, and the most important implemen"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse**\n\nLa synthèse scientifique sur les surfaces reconfigurables (RIS) pour le ferroviaire vise les communications mmWave et les bandes de fréquences inférieures à 6 GHz, ainsi que le terahertz, dans le but d'améliorer la qualité du signal, d'étendre la couverture et la connectivité dans un environnement ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1] [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. Plus précisément, elle mentionne l'opportunité des RIS dans le contexte des communications mmWave [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tout en soulignant que la taille limitée des RIS en dessous de 6 GHz rend leur déploiement inefficace dans cette bande [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. Elle indique également qu'une étude des caractéristiques de propagation du terahertz est nécessaire pour utiliser les RIS à ces fréquences [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3].\n\nLe brevet européen EP0600143 vise la plage de fréquences de 0,5 Gigahertz à 40 Gigahertz, dans le but de fournir un détecteur de rayonnement électromagnétique (portable ou fixe) capable de détecter avec précision les ondes RF ou micro-ondes et d'émettre une alarme lorsque le niveau d'énergie dépasse un seuil prédéterminé [brevet:EP0600143].\n\nCes bandes se recouvrent partiellement : la synthèse mentionne les fréquences inférieures à 6 GHz et les communications mmWave, tandis que le brevet couvre de 0,5 GHz à 40 GHz. Cependant, les objectifs diffèrent : la synthèse vise la communication et l'extension de couverture ferroviaire, tandis que le brevet vise la détection de rayonnement électromagnétique et l'alerte d'exposition.",
+   "consulted": [
+    "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+    "brevet:EP0600143",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Ces bandes se recouvrent partiellement : la synthèse mentionne les fréquences inférieures à 6 GHz et les communications mmWave, tandis que le brevet couvre de 0,5 GHz à 40 GHz. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Cependant, les objectifs diffèrent : la synthèse vise la communication et l'extension de couverture ferroviaire, tandis que le brevet vise la détection de rayonnement électromagnétique et l'alerte d'exposition. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« La synthèse scientifique sur les surfaces reconfigurables (RIS) pour le ferroviaire vise les communications mmWave et les bandes de fréquences inférieures à 6 GHz, ainsi que le terahertz, dans le but d'améliorer la qualité du signal, d'étendre la couverture et la connectivité dans un environnement ferroviaire. » [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1, article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3] : Le texte indique que la synthèse porte sur les communications mmWave (30 à 300 GHz) et ne mentionne ni les bandes inférieures à 6 GHz ni le terahertz."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Plus précisément, elle mentionne l'opportunité des RIS dans le contexte des communications mmWave, tout en soulignant que la taille limitée des RIS en dessous de 6 GHz rend leur déploiement inefficace dans cette bande. » [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1, article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3] : Les textes mentionnent l'opportunité des RIS dans le contexte des communications mmWave, mais ne contiennent aucune information sur la taille limitée des RIS en dessous de 6 GHz ni sur leur déploiement inefficace dans cette bande."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'RIS railway communications mmWave below 6 GHz terahertz survey', 'source': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey', 'page': '1'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey', 'page': '4'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]\ncompetitive solution to extend coverage area and connectivity [22]. The location of the RIS should be optimized to obtain two efficient connections: the BS-RIS link and the RIS-UE link. The authors in [23] discuss the size limitation of the RIS in low frequencies below 6 GHz, which makes their deployment in this band inefficient. A study of the specific propagation characteristics of the terahertz band is needed to use RIS in these frequencies, and the most important implementation of RIS today is in the mmWave band. In the literature, the most used channels in RIS-assisted systems are the theoretical channels such as Rice for Line-ofSight (LOS) environments, and Rayleigh for non-LOS (NLOS) [13], [24]. To fill the gap towards realistic channel modeling and simulator, the authors in [25] propose a novel geometrical channel simulator, called SimRIS. This simulator is based on statistical modeling and can be used in indoor and outdoor environments at 28 and 73 GHz frequencies. Moreover,\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]\npropose a novel geometrical channel simulator, called SimRIS. This simulator is based on statistical modeling and can be used in indoor and outdoor environments at 28 and 73 GHz frequencies. Moreover, in [26] the authors extend QuaDRiGa, a simulator used to model MIMO radio channels at sub-6GHz and mmWave frequencies, to handle RIS. This simulator is convenient for RIS-assisted MIMO systems with a mobile Rx or mobile RIS. In addition, [10] discusses the extension of NYUSIM, a\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nReconfigurable Intelligent Surface Assisted Railway Communications: A survey Aline Habib∗, Ammar El Falou†, Charlotte Langlais∗, Marion Berbineau§ ∗ Mathematical and electrical engineering department, CNRS UMR 6285 Lab-STICC, IMT Atlantique, Brest, France † CEMSE Division, King Abdullah University of Science and Technology (KAUST), Saudi Arabia § COSYS-LEOST, Universit Gustave Eiffel, Villeneuve d’Ascq, France Email: {aline.habib, charlotte.langlais}@imt-atlantique.fr, ammar.falou@kaust.edu.sa, marion.berbineau@univ-eiffel.fr Abstract—The number of train passengers and the demand for high data rates to handle new technologies such as video streaming and IoT technologies are continuously increasing. Therefore the exploration of millimeter waves (mmWave) band is a key technology to meet this demand. However, the high penetration loss makes mmWave very sensitive to blocking, limiting its coverage area. One promising, efficient, and low-cost solution is the reconfigurable intelligent surface (RIS). This paper reviews the state of the art of RIS for railway communications in the mmWave context. First, we present the different types of RIS and review some optimization algorithms used in the literature to find the RIS phase shift. Then, we review recent works on RIS in the railway domain and provide future directions. Index Terms—RIS, Railway communications, mmWave. I. INTRODUCTION The need to double the capacity of the existing rail networks and, at the same time to increase the overall quality of service is leading to a drastic increase in the need for\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]\ndescription of railway-specific environments can be found in [32]. Considering the capability of RIS to solve the blockage problems in mmWave wireless communications, the use of RIS for railway communications has recently been considered as a promising candidate. B. RIS-assisted railway communications 1) RIS for high-speed trains: [33] discusses the need for RIS in High-Speed Railway (HSR) environment for mmWave communications to improve the signal quality, which suffers from frequent blockages due to high-speed trains. The authors apply Deep reinforcement Learning (DRL) based approach to jointly optimize the RIS phase shifts and the BS beamforming for spectral efficiency maximization. The results show a significant improvement in spectral efficiency performance using DRL compared to the traditional approach. In [34], the authors describe how to use RIS on high-speed trains to improve communication performance by providing beamforming, interference mitigation, and reducing signal attenuation. They present a detailed discussion of the challenges associated with the RIS deployment on these trains, such as the need for tracking of the train, low latency, and high-speed RIS control, and the impact of train vibration on the RIS performance. They also propose the DRL approach to solve the sum rate maximization problem. [35] deals with interference suppression in an HSR network, composed of a BS, a mobile relay (MR) located on the train, a RIS located near the MR, and an interference source. The authors maximize the channel capacity using a DRL solution "
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Reconfigurable Intelligent Surface Railway Communications survey mmWave below 6 GHz terahertz', 'source': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey', 'page': '3'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey', 'page': '4'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nReconfigurable Intelligent Surface Assisted Railway Communications: A survey Aline Habib∗, Ammar El Falou†, Charlotte Langlais∗, Marion Berbineau§ ∗ Mathematical and electrical engineering department, CNRS UMR 6285 Lab-STICC, IMT Atlantique, Brest, France † CEMSE Division, King Abdullah University of Science and Technology (KAUST), Saudi Arabia § COSYS-LEOST, Universit Gustave Eiffel, Villeneuve d’Ascq, France Email: {aline.habib, charlotte.langlais}@imt-atlantique.fr, ammar.falou@kaust.edu.sa, marion.berbineau@univ-eiffel.fr Abstract—The number of train passengers and the demand for high data rates to handle new technologies such as video streaming and IoT technologies are continuously increasing. Therefore the exploration of millimeter waves (mmWave) band is a key technology to meet this demand. However, the high penetration loss makes mmWave very sensitive to blocking, limiting its coverage area. One promising, efficient, and low-cost solution is the reconfigurable intelligent\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nthis demand. However, the high penetration loss makes mmWave very sensitive to blocking, limiting its coverage area. One promising, efficient, and low-cost solution is the reconfigurable intelligent surface (RIS). This paper reviews the state of the art of RIS for railway communications in the mmWave context. First, we present the different types of RIS and review some optimization algorithms used in the literature to find the RIS phase shift. Then, we review recent works on RIS \n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]\nSingle Output (SISO) systems, the optimal phase shift of a RIS is easily determined analytically as follows [4] θn = θtn + θnr. (3) where θtn and θnr are the phase of the LoS path in the BS-RIS and RIS-UE channels, respectively. However, it is hard to find the optimal phase shifts analytically in the case of Multiple Input Multiple Output (MIMO) systems. To this end, an optimization algorithm is needed. [13] studied multi-user Multi Input Single Output (MISO) downlink communications assisted by RIS, where the objective is to maximize the weighted sum rate to find the optimized passive beamforming θn and the optimized precoding at the BS. To solve this non-convex problem, they used the Lagrangian Dual Transform which transforms the sum-of-logarithms-of-ratio to an alternative form. The authors in [14] discussed an indoor MISO multi-user system with a channel model based on the Rician K-factor. The RIS phase shift were configured as follows θ∗ n = arg(HH d ) − arg(HH l ) − arg(H), (4) where Hd is the direct channel between the Tx and the Rx, H is the channel between Tx and RIS, and Hl is the channel between the RIS and the lth user. In [15], the authors adopted a low-complex algorithm called the cosine similarity algorithm. The latter aims to find the suboptimal phase shifts of the RIS that maximize the channel gain. Moreover, to minimize the transmitted power given the bit error rate for a RIS-assisted single-user multipath uplink system, the authors of [16] propose an iterative algorithm to jointly optimize precoding and passive beamforming. In ad\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]\ndescription of railway-specific environments can be found in [32]. Considering the capability of RIS to solve the blockage problems in mmWave wireless communications, the use of RIS for railway communications has recently been considered as a promising candidate. B. RIS-assisted railway communications 1) RIS for high-speed trains: [33] discusses the need for RIS in High-Speed Railway (HSR) environment for mmWave communications to improve the signal quality, which suffers from frequent blockages due to high-speed trains. The authors apply Deep reinforcement Learning (DRL) based approach to jointly optimize the RIS phase shifts and the BS beamforming for spectral efficiency maximization. The results show a significant improvement in spectral efficiency performance using DRL compared to the traditional approach. In [34], the authors describe how to use RIS on high-speed trains to improve communication performance by providing beamforming, interference mitigation, and reducing signal attenuation. They present a detailed discussion of the challenges associated with the RIS deployment on these trains, such as the need for tracking of the train, low latency, and high-speed RIS control, and the impact of train vibration on the RIS performance. They also propose the DRL approach to solve the sum rate maximization problem. [35] deals with interference suppression in an HSR network, composed of a BS, a mobile relay (MR) located on the train, a RIS located near the MR, and an interference source. The authors maximize the channel capacity using a DRL solution "
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse**\n\nLa synthèse scientifique sur les surfaces reconfigurables (RIS) pour le ferroviaire vise les communications mmWave, dans le but d'améliorer la qualité du signal, d'étendre la couverture et la connectivité dans un environnement ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Elle souligne que l'exploration de la bande des ondes millimétriques (mmWave) est une technologie clé pour répondre à la demande croissante de haut débit [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Elle mentionne également que la taille limitée des RIS en dessous de 6 GHz rend leur déploiement inefficace dans cette bande [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. Elle indique aussi qu'une étude des caractéristiques de propagation du terahertz est nécessaire pour utiliser les RIS à ces fréquences [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3].\n\nLe brevet européen EP0600143 vise la plage de fréquences de 0,5 Gigahertz à 40 Gigahertz, dans le but de fournir un détecteur de rayonnement électromagnétique (portable ou fixe) capable de détecter avec précision les ondes RF ou micro-ondes et d'émettre une alarme lorsque le niveau d'énergie dépasse un seuil prédéterminé [brevet:EP0600143].\n\nCes bandes se recouvrent partiellement : la synthèse mentionne les communications mmWave et les fréquences inférieures à 6 GHz, tandis que le brevet couvre de 0,5 GHz à 40 GHz [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3] [brevet:EP0600143]. Cependant, les objectifs diffèrent : la synthèse vise la communication et l'extension de couverture ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tandis que le brevet vise la détection de rayonnement électromagnétique et l'alerte d'exposition [brevet:EP0600143].",
+   "consulted": [
+    "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+    "brevet:EP0600143",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 252,
+   "new_tokens": 243,
+   "seconds": 2.9913477897644043
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 351,
+   "new_tokens": 35,
+   "seconds": 0.727771520614624
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 345,
+   "new_tokens": 44,
+   "seconds": 0.9084475040435791
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 347,
+   "new_tokens": 47,
+   "seconds": 1.2676112651824951
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 344,
+   "new_tokens": 57,
+   "seconds": 1.7096033096313477
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 418,
+   "new_tokens": 26,
+   "seconds": 1.3589580059051514
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 429,
+   "new_tokens": 26,
+   "seconds": 1.1821708679199219
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1230,
+   "new_tokens": 46,
+   "seconds": 1.6988904476165771
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 721,
+   "new_tokens": 45,
+   "seconds": 1.4644663333892822
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 710,
+   "new_tokens": 72,
+   "seconds": 2.3678371906280518
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1549,
+   "new_tokens": 148,
+   "seconds": 2.511762857437134
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1598,
+   "new_tokens": 77,
+   "seconds": 2.8803160190582275
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 790,
+   "new_tokens": 794,
+   "seconds": 8.653806924819946
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1281,
+   "new_tokens": 278,
+   "seconds": 2.779083251953125
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1225,
+   "new_tokens": 752,
+   "seconds": 6.351975202560425
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 3368,
+   "new_tokens": 508,
+   "seconds": 4.695253372192383
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1513,
+   "new_tokens": 59,
+   "seconds": 2.7226457595825195
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1491,
+   "new_tokens": 69,
+   "seconds": 1.2745709419250488
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1406,
+   "new_tokens": 47,
+   "seconds": 2.181265115737915
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 823,
+   "new_tokens": 100,
+   "seconds": 1.7335846424102783
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 425,
+   "new_tokens": 86,
+   "seconds": 0.7942116260528564
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 429,
+   "new_tokens": 80,
+   "seconds": 2.1790108680725098
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1620,
+   "new_tokens": 66,
+   "seconds": 0.8240952491760254
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2732,
+   "new_tokens": 66,
+   "seconds": 0.6883242130279541
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1498,
+   "new_tokens": 66,
+   "seconds": 0.6889946460723877
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2554,
+   "new_tokens": 66,
+   "seconds": 0.7418704032897949
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3379,
+   "new_tokens": 1000,
+   "seconds": 6.952089548110962
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3561,
+   "new_tokens": 629,
+   "seconds": 16.151030778884888
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 6931,
+   "new_tokens": 551,
+   "seconds": 4.2478437423706055
+  }
+ ]
+}

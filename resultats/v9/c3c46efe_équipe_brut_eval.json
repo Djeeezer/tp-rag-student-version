@@ -1,0 +1,85 @@
+{
+ "note": "**Note de synthèse — Bandes de fréquences des surfaces reconfigurables (RIS) dans le corpus**\n\n---\n\n**1. Synthèse scientifique sur les RIS ferroviaires**\n\nLa synthèse identifiée dans le corpus est l'article « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey » [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Elle cible la bande des ondes millimétriques (mmWave), identifiée comme une technologie clé pour répondre à la demande croissante en débit de données liée au streaming vidéo et aux technologies IoT dans le contexte ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Le but est de pallier la forte atténuation et la sensibilité des ondes mmWave aux effets de masquage, qui limitent leur couverture [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'article passe en revue les différents types de RIS et les algorithmes d'optimisation des déphasages du RIS dans le contexte mmWave [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Il aborde notamment les trains à grande vitesse (HSR), où les RIS sont utilisées pour améliorer la qualité du signal, la performance spectrale, le beamforming et l'atténuation des interférences, face aux blocages fréquents causés par la vitesse élevée [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]. La bibliographie de cet article compte 49 références, dont 43 citées dans le texte, avec une médiane de 2021 [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/Xu2022-2]. Parmi ces références figurent des travaux spécifiques aux réseaux mmWave ferroviaires assistés par RIS [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/Xu2022-2] et des modèles de canal mmWave étendus pour les systèmes RIS [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/habib2023extended]. Aucun standard ferroviaire explicite (GSM-R, FRMCS, 5G-R) n'est mentionné dans les extraits disponibles.\n\n**2. Brevet du corpus lié aux ondes radio**\n\nParmi les brevets listés dans le corpus, le seul dont le titre fait directement référence aux ondes radio est le brevet « Electromagnetic radiation monitor » [brevet:EP0600143]. Aucun extrait détaillé de ce brevet n'est fourni dans le corpus au-delà de son titre et de la mention de 23 revendications [brevet:EP0600143]. Par conséquent, les bandes de fréquences visées, le but de l'invention et les détails sur les ondes radio de ce brevet ne peuvent être déterminés à partir des informations disponibles dans le corpus.\n\n**3. Recouvrement des bandes de fréquences**\n\nLa synthèse scientifique cible explicitement la bande mmWave [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Les informations détaillées du brevet [brevet:EP0600143] ne sont pas accessibles dans le corpus, ce qui rend impossible l'établissement d'un recouvrement ou d'une différence de bandes de fréquences entre la synthèse sur les RIS ferroviaires et ledit brevet.",
+ "facts": {
+  "La bande des ondes millimétriques (mmWave) va de 30 à 300 GHz": false,
+  "Les RIS servent à étendre la couverture, en particulier quand le lien direct est bloqué": true,
+  "Le brevet EP0600143 décrit un détecteur de rayonnement électromagnétique qui alerte d'un niveau dangereux": false,
+  "Le brevet indique une plage de fonctionnement de 0,5 à 40 GHz": false,
+  "Les deux bandes se recouvrent entre 30 et 40 GHz": false
+ },
+ "precision": 0.5833333333333334,
+ "citations": [
+  {
+   "phrase": "La synthèse identifiée dans le corpus est l'article « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey ».",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source est effectivement l'article intitulé « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey », ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "Elle cible la bande des ondes millimétriques (mmWave), identifiée comme une technologie clé pour répondre à la demande croissante en débit de données liée au streaming vidéo et aux technologies IoT dans le contexte ferroviaire.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que le nombre de passagers et la demande en haut débit (video streaming, IoT) augmentent continuellement, et que l'exploration de la bande mmWave est une technologie clé pour répondre à cette demande dans le contexte ferroviaire."
+  },
+  {
+   "phrase": "Le but est de pallier la forte atténuation et la sensibilité des ondes mmWave aux effets de masquage, qui limitent leur couverture.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte indique que les mmWave souffrent d'une atténuation très élevée et d'une forte sensibilité aux effets de masquage, limitant leur couverture, et que le RIS est présenté comme une solution prometteuse pour y remédier en améliorant la qualité du signal et en étendant la zone de couverture."
+  },
+  {
+   "phrase": "L'article passe en revue les différents types de RIS et les algorithmes d'optimisation des déphasages du RIS dans le contexte mmWave.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "L'article indique explicitement dans l'abstract : « First, we present the different types of RIS and review some optimization algorithms used in the literature to find the RIS phase shift », ce qui confirme directement l'affirmation."
+  },
+  {
+   "phrase": "Il aborde notamment les trains à grande vitesse (HSR), où les RIS sont utilisées pour améliorer la qualité du signal, la performance spectrale, le beamforming et l'atténuation des interférences, face aux blocages fréquents causés par la vitesse élevée.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4",
+   "supported": true,
+   "reason": "Le texte source confirme explicitement que les RIS sont utilisées dans les trains à grande vitesse (HSR) pour améliorer la qualité du signal, la performance spectrale, le beamforming, la réduction de l'atténuation et la suppression des interférences, face aux blocages fréquents causés par les trains à grande vitesse."
+  },
+  {
+   "phrase": "La bibliographie de cet article compte 49 références, dont 43 citées dans le texte, avec une médiane de 2021.",
+   "citation": "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/Xu2022-2",
+   "supported": false,
+   "reason": "Le texte source ne fournit aucune information sur le nombre de références bibliographiques (49 ou 43) ni sur la médiane des années de publication (2021) de cet article."
+  },
+  {
+   "phrase": "Parmi ces références figurent des travaux spécifiques aux réseaux mmWave ferroviaires assistés par RIS  et des modèles de canal mmWave étendus pour les systèmes RIS.",
+   "citation": "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/Xu2022-2",
+   "supported": false,
+   "reason": "Le texte source ne mentionne qu'une seule référence (Xu2022-2) portant sur les réseaux mmWave ferroviaires assistés par RIS, mais il n'y a aucune trace d'un modèle de canal mmWave étendu pour les systèmes RIS, ni de pluralité de références couvrant ces deux thématiques."
+  },
+  {
+   "phrase": "Parmi ces références figurent des travaux spécifiques aux réseaux mmWave ferroviaires assistés par RIS  et des modèles de canal mmWave étendus pour les systèmes RIS.",
+   "citation": "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/habib2023extended",
+   "supported": true,
+   "reason": "La référence mentionnée (habib2023extended) porte bien sur un modèle de canal mmWave étendu pour les systèmes RIS assistés par surfaces intelligentes dans le contexte ferroviaire, ce qui correspond à la fois aux travaux sur les réseaux mmWave ferroviaires assistés par RIS et aux modèles de canal mmWave étendus pour les systèmes RIS."
+  },
+  {
+   "phrase": "Parmi les brevets listés dans le corpus, le seul dont le titre fait directement référence aux ondes radio est le brevet « Electromagnetic radiation monitor ».",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source décrit un monitor de rayonnement électromagnétique mais ne fournit aucune liste de brevets ni leurs titres, ce qui rend impossible la vérification de l'affirmation selon laquelle il serait le seul brevet du corpus dont le titre fait référence aux ondes radio."
+  },
+  {
+   "phrase": "Aucun extrait détaillé de ce brevet n'est fourni dans le corpus au-delà de son titre et de la mention de 23 revendications.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source contient des extraits détaillés de revendications (claims 1, 13, 17) avec des descriptions techniques précises, ce qui contredit l'affirmation selon laquelle aucun extrait détaillé n'est fourni au-delà du titre et de la mention de 23 revendications."
+  },
+  {
+   "phrase": "La synthèse scientifique cible explicitement la bande mmWave.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le résumé indique explicitement que le papier passe en revue l'état de l'art des RIS pour les communications ferroviaires « in the mmWave context », confirmant que la synthèse cible explicitement la bande mmWave."
+  },
+  {
+   "phrase": "Les informations détaillées du brevet  ne sont pas accessibles dans le corpus, ce qui rend impossible l'établissement d'un recouvrement ou d'une différence de bandes de fréquences entre la synthèse sur les RIS ferroviaires et ledit brevet.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source contient des informations détaillées sur les bandes de fréquences du brevet (0,5 GHz à 40 GHz, et de préférence 2 GHz à 18 GHz), ce qui contredit l'affirmation selon laquelle ces informations ne sont pas accessibles dans le corpus."
+  }
+ ]
+}

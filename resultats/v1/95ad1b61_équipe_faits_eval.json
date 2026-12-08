@@ -1,0 +1,43 @@
+{
+ "note": "La publication citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent est « Training Language Models to Follow Instructions with Human Feedback » [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\nDans la synthèse sur les questions-réponses complexes, cette publication est citée 5 fois [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\nDans la synthèse multi-agent, cette publication est citée 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n\nLes rapports ne précisent pas ce que dit chacune des synthèses sur cette publication au-delà du nombre de citations [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022] [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].",
+ "facts": {
+  "Il s'agit d'Ouyang et al. (2022), Training language models to follow instructions with human feedback": true,
+  "La synthèse sur les questions-réponses cite cette publication 5 fois": true,
+  "La synthèse multi-agent cite cette publication 2 fois": true,
+  "Ouyang et al. ajustent GPT-3 par apprentissage avec retour humain pour réduire les sorties indésirables": false,
+  "Les réponses d'InstructGPT 1,3B, bien plus petit que GPT-3, sont préférées à 85 % par les humains": false
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "La publication citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent est « Training Language Models to Follow Instructions with Human Feedback ».",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement la publication « Training Language Models to Follow Instructions with Human Feedback » dans le contexte de la synthèse sur les questions-réponses complexes et la synthèse multi-agent."
+  },
+  {
+   "phrase": "Dans la synthèse sur les questions-réponses complexes, cette publication est citée 5 fois.",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la publication est citée 5 fois."
+  },
+  {
+   "phrase": "Dans la synthèse multi-agent, cette publication est citée 2 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la publication est citée 2 fois dans la synthèse multi-agent."
+  },
+  {
+   "phrase": "Les rapports ne précisent pas ce que dit chacune des synthèses sur cette publication au-delà du nombre de citations.",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022",
+   "supported": true,
+   "reason": "Le texte source ne contient que la référence bibliographique et le nombre de citations, sans aucune synthèse ou contenu détaillé sur la publication."
+  },
+  {
+   "phrase": "Les rapports ne précisent pas ce que dit chacune des synthèses sur cette publication au-delà du nombre de citations.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53",
+   "supported": true,
+   "reason": "Le texte source ne fournit que la référence bibliographique et le nombre de citations, sans aucune synthèse ou contenu détaillé sur la publication."
+  }
+ ]
+}

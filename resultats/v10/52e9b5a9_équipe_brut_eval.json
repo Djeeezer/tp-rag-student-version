@@ -1,0 +1,108 @@
+{
+ "note": "**Note de synthèse — Référence la plus citée et décomposition du problème dans la synthèse sur l'arrimage des conteneurs**\n\nLa synthèse de référence identifiée est l'article « Literature Survey on the Container Stowage Planning Problem », rédigé par Jaike van Twiller et Rune Møller Jensen (IT University of Copenhagen), Agnieszka Sivertsen (Roskilde University) et Dario Pacino (Technical University of Denmark) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]. Cet article dresse un panorama de la littérature sur le problème de planification de la stowage des conteneurs, dont la NP-difficulté rend la maximisation de l'utilisation des navires particulièrement complexe [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nParmi les références citées dans cette synthèse, celle qui revient le plus est Pacino et al. (2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », comptabilisée à 27 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Viennent ensuite Larsen et Pacino (2021), « A heuristic and a benchmark for the stowage planning problem », avec 21 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem], puis Parreño-Torres et al. (2021), « Solving the generalized multi-port container stowage planning problem by a matheuristic algorithm », avec 13 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm]. Les travaux de Kang et Kim (2002) sont cités 12 fois [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation], tout comme ceux de Delgado et al. (2012) [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays].\n\nLe rôle joué par la référence la plus citée, Pacino et al. (2011), est celui d'apport méthodologique dans la génération rapide de plans quasi optimaux pour le chargement éco-efficace des grands porte-conteneurs [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Dario Pacino figure parmi les co-auteurs de la synthèse elle-même [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nConcernant la décomposition du problème, le travail fondateur de Wilson et Roach (2000) a introduit une décomposition hiérarchique permettant d'obtenir une séquence de sous-problèmes interdépendants et traitables [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Cette approche est rapidement devenue populaire et largement utilisée dans plusieurs études, notamment par Kaisar (2006) et Pacino (2018) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le problème est ainsi divisé en deux sous-problèmes : le premier est nommé « Master Planning Problem » (MPP), dont la solution (un master plan) est l'affectation de groupes de conteneurs aux zones de stockage du navire [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le second sous-problème est le « Slot Planning Problem » (SPP), qui complète cette décomposition hiérarchique en deux niveaux [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nEnfin, la synthèse identifie des lacunes dans la modélisation de l'arrimage : les forces d'arrimage (lashing forces) ne sont que faiblement explorées dans la littérature, leur modélisation par capacité dynamique de pile n'ayant été réalisée que par El Yaagoubi et al. (2022) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29]. Les aspects tels que les forces d'arrimage n'ont pas encore été explorés dans le benchmark existant, qui se concentre sur le SPP spécifique aux blocs sous pont [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35]. La question de savoir dans quelle mesure le calcul mécanique des forces d'arrimage peut être simplifié pour faciliter la mise en œuvre d'algorithmes de résolution constitue un champ encore inexploré [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35].",
+ "facts": {
+  "La référence la plus citée est Pacino et al. (2011), Fast generation of near-optimal plans for eco-efficient stowage of large container vessels": true,
+  "La synthèse reprend de Pacino et al. (2011) la figure de la décomposition hiérarchique du problème": false,
+  "Le problème est décomposé en planification maîtresse (master planning) et planification des emplacements (slot planning)": true,
+  "La planification de l'arrimage est un problème NP-difficile": true
+ },
+ "precision": 0.8125,
+ "citations": [
+  {
+   "phrase": "La synthèse de référence identifiée est l'article « Literature Survey on the Container Stowage Planning Problem », rédigé par Jaike van Twiller et Rune Møller Jensen (IT University of Copenhagen), Agnieszka Sivertsen (Roskilde University) et Dario Pacino (Technical University of Denmark).",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2",
+   "supported": true,
+   "reason": "Le texte source confirme que l'article s'intitule « Literature Survey on the Container Stowage Planning Problem » et que les auteurs sont Jaike van Twiller et Rune Møller Jensen (IT University of Copenhagen), Agnieszka Sivertsen (Roskilde University) et Dario Pacino (Technical University of Denmark), ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Cet article dresse un panorama de la littérature sur le problème de planification de la stowage des conteneurs, dont la NP-difficulté rend la maximisation de l'utilisation des navires particulièrement complexe.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2",
+   "supported": true,
+   "reason": "Le résumé confirme que l'article dresse un panorama de la littérature sur le CSPP et que la NP-difficulté du problème rend la maximisation de l'utilisation des navires complexe."
+  },
+  {
+   "phrase": "(2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », comptabilisée à 27 citations.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels",
+   "supported": true,
+   "reason": "Le texte source mentionne bien l'article de Pacino et al. (2011) intitulé « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels » avec [cité 27 fois], ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Viennent ensuite Larsen et Pacino (2021), « A heuristic and a benchmark for the stowage planning problem », avec 21 citations, puis Parreño-Torres et al.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem",
+   "supported": false,
+   "reason": "Le texte source confirme que Larsen et Pacino (2021) ont un article intitulé « A heuristic and a benchmark for the stowage planning problem » avec 21 citations, mais il ne mentionne en rien « Parreño-Torres et al. », ce qui rend l'affirmation partiellement non vérifiable."
+  },
+  {
+   "phrase": "(2021), « Solving the generalized multi-port container stowage planning problem by a matheuristic algorithm », avec 13 citations.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm",
+   "supported": true,
+   "reason": "Le texte source mentionne bien l'article de Parreño-Torres et al. (2021) intitulé « Solving the generalized multi-port container stowage planning problem by a matheuristic algorithm » avec la mention « [cité 13 fois] », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les travaux de Kang et Kim (2002) sont cités 12 fois, tout comme ceux de Delgado et al.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation",
+   "supported": false,
+   "reason": "Le texte source mentionne bien que les travaux de Kang et Kim (2002) sont cités 12 fois, mais ne contient aucune information sur Delgado et al. ni sur leur nombre de citations, ce qui rend impossible la vérification de la comparaison affirmée."
+  },
+  {
+   "phrase": "(2012).",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays",
+   "supported": true,
+   "reason": "La référence cite explicitement Delgado et al. (2012) avec le titre correspondant, ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "(2011), est celui d'apport méthodologique dans la génération rapide de plans quasi optimaux pour le chargement éco-efficace des grands porte-conteneurs.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels",
+   "supported": true,
+   "reason": "Le titre de l'article de Pacino et al. (2011) est exactement « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », ce qui correspond directement à l'affirmation décrivant un apport méthodologique dans la génération rapide de plans quasi optimaux pour le chargement éco-efficace des grands porte-conteneurs."
+  },
+  {
+   "phrase": "Dario Pacino figure parmi les co-auteurs de la synthèse elle-même.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2",
+   "supported": true,
+   "reason": "Dario Pacino est listé comme troisième auteur de l'article (avec l'astérisque indiquant l'auteur correspondant), ce qui confirme qu'il figure parmi les co-auteurs de la synthèse."
+  },
+  {
+   "phrase": "Concernant la décomposition du problème, le travail fondateur de Wilson et Roach (2000) a introduit une décomposition hiérarchique permettant d'obtenir une séquence de sous-problèmes interdépendants et traitables.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que « the seminal work of Wilson and Roach (2000) introduced a hierarchical decomposition to obtain a sequence of tractable interdependent sub-problems », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Cette approche est rapidement devenue populaire et largement utilisée dans plusieurs études, notamment par Kaisar (2006) et Pacino (2018).",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la décomposition hiérarchique de Wilson and Roach (2000) « quickly became popular and widely used in several studies (e.g., Kaisar (2006); Pacino (2018)) », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Le problème est ainsi divisé en deux sous-problèmes : le premier est nommé « Master Planning Problem » (MPP), dont la solution (un master plan) est l'affectation de groupes de conteneurs aux zones de stockage du navire.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la division du problème en deux sous-problèmes inclut le 'Master Planning Problem' (MPP) dont la solution (un master plan) est l'assignation de groupes de conteneurs aux zones de stockage du navire (blocks), ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Le second sous-problème est le « Slot Planning Problem » (SPP), qui complète cette décomposition hiérarchique en deux niveaux.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement la décomposition hiérarchique du CSPP en deux problèmes : le 'master planning problem' et le 'slot planning problem', ce qui confirme que le SPP est le second sous-problème de cette décomposition à deux niveaux."
+  },
+  {
+   "phrase": "(2022).",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29",
+   "supported": false,
+   "reason": "L'affirmation est un fragment incomplet '(2022).' qui ne constitue pas une proposition vérifiable ; le texte source mentionne bien El Yaagoubi et al. (2022) en lien avec le lashing et la capacité dynamique des piles, mais l'affirmation telle quelle ne peut être évaluée comme étant appuyée ou non."
+  },
+  {
+   "phrase": "Les aspects tels que les forces d'arrimage n'ont pas encore été explorés dans le benchmark existant, qui se concentre sur le SPP spécifique aux blocs sous pont.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35",
+   "supported": true,
+   "reason": "Le texte affirme explicitement que 'The benchmark, however, focuses on the SPP specific to below deck blocks. Aspects such as lashing forces have not been explored yet.', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La question de savoir dans quelle mesure le calcul mécanique des forces d'arrimage peut être simplifié pour faciliter la mise en œuvre d'algorithmes de résolution constitue un champ encore inexploré.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35",
+   "supported": true,
+   "reason": "Le texte source affirme explicitement que « To which degree the mechanical calculation of the lashing forces can be simplified, and which assumption can be made to better implement solution algorithms is a field yet unexplored », ce qui correspond exactement à l'affirmation."
+  }
+ ]
+}

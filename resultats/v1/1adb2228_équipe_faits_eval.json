@@ -1,0 +1,72 @@
+{
+ "note": "Le corpus ne contient pas de brevet fondé sur l'apprentissage par renforcement lié à la synthèse multi-agent [brevet:EP0600877]. Le brevet EP0600877 concerne la synthèse et le criblage de ribozymes mutants, et non l'apprentissage par renforcement [brevet:EP0600877]. La méthode décrite utilise une synthèse automatisée de l'ADN par ajout séquentiel de nucléotides, avec incorporation aléatoire de nucléotides mutants [brevet:EP0600877]. Les oligonucléotides synthétisés sont hybridés à un second oligonucléotide et clonés dans un plasmide pour la production de ribozymes mutants [brevet:EP0600877]. Les extraits ne contiennent aucune information technique sur la synthèse multi-agent ni sur l'apprentissage par renforcement [brevet:EP0600877].\n\nLa synthèse multi-agent met en avant plusieurs défis méthodologiques et techniques. Les études et applications actuelles de MARL doivent relever les défis de la scalabilité, de la non-stationnarité et de la fiabilité (trustworthiness) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Les limitations des méthodes de recherche correspondantes concernent la sécurité, la robustesse, la généralisation et les contraintes éthiques à adresser dans les applications pratiques de MARL [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Dans les systèmes cyber-physiques humains (HCPS), MARL fait face à des défis supplémentaires dus aux interactions entre les humains, les systèmes physiques et les systèmes informatiques, en plus des défis de scalabilité et de non-stationnarité [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. La non-stationnarité due à l'intervention humaine est un défi majeur, car les changements dynamiques dans l'environnement ou le comportement des agents au fil du temps remettent en cause les hypothèses des méthodes MARL existantes basées sur SG (où le nombre d'agents reste constant) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. La communication entre agents est un enjeu technique : les agents doivent apprendre à communiquer efficacement (par exemple via CommNet ou des mécanismes bidirectionnels) pour coordonner leurs actions dans des tâches coopératives [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 6].",
+ "facts": {
+  "Aucun brevet du corpus ne porte sur l'apprentissage par renforcement": true,
+  "Le passage à l'échelle est un défi de l'apprentissage par renforcement multi-agent": true,
+  "La non-stationnarité est un défi de l'apprentissage par renforcement multi-agent": true,
+  "La fiabilité (trustworthiness) est un défi de l'apprentissage par renforcement multi-agent": true
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "Le corpus ne contient pas de brevet fondé sur l'apprentissage par renforcement lié à la synthèse multi-agent.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte source ne mentionne ni brevet, ni apprentissage par renforcement, ni synthèse multi-agent, mais seulement des références bibliographiques sur des méthodes et des bactéries."
+  },
+  {
+   "phrase": "Le brevet EP0600877 concerne la synthèse et le criblage de ribozymes mutants, et non l'apprentissage par renforcement.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte décrit la synthèse de ribozymes mutants et leur criblage pour évaluer leur efficacité de clivage, sans mentionner l'apprentissage par renforcement."
+  },
+  {
+   "phrase": "La méthode décrite utilise une synthèse automatisée de l'ADN par ajout séquentiel de nucléotides, avec incorporation aléatoire de nucléotides mutants.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte indique que la synthèse automatisée se fait par ajout séquentiel de nucléotides et que, dans certains cycles, 15 % des brins incorporent au hasard un nucléotide mutant."
+  },
+  {
+   "phrase": "Les oligonucléotides synthétisés sont hybridés à un second oligonucléotide et clonés dans un plasmide pour la production de ribozymes mutants.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte indique que les oligonucléotides sont hybridés à un second oligonucléotide (codant le terminateur de transcription), étendus et clonés dans un plasmide pour produire des ribozymes mutants."
+  },
+  {
+   "phrase": "Les extraits ne contiennent aucune information technique sur la synthèse multi-agent ni sur l'apprentissage par renforcement.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte source ne mentionne ni la synthèse multi-agent ni l'apprentissage par renforcement, mais se concentre sur la synthèse d'oligonucléotides et des références bibliographiques."
+  },
+  {
+   "phrase": "Les études et applications actuelles de MARL doivent relever les défis de la scalabilité, de la non-stationnarité et de la fiabilité (trustworthiness).",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les études et applications actuelles de MARL doivent aborder la scalabilité, la non-stationnarité et la fiabilité (trustworthiness)."
+  },
+  {
+   "phrase": "Les limitations des méthodes de recherche correspondantes concernent la sécurité, la robustesse, la généralisation et les contraintes éthiques à adresser dans les applications pratiques de MARL.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte indique explicitement que l'article décrit les méthodes de recherche correspondantes et leurs limitations sur la sécurité, la robustesse, la généralisation et les contraintes éthiques à adresser dans les applications pratiques de MARL."
+  },
+  {
+   "phrase": "Dans les systèmes cyber-physiques humains (HCPS), MARL fait face à des défis supplémentaires dus aux interactions entre les humains, les systèmes physiques et les systèmes informatiques, en plus des défis de scalabilité et de non-stationnarité.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29",
+   "supported": true,
+   "reason": "Le texte indique explicitement que dans les HCPS, MARL fait face à de nombreux défis supplémentaires dus aux interactions entre les humains, les systèmes physiques et les systèmes informatiques, en plus des défis de scalabilité et de non-stationnarité."
+  },
+  {
+   "phrase": "La non-stationnarité due à l'intervention humaine est un défi majeur, car les changements dynamiques dans l'environnement ou le comportement des agents au fil du temps remettent en cause les hypothèses des méthodes MARL existantes basées sur SG (où le nombre d'agents reste constant).",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29",
+   "supported": true,
+   "reason": "Le texte indique que la non-stationnarité due à l'intervention humaine est un défi majeur, car les comportements humains et les changements de besoins modifient dynamiquement l'environnement et les fonctions de récompense, remettant en cause les hypothèses des méthodes MARL existantes basées sur SG."
+  },
+  {
+   "phrase": "La communication entre agents est un enjeu technique : les agents doivent apprendre à communiquer efficacement (par exemple via CommNet ou des mécanismes bidirectionnels) pour coordonner leurs actions dans des tâches coopératives.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 6",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement l'apprentissage de la communication entre agents, mentionnant CommNet et BiCNet comme des approches pour coordonner les actions dans des tâches coopératives."
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "question": "Quelle est la référence la plus citée par la synthèse sur l'arrimage des conteneurs, quel rôle joue-t-elle, et comment le problème est-il décomposé ?",
+ "note": "",
+ "consulted": [
+  "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+  "brevet:EP0605422",
+  "brevet:EP0639149",
+  "brevet:EP0644972",
+  "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques",
+  "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Trouve la synthèse scientifique (en anglais) sur l'arrimage des conteneurs et identifie la référence la plus citée dans cette synthèse."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Pour la synthèse sur l'arrimage des conteneurs, liste les références citées, leurs auteurs et le nombre de citations, afin d'identifier la référence la plus citée et son rôle dans la synthèse."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Décris comment le problème de l'arrimage des conteneurs est décomposé dans la synthèse scientifique (sous-problèmes, étapes, critères)."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Vérifie si des brevets européens (en anglais) pertinents pour l'arrimage des conteneurs complètent la décomposition du problème ou apportent des solutions techniques complémentaires."
+  },
+  {
+   "agent": "articles",
+   "event": "aucun outil appelé",
+   "detail": "{{{\"query\":\"container lashing synthesis\",\"source\":\"all\"}}"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'arrimage conteneurs', 'article': ''})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'arrimage conteneurs', 'n': '5'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'search_references', 'arguments': {'query': 'arrimage conteneurs', 'article': ''}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container securing', 'article': ''})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/alharbi2016securing] (2016) : Securing ARP in software defined networks ; Alharbi, Talal and Durando, Dario and Pakzad, Farzaneh and Portmann, Marius [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Li2018StochasticWeight] (2018) : Stochastic programming decision for inland container liner route stowage planning with uncertain container weight ; Li, Jun and Zhang, Yu and Ji, Sanyou and Ma, Jie [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Guilbert2010ContainerPlanning] (2010) : Container vessel stowage planning ; Guilbert, Nicolas and Paquin, Benoit [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Aslidis1990MinimizingOperations] (1990) : Minimizing of overstowage in container ship operations ; Aslidis, T. [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Imai2006Multi-objectiveStacks] (2006) : Multi-objective simultaneous stowage and load planning for a container ship with container rehandle in yard stacks ; Imai, Akio and Sasaki, Kazuya and Nishimura, Etsuko and Papadimitriou, Stratos [cité 0 fois]"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container stowage problem decomposition subproblems steps criteria'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem', 'page': '10'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem', 'page': '12'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]\nof the vessel (blocks). The idea is to address highlevel constraints and objectives, such as overall weight distribution, crane utilization, hatch cover moves, and cargo consolidation. Containers in the MPP are often grouped by their weights and types, and a master plan is created for all the ports in the voyage. The second sub-problem is called the Slot Planning Problem (SPP), which uses the MPP as input. Given the assignment of groups of containers to each block, the SPP assigns individual containers to slots in the block for every port separately. The assignment fulfills only low-level constraints, such as stacking rules, capacity constraints, and overstowage constraints. This results in a complete (multi-port) stowage plan. Figure 3: Hierarchical decomposition of stowage planning into master and slot planning from Pacino et al. (2011). Considering the above decomposition, we grouped the publications as follows: publications treating the full CSPP and publications focusing only on\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]\nquence planners (Serban and Carp, 2017). Survey papers (Zhang et al., 2008), decision support tools (Martin et al., 1988; Saginaw and Perakis, 1989) and instance generators (Cruz-reyes et al., 2013) are not discussed in this classification either. To reduce the complexity of the problem, the seminal work of Wilson and Roach (2000) introduced a hierarchical decomposition to obtain a sequence of tractable interdependent sub-problems. It quickly became popular and widely used in several studies (e.g., Kaisar (\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]\nquence planners (Serban and Carp, 2017). Survey papers (Zhang et al., 2008), decision support tools (Martin et al., 1988; Saginaw and Perakis, 1989) and instance generators (Cruz-reyes et al., 2013) are not discussed in this classification either. To reduce the complexity of the problem, the seminal work of Wilson and Roach (2000) introduced a hierarchical decomposition to obtain a sequence of tractable interdependent sub-problems. It quickly became popular and widely used in several studies (e.g., Kaisar (2006); Pacino (2018)). For that reason, the authors propose a division of the problem into two sub-problems as shown in Figure 3. The first sub-problem is named the Master Planning Problem (MPP) and its solution (a master plan) is the assignment of groups of containers to storage areas of the vessel (blocks). The idea is to address highlevel constraints and objectives, such as overall weight distribution, crane utilization, hatch cover moves, and cargo consolidation. Containers in the MPP are often grouped by their weights and types, and a master plan is created for all the ports in the voyage. The second sub-problem is called the Slot Planning Problem (SPP), which uses the MPP as input. Given the assignment of groups of containers to each block, the SPP assigns individual containers to slots in the block for every port separately. The assignment fulfills only low-level constraints, such as stacking rules, capacity constraints, and overstowage constraints. This results in a complete (multi-port) stowage plan. Figure 3: Hierarchical decomposition of stowage plan\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 12]\nTo have an overview of the classified publications and to be able to easily compare the problem formulations presented in them, we developed the classification scheme that is shown in Table 1. The Cargo attribute determines what types of containers the problem formulation includes. They are divided into three categories: there can be models where all containers have the same weight (Uni) or varying weights (Mix). Weight classes (Class) can also be used, where each weight class corresponds to a weight range. The attribute Hydro specifies the level of hydrostatics constraints included in the problem formulation. The Rich level indicates that both stability and stress force constraints are part of the formulation, whereas, Stab means that only stability constraints like GM, trim and/or list are included. Equi is related to longitudinal, vertical and/or transversal equilibrium. There is also a possibility that the problem formulation doesn’t contain any hydrostatic considerations (None). We note that basic capacity limitations of a container vessel, e.g., constrained height and weight of stacks, are part of every problem formulation included in our classification. The group called CSPP aspects specifies which elements of the problem are included in the problem formulation. The first group is restow handling which can also vary in the problem formulations. A common approach is to minimize the number of restows in the stowage plan (MinRe), whereas in some cases they are completely forbidden (NARe). In some models, an attempt to create voluntary restows to be able to st"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'container securing lashing arrangement'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "[brevet:EP0644972]\ntongues (10) and extending in longitudinal direction of the tongues (10), the tongues (10) have side walls (90) projecting downwardly and extending in the longitudinal direction of the tongues (10) so that each tongue (10) grips its corresponding flexible support (80), the means for keeping the tongues (10) in place relative to each other comprises a set of alignment strips (70) placed perpendicularly to the tongues (10) across lateral openings (94) in the side walls (90) of the tongues (10), the alignment strips (70) have in their lateral edges pairs of symmetrical notches (72) that fit with the side walls (90) around the openings (94), and cross the tongues (10) passing between them and their flexible supports (80), the tongues (10) and the alignment strips (70) being arranged so that each tongue fits with the notches (72) when the alignment strips (70) cross it, the side walls (90) of the tongues (10) exhibit pairs of bulges (92) allowing the tongues (10) to grip the flexible\n\n[brevet:EP0605422]\nas a one-piece item and secured to one another through frangible connections 40 at needle end 6 of body section 4 and by frangible connections (not shown) extending between the finger grips 42 at plunger ends 8. As discussed in the above-referenced application, set 38 of enclosure units 2 acts as both the protective shipping and storage container for cartridge-needle units 46, shown in Fig. 4, as well as providing other functions as discussed below. FIG. 4 illustrates enclosure unit 2 with a conventional cartridge-needle unit 46, such as one made by Wyeth-Ayerst Laboratories of Radnor, Pennsylvania, under the --> trademark TUBEX, mounted therein to create a syringe assembly 48 in its as-shipped condition. Cartridge-needle unit 46 is of the type including a barrel 50 containing a flowable material, typically a liquid, and having a piston 52, typically initially at the plunger end 54 of barrel 50. A needle assembly 56 is mounted to the needle end 58 of barrel 50. Needle assembly 56\n\n[brevet:EP0644972]\non the tongues (10) and having a distance between them that is equal to the width of the boards (20) to be fixed, the supports (12) being provided at the end of their upper extremity with a pointed tooth (14), the supports (12) and teeth (14) being obtained through stamping of the tongues (10), the teeth (14) projecting in the same longitudinal direction as the tongues (10), the supports (12) and teeth (14) being dimensioned so that the tooth 14 can engage in the mortise (38) and a tenon (36) can on its part be inserted therein so as to prevent the boards (20) from rising and to allow them to be placed relative to each other at a predetermined distance, --> characterised in that the tongues (10) rest on flexible rubber supports (80) placed between the surface (11) to be covered and the tongues (10) and extending in longitudinal direction of the tongues (10), the tongues (10) have side walls (90) projecting downwardly and extending in the longitudinal direction of the tongues (10) so\n\n[brevet:EP0639149]\npliable and can be folded down to partially block the opening 108b, as is shown in FIG. 4. The outer diameter of the vessel 108 is slightly less than the inner diameter of the container 92 to permit reciprocal movement of the vessel 108 in the container 92. Two axially spaced annular grooves are provided near the respective ends of the vessel 108 and receive two sealing members, preferably in the form of O-rings, 110 and 112. A gas chamber 114 is defined between the lower end of the vessel 108 and the bottom plate 96 of the container 92 and a further chamber 113 for containing product is defined above the vessel 108. To urge the vessel 108 upwardly for reasons described below, the chamber 114 is pressurized through an opening 96a in the bottom plate 96 which is sealed with a rubber valve 116. A cylinder 118 is disposed in the vessel 108 and has a closed upper end and an open lower end. The lower end is integrally connected to the lower end of the vessel 108 in alignment with the"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "",
+   "consulted": [
+    "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+    "brevet:EP0605422",
+    "brevet:EP0639149",
+    "brevet:EP0644972",
+    "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques",
+    "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "La note ne contient aucune citation au format imposé."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "",
+   "consulted": [
+    "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+    "brevet:EP0605422",
+    "brevet:EP0639149",
+    "brevet:EP0644972",
+    "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques",
+    "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 236,
+   "new_tokens": 234,
+   "seconds": 5.610372066497803
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 337,
+   "new_tokens": 45,
+   "seconds": 0.7393944263458252
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 349,
+   "new_tokens": 43,
+   "seconds": 0.7748227119445801
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1418,
+   "new_tokens": 36,
+   "seconds": 0.8146536350250244
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 351,
+   "new_tokens": 49,
+   "seconds": 1.9255766868591309
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 412,
+   "new_tokens": 100,
+   "seconds": 0.873044490814209
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1372,
+   "new_tokens": 62,
+   "seconds": 0.6767768859863281
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 543,
+   "new_tokens": 47,
+   "seconds": 0.6640782356262207
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 337,
+   "new_tokens": 95,
+   "seconds": 3.531412124633789
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1970,
+   "new_tokens": 62,
+   "seconds": 0.6816411018371582
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2453,
+   "new_tokens": 62,
+   "seconds": 0.7465598583221436
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 845,
+   "new_tokens": 776,
+   "seconds": 5.42767071723938
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 2909,
+   "new_tokens": 1200,
+   "seconds": 15.342419862747192
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 2960,
+   "new_tokens": 1200,
+   "seconds": 16.261847496032715
+  }
+ ]
+}

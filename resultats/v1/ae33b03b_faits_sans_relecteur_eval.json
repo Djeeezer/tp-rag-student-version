@@ -1,0 +1,70 @@
+{
+ "note": "Le corpus contient bien à la fois un article et un brevet sur la mesure de la pression dans le corps humain. L'article traite de la mesure de la pression artérielle (BP), qui est un signe vital essentiel pour évaluer la santé cardiovasculaire [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1]. Le brevet EP0615422 traite de la mesure de la pression artérielle moyenne dans l'oreillette gauche (left atrial pressure) [brevet:EP0615422].\n\nL'article décrit une mesure invasive utilisant des transducteurs de pression jetables pour une mesure précise et continue dans des unités spécialisées (laboratoires de cathétérisme cardiaque, unités de soins intensifs, salles d'opération) [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Il décrit également une mesure non invasive divisée en méthodes à brassard et sans brassard, déterminant la pression artérielle sans blessure physique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La méthode oscilloscopique, la plus populaire pour les appareils automatisés, utilise un capteur de pression pour mesurer la pression artérielle pulsatile dans l'artère pendant l'inflation et la déflation du brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Les sphygmomanomètres (mercure, anéroïde et hybrides) sont utilisés en clinique ; les hybrides automatisent la détection des sons de Korotkoff et affichent la pression systolique, diastolique et la fréquence cardiaque sur des moniteurs numériques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4].\n\nLe brevet EP0615422 localise le dispositif dans l'œsophage, adjacent à l'oreillette gauche (left atrium) [brevet:EP0615422]. Le principe de mesure consiste à insérer une sonde avec un ballonnet gonflable dans l'œsophage et à mesurer la pression du ballonnet lorsque l'amplitude des oscillations de pression est à son pic [brevet:EP0615422]. Le dispositif utilise un ballonnet gonflable (sensing balloon) inséré dans l'œsophage, gonflé avec de l'air, du gaz inerte ou un liquide, et des moyens de mesure de la pression du ballonnet [brevet:EP0615422]. Le système filtre les oscillations de pression du ballonnet (fréquence inférieure à 0,8 Hertz) et compare les oscillations passées par le filtre avec un électrocardiogramme cutané pour détecter la position du ballonnet [brevet:EP0615422].\n\nEn comparaison, l'article couvre la mesure de la pression artérielle dans un contexte général de santé cardiovasculaire, avec des méthodes invasives et non invasives, tandis que le brevet cible spécifiquement la pression artérielle moyenne dans l'oreillette gauche, via une sonde œsophagienne. L'article utilise des transducteurs de pression, des capteurs de pression et des sphygmomanomètres, tandis que le brevet utilise un ballonnet gonflable et un filtre de fréquence.",
+ "facts": {
+  "La synthèse porte sur la mesure de la pression artérielle et ses biais": true,
+  "Le brevet EP0615422 porte sur un appareil de mesure de la pression auriculaire (atrial pressure)": true
+ },
+ "precision": 0.9,
+ "citations": [
+  {
+   "phrase": "L'article traite de la mesure de la pression artérielle (BP), qui est un signe vital essentiel pour évaluer la santé cardiovasculaire.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1",
+   "supported": true,
+   "reason": "Le texte indique que la pression artérielle (BP) est un signe vital qui offre des informations importantes sur la santé globale, en particulier le bien-être cardiovasculaire."
+  },
+  {
+   "phrase": "Le brevet EP0615422 traite de la mesure de la pression artérielle moyenne dans l'oreillette gauche (left atrial pressure).",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte décrit une méthode pour déterminer la pression moyenne de l'oreillette gauche (mean left atrial pressure) et ses valeurs attendues."
+  },
+  {
+   "phrase": "L'article décrit une mesure invasive utilisant des transducteurs de pression jetables pour une mesure précise et continue dans des unités spécialisées (laboratoires de cathétérisme cardiaque, unités de soins intensifs, salles d'opération).",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que les transducteurs de pression jetables sont couramment utilisés pour une mesure précise et continue dans des unités spécialisées comme les laboratoires de cathétérisme cardiaque, les unités de soins intensifs et les salles d'opération, dans le contexte de la mesure invasive."
+  },
+  {
+   "phrase": "Il décrit également une mesure non invasive divisée en méthodes à brassard et sans brassard, déterminant la pression artérielle sans blessure physique.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que les méthodes non invasives déterminent la BP sans blessure physique et sont classées en deux groupes : cuff-based et cuffless."
+  },
+  {
+   "phrase": "La méthode oscilloscopique, la plus populaire pour les appareils automatisés, utilise un capteur de pression pour mesurer la pression artérielle pulsatile dans l'artère pendant l'inflation et la déflation du brassard.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4",
+   "supported": true,
+   "reason": "Le texte indique que la méthode oscillometric est la plus populaire pour les appareils automatisés et qu'elle utilise un capteur de pression pour mesurer la pression artérielle pulsatile pendant l'inflation et la déflation du brassard."
+  },
+  {
+   "phrase": "Les sphygmomanomètres (mercure, anéroïde et hybrides) sont utilisés en clinique; les hybrides automatisent la détection des sons de Korotkoff et affichent la pression systolique, diastolique et la fréquence cardiaque sur des moniteurs numériques.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4",
+   "supported": true,
+   "reason": "Le texte indique que les sphygmomanomètres au mercure restent populaires en clinique, que les anéroïdes sont utilisés mais ont des variations d'accuracy, et que les hybrides automatisent la détection des sons de Korotkoff et affichent SBP, DBP et pulse rate sur moniteurs numériques."
+  },
+  {
+   "phrase": "Le brevet EP0615422 localise le dispositif dans l'œsophage, adjacent à l'oreillette gauche (left atrium).",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte indique que le ballon est inséré dans l'œsophage et positionné adjacent à l'oreillette gauche pour en mesurer la pression."
+  },
+  {
+   "phrase": "Le principe de mesure consiste à insérer une sonde avec un ballonnet gonflable dans l'œsophage et à mesurer la pression du ballonnet lorsque l'amplitude des oscillations de pression est à son pic.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte décrit un ballon (24) gonflé progressivement et une détermination de la pression moyenne de l'oreillette gauche à partir de la pression moyenne du ballon lorsque l'amplitude des oscillations dues à la pression atriale est à son pic, ce qui correspond au principe oscillometrique."
+  },
+  {
+   "phrase": "Le dispositif utilise un ballonnet gonflable (sensing balloon) inséré dans l'œsophage, gonflé avec de l'air, du gaz inerte ou un liquide, et des moyens de mesure de la pression du ballonnet.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte mentionne un ballonnet (balloon 24) gonflé avec de l'air via une seringue et des moyens de mesure de la pression (balloon pressure measuring means), ce qui correspond à l'affirmation."
+  },
+  {
+   "phrase": "Le système filtre les oscillations de pression du ballonnet (fréquence inférieure à 0,8 Hertz) et compare les oscillations passées par le filtre avec un électrocardiogramme cutané pour détecter la position du ballonnet.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source indique que le système filtre la pression du ballonnet pour éliminer les oscillations de fréquence inférieure à 0,8 Hz (et non pour les passer), puis compare les oscillations passées par le filtre avec un électrocardiogramme cutané."
+  }
+ ]
+}

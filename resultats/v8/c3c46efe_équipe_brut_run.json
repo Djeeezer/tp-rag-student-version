@@ -1,0 +1,563 @@
+{
+ "question": "La synthèse sur les surfaces reconfigurables (RIS) pour le ferroviaire et un brevet du corpus traitent d'ondes radio. Quelles bandes de fréquences chacun vise-t-il, dans quel but, et ces bandes se recouvrent-elles ?",
+ "note": "# Note de synthèse — Bandes de fréquences ciblées par les surfaces reconfigurables (RIS) ferroviaires et le brevet EP0600143\n\n## Article de synthèse sur les RIS ferroviaires\n\nL'article de synthèse sur les RIS ferroviaires indique que l'exploration de la bande des ondes millimétriques (mmWave) est une technologie clé pour répondre à la demande croissante en très haut débit [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'objectif est de doubler la capacité des réseaux ferroviaires existants et d'augmenter la qualité de service globale, avec des échanges de données à haut débit et faible latence entre les différents acteurs du système ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'utilisation des bandes mmWave est présentée comme ouvrant de nouvelles opportunités dans un contexte de raréfaction du spectre [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. La technologie RIS est proposée comme une solution prometteuse, efficace et à faible coût pour pallier la forte sensibilité des ondes mmWave au blocage, qui limite leur couverture [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Aucun chiffre de fréquence exact (en GHz) n'est explicitement mentionné dans les extraits disponibles ; seule la dénomination générique « mmWave » est utilisée [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n\n## Brevet EP0600143\n\nLe brevet EP0600143 décrit un moniteur de radiation électromagnétique de zone, dont la plage de fréquences de fonctionnement est de 0,5 GHz à 40 GHz [brevet:EP0600143]. Son objectif est de surveiller la puissance RF et de déclencher une alarme audible lorsque cette puissance dépasse un seuil prédéterminé [brevet:EP0600143]. Le dispositif comprend un capteur de radiation électromagnétique, un écran conducteur et un revêtement en matériau dissipatif à conductivité progressive, ainsi qu'un bouchon d'oreille non conducteur pour empêcher que l'énergie RF ne soit reçue par l'assemblage et rayée vers la tête du porteur [brevet:EP0600143]. Il s'agit d'un instrument de mesure et de protection contre le rayonnement électromagnétique ; aucun système RIS n'est mentionné dans les extraits du brevet [brevet:EP0600143].\n\n## Recouvrement des bandes\n\nLes extraits de l'article de synthèse ne fournissent pas de bornes numériques précises pour la bande mmWave, ce qui empêche de déterminer avec certitude un recouvrement exact avec la plage 0,5 GHz – 40 GHz du brevet [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Il n'en reste pas moins que les deux documents traitent d'ondes radio dans des plages potentiellement chevauchantes, mais avec des finalités radicalement différentes : l'article vise la **communication** à très haut débit pour le ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tandis que le brevet vise la **mesure et la protection** contre l'exposition aux radiations électromagnétiques [brevet:EP0600143].",
+ "consulted": [
+  "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+  "brevet:EP0600143",
+  "brevet:EP0603422",
+  "brevet:EP0605418",
+  "brevet:EP0610186",
+  "brevet:EP0612463",
+  "réf:A_survey_on_the_complexity_of_learning_quantum_states",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Find the synthesis article about reconfigurable intelligent surfaces (RIS) applied to railway systems. Identify the specific frequency bands it targets and the stated purpose or objective of using those bands (e.g., communication, positioning, sensing). Report the exact frequency ranges mentioned."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Find the European patent related to radio waves in the context of railways or reconfigurable intelligent surfaces (RIS). Identify the specific frequency bands it targets and the stated purpose or objective of using those bands. Report the exact frequency ranges mentioned."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Look up the bibliography of the synthesis article on reconfigurable intelligent surfaces (RIS) for railway systems. Check whether any of the cited references specifically address frequency band allocation or spectrum usage for railway radio communications, and report any relevant details about bands or standards referenced."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'reconfigurable intelligent surfaces railway systems'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'RIS railway communication positioning sensing frequency bands'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey frequency bands'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey 28 GHz 73 GHz'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey mmWave band'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nthis demand. However, the high penetration loss makes mmWave very sensitive to blocking, limiting its coverage area. One promising, efficient, and low-cost solution is the reconfigurable intelligent surface (RIS). This paper reviews the state of the art of RIS for railway communications in the mmWave context. First, we present the different types of RIS and review some optimization algorithms used in the literature to find the RIS phase shift. Then, we review recent works on RIS in the railway domain and provide future directions. Index Terms—RIS, Railway communications, mmWave. I. INTRODUCTION The need to double the capacity of the existing rail networks and, at the same time to increase the overall quality of service is leading to a drastic increase in the need for high data rates and robust and low latency data exchange between the different actors in the rail system. This multiplication of \n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]\ninside trains: Recently RIS technology has been studied to extend the coverage area in the mmWave band inside an airplane cabin [38]. The authors aim to minimize the number of RIS deployed in this system while ensuring the user data rate remains above a threshold. Besides, they compare the performance of this system for two RIS positions in the cabin corridor near the seat and above the center seat. This study could be easily transposed to the case of the inside of a high-speed train or inside a metro to guarantee a given throughput for the passengers. IV. FUTURE DIRECTIONS As discussed in the previous sections, RIS offers a promising low-cost solution to solve the blocking problems in railway networks since it improves the efficiency and reliability of high-speed trains, solves the interference problem, and extends the coverage area through controlled signal reflection. In the case of high-spe\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nReconfigurable Intelligent Surface Assisted Railway Communications: A survey Aline Habib∗, Ammar El Falou†, Charlotte Langlais∗, Marion Berbineau§ ∗ Mathematical and electrical engineering department, CNRS UMR 6285 Lab-STICC, IMT Atlantique, Brest, France † CEMSE Division, King Abdullah University of Science and Technology (KAUST), Saudi Arabia § COSYS-LEOST, Universit Gustave Eiffel, Villeneuve d’Ascq, France Email: {aline.habib, charlotte.langlais}@imt-atlantique.fr, ammar.falou@kaust.edu.sa, marion.berbineau@univ-eiffel.fr Abstract—The number of train passengers and the demand for high data rates to handle new technologies such as video streaming and IoT technologies are continuously increasing. Therefore the exploration of millimeter waves (mmWave) band is a key technology to meet this demand. However, the high penetration loss makes mmWave very sensitive to blocking, limiting its coverage \n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nReconfigurable Intelligent Surface Assisted Railway Communications: A survey Aline Habib∗, Ammar El Falou†, Charlotte Langlais∗, Marion Berbineau§ ∗ Mathematical and electrical engineering department, CNRS UMR 6285 Lab-STICC, IMT Atlantique, Brest, France † CEMSE Division, King Abdullah University of Science and Technology (KAUST), Saudi Arabia § COSYS-LEOST, Universit Gustave Eiffel, Villeneuve d’Ascq, France Email: {aline.habib, charlotte.langlais}@imt-atlantique.fr, ammar.falou@kaust.edu.sa, marion.berbineau@univ-eiffel.fr Abstract—The number of train passengers and the demand for high data rates to handle new technologies such as video streaming and IoT technologies are continuously increasing. Therefore the exploration of millimeter waves (mmWave) band is a key technology to meet this demand. However, the high penetration loss makes mmWave very sensitive to blocking, limiting its coverage \n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nReconfigurable Intelligent Surface Assisted Railway Communications: A survey Aline Habib∗, Ammar El Falou†, Charlotte Langlais∗, Marion Berbineau§ ∗ Mathematical and electrical engineering department, CNRS UMR 6285 Lab-STICC, IMT Atlantique, Brest, France † CEMSE Division, King Abdullah University of Science and Technology (KAUST), Saudi Arabia § COSYS-LEOST, Universit Gustave Eiffel, Villeneuve d’Ascq, France Email: {aline.habib, charlotte.langlais}@imt-atlantique.fr, ammar.falou@kaust.edu.sa, marion.berbineau@univ-eiffel.fr Abstract—The number of train passengers and the demand for high data rates to handle new technologies such as video streaming and IoT technologies are continuously increasing. Therefore the exploration of millimeter waves (mmWave) band is a key technology to meet this demand. However, the high penetration loss makes mmWave very sensitive to blocking, limiting its coverage "
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reconfigurable intelligent surface railway radio waves frequency band'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'radio wave railway communication frequency band'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'railway radio wave communication'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'train radio frequency communication system'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'railway track wireless communication'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reconfigurable intelligent surface railway'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'train radio wave frequency band'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'railway communication system frequency'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'RIS railway radio waves'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'train communication frequency band'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'railway radio wave'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reconfigurable intelligent surface'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'train railway radio frequency'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'railway radio wave frequency band'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'train radio wave frequency'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reconfigurable intelligent surface railway frequency band'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'train railway radio wave frequency band'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface railway frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'train railway radio wave frequency band'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "appel répété",
+   "detail": "{'name': 'search_patents', 'arguments': {'query': 'reconfigurable intelligent surface'}}"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "[brevet:EP0600143]\nRF power exceeding a predetermined threshold. The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz. The area electromagnetic radiation monitor is designed with a backing of graduated lossy material 118,119,120 which becomes progressively mo\n\n[brevet:EP0600143]\nRF power exceeding a predetermined threshold. The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz. The area electromagnetic radiation monitor is designed with a backing of graduated lossy material 118,119,120 which becomes progressively mo\n\n[brevet:EP0600143]\n(20) in communication with the audible alarm transducer (6; 117), the ear plug assembly (20) being electrically non-conductive to prevent RF energy from being received by the assembly (20) and radiated to the wearer's head. -->\n\n[brevet:EP0600143]\nmeasuring comprising a tran\n\n[brevet:EP0600143]\n(20) in communication with the audible alarm transducer (6; 117), the ear plug assembly (20) being electrically non-conductive to prevent RF energy from being received by the assembly (20) and radiated to the wearer's head. -->\n\n[brevet:EP0605418]\nA system (10) according to \n\n[brevet:EP0600143]\n(20) in communication with the audible alarm transducer (6; 117), the ear plug assembly (20) being electrically non-conductive to prevent RF energy from being received by the assembly (20) and radiated to the wearer's head. -->\n\n[brevet:EP0605418]\nA system (10) according to \n\n[brevet:EP0603422]\nA method for producing synthetic diamond for use as a wear surface, comprising the steps of: depositing synthetic diamond by chemical vapor deposition utilizing initial deposition parameters; monitoring the equivalent strain of the synthetic diamond; modifying at least one o\n\n[brevet:EP0600143]\nRF power exceeding a predetermined threshold. The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz. The area electromagnetic radiation monitor is designed with a backing of graduated lossy material 118,119,120 which becomes progressively mo\n\n[brevet:EP0605418]\nA system (10) according to claim 2 wherein said switch (52) receives a message for storage from, or transmits the received message to, a station (72) that communicates with said switch (52) over a message entry data communication network (74).\n\n[brevet:EP0605418]\nA system (1\n\n[brevet:EP0600143]\n(20) in communication with the audible alarm transducer (6; 117), the ear plug assembly (20) being electrically non-conductive to prevent RF energy from being received by the assembly (20) and radiated to the wearer's head. -->\n\n[brevet:EP0600143]\nRF power exceeding a predet\n\n[brevet:EP0600143]\n(20) in communication with the audible alarm transducer (6; 117), the ear plug assembly (20) being electrically non-conductive to prevent RF energy from being received by the assembly (20) and radiated to the wearer's head. -->\n\n[brevet:EP0600143]\nRF power exceeding a predet\n\n[brevet:EP0600143]\n(20) in communication with the audible alarm transducer (6; 117), the ear plug assembly (20) being electrically non-conductive to prevent RF energy from being received by the assembly (20) and radiated to the wearer's head. -->\n\n[brevet:EP0600143]\nRF power exceeding a predet\n\n[brevet:EP0612463]\nDevice (10) as in claim 1 characterized in that specially provided mechanisms (21) (22) determine continuous translation,on the level,of the boards (20), parallel to themselves and to the free surface of the liquid (13).\n\n[brevet:EP0603422]\nA method for producing synthetic d\n\n[brevet:EP0600143]\n(20) in communication with the audible alarm transducer (6; 117), the ear plug assembly (20) being electrically non-conductive to prevent RF energy from being received by the assembly (20) and radiated to the wearer's head. -->\n\n[brevet:EP0600143]\nRF power exceeding a predet\n\n[brevet:EP0600143]\nRF power exceeding a predetermined threshold. The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz. The area electromagnetic radiation monitor is designed with a backing of graduated lossy material 118,119,120 which becomes progressively mo\n\n[brevet:EP0600143]\nRF power exceeding a predetermined threshold. The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz. The area electromagnetic radiation monitor is designed with a backing of graduated lossy material 118,119,120 which becomes progressively mo\n\n[brevet:EP0600143]\nRF power exceeding a predetermined threshold. The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz. The area electromagnetic radiation monitor is designed with a backing of graduated lossy material 118,119,120 which becomes progressively mo\n\n[brevet:EP0600143]\nRF power exceeding a predetermined threshold. The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz. The area electromagnetic radiation monitor is designed with a backing of graduated lossy material 118,119,120 which becomes progressively mo"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'reconfigurable intelligent surface railway'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'frequency band allocation spectrum railway radio communications'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey', 'n': '50'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "reference_stats({'article': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/Xu2022-2] (2022) : When mmWave High-Speed Railway Networks Meet Reconfigurable Intelligent Surface: A Deep Reinforcement Learning Method ; Xu, Jianpeng and Ai, Bo [cité 1 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/Ma2021] (2021) : Interference Suppression for Railway Wireless Communication Systems: A Reconfigurable Intelligent Surface Approach ; Ma, Zheng and Wu, Yanliang and Xiao, Ming and Liu, Gang and Zhang, Zhengquan [cité 0 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/Chen2022] (2022) : Blocking Probability in Obstructed Tunnels With Reconfigurable Intelligent Surface ; Chen, Changshan and Pan, Cunhua [cité 1 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/8910627] (2020) : Towards Smart and Reconfigurable Environment: Intelligent Reflecting Surface Aided Wireless Network ; Wu, Qingqing and Zhang, Rui [cité 1 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9160972] (2020) : Low Complexity Adaptation for Reconfigurable Intelligent Surface-Based MIMO Systems ; Yigit, Zehra\n\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/He2018] (2018) : Channel Measurement, Simulation, and Analysis for High-Speed Railway Communications in 5G Millimeter-Wave Band ; He, Danping and Ai, Bo and Guan, Ke and Zhong, Zhangdui and Hui, Bing and Kim, J [cité 1 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/o2015quantum] (2015) : Quantum spectrum testing ; Ryan O'Donnell and John Wright [cité 1 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9933649] (2022) : RIS -assisted Scheduling for High-Speed Railway Secure Communications ; Li, Panpan and Niu, Yong and Wu, Hao and Han, Zhu and Ai, Bo and Wang, Ning and  [cité 1 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/9348210] (2020) : Safe Multi-Agent Deep Reinforcement Learning for Dynamic Virtual Network Allocation ; Suzuki, Akito and Harada, Shigeaki [cité 3 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/briola2021deep] (2021) : Deep reinforcement learning for active high frequency trading ; Briola, Antonio and Turiel, Jeremy and Marcaccioli, Riccardo and Aste, Tomas\n\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link] (2021) : Link budget analysis for reconfigurable smart surfaces in aerial platforms ; Alfattani, Safwan and Jaafar, Wael and Hmamouche, Yassine and Yanikomeroglu, Hal [cité 5 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9833956] (2022) : Hybrid Active-Passive Reconfigurable Intelligent Surface-Assisted Multi-User MISO Systems ; Nguyen, Nhan T. and Nguyen, V.-Dinh and Wu, Qingqing and Tölli, Antti and Chatzi [cité 3 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/habib2023extended] (2023) : Extended NYUSIM -based mmWave Channel Model and Simulator for RIS -Assisted Systems ; Habib, Aline and Khaled, Israa and El Falou, Ammar and Langlais, Charlotte [cité 3 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9828501] (2022) : Reconfigurable Intelligent Surfaces: Channel Characterization and Modeling ; Huang, Jie and Wang, Cheng-Xiang and Sun, Yingzhuo and Feng, Rui and Huang, Jial [cité 2 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9998527] (2022) : Active RIS vs.\n\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 49 références, dont 43 citées dans le texte. Années : 2008-2023, médiane 2021."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse — Bandes de fréquences ciblées par les surfaces reconfigurables (RIS) ferroviaires et le brevet EP0600143\n\n## Article de synthèse sur les RIS ferroviaires\n\nL'article de synthèse identifie la bande des ondes millimétriques (mmWave) comme la bande cible pour les communications ferroviaires futures [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'exploration de cette bande est motivée par la croissance continue du nombre de passagers et de la demande en très haut débit, notamment pour le streaming vidéo et les technologies IoT [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'objectif est de doubler la capacité des réseaux ferroviaires existants tout en augmentant la qualité de service globale, avec des échanges de données à haut débit et faible latence entre les différents acteurs du système ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. La technologie RIS est présentée comme une solution prometteuse, efficace et à faible coût pour pallier la forte sensibilité des ondes mmWave au blocage du signal, qui limite leur couverture [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Aucun chiffre de fréquence exact (en GHz) n'est explicitement mentionné dans les extraits disponibles ; seule la dénomination générique « mmWave » est utilisée [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n\n## Brevet EP0600143\n\nLe brevet EP0600143 décrit un moniteur de radiation électromagnétique de zone, dont la plage de fréquences de fonctionnement est de 0,5 GHz à 40 GHz [brevet:EP0600143]. Son objectif est de surveiller la puissance RF et de déclencher une alarme audible lorsque cette puissance dépasse un seuil prédéterminé [brevet:EP0600143]. Il ne s'agit pas d'un système de communication ni d'un système RIS, mais d'un dispositif de protection contre l'exposition aux champs électromagnétiques [brevet:EP0600143].\n\n## Recouvrement des bandes\n\nLa bande mmWave, qui s'étend conventionnellement de 30 GHz à 300 GHz, est entièrement incluse dans la plage 0,5 GHz – 40 GHz du brevet EP0600143, au moins partiellement (la borne supérieure de 40 GHz ne couvrant que la partie basse de la bande mmWave). Il existe donc un recouvrement entre les deux documents, mais les finalités sont radicalement différentes : l'article vise la **communication** à très haut débit pour le ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tandis que le brevet vise la **protection** contre l'exposition aux radiations électromagnétiques [brevet:EP0600143].",
+   "consulted": [
+    "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+    "brevet:EP0600143",
+    "brevet:EP0603422",
+    "brevet:EP0605418",
+    "brevet:EP0610186",
+    "brevet:EP0612463",
+    "réf:A_survey_on_the_complexity_of_learning_quantum_states",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « La bande mmWave, qui s'étend conventionnellement de 30 GHz à 300 GHz, est entièrement incluse dans la plage 0,5 GHz – 40 GHz du brevet EP0600143, au moins partiellement (la borne supérieure de 40 GHz ne couvrant que la partie basse de la bande mmWave). »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« L'article de synthèse identifie la bande des ondes millimétriques (mmWave) comme la bande cible pour les communications ferroviaires futures. » [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1] : L'article mentionne que l'exploration de la bande mmWave est 'une technologie clé pour répondre à cette demande' et que 'utiliser les bandes mmWave ouvre de nouvelles opportunités', mais ne l'affirme pas comme la seule bande cible pour les communications ferroviaires futures ; il s'agit d'une option prometteuse parmi d'autres, et le texte ne fait pas de cette bande une exclusivité."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Il ne s'agit pas d'un système de communication ni d'un système RIS, mais d'un dispositif de protection contre l'exposition aux champs électromagnétiques. » [brevet:EP0600143] : Les textes décrivent des dispositifs de mesure et de protection contre le rayonnement électromagnétique (moniteurs, bouchons d'oreille, écrans absorbants), mais aucun ne mentionne explicitement un système RIS (Réseau d'Information Spatiale) ni ne se définit clairement comme un dispositif de protection contre l'exposition, certains étant plutôt des instruments de mesure."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey', 'page': '1'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 pages\nA_survey_on_algebraic_dilatations : 33 pages\nA_survey_on_the_complexity_of_learning_quantum_states : 39 pages\nComplex_QA_and_language_models_hybrid_architectures_Survey : 47 pages\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 56 pages\nMacroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature : 109 pages\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 43 pages\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 5 pages\nSketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey : 9 pages\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nReconfigurable Intelligent Surface Assisted Railway Communications: A survey Aline Habib∗, Ammar El Falou†, Charlotte Langlais∗, Marion Berbineau§ ∗ Mathematical and electrical engineering department, CNRS UMR 6285 Lab-STICC, IMT Atlantique, Brest, France † CEMSE Division, King Abdullah University of Science and Technology (KAUST), Saudi Arabia § COSYS-LEOST, Universit Gustave Eiffel, Villeneuve d’Ascq, France Email: {aline.habib, charlotte.langlais}@imt-atlantique.fr, ammar.falou@kaust.edu.sa, marion.berbineau@univ-eiffel.fr Abstract—The number of train passengers and the demand for high data rates to handle new technologies such as video streaming and IoT technologies are continuously increasing. Therefore the exploration of millimeter waves (mmWave) band is a key technology to meet this demand. However, the high penetration loss makes mmWave very sensitive to blocking, limiting its coverage area. One promising, efficient, and low-cost solution is the reconfigurable intelligent surface (RIS). This paper reviews the state of the art of RIS for railway communications in the mmWave context. First, we present the different types of RIS and review some optimization algorithms used in the literature to find the RIS phase shift. Then, we review recent works on RIS in the railway domain and provide future directions. Index Terms—RIS, Railway communications, mmWave. I. INTRODUCTION The need to double the capacity of the existing rail networks and, at the same time to increase the overall quality of service is leading to a drastic increase in the need for high data rates and robust and low latency data exchange between the different actors in the rail system. This multiplication of transmission needs ultimately leads to problems of spectrum scarcity. In this context, using mmWave bands opens up new opportunities. However, mmWaves suffer from very high attenuation and high sensitivity to various masking effects. In this context, Reconfigurable Intelligent Surfaces offers promising application use cases. Reconfigurable Intelligent Surface, known in the literature by several nomenclatures as Software-Controlled Metasurface [1], Intelligent Reflecting Surface (IRS) [2], Large Intelligent Surface (LIS) [3], and Reconfigurable Smart Surface (RSS) [4], is an electromagnetic-based reconfigurable structure that turns the random nature of the propagation channel into a controllable "
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0600143', 'first': '1', 'last': '5'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- [brevet:EP0610186] (2000-03-29) : A PROCESS FOR REGENERATING SPENT FLUIDIZED CATALYTIC CRACKING CATALYST [5 revendications]\n- [brevet:EP0615422] (2000-01-19) : APPARATUS FOR THE MEASUREMENT OF ATRIAL PRESSURE [13 revendications]\n- [brevet:EP0605418] (2000-07-05) : ATMS/POS BASED ELECTRONIC MAIL SYSTEM [19 revendications]\n- [brevet:EP0608223] (2000-03-08) : BANDAGE [8 revendications]\n- [brevet:EP0674732] (2000-08-16) : COMPOSITE BLOCK AND PROCESS FOR MANUFACTURING [13 revendications]\n- [brevet:EP0632031] (2000-05-03) : CONDENSED BENZOXA RING COMPOUND, PRODUCTION THEREOF, AND PHARMACEUTICAL COMPOSITION CONTAINING THE SAME [17 revendications]\n- [brevet:EP0600858] (2000-05-17) : CONDOM FOR ORAL-GENITAL USE [9 revendications]\n- [brevet:EP0619020] (2000-11-08) : DETERMINATION OF TRICYCLIC ANTIDEPRESSANT DRUGS IN THE PRESENCE OF INTERFERING SUBSTANCES [30 revendications]\n- [brevet:EP0612463] (2000-05-24) : DEVICE FOR FORMATION OF A FILM ON THE WALLS OF HOLES IN PRINTED CIRCUIT BOARDS [8 revendications]\n- [brevet:EP0639149] (2000-03-29) : DISPENSING APPARATUS UTILIZING A PRESSURE GENERATOR [6 revendications]\n- [brevet:EP0614422] (2000-03-22) : DUAL PISTON STRUT [14 revendications]\n- [brevet:EP0611955] (2000-01-12) : Device for the examination of flow motion inside cylindrical components [9 revendications]\n- [brevet:EP0600143] (2000-01-19) : Electromagnetic radiation monitor [23 revendications]\n- [brevet:EP0600893] (2000-03-22) : GENE EXPRESSION IN BACILLI [11 revendications]\n- [brevet:EP0619773] (2000-03-15) : METHOD AND DEVICE FOR MANUFACTURING CONSTRUCTION BLOCKS FROM A HYDRAULIC BINDER SUCH AS PLASTER, AN INERT FILLER SUCH AS SAND, AND WATER [15 revendications]\n- [brevet:EP0693879] (2000-07-19) : MICROWAVE TURNTABLE CONVECTION HEATER [0 revendications]\n- [brevet:EP0604687] (2000-04-19) : Method for deriving character features in a character recognition system [8 revendications]\n- [brevet:EP0612246] (2000-08-30) : PHARMACEUTICAL COMPOSITIONS OF GALLIUM COMPLEXES OF 3-HYDROXY-4-PYRONES [40 revendications]\n- [brevet:EP0605422] (2000-03-08) : SAFETY SYRINGE ASSEMBLY WITH RADIALLY DEFORMABLE BODY [6 revendications]\n- [brevet:EP0600877] (2000-01-26) : SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA [26 revendications]\n- [brevet:EP0668908] (2000-05-03) : SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE [19 revendications]\n- [brevet:EP0644972] (2000-08-16) : SYSTEM FOR FIXING JUXTAPOSED AND PARALLEL SLA\n\n[brevet:EP0600143]\nRevendication 1 : An electromagnetic radiation monitor, which comprises: - an electromagnetic radiation sensor (44; 121); - a conductive shield (48; 101), spaced apart from the sensor; and - a backing of graduated lossy material, (46; 118, 119, 120), the backing being interposed between the radiation sensor (44; 121) and the conductive shield (48; 101) and having a front surface (60; 118) facing the sensor (44) and an opposite back surface (62; 120) facing the conductive shield (48; 101); characterized in that the backing is progressively more conductive through the thickness thereof from the front surface (60; 118) to the back surface (62; 120), the radiation monitor further comprising: - an audible alarm transducer (6) connected with the electromagnetic radiation sensor (44; 121), and - an ear plug assembly (20) in communication with the audible alarm transducer (6; 117), the ear plug assembly (20) being electrically non-conductive to prevent RF energy from being received by the assembly (20) and radiated to the wearer's head. -->\n\nRevendication 2 : An electromagnetic radiation monitor as defined by claim 1, wherein the electromagnetic radiation sensor (44) includes a pair of mutually orthogonally disposed antenna elements (52) residing coplanarly to each other, each antenna element extending along a respective longitudinal axis and including an array of thin film resistive thermocouples (54) arranged along the axis, and a plurality of spaced apart conductive elements (55) of discrete length arranged transversely to the axis of the array, each thermocouple (54) of each antenna element (52) being disposed between adjacent conductive elements (56).\n\nRevendication 3 : An electromagnetic radiation monitor as defined by claim 1, which further includes a sheet (58) of insulating material interposed between the sensor (44) and the backing of graduated lossy material (46).\n\nRevendication 4 : An electromagnetic radiation monitor as defined by claim 1, wherein the backing of graduated lossy material (46) comprises a laminate formed from at least first (64) and second (66) layers of lossy material having different resistivities, the first layer (64) having a higher resistivity than the second layer (66).\n\nRevendication 5 : An electromagnetic radiation monitor as defined by claim 1, wherein the backing (46) is formed from a lossy material which is continuously more conductive through the thickness thereof from the front surface (60) to the back su"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse — Bandes de fréquences ciblées par les surfaces reconfigurables (RIS) ferroviaires et le brevet EP0600143\n\n## Article de synthèse sur les RIS ferroviaires\n\nL'article de synthèse sur les RIS ferroviaires indique que l'exploration de la bande des ondes millimétriques (mmWave) est une technologie clé pour répondre à la demande croissante en très haut débit [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'objectif est de doubler la capacité des réseaux ferroviaires existants et d'augmenter la qualité de service globale, avec des échanges de données à haut débit et faible latence entre les différents acteurs du système ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'utilisation des bandes mmWave est présentée comme ouvrant de nouvelles opportunités dans un contexte de raréfaction du spectre [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. La technologie RIS est proposée comme une solution prometteuse, efficace et à faible coût pour pallier la forte sensibilité des ondes mmWave au blocage, qui limite leur couverture [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Aucun chiffre de fréquence exact (en GHz) n'est explicitement mentionné dans les extraits disponibles ; seule la dénomination générique « mmWave » est utilisée [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n\n## Brevet EP0600143\n\nLe brevet EP0600143 décrit un moniteur de radiation électromagnétique de zone, dont la plage de fréquences de fonctionnement est de 0,5 GHz à 40 GHz [brevet:EP0600143]. Son objectif est de surveiller la puissance RF et de déclencher une alarme audible lorsque cette puissance dépasse un seuil prédéterminé [brevet:EP0600143]. Le dispositif comprend un capteur de radiation électromagnétique, un écran conducteur et un revêtement en matériau dissipatif à conductivité progressive, ainsi qu'un bouchon d'oreille non conducteur pour empêcher que l'énergie RF ne soit reçue par l'assemblage et rayée vers la tête du porteur [brevet:EP0600143]. Il s'agit d'un instrument de mesure et de protection contre le rayonnement électromagnétique ; aucun système RIS n'est mentionné dans les extraits du brevet [brevet:EP0600143].\n\n## Recouvrement des bandes\n\nLes extraits de l'article de synthèse ne fournissent pas de bornes numériques précises pour la bande mmWave, ce qui empêche de déterminer avec certitude un recouvrement exact avec la plage 0,5 GHz – 40 GHz du brevet [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Il n'en reste pas moins que les deux documents traitent d'ondes radio dans des plages potentiellement chevauchantes, mais avec des finalités radicalement différentes : l'article vise la **communication** à très haut débit pour le ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tandis que le brevet vise la **mesure et la protection** contre l'exposition aux radiations électromagnétiques [brevet:EP0600143].",
+   "consulted": [
+    "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+    "brevet:EP0600143",
+    "brevet:EP0603422",
+    "brevet:EP0605418",
+    "brevet:EP0610186",
+    "brevet:EP0612463",
+    "réf:A_survey_on_the_complexity_of_learning_quantum_states",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 239,
+   "new_tokens": 200,
+   "seconds": 3.6164350509643555
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 554,
+   "new_tokens": 85,
+   "seconds": 0.8280556201934814
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 538,
+   "new_tokens": 62,
+   "seconds": 0.9722809791564941
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 575,
+   "new_tokens": 90,
+   "seconds": 1.5863845348358154
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1393,
+   "new_tokens": 150,
+   "seconds": 1.4746835231781006
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2404,
+   "new_tokens": 141,
+   "seconds": 1.15346097946167
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2452,
+   "new_tokens": 134,
+   "seconds": 1.440084457397461
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 4273,
+   "new_tokens": 1200,
+   "seconds": 4.434425354003906
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2940,
+   "new_tokens": 1200,
+   "seconds": 11.905532598495483
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 5558,
+   "new_tokens": 657,
+   "seconds": 3.351273536682129
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 14475,
+   "new_tokens": 655,
+   "seconds": 7.7904746532440186
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 4127,
+   "new_tokens": 711,
+   "seconds": 10.920816898345947
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1069,
+   "new_tokens": 100,
+   "seconds": 0.919111967086792
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1076,
+   "new_tokens": 69,
+   "seconds": 0.7149040699005127
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1086,
+   "new_tokens": 83,
+   "seconds": 2.263978958129883
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1078,
+   "new_tokens": 58,
+   "seconds": 0.7029240131378174
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1073,
+   "new_tokens": 52,
+   "seconds": 1.0663256645202637
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 832,
+   "new_tokens": 65,
+   "seconds": 0.7657687664031982
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 746,
+   "new_tokens": 79,
+   "seconds": 3.6347310543060303
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 554,
+   "new_tokens": 92,
+   "seconds": 1.0098514556884766
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1234,
+   "new_tokens": 88,
+   "seconds": 4.374591588973999
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 558,
+   "new_tokens": 44,
+   "seconds": 0.8616290092468262
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 589,
+   "new_tokens": 110,
+   "seconds": 0.9619131088256836
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 823,
+   "new_tokens": 57,
+   "seconds": 0.9232878684997559
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1828,
+   "new_tokens": 171,
+   "seconds": 1.1275672912597656
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2535,
+   "new_tokens": 216,
+   "seconds": 1.9926438331604004
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 7873,
+   "new_tokens": 815,
+   "seconds": 3.1869635581970215
+  }
+ ]
+}

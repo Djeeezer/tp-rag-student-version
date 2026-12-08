@@ -1,0 +1,58 @@
+{
+ "note": "# Note de synthèse — Référence la plus citée dans la synthèse sur l'apprentissage par renforcement multi-agent\n\n## Identification de la synthèse\n\nLa synthèse analysée est l'article intitulé « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », écrit par Ziyuan Zhou, Guanjun Liu et Ying Tang, publié en mai 2023 [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Il s'agit d'un survey de 43 pages, référencé en classification ACM sous « General and reference → Surveys and overviews », déposé sur arXiv (arXiv:2305.10091v1) le 17 mai 2023 [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n\n## Référence la plus citée\n\nLa référence la plus citée dans la bibliographie de cette synthèse est « Human-level control through deep reinforcement learning » (2015), de Mnih, Volodymyr et Kavukcuoglu, Koray et Silver, David et Rusu, Andrei A et al., citée 26 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn].\n\n## Rôle dans la synthèse\n\nCette référence apparaît dans deux sections distinctes de la synthèse, ce qui confirme sa centralité dans les fondements du deep reinforcement learning appliqués au multi-agent [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn]. Elle constitue le socle méthodologique sur lequel la synthèse s'appuie pour traiter les méthodes de base du MARL.\n\n## Classement des références suivantes\n\nLa deuxième référence la plus citée est « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » (2017) de Lowe, Ryan et WU, Yi et Tamar, Aviv et Harb, Jean et Pieter Abbeel, OpenAI, citée 14 fois, concernant directement les algorithmes multi-agent (MADDPG) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg]. La troisième est « Proximal policy optimization algorithms » (2017) de Schulman, John et Wolski, Filip et Dhariwal, Prafulla et Radford, Alec, citée 10 fois, l'algorithme PPO étant largement utilisé comme base pour les méthodes multi-agent [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo]. La quatrième est « Actor-Critic Algorithms » (1999) de Konda, Vijay et Tsitsiklis, John, citée 9 fois, travail fondateur sur l'architecture Actor-Critic [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ac]. La cinquième est « Continuous control with deep reinforcement learning » (2015) de Lillicrap, Timothy P et Hunt, Jonathan J et Pritzel, Alexander et Heess, Nico, citée 6 fois, introduisant l'algorithme DDPG utilisé dans les environnements multi-agent à actions continues [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ddpg].",
+ "facts": {
+  "Human-level control through deep reinforcement learning (DQN), Mnih et al., 2015": true,
+  "Elle est citée 26 fois": true
+ },
+ "precision": 0.25,
+ "citations": [
+  {
+   "phrase": "La synthèse analysée est l'article intitulé « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », écrit par Ziyuan Zhou, Guanjun Liu et Ying Tang, publié en mai 2023.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique clairement que l'article est intitulé « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », écrit par Ziyuan Zhou, Guanjun Liu et Ying Tang, et publié en mai 2023, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Il s'agit d'un survey de 43 pages, référencé en classification ACM sous « General and reference → Surveys and overviews », déposé sur arXiv (arXiv:2305.10091v1) le 17 mai 2023.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source confirme qu'il s'agit d'un survey de 43 pages (mentionné dans le format ACM), classé sous « General and reference → Surveys and overviews » dans les CCS Concepts, et déposé sur arXiv sous le référence arXiv:2305.10091v1 le 17 May 2023."
+  },
+  {
+   "phrase": "La référence la plus citée dans la bibliographie de cette synthèse est « Human-level control through deep reinforcement learning » (2015), de Mnih, Volodymyr et Kavukcuoglu, Koray et Silver, David et Rusu, Andrei A et al., citée 26 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn",
+   "supported": false,
+   "reason": "Le texte source indique que la référence de Mnih et al. (2015) est citée 26 fois, mais ne précise pas s'il s'agit de la référence la plus citée de la bibliographie ; d'autres références pourraient également être citées 26 fois ou davantage."
+  },
+  {
+   "phrase": "Cette référence apparaît dans deux sections distinctes de la synthèse, ce qui confirme sa centralité dans les fondements du deep reinforcement learning appliqués au multi-agent.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn",
+   "supported": false,
+   "reason": "Le texte source indique uniquement que la référence est citée 26 fois dans une seule section (dqn) de la synthèse, sans mentionner qu'elle apparaît dans deux sections distinctes."
+  },
+  {
+   "phrase": "La deuxième référence la plus citée est « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » (2017) de Lowe, Ryan et WU, Yi et Tamar, Aviv et Harb, Jean et Pieter Abbeel, OpenAI, citée 14 fois, concernant directement les algorithmes multi-agent (MADDPG).",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg",
+   "supported": false,
+   "reason": "Le texte source confirme que le MADDPG (2017) de Lowe, Ryan et WU, Yi et Tamar, Aviv et Harb, Jean et Pieter Abbeel, OpenAI est cité 14 fois, mais il ne précise pas s'il s'agit de la deuxième référence la plus citée ni son classement par rapport aux autres références."
+  },
+  {
+   "phrase": "La troisième est « Proximal policy optimization algorithms » (2017) de Schulman, John et Wolski, Filip et Dhariwal, Prafulla et Radford, Alec, citée 10 fois, l'algorithme PPO étant largement utilisé comme base pour les méthodes multi-agent.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo",
+   "supported": false,
+   "reason": "Le texte source confirme que l'article PPO (2017) de Schulman, Wolski, Dhariwal, Radford et Kl est cité 10 fois, mais l'affirmation ajoute des informations non présentes dans la source (le fait qu'il s'agit de la 'troisième' référence et que PPO est 'largement utilisé comme base pour les méthodes multi-agent')."
+  },
+  {
+   "phrase": "La quatrième est « Actor-Critic Algorithms » (1999) de Konda, Vijay et Tsitsiklis, John, citée 9 fois, travail fondateur sur l'architecture Actor-Critic.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ac",
+   "supported": false,
+   "reason": "Le texte source confirme les auteurs, l'année, le titre et le nombre de citations, mais ne mentionne pas que ce travail est un 'travail fondateur sur l'architecture Actor-Critic', ce qui est une qualification ajoutée non présente dans la source."
+  },
+  {
+   "phrase": "La cinquième est « Continuous control with deep reinforcement learning » (2015) de Lillicrap, Timothy P et Hunt, Jonathan J et Pritzel, Alexander et Heess, Nico, citée 6 fois, introduisant l'algorithme DDPG utilisé dans les environnements multi-agent à actions continues.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ddpg",
+   "supported": false,
+   "reason": "Le texte source confirme le titre, les auteurs, l'année (2015), le nombre de citations (6 fois) et l'algorithme DDPG, mais ne mentionne pas explicitement que le DDPG est 'utilisé dans les environnements multi-agent à actions continues' — il indique seulement qu'il s'agit d'un article lié au contexte multi-agent avec contrôle continu par apprentissage profond."
+  }
+ ]
+}

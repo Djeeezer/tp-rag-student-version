@@ -1,0 +1,9 @@
+{
+ "note": "<tool_call>\n<function=search_articles><parameter=query>cuffless blood pressure measurement</parameter></function>\n</tool_call>",
+ "facts": {
+  "La synthèse porte sur la mesure de la pression artérielle et ses biais": true,
+  "Le brevet EP0615422 porte sur un appareil de mesure de la pression auriculaire (atrial pressure)": true
+ },
+ "precision": 0.0,
+ "citations": []
+}

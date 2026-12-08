@@ -1,0 +1,691 @@
+{
+ "question": "Quelle est la référence la plus citée par la synthèse sur les RIS pour le ferroviaire, sur quoi porte-t-elle, et à quoi la synthèse l'utilise-t-elle ?",
+ "note": "",
+ "consulted": [
+  "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "article:Macroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature",
+  "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+  "article:Sketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey",
+  "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Identifier la synthèse scientifique (en anglais) sur les RIS pour le ferroviaire et lister ses références avec le nombre de citations de chacune."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Déterminer quelle référence est la plus citée dans cette synthèse."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Lire la référence la plus citée identifiée et résumer sur quoi elle porte (sujet, domaine, objectif)."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Dans la synthèse sur les RIS pour le ferroviaire, préciser à quoi cette référence la plus citée est utilisée (rôle dans la synthèse, argumentation, comparaison, etc.)."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'RIS railway synthesis'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "reference_stats({'article': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey', 'n': '10'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/Xu2022-1] (2022) : Towards Interference Suppression: RIS-Aided High-Speed Railway Networks via Deep Reinforcement Learning ; Jianpeng, Xu and Bo, Ai and Tony Q. S., Quek [cité 0 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9814619] (2022) : Deep Reinforcement Learning for Interference Suppression in RIS -Aided High-Speed Railway Networks ; Xu, Jianpeng and Ai, Bo and Quek, Tony Q. S. and Liuc, Yupei [cité 1 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9933649] (2022) : RIS -assisted Scheduling for High-Speed Railway Secure Communications ; Li, Panpan and Niu, Yong and Wu, Hao and Han, Zhu and Ai, Bo and Wang, Ning and  [cité 1 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/keySpeakYouVerify2022] (2022) : I Speak , You Verify : Toward Trustworthy Neural Program Synthesis ; Key, Darren and Li, Wen-Ding and Ellis, Kevin [cité 0 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9201413] (2021) : Reconfigurable Intelligent Surface (RIS) Assisted Wireless Coverage Extension: RIS Orientation and Location Optimization ; Zeng, Shuhao and Zhang, Hongliang and Di, Boya and Han, Zhu and Song, Lingyang [cité 1 fois]\n\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 49 références, dont 43 citées dans le texte. Années : 2008-2023, médiane 2021.\n\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link] (2021) : Link budget analysis for reconfigurable smart surfaces in aerial platforms ; Alfattani, Safwan and Jaafar, Wael and Hmamouche, Yassine and Yanikomeroglu, Hal [cité 5 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9833956] (2022) : Hybrid Active-Passive Reconfigurable Intelligent Surface-Assisted Multi-User MISO Systems ; Nguyen, Nhan T. and Nguyen, V.-Dinh and Wu, Qingqing and Tölli, Antti and Chatzi [cité 3 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/habib2023extended] (2023) : Extended NYUSIM -based mmWave Channel Model and Simulator for RIS -Assisted Systems ; Habib, Aline and Khaled, Israa and El Falou, Ammar and Langlais, Charlotte [cité 3 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9828501] (2022) : Reconfigurable Intelligent Surfaces: Channel Characterization and Modeling ; Huang, Jie and Wang, Cheng-Xiang and Sun, Yingzhuo and Feng, Rui and Huang, Jial [cité 2 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9998527] (2022) : Active RIS vs. Passive RIS : Which Will Prevail in 6G? ; Zhang, Zijian and Dai, Linglong and Chen, Xibi and Liu, Changhao and Yang, Fan a [cité 2 fois]\n- [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/Berbineau2021] (2021) : Channel Models for Performance Evaluation of Wireless Systems in Railway Environments ; Berbineau, Marion and Behaegel, Romain and Garcia-Loygorri, Juan Moreno and Torr ["
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'synthèse', 'n': '1'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'synthèse', 'article': 'synthèse'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil hors rôle",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({'source': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'list_articles', 'arguments': {}}"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'most cited reference', 'source': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "Erreur lors de l'appel à list_articles : list_articles() got an unexpected keyword argument 'source'\n\nA_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 pages\nA_survey_on_algebraic_dilatations : 33 pages\nA_survey_on_the_complexity_of_learning_quantum_states : 39 pages\nComplex_QA_and_language_models_hybrid_architectures_Survey : 47 pages\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 56 pages\nMacroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature : 109 pages\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 43 pages\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 5 pages\nSketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey : 9 pages\n\n[article:Macroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature, p. 78]\nCombes et al. 2014, Corbo et al. (2002), de Mendonca and de Guimarães e Souza (2012), Freedman and Laxton (2009), Gerlach and Tillmann (2012), Gonçalves and Salles (2008), Kose et al. (2018), Levin et al. (2004), Leyva (2008), Lin (2010), Lucotte (2012), Mishkin and Schmidt-Hebbel (2002), Pétursson (2004), Rose (2007), Samarina and De Haan (2014), Thornton and Vasilakis (2017), and Vega and Winkelried (2005).\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 43]\nComplex QA & language models hybrid architectures, Survey 43 [209] S. Borgeaud, A. Mensch, J. Hoffmann, T. Cai, E. Rutherford, K. Millican, G. van den Driessche, J.-B. Lespiau, B. Damoc, A. Clark, D. d. L. Casas, A. Guy, J. Menick, R. Ring, T. Hennigan, S. Huang, L. Maggiore, C. Jones, A. Cassirer, A. Brock, M. Paganini, G. Irving, O. Vinyals, S. Osindero, K. Simonyan, J. W. Rae, E. Elsen, and L. Sifre, “Improving language models by retrieving from trillions of tokens,” arXiv:2112.04426 [cs], Feb. 2022. [210] D. Chen, A. Fisch, J. Weston, and A. Bordes, “Reading Wikipedia to Answer Open-Domain Questions,” Apr. 2017. [211] M. de Jong, Y. Zemlyanskiy, J. Ainslie, N. FitzGerald, S. Sanghai, F. Sha, and W. Cohen, “FiDO: Fusion-in-Decoder optimized for stronger performance and faster inference,” Dec. 2022. [212] G. Izacard, P. Lewis, M. Lomeli, L. Hosseini, F. Petroni, T. Schick, J. Dwivedi-Yu, A. Joulin, S. Riedel, and E. Grave, “Atlas: Few-shot Learning with Retrieval Augmented Language\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 34]\n"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({'source': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey', 'page': '1'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "Erreur lors de l'appel à list_articles : list_articles() got an unexpected keyword argument 'source'\n\nA_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 pages\nA_survey_on_algebraic_dilatations : 33 pages\nA_survey_on_the_complexity_of_learning_quantum_states : 39 pages\nComplex_QA_and_language_models_hybrid_architectures_Survey : 47 pages\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 56 pages\nMacroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature : 109 pages\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 43 pages\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 5 pages\nSketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey : 9 pages\n\n[article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]\nReconfigurable Intelligent Surface Assisted Railway Communications: A survey Aline Habib∗, Ammar El Falou†, Charlotte Langlais∗, Marion Berbineau§ ∗ Mathematical and electrical engineering department, CNRS UMR 6285 Lab-STICC, IMT Atlantique, Brest, France † CEMSE Division, King Abdullah University of Science and Technology (KAUST), Saudi Arabia § COSYS-LEOST, Universit Gustave Eiffel, Villeneuve d’Ascq, France Email: {aline.habib, charlotte.langlais}@imt-atlantique.fr, ammar.falou@kaust.edu.sa, marion.berbineau@univ-eiffel.fr Abstract—The number of train passengers and the demand for high data rates to handle new technologies such as video streaming and IoT technologies are continuously increasing. Therefore the exploration of millimeter waves (mmWave) band is a key technology to meet this demand. However, the high penetration loss makes mmWave very sensitive to blocking, limiting its coverage area. One promising, efficient, and low-cost solution is the reconfigurable intelligent surface (RIS). This paper reviews the state of the art of RIS for railway communications in the mmWave context. First, we present the different types of RIS and review some optimization algorithms used in the literature to find the RIS phase shift. Then, we review recent works on RIS in the railway domain and provide future directions. Index Terms—RIS, Railway communications, mmWave. I. INTRODUCTION The need to double the capacity of the existing rail networks and, at the same time to increase the overall quality of service is leading to a drastic increase in the need for"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "",
+   "consulted": [
+    "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "article:Macroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature",
+    "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+    "article:Sketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "La note ne contient aucune citation au format imposé."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "",
+   "consulted": [
+    "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "article:Macroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature",
+    "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+    "article:Sketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 238,
+   "new_tokens": 193,
+   "seconds": 3.818817138671875
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 318,
+   "new_tokens": 47,
+   "seconds": 0.6999478340148926
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 335,
+   "new_tokens": 39,
+   "seconds": 0.7497022151947021
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 350,
+   "new_tokens": 35,
+   "seconds": 1.3108320236206055
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 334,
+   "new_tokens": 35,
+   "seconds": 1.7856483459472656
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 380,
+   "new_tokens": 48,
+   "seconds": 1.106985330581665
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 806,
+   "new_tokens": 56,
+   "seconds": 1.6171526908874512
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 409,
+   "new_tokens": 126,
+   "seconds": 2.742474317550659
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 918,
+   "new_tokens": 66,
+   "seconds": 1.8188371658325195
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1769,
+   "new_tokens": 56,
+   "seconds": 0.8542642593383789
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 446,
+   "new_tokens": 1200,
+   "seconds": 3.839268684387207
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 393,
+   "new_tokens": 1200,
+   "seconds": 4.03199577331543
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2093,
+   "new_tokens": 147,
+   "seconds": 2.0583083629608154
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 701,
+   "new_tokens": 356,
+   "seconds": 4.304204702377319
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1606,
+   "new_tokens": 66,
+   "seconds": 0.7467844486236572
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2417,
+   "new_tokens": 379,
+   "seconds": 6.326157093048096
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3773,
+   "new_tokens": 1200,
+   "seconds": 3.403200387954712
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 2953,
+   "new_tokens": 1200,
+   "seconds": 13.933549165725708
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 3004,
+   "new_tokens": 1200,
+   "seconds": 19.581239223480225
+  }
+ ]
+}

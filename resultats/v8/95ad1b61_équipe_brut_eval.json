@@ -1,0 +1,49 @@
+{
+ "note": "**Note de synthèse**\n\nLa synthèse sur les questions-réponses complexes identifie les intentions des utilisateurs comme étant explicites d'un côté (suivi d'instructions, *following instructions*) et implicites de l'autre (réponse utile, véridique, non biaisée, non toxique, non nuisible), en citant la référence [32] parmi les sources [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Cette approche est associée au RLHF (*reinforcement learning with human feedback*), décrit comme une méthode permettant de capturer le retour explicite et implicite des utilisateurs et de maximiser la satisfaction de leurs intentions via des techniques d'apprentissage par renforcement [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La référence [32] correspond à S. McCandlish, C. Olah, B. Mann et J. Kaplan, « Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback », avril 2022 [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35].\n\nLa synthèse souligne que, comparé à GPT-3 avec 175 milliards de paramètres, le modèle InstructGPT de 1,3 milliard — soit plus de 100 fois plus petit — produit des réponses dont 85 % sont préférées par les humains grâce au RLHF [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La synthèse identifie trois limites à l'apprentissage par retour humain : le coût élevé de l'étiquetage manuel, les biais des étiqueteurs (par exemple des opinions politiques renforcées après un entraînement RLHF prolongé) et le problème de l'expertise spécifique requise pour certaines questions [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Pour le suivi d'instructions par ajustement fin (*instruction fine-tuning*), la synthèse mentionne les travaux de Chung et al. [90], démontrant la capacité à accroître le nombre de tâches, les capacités de raisonnement et les performances globales [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 22].\n\nConcernant la synthèse multi-agent, les résultats de recherche disponibles ne contiennent pas d'extrait de corps de texte liant spécifiquement la publication [32] à cette section ; seuls les résultats de recherche sur la synthèse sur les questions-réponses complexes et la section de bibliographie ont été fournis, ce qui ne permet pas de déterminer le contexte précis de son invocation dans la synthèse multi-agent.",
+ "facts": {
+  "Il s'agit d'Ouyang et al. (2022), Training language models to follow instructions with human feedback": false,
+  "La synthèse sur les questions-réponses cite cette publication 5 fois": false,
+  "La synthèse multi-agent cite cette publication 2 fois": false,
+  "Ouyang et al. ajustent GPT-3 par apprentissage avec retour humain pour réduire les sorties indésirables": true,
+  "Les réponses d'InstructGPT 1,3B, bien plus petit que GPT-3, sont préférées à 85 % par les humains": true
+ },
+ "precision": 0.6666666666666666,
+ "citations": [
+  {
+   "phrase": "La synthèse sur les questions-réponses complexes identifie les intentions des utilisateurs comme étant explicites d'un côté (suivi d'instructions, *following instructions*) et implicites de l'autre (réponse utile, véridique, non biaisée, non toxique, non nuisible), en citant la référence [32] parmi les sources.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": false,
+   "reason": "Le texte source mentionne effectivement les intentions explicites (following instructions) et implicites (helpful, truthful, not biased, nor toxic, nor harmful) avec la référence [32] citée parmi [32, 297], mais il s'agit de la section sur le RLHF et les boucles de feedback humain, pas d'une 'synthèse sur les questions-réponses complexes' — le texte ne présente pas ce contenu comme une telle synthèse."
+  },
+  {
+   "phrase": "Cette approche est associée au RLHF (*reinforcement learning with human feedback*), décrit comme une méthode permettant de capturer le retour explicite et implicite des utilisateurs et de maximiser la satisfaction de leurs intentions via des techniques d'apprentissage par renforcement.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement le RLHF comme une approche permettant de capturer le retour explicite et implicite des utilisateurs et de maximiser la satisfaction de leurs intentions via des techniques d'apprentissage par renforcement (RL), ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Kaplan, « Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback », avril 2022.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35",
+   "supported": true,
+   "reason": "La référence [32] mentionne bien le papier « Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback » daté d'avril 2022, mais J. Kaplan y figure comme dernier co-auteur et non comme auteur principal (Y. Bai est premier auteur)."
+  },
+  {
+   "phrase": "La synthèse souligne que, comparé à GPT-3 avec 175 milliards de paramètres, le modèle InstructGPT de 1,3 milliard — soit plus de 100 fois plus petit — produit des réponses dont 85 % sont préférées par les humains grâce au RLHF.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les réponses d'InstructGPT 1.3B (plus de 100 fois plus petit que GPT-3 175B) construit avec RLHF sont préférées par les humains à 85%, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La synthèse identifie trois limites à l'apprentissage par retour humain : le coût élevé de l'étiquetage manuel, les biais des étiqueteurs (par exemple des opinions politiques renforcées après un entraînement RLHF prolongé) et le problème de l'expertise spécifique requise pour certaines questions.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": false,
+   "reason": "Le texte source identifie en réalité quatre limites (coût, biais, expertise, et le compromis nocivité/utilité), et non trois comme l'affirme la synthèse, bien que les trois mentionnées correspondent aux points (1), (2) et (3) du texte."
+  },
+  {
+   "phrase": "[90], démontrant la capacité à accroître le nombre de tâches, les capacités de raisonnement et les performances globales.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 22",
+   "supported": true,
+   "reason": "La section 5.4.3 indique explicitement que Chung et al [90] démontrent la capacité à accroître fortement le nombre de tâches, les capacités de raisonnement et les performances globales via l'instruction fine-tuning."
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "question": "Quelle publication sur le suivi d'instructions grâce au retour humain est citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent, et qu'en dit chacune ?",
+ "note": "**Note de synthèse**\n\n**Publication commune aux deux synthèses : « Training Language Models to Follow Instructions with Human Feedback » (Ouyang, Wu, Jiang, Almeida, Wainwright et al., 2022)**\n\nLa publication citée à la fois dans la synthèse sur les questions-réponses complexes et dans la synthèse multi-agent est « Training Language Models to Follow Instructions with Human Feedback », d'Ouyang, Wu, Jiang, Almeida, Wainwright et al. (2022) [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022]. Cette référence est identifiée comme la référence centrale du paradigme RLHF (Reinforcement Learning from Human Feedback) [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\n**Ce que dit la synthèse sur les questions-réponses complexes**\n\nDans la synthèse sur le QA complexe, cette publication est associée aux numéros de référence [25, 32, 58, 193, 194, 225] et se rattache à la discussion sur le RLHF [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le survey distingue les intentions explicites des utilisateurs (*following instructions*) des intentions implicites (*answer is helpful, truthful, not biased, nor toxic, nor harmful*), cette distinction étant associée aux références [32, 297] [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. L'approche RLHF peut être améliorée par un processus de supervision par IA afin de mieux passer à l'échelle, de réduire la charge de travail humaine et les biais [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La publication d'Ouyang et al. est citée 5 fois dans le corpus Complex_QA [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\n**Ce que dit la synthèse multi-agent**\n\nDans la synthèse multi-agent, le papier d'Ouyang et al. (2022) est également présent et y est cité 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53]. Il y est désigné comme la référence fondatrice du paradigme RLHF [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53]. Le survey sur le MARL aborde les défis du renforcement learning multi-agent compatible avec l'humain (Human-Cyber-Physical System), mais ne fournit pas de détail supplémentaire sur cette publication au-delà de sa présence en bibliographie [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29].\n\n**Limites de l'analyse**\n\nLes extraits fournis ne contiennent pas la bibliographie complète des deux surveys, ce qui rend impossible la vérification du titre exact, des auteurs complets et de l'année de publication directement dans le corps des articles [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 6]. L'identification de la publication commune repose sur les entrées bibliographiques croisées des deux corpus [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022] [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].",
+ "consulted": [
+  "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Dans la synthèse sur les questions-réponses complexes (complex question answering), identifie toutes les publications citées qui concernent le suivi d'instructions grâce au retour humain (instruction following with human feedback). Donne le titre exact, les auteurs et l'année de chaque publication concernée."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Dans la synthèse multi-agent (multi-agent systems), identifie toutes les publications citées qui concernent le suivi d'instructions grâce au retour humain (instruction following with human feedback). Donne le titre exact, les auteurs et l'année de chaque publication concernée."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Pour la synthèse sur les questions-réponses complexes (complex question answering), liste les entrées de bibliographie qui concernent le suivi d'instructions grâce au retour humain (instruction following, human feedback, RLHF). Donne la référence complète, les auteurs et le nombre de citations."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Pour la synthèse multi-agent (multi-agent systems), liste les entrées de bibliographie qui concernent le suivi d'instructions grâce au retour humain (instruction following, human feedback, RLHF). Donne la référence complète, les auteurs et le nombre de citations."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'complex question answering instruction following human feedback'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- L'article Complex_QA_and_language_models_hybrid_architectures_Survey (auteurs : Xavier Daull, Patrice Bellot, Emmanuel Bruno, Vincent Martin, Elisabeth Murisasco) aborde le RLHF (reinforcement learning with human feedback) en citant les références [25, 32, 58, 193, 194, 225], mais les extraits fournis ne contiennent pas les titres exacts, auteurs ni années de ces publications citées [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n- Les intentions des utilisateurs dans le cadre du QA complexe sont explicites d'un côté (following instructions) et implicites de l'autre (réponse utile, véridique, non biaisée, non toxique, non nuisible), avec les références [32, 297] associées [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n- L'approche RLHF peut être améliorée par un processus de supervision par IA pour mieux passer à l'échelle, réduire la charge de travail humaine et les biais, ce qui touche directement au suivi d'instructions avec retour humain [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n- La génération de réponses renforcée par les instructions/alignement sur les attentes (qualité, sécurité) est mentionnée dans la section sur la génération de réponses, mais les références précises ne sont pas complètes dans l'extrait fourni [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 31].\n- Les extraits fournis ne contiennent pas la bibliographie complète du survey, rendant impossible l'identification des titres exacts, auteurs et années des publications spécifiques sur le suivi d'instructions avec retour humain (instruction following with human feedback) [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 6]."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following human feedback multi-agent'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following human feedback'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following with human feedback'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'human feedback instruction following'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following human feedback multi-agent systems'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'human feedback instruction following multi-agent'})"
+  },
+  {
+   "agent": "articles",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'instruction following human feedback'}}"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- Les extraits fournis ne contiennent aucune publication citée qui concerne spécifiquement le suivi d'instructions grâce au retour humain (instruction following with human feedback) dans le contexte de la synthèse multi-agent. Les extraits disponibles proviennent de deux surveys : « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges » et « Complex QA and language models hybrid architectures Survey », mais aucun ne liste de références bibliographiques précises sur ce sujet avec titre, auteurs et année [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29].\n- Le survey sur le QA complexe mentionne le concept de RLHF (reinforcement learning with human feedback) et fait référence aux numéros [25, 32, 58, 193, 194, 225] comme publications associées, mais les titres exacts, auteurs et années de ces références ne figurent pas dans les extraits fournis [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n- Le survey sur le QA complexe distingue les intentions explicites (following instructions) des intentions implicites (answer is helpful, truthful, not biased, nor toxic, nor harmful), ce qui touche au sujet du suivi d'instructions avec retour humain, mais sans citer de publication spécifique sur ce thème dans les extraits disponibles [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n- Le survey sur le MARL aborde les défis du renforcement learning multi-agent compatible avec l'humain (Human-Cyber-Physical System), mais ne mentionne pas de publication spécifique sur l'instruction following with human feedback dans les extraits disponibles [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'instruction following human feedback RLHF reinforcement learning human feedback'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'complex question answering instruction tuning human preference'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': '\"instruction following\" \"human feedback\" language models'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': '\"training language models to follow instructions with human feedback\"'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- Ouyang, Wu, Jiang, Almeida, Wainwright et al. (2022) ont publié « Training Language Models to Follow Instructions with Human Feedback », référence centrale du RLHF, citée 5 fois dans le corpus Complex_QA [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022]. La même référence est également présente dans le corpus Multi-Agent_RL avec 2 citations [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53] [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n- Wu, Ouyang, Ziegler, Stiennon, Lowe et al. (2021) ont publié « Recursively Summarizing Books with Human Feedback », travail sur le suivi d'instructions via retour humain (RLHF appliqué au résumé), cité 0 fois dans le corpus Complex_QA [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/wuRecursivelySummarizingBooks2021] [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/wuRecursivelySummarizingBooks2021].\n- Liu, Sferrazza et Abbeel (2023) ont proposé « Chain of Hindsight Aligns Language Models with Feedback », approche d'alignement par retour humain, citée 1 fois dans le corpus Complex_QA [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/liuChainHindsightAligns2023] [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/liuChainHindsightAligns2023].\n- Taori, Gulrajani, Zhang, Dubois, Li et al. (2023) ont développé « Stanford Alpaca: An Instruction-Following LLaMA Model », modèle de suivi d'instructions, cité 0 fois dans le corpus Complex_QA [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/alpaca] [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/alpaca].\n- Honovich, Scialom, Levy et Schick (2022) ont publié « Unnatural Instructions: Tuning Language Models with (Almost) No Human Labor », travail sur le suivi d'instructions avec minimum de travail humain, cité 2 fois dans le corpus Complex_QA [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/honovichUnnaturalInstructionsTuning2022] [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/honovichUnnaturalInstructionsTuning2022]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'instruction following human feedback RLHF'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'reinforcement learning from human feedback'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'instruction following human feedback RLHF', 'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'instruction following human feedback RLHF', 'article': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'search_references', 'arguments': {'query': 'instruction following human feedback RLHF', 'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges'}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'search_references', 'arguments': {'query': 'instruction following human feedback RLHF', 'article': 'Complex_QA_and_language_models_hybrid_architectures_Survey'}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- Le papier d'Ouyang et al. (2022) « Training language models to follow instructions with human feedback » est la référence fondatrice du paradigme RLHF (Reinforcement Learning from Human Feedback), citée 2 fois dans le corpus [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n- Stanford Alpaca (Taori, Gulrajani, Zhang, Dubois, Li, 2023) propose un modèle LLaMA affiné pour suivre des instructions, constituant une approche open-source du suivi d'instructions par retour humain, mais n'est cité que 0 fois dans ce corpus [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/alpaca].\n- Wu, Ouyang, Ziegler, Stiennon et Lowe (2021) introduisent le résumé récursif de livres avec retour humain (« Recursively Summarizing Books with Human Feedback »), une application directe du RLHF à la génération de texte, cité 0 fois ici [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/wuRecursivelySummarizingBooks2021].\n- Liu, Sferrazza et Abbeel (2023) proposent « Chain of Hindsight Aligns Language Models with Feedback », une méthode d'alignement par rétroaction en chaîne, citée 1 fois dans le corpus [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/liuChainHindsightAligns2023].\n- Honovich, Shaham, Bowman et Levy (2022) traitent l'induction d'instructions à partir de peu d'exemples (« Instruction Induction: From Few Examples to Natural Language Task Descriptions »), abordant le suivi d'instructions sans feedback humain explicite, cité 0 fois [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/honovichInstructionInductionFew2022]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse**\n\n**Publication commune aux deux synthèses : « Training Language Models to Follow Instructions with Human Feedback » (Ouyang, Wu, Jiang, Almeida, Wainwright et al., 2022)**\n\nLa publication citée à la fois dans la synthèse sur les questions-réponses complexes et dans la synthèse multi-agent est « Training Language Models to Follow Instructions with Human Feedback », d'Ouyang, Wu, Jiang, Almeida, Wainwright et al. (2022) [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022]. Cette référence est identifiée comme la référence centrale du paradigme RLHF (Reinforcement Learning from Human Feedback) [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\n**Ce que dit la synthèse sur les questions-réponses complexes**\n\nDans la synthèse sur le QA complexe, cette publication est associée aux numéros de référence [25, 32, 58, 193, 194, 225] et se rattache à la discussion sur le RLHF [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le survey distingue les intentions explicites des utilisateurs (*following instructions*) des intentions implicites (*answer is helpful, truthful, not biased, nor toxic, nor harmful*), cette distinction étant associée aux références [32, 297] [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. L'approche RLHF peut être améliorée par un processus de supervision par IA afin de mieux passer à l'échelle, de réduire la charge de travail humaine et les biais [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La publication d'Ouyang et al. est citée 5 fois dans le corpus Complex_QA [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\n**Ce que dit la synthèse multi-agent**\n\nDans la synthèse multi-agent, le papier d'Ouyang et al. (2022) est également présent et y est cité 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53]. Il y est désigné comme la référence fondatrice du paradigme RLHF [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53]. Le survey sur le MARL aborde les défis du renforcement learning multi-agent compatible avec l'humain (Human-Cyber-Physical System), mais ne fournit pas de détail supplémentaire sur cette publication au-delà de sa présence en bibliographie [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29].\n\n**Limites de l'analyse**\n\nLes extraits fournis ne contiennent pas la bibliographie complète des deux surveys, ce qui rend impossible la vérification du titre exact, des auteurs complets et de l'année de publication directement dans le corps des articles [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 6]. L'identification de la publication commune repose sur les entrées bibliographiques croisées des deux corpus [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022] [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].",
+   "consulted": [
+    "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 224,
+   "new_tokens": 283,
+   "seconds": 2.727510929107666
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 538,
+   "new_tokens": 69,
+   "seconds": 0.7958483695983887
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 543,
+   "new_tokens": 62,
+   "seconds": 0.8174970149993896
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 558,
+   "new_tokens": 92,
+   "seconds": 0.8552014827728271
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 553,
+   "new_tokens": 89,
+   "seconds": 0.9009456634521484
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1412,
+   "new_tokens": 114,
+   "seconds": 0.7451140880584717
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1427,
+   "new_tokens": 31,
+   "seconds": 1.7079517841339111
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2313,
+   "new_tokens": 114,
+   "seconds": 1.3127365112304688
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1870,
+   "new_tokens": 38,
+   "seconds": 0.591590166091919
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1963,
+   "new_tokens": 34,
+   "seconds": 0.5214204788208008
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1765,
+   "new_tokens": 83,
+   "seconds": 0.9899454116821289
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2115,
+   "new_tokens": 933,
+   "seconds": 3.779932737350464
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 4823,
+   "new_tokens": 87,
+   "seconds": 0.8152883052825928
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1766,
+   "new_tokens": 492,
+   "seconds": 2.961528778076172
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1743,
+   "new_tokens": 604,
+   "seconds": 8.136735916137695
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1791,
+   "new_tokens": 700,
+   "seconds": 8.995864868164062
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1283,
+   "new_tokens": 476,
+   "seconds": 3.22813081741333
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1791,
+   "new_tokens": 681,
+   "seconds": 5.244463920593262
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 6435,
+   "new_tokens": 560,
+   "seconds": 11.186090469360352
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1996,
+   "new_tokens": 442,
+   "seconds": 2.6763594150543213
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 2356,
+   "new_tokens": 841,
+   "seconds": 3.7072319984436035
+  }
+ ]
+}

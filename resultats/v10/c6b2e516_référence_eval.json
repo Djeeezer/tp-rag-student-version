@@ -1,0 +1,48 @@
+{
+ "note": "# Note de synthèse\n\nLa référence la plus citée par l'article de synthèse \"Reconfigurable Intelligent Surface Assisted Railway Communications: A survey\" est \"Link budget analysis for reconfigurable smart surfaces in aerial platforms\" de S. Alfattani et al [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link]. Cette référence est citée 5 fois dans le texte de l'article [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link].\n\nCette référence porte sur l'analyse du bilan de liaison (link budget analysis) pour des surfaces intelligentes reconfigurables dans des plateformes aériennes [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link].\n\nLa synthèse utilise cette référence à plusieurs fins. Premièrement, elle s'appuie sur [4] pour définir les deux paradigmes de réflexion qui gouvernent la propagation dans les systèmes de communication assistés par RIS, à savoir le paradigme de réflexion spéculaire et le paradigme de réflexion diffuse [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 2]. Deuxièmement, la synthèse utilise [4] pour exprimer la puissance reçue à l'UE pour le lien indirect via un RIS passif dans le contexte de communications à réflexion diffuse (loin devant), en supposant les déphasages optimaux [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 2]. Troisièmement, la référence [4] est utilisée pour déterminer analytiquement le déphasage optimal d'un RIS dans les systèmes SISO, selon la formule θn = θtn + θnr [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3].",
+ "facts": {
+  "La référence la plus citée est Alfattani et al., Link budget analysis for reconfigurable smart surfaces in aerial platforms": true,
+  "Cette référence est citée 5 fois": true,
+  "Cette référence porte sur des plateformes aériennes": true,
+  "La synthèse s'appuie sur elle pour distinguer la réflexion spéculaire de la réflexion diffuse (scattering)": true
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "Alfattani et al.",
+   "citation": "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link",
+   "supported": true,
+   "reason": "L'affirmation 'Alfattani et al.' est simplement une mention des auteurs du texte source lui-même, qui liste effectivement Alfattani, Safwan comme premier auteur de la référence citée."
+  },
+  {
+   "phrase": "Cette référence est citée 5 fois dans le texte de l'article.",
+   "citation": "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link",
+   "supported": true,
+   "reason": "Le texte source indique bien « [cité 5 fois] », ce qui confirme que la référence est citée 5 fois."
+  },
+  {
+   "phrase": "Cette référence porte sur l'analyse du bilan de liaison (link budget analysis) pour des surfaces intelligentes reconfigurables dans des plateformes aériennes.",
+   "citation": "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link",
+   "supported": true,
+   "reason": "L'affirmation reprend exactement le contenu de la description de la référence source, qui mentionne explicitement une 'Link budget analysis for reconfigurable smart surfaces in aerial platforms'."
+  },
+  {
+   "phrase": "Premièrement, elle s'appuie sur [4] pour définir les deux paradigmes de réflexion qui gouvernent la propagation dans les systèmes de communication assistés par RIS, à savoir le paradigme de réflexion spéculaire et le paradigme de réflexion diffuse.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 2",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement que les deux paradigmes de réflexion (specular reflection paradigm et scattering reflection paradigm) proviennent de la référence [4], ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Deuxièmement, la synthèse utilise [4] pour exprimer la puissance reçue à l'UE pour le lien indirect via un RIS passif dans le contexte de communications à réflexion diffuse (loin devant), en supposant les déphasages optimaux.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 2",
+   "supported": true,
+   "reason": "Le texte source indique explicitement : 'in the context of scattering reflection communications (far-field), and by assuming the optimal phase shifts, the received power at the UE for the indirect link via passive RIS is expressed as [4]', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Troisièmement, la référence [4] est utilisée pour déterminer analytiquement le déphasage optimal d'un RIS dans les systèmes SISO, selon la formule θn = θtn + θnr.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que pour les systèmes SISO, le déphasage optimal d'un RIS est déterminé analytiquement selon la formule θn = θtn + θnr, en citant la référence [4]."
+  }
+ ]
+}

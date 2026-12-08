@@ -1,0 +1,103 @@
+{
+ "note": "**Note de synthèse**\n\nLa synthèse scientifique portant sur les surfaces reconfigurables (RIS) appliquées aux communications ferroviaires cible les bandes d'ondes millimétriques (mmWave) [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. La multiplication des besoins d'échange de données à faible latence entre les différents acteurs du système ferroviaire conduit à des problèmes de raréfaction du spectre, et l'utilisation des bandes mmWave y ouvre de nouvelles opportunités [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Les ondes mmWave souffrent en effet d'une atténuation très élevée et d'une forte sensibilité aux effets de masquage, ce qui rend la technologie RIS particulièrement prometteuse dans ce contexte [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. La RIS est une méta-surface plane et mince composée de plusieurs éléments réfléchissants à bas coût, capable de rendre le canal de propagation programmable et contrôlable [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Chaque élément RIS ajuste la phase et l'amplitude de l'onde incidente pour la réfléchir en un faisceau vers la direction cible, améliorant ainsi la qualité du signal et étendant la zone de couverture, notamment lorsque le lien direct est bloqué [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'objectif principal affiché par l'article est de fournir au lecteur les éléments fondamentaux pour comprendre la RIS et son intérêt dans un environnement de communication ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Aucune bande de fréquences numérique précise (en GHz) n'est mentionnée dans les extraits disponibles pour la synthèse RIS ferroviaire.\n\nParmi les brevets du corpus, le seul lié aux ondes radio est le brevet EP0600143, intitulé « Electromagnetic radiation monitor » [brevet:EP0600143]. Ce brevet vise une plage de fréquences de fonctionnement allant de 0,5 GHz à 40 GHz [brevet:EP0600143]. La plage de fréquences préférée est de 2 GHz à 18 GHz lorsque le moniteur est porté par un utilisateur en espace libre [brevet:EP0600143]. L'objectif de ce brevet est de concevoir un moniteur personnel à large bande, indépendant de son environnement opératoire, capable de détecter précisément le rayonnement RF sans être affecté par la diffusion corporelle [brevet:EP0600143]. Le moniteur utilise des éléments thermo-couples résistifs en film mince montés sur un support diélectrique atténuant à gradation, avec une réponse en fréquence essentiellement plate de moins de ±1,5 dB de variation [brevet:EP0600143].\n\nLes deux documents ne partagent pas le même domaine d'application : la synthèse RIS ferroviaire vise à améliorer les communications sans fil dans le contexte ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tandis que le brevet EP0600143 vise la mesure de l'exposition individuelle aux radiations électromagnétiques [brevet:EP0600143]. En ce qui concerne le recouvrement des bandes de fréquences, les extraits de la synthèse RIS ferroviaire ne précisent pas de valeurs numériques en GHz pour les bandes mmWave ciblées ; il est donc impossible de confirmer un recouvrement exact avec les plages 0,5–40 GHz ou 2–18 GHz du brevet [brevet:EP0600143] [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].",
+ "facts": {
+  "La bande des ondes millimétriques (mmWave) va de 30 à 300 GHz": false,
+  "Les RIS servent à étendre la couverture, en particulier quand le lien direct est bloqué": true,
+  "Le brevet EP0600143 décrit un détecteur de rayonnement électromagnétique qui alerte d'un niveau dangereux": false,
+  "Le brevet indique une plage de fonctionnement de 0,5 à 40 GHz": true,
+  "Les deux bandes se recouvrent entre 30 et 40 GHz": false
+ },
+ "precision": 0.7333333333333333,
+ "citations": [
+  {
+   "phrase": "La synthèse scientifique portant sur les surfaces reconfigurables (RIS) appliquées aux communications ferroviaires cible les bandes d'ondes millimétriques (mmWave).",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte indique explicitement que le papier passe en revue l'état de l'art des RIS pour les communications ferroviaires dans le contexte mmWave ('This paper reviews the state of the art of RIS for railway communications in the mmWave context')."
+  },
+  {
+   "phrase": "La multiplication des besoins d'échange de données à faible latence entre les différents acteurs du système ferroviaire conduit à des problèmes de raréfaction du spectre, et l'utilisation des bandes mmWave y ouvre de nouvelles opportunités.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la multiplication des besoins d'échange de données à haut débit et faible latence entre les différents acteurs du système ferroviaire conduit à des problèmes de raréfaction du spectre, et que l'utilisation des bandes mmWave ouvre de nouvelles opportunités dans ce contexte."
+  },
+  {
+   "phrase": "Les ondes mmWave souffrent en effet d'une atténuation très élevée et d'une forte sensibilité aux effets de masquage, ce qui rend la technologie RIS particulièrement prometteuse dans ce contexte.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les mmWave souffrent d'une atténuation très élevée et d'une forte sensibilité aux effets de masquage, et que dans ce contexte, les Reconfigurable Intelligent Surfaces offrent des cas d'application prometteurs."
+  },
+  {
+   "phrase": "La RIS est une méta-surface plane et mince composée de plusieurs éléments réfléchissants à bas coût, capable de rendre le canal de propagation programmable et contrôlable.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la RIS est une 'thin planar meta-surface made of several low-cost reflective elements' et qu'elle transforme la nature aléatoire du canal de propagation en un environnement radio 'controllable and programmable', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Chaque élément RIS ajuste la phase et l'amplitude de l'onde incidente pour la réfléchir en un faisceau vers la direction cible, améliorant ainsi la qualité du signal et étendant la zone de couverture, notamment lorsque le lien direct est bloqué.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source contient presque mot pour mot cette affirmation : 'Each RIS element adjusts the phase and amplitude of the incident wave to reflect it into a beam toward the target direction. This improves the signal quality and extends the coverage area especially when the direct link is blocked.'"
+  },
+  {
+   "phrase": "L'objectif principal affiché par l'article est de fournir au lecteur les éléments fondamentaux pour comprendre la RIS et son intérêt dans un environnement de communication ferroviaire.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement : 'The paper's main objective is to provide the reader with the basic elements to understand RIS and its interest in a railway communication environment.'"
+  },
+  {
+   "phrase": "Parmi les brevets du corpus, le seul lié aux ondes radio est le brevet EP0600143, intitulé « Electromagnetic radiation monitor ».",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source décrit un moniteur de radiation électromagnétique personnel lié aux ondes radio, mais ne mentionne aucun numéro de brevet EP0600143 ni ne permet de confirmer que c'est le seul brevet du corpus lié aux ondes radio."
+  },
+  {
+   "phrase": "Ce brevet vise une plage de fréquences de fonctionnement allant de 0,5 GHz à 40 GHz.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement à deux reprises que 'The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz', ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "La plage de fréquences préférée est de 2 GHz à 18 GHz lorsque le moniteur est porté par un utilisateur en espace libre.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la fréquence de fonctionnement est « preferably between 2 Gigahertz and 18 Gigahertz when the monitor is worn by a user and when it is standing in free space », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "L'objectif de ce brevet est de concevoir un moniteur personnel à large bande, indépendant de son environnement opératoire, capable de détecter précisément le rayonnement RF sans être affecté par la diffusion corporelle.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement que le moniteur détecte avec précision le rayonnement RF sans être affecté par la diffusion corporelle ('accurately detects RF radiation without being affected by body scattering caused by the wearer's body'), possède des performances en bande large ('broadband frequency performance') et est indépendant de la polarisation ('independence of polarization'), ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "Le moniteur utilise des éléments thermo-couples résistifs en film mince montés sur un support diélectrique atténuant à gradation, avec une réponse en fréquence essentiellement plate de moins de ±1,5 dB de variation.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source confirme explicitement l'utilisation d'éléments thermo-couples résistifs en film mince (54) montés sur un support diélectrique atténuant à gradation (graduated lossy material backing 46) et une réponse en fréquence essentiellement plate de moins de ±1,5 dB de variation."
+  },
+  {
+   "phrase": "Les deux documents ne partagent pas le même domaine d'application : la synthèse RIS ferroviaire vise à améliorer les communications sans fil dans le contexte ferroviaire, tandis que le brevet EP0600143 vise la mesure de l'exposition individuelle aux radiations électromagnétiques.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": false,
+   "reason": "Le texte source confirme que la synthèse RIS ferroviaire vise à améliorer les communications sans fil dans le contexte ferroviaire (mmWave, trains, Railway communications), ce qui soutient la première partie de l'affirmation, mais il ne mentionne aucun brevet EP0600143 ni de mesure d'exposition aux radiations électromagnétiques, rendant impossible la vérification complète de l'affirmation à partir du texte seul."
+  },
+  {
+   "phrase": "Les deux documents ne partagent pas le même domaine d'application : la synthèse RIS ferroviaire vise à améliorer les communications sans fil dans le contexte ferroviaire, tandis que le brevet EP0600143 vise la mesure de l'exposition individuelle aux radiations électromagnétiques.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source décrit un moniteur personnel de radiation électromagnétique (brevet EP0600143) conçu pour être porté par un utilisateur afin de détecter l'exposition aux RF, ce qui confirme le domaine d'application attribué à ce brevet, mais il ne mentionne aucun document sur la synthèse RIS ferroviaire, rendant impossible la vérification de la comparaison complète."
+  },
+  {
+   "phrase": "En ce qui concerne le recouvrement des bandes de fréquences, les extraits de la synthèse RIS ferroviaire ne précisent pas de valeurs numériques en GHz pour les bandes mmWave ciblées; il est donc impossible de confirmer un recouvrement exact avec les plages 0,5–40 GHz ou 2–18 GHz du brevet.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "L'affirmation concerne une 'synthèse RIS ferroviaire' et des bandes mmWave, qui sont des sujets totalement absents du texte source portant sur un moniteur personnel de radiation électromagnétique ; le texte source ne peut donc ni confirmer ni infirmer cette affirmation."
+  },
+  {
+   "phrase": "En ce qui concerne le recouvrement des bandes de fréquences, les extraits de la synthèse RIS ferroviaire ne précisent pas de valeurs numériques en GHz pour les bandes mmWave ciblées; il est donc impossible de confirmer un recouvrement exact avec les plages 0,5–40 GHz ou 2–18 GHz du brevet.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source mentionne les bandes mmWave de manière générale sans jamais spécifier de valeurs numériques en GHz, ce qui confirme l'affirmation selon laquelle il est impossible d'établir un recouvrement exact avec des plages spécifiques à partir de ce document."
+  }
+ ]
+}

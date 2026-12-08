@@ -1,0 +1,12 @@
+{
+ "note": "<tool_call>\n<function=search_patents><parameter=query>blood pressure</parameter></function>\n</tool_call>",
+ "facts": {
+  "La référence la plus citée est Kumar et al., Past, present and future of blood pressure measuring instruments and their calibration": false,
+  "La méthode auscultatoire est l'étalon-or pour valider les nouvelles méthodes": false,
+  "La méthode oscillométrique est la technologie la plus répandue des tensiomètres automatiques": false,
+  "Le brevet EP0615422 utilise le principe oscillométrique": false,
+  "Le brevet EP0615422 mesure la pression auriculaire gauche avec un ballonnet placé dans l'œsophage": false
+ },
+ "precision": 0.0,
+ "citations": []
+}

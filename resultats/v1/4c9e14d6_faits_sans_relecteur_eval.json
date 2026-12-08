@@ -1,0 +1,46 @@
+{
+ "note": "La synthèse sur l'apprentissage par renforcement multi-agent (MARL) est intitulée « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges » [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Son objectif est de revoir les méthodes et applications du MARL, de pointer les tendances de recherche et les perspectives visionnaires pour la décennie suivante [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Elle couvre les méthodes de base et les scénarios d'application du MARL, ainsi que les limitations en matière de sécurité, de robustesse, de généralisation et de contraintes éthiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Elle identifie le MARL digne de confiance comme un sujet de recherche chaud pour la décennie à venir [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n\nLes extraits fournis ne permettent pas de déterminer quelle est la référence la plus citée par la synthèse. Ils mentionnent uniquement une référence [90] sur un modèle de réseau neuronal récurrent et d'apprentissage par renforcement pour la prédiction de la COVID-19 [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 35]. Aucun extrait ne concerne la synthèse sur l'apprentissage par renforcement multi-agent [brevet:EP0600877].",
+ "facts": {
+  "Human-level control through deep reinforcement learning (DQN), Mnih et al., 2015": false,
+  "Elle est citée 26 fois": false
+ },
+ "precision": 0.8333333333333334,
+ "citations": [
+  {
+   "phrase": "La synthèse sur l'apprentissage par renforcement multi-agent (MARL) est intitulée « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges ».",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement en haut de la page que le titre de la synthèse est « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges »."
+  },
+  {
+   "phrase": "Son objectif est de revoir les méthodes et applications du MARL, de pointer les tendances de recherche et les perspectives visionnaires pour la décennie suivante.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "L'introduction indique explicitement que l'objectif de l'article est de revoir les méthodes et applications du MARL et de pointer les tendances de recherche et les perspectives visionnaires pour la décennie suivante."
+  },
+  {
+   "phrase": "Elle couvre les méthodes de base et les scénarios d'application du MARL, ainsi que les limitations en matière de sécurité, de robustesse, de généralisation et de contraintes éthiques.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "L'abstraction indique explicitement que l'article résume les méthodes de base et les scénarios d'application du MARL, puis décrit les limitations en matière de sécurité, de robustesse, de généralisation et de contraintes éthiques."
+  },
+  {
+   "phrase": "Elle identifie le MARL digne de confiance comme un sujet de recherche chaud pour la décennie à venir.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte indique explicitement : « In particular, we believe that trustworthy MARL will become a hot research topic in the next decade. »"
+  },
+  {
+   "phrase": "Ils mentionnent uniquement une référence [90] sur un modèle de réseau neuronal récurrent et d'apprentissage par renforcement pour la prédiction de la COVID-19.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 35",
+   "supported": false,
+   "reason": "Le texte source mentionne bien la référence [90] sur un modèle de réseau neuronal récurrent et d'apprentissage par renforcement pour la prédiction de la COVID-19, mais il contient également d'autres références non liées à cette affirmation. L'affirmation selon laquelle ils mentionnent uniquement cette référence est donc fausse."
+  },
+  {
+   "phrase": "Aucun extrait ne concerne la synthèse sur l'apprentissage par renforcement multi-agent.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte ne mentionne que des références et un mécanisme de régulation traductionnelle de l'ARN, sans aucun lien avec l'apprentissage par renforcement multi-agent."
+  }
+ ]
+}

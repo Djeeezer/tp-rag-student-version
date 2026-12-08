@@ -1,0 +1,70 @@
+{
+ "note": "# Note de synthèse : Référence la plus citée dans la survey sur l'apprentissage par renforcement multi-agent\n\n## Identification de la synthèse\n\nLa synthèse scientifique la plus complète identifiée est « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », rédigée par Ziyuan Zhou et Guanjun Liu (Tongji University, China) ainsi que Ying Tang (Rowan University, USA), publiée en mai 2023 [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Ce survey de 43 pages couvre les méthodes, les applications, les tendances de recherche et les perspectives visionnaires du MARL pour la prochaine décennie [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n\n## Référence la plus citée\n\nLa référence la plus citée dans cette synthèse est « Optimizing market making using multi-agent reinforcement learning » de Patel, Yagna (2018), citée trois fois dans le corps du texte [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing]. Viennent ensuite, citées deux fois chacune : « Fairness in multi-agent reinforcement learning for stock trading » de Bao, Wenhang (2019) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/bao2019fairness], « Actor-Attention-Critic for Multi-Agent Reinforcement Learning » de Iqbal, Shariq et Sha, Fei (2019) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maac], et « A survey of multi-agent reinforcement learning with communication » de Zhu, Changxi, Dastani, Mehdi et Wang, Shihan (2022) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/zhu2022survey].\n\n## Rôle dans la structure et l'argumentation de la synthèse\n\nLa synthèse s'articule autour d'une fondation théorique établie via la formalisation MDP, incluant la récompense immédiate R(s_t, a_t, s_{t+1}) et les transitions d'états, constituant le socle conceptuel sur lequel les méthodes de référence sont ensuite construites et comparées [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 4]. L'article mentionne explicitement l'utilisation de baselines pour évaluer la performance des algorithmes proposés, ce qui confirme que certaines références servent de méthodes de référence dans la comparaison des approches MARL [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 23]. Le tableau 1 positionne la synthèse par rapport aux surveys existants en comparant la portée des travaux sur SARL et MARL, indiquant que celle-ci s'appuie sur un corpus de références bien établies pour se démarquer des revues antérieures [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. Enfin, l'article identifie le MARL fiable comme sujet de recherche majeur pour la prochaine décennie, ce qui oriente la sélection des références les plus citées vers des travaux fondateurs sur la fiabilité et la sécurité du MARL [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n\nAinsi, la référence de Patel (2018), en tant que travail appliquant le MARL au market making, joue un rôle de **fondation applicative** et de **point d'ancrage** dans la démonstration de la diversité des domaines d'application du MARL couverts par la synthèse.",
+ "facts": {
+  "Human-level control through deep reinforcement learning (DQN), Mnih et al., 2015": false,
+  "Elle est citée 26 fois": false
+ },
+ "precision": 0.3,
+ "citations": [
+  {
+   "phrase": "La synthèse scientifique la plus complète identifiée est « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », rédigée par Ziyuan Zhou et Guanjun Liu (Tongji University, China) ainsi que Ying Tang (Rowan University, USA), publiée en mai 2023.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": false,
+   "reason": "Le texte source confirme le titre, les auteurs (Ziyuan Zhou, Guanjun Liu de Tongji University et Ying Tang de Rowan University) et la date de publication (mai 2023), mais ne fournit aucun élément permettant de qualifier ce travail de « synthèse scientifique la plus complète identifiée », ce qui constitue une affirmation subjective non vérifiable à partir du texte."
+  },
+  {
+   "phrase": "Ce survey de 43 pages couvre les méthodes, les applications, les tendances de recherche et les perspectives visionnaires du MARL pour la prochaine décennie.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que le papier compte 43 pages et vise à 'review methods and applications and point out research trends and visionary prospects for the next decade', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La référence la plus citée dans cette synthèse est « Optimizing market making using multi-agent reinforcement learning » de Patel, Yagna (2018), citée trois fois dans le corps du texte.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing",
+   "supported": false,
+   "reason": "Le texte source indique que la référence de Patel (2018) est citée 3 fois, mais ne fournit aucune information permettant de confirmer qu'il s'agit de la référence la plus citée de l'ensemble de la synthèse."
+  },
+  {
+   "phrase": "Viennent ensuite, citées deux fois chacune : « Fairness in multi-agent reinforcement learning for stock trading » de Bao, Wenhang (2019), « Actor-Attention-Critic for Multi-Agent Reinforcement Learning » de Iqbal, Shariq et Sha, Fei (2019), et « A survey of multi-agent reinforcement learning with communication » de Zhu, Changxi, Dastani, Mehdi et Wang, Shihan (2022).",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/bao2019fairness",
+   "supported": false,
+   "reason": "Le texte source ne mentionne que le travail de Bao (2019) avec 2 citations, mais ne contient aucune information sur les articles d'Iqbal & Sha (2019) ni de Zhu et al. (2022), ni sur leur nombre de citations respectif."
+  },
+  {
+   "phrase": "Viennent ensuite, citées deux fois chacune : « Fairness in multi-agent reinforcement learning for stock trading » de Bao, Wenhang (2019), « Actor-Attention-Critic for Multi-Agent Reinforcement Learning » de Iqbal, Shariq et Sha, Fei (2019), et « A survey of multi-agent reinforcement learning with communication » de Zhu, Changxi, Dastani, Mehdi et Wang, Shihan (2022).",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maac",
+   "supported": false,
+   "reason": "Le texte source ne mentionne que le travail de Iqbal et Sha (2019) cité deux fois, sans faire référence aux travaux de Bao (2019) ni de Zhu et al. (2022), ni à leur citation respective."
+  },
+  {
+   "phrase": "Viennent ensuite, citées deux fois chacune : « Fairness in multi-agent reinforcement learning for stock trading » de Bao, Wenhang (2019), « Actor-Attention-Critic for Multi-Agent Reinforcement Learning » de Iqbal, Shariq et Sha, Fei (2019), et « A survey of multi-agent reinforcement learning with communication » de Zhu, Changxi, Dastani, Mehdi et Wang, Shihan (2022).",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/zhu2022survey",
+   "supported": false,
+   "reason": "Le texte source confirme uniquement que le papier de Zhu et al. (2022) est cité 2 fois, mais ne mentionne ni le papier de Bao (2019) ni celui de Iqbal et Sha (2019), ni qu'ils sont cités deux fois chacun."
+  },
+  {
+   "phrase": "La synthèse s'articule autour d'une fondation théorique établie via la formalisation MDP, incluant la récompense immédiate R(s_t, a_t, s_{t+1}) et les transitions d'états, constituant le socle conceptuel sur lequel les méthodes de référence sont ensuite construites et comparées.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 4",
+   "supported": true,
+   "reason": "Le texte source présente effectivement le cadre MDP avec la récompense immédiate R(s_t, a_t, s_{t+1}) et les transitions d'états, puis construit dessus les méthodes value-based (Q-Learning, DQN) et policy-based (PG, DPG), ce qui correspond à l'affirmation."
+  },
+  {
+   "phrase": "L'article mentionne explicitement l'utilisation de baselines pour évaluer la performance des algorithmes proposés, ce qui confirme que certaines références servent de méthodes de référence dans la comparaison des approches MARL.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 23",
+   "supported": true,
+   "reason": "Le texte mentionne explicitement que l'algorithme M3DDPG 'surpasses existing baselines in terms of performance' dans l'évaluation expérimentale, ce qui confirme l'utilisation de baselines comme méthodes de référence pour comparer les approches MARL."
+  },
+  {
+   "phrase": "Le tableau 1 positionne la synthèse par rapport aux surveys existants en comparant la portée des travaux sur SARL et MARL, indiquant que celle-ci s'appuie sur un corpus de références bien établies pour se démarquer des revues antérieures.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2",
+   "supported": false,
+   "reason": "Le texte source indique que le Tableau 1 compare la portée (scope) de cet article avec d'autres revues sur des aspects spécifiques (SARL, MARL, applications, fiabilité, etc.), mais l'affirmation déforme ce sens en parlant de 'corpus de références bien établies pour se démarquer', alors que le tableau met en évidence les lacunes des revues existantes (certaines cases vides) et positionne cette synthèse comme plus complète ('Comprehensive') plutôt que comme s'appuyant sur un corpus établi."
+  },
+  {
+   "phrase": "Enfin, l'article identifie le MARL fiable comme sujet de recherche majeur pour la prochaine décennie, ce qui oriente la sélection des références les plus citées vers des travaux fondateurs sur la fiabilité et la sécurité du MARL.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": false,
+   "reason": "Le texte source mentionne bien que le MARL fiable (trustworthy MARL) sera un sujet de recherche majeur pour la prochaine décennie, mais il ne dit en aucun point que cela oriente la sélection des références les plus citées vers des travaux fondateurs sur la fiabilité et la sécurité du MARL ; cette seconde partie de l'affirmation n'est pas soutenue par le texte."
+  }
+ ]
+}

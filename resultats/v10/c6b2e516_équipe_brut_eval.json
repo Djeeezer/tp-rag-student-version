@@ -1,0 +1,48 @@
+{
+ "note": "**Note de synthèse**\n\n**Objet : Référence la plus citée de la synthèse sur les RIS pour le ferroviaire**\n\nLa synthèse scientifique identifiée est un survey intitulé « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey », rédigé par Aline Habib, Ammar El Falou, Charlotte Langlais et Marion Berbineau [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'année de publication de cette synthèse est 2023, comme l'indique l'identifiant arXiv visible dans les extraits [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n\n**Référence la plus citée**\n\nLa référence la plus citée dans cette synthèse est la référence [4], signée S. Alfattani, W. Jaafar, Y. Hmamouche, H. Yanikomeroglu et A. Yonc¸oglu, intitulée « Link budget analysis for reconfigurable smart surfaces in aerial platforms », publiée dans IEEE Open Journal of the Commun. Society, vol. 2, pp. 1980–1995, en 2021 [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5].\n\n**Objet de la référence [4]**\n\nLa référence [4] traite de l'analyse du bilan de liaison (link budget analysis) pour des surfaces intelligentes reconfigurables déployées sur des plateformes aériennes [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5].\n\n**Usage de la référence [4] dans le raisonnement de la synthèse**\n\nLa synthèse utilise la référence [4] pour établir la formule analytique du déphasage optimal d'un RIS dans le cas de systèmes à entrée unique et sortie unique (SISO), selon la relation θn = θtn + θnr, où θtn et θnr correspondent respectivement aux phases des trajets en ligne de vue (LoS) dans les canaux BS-RIS et RIS-UE [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. La synthèse s'en sert comme point de départ conceptuel pour poser le principe de base du fonctionnement d'un RIS en SISO, avant d'introduire la complexité accrue des systèmes MIMO, pour lesquels la détermination analytique du déphasage optimal devient difficile et nécessite un algorithme d'optimisation [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3].",
+ "facts": {
+  "La référence la plus citée est Alfattani et al., Link budget analysis for reconfigurable smart surfaces in aerial platforms": true,
+  "Cette référence est citée 5 fois": false,
+  "Cette référence porte sur des plateformes aériennes": true,
+  "La synthèse s'appuie sur elle pour distinguer la réflexion spéculaire de la réflexion diffuse (scattering)": false
+ },
+ "precision": 0.8333333333333334,
+ "citations": [
+  {
+   "phrase": "La synthèse scientifique identifiée est un survey intitulé « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey », rédigé par Aline Habib, Ammar El Falou, Charlotte Langlais et Marion Berbineau.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement le titre « Reconfigurable Intelligent Surface Assisted Railway Communications: A survey » et liste les quatre auteurs : Aline Habib, Ammar El Falou, Charlotte Langlais et Marion Berbineau."
+  },
+  {
+   "phrase": "L'année de publication de cette synthèse est 2023, comme l'indique l'identifiant arXiv visible dans les extraits.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "L'identifiant arXiv visible dans le texte est 'arXiv:2307.04438v1 [eess.SP] 10 Jul 2023', ce qui confirme que l'année de publication est bien 2023."
+  },
+  {
+   "phrase": "1980–1995, en 2021.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5",
+   "supported": false,
+   "reason": "La référence [4] indique effectivement 'vol. 2, pp. 1980–1995, 2018', donc les pages 1980–1995 correspondent à l'année 2018 et non 2021."
+  },
+  {
+   "phrase": "La référence [4] traite de l'analyse du bilan de liaison (link budget analysis) pour des surfaces intelligentes reconfigurables déployées sur des plateformes aériennes.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 5",
+   "supported": true,
+   "reason": "La référence [4] porte effectivement sur le 'Link budget analysis for reconfigurable smart surfaces in aerial platforms', ce qui correspond exactement à l'analyse du bilan de liaison pour des surfaces intelligentes reconfigurables déployées sur des plateformes aériennes."
+  },
+  {
+   "phrase": "La synthèse utilise la référence [4] pour établir la formule analytique du déphasage optimal d'un RIS dans le cas de systèmes à entrée unique et sortie unique (SISO), selon la relation θn = θtn + θnr, où θtn et θnr correspondent respectivement aux phases des trajets en ligne de vue (LoS) dans les canaux BS-RIS et RIS-UE.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que pour les systèmes SISO, le déphasage optimal d'un RIS est déterminé analytiquement par θn = θtn + θnr (réf. [4]), où θtn et θnr sont les phases des trajets LoS dans les canaux BS-RIS et RIS-UE respectivement, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La synthèse s'en sert comme point de départ conceptuel pour poser le principe de base du fonctionnement d'un RIS en SISO, avant d'introduire la complexité accrue des systèmes MIMO, pour lesquels la détermination analytique du déphasage optimal devient difficile et nécessite un algorithme d'optimisation.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte source indique explicitement qu'en SISO le déphasage optimal du RIS est facilement déterminé analytiquement (θn = θtn + θnr), puis précise que dans le cas MIMO il est difficile de trouver ces déphasages optimaux analytiquement et qu'un algorithme d'optimisation est nécessaire."
+  }
+ ]
+}

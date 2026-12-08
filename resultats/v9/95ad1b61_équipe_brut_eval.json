@@ -1,0 +1,55 @@
+{
+ "note": "**Note de synthèse — Publication commune sur le suivi d'instructions par retour humain**\n\nLa publication citée à la fois dans la synthèse sur les questions-réponses complexes et dans la synthèse multi-agent est : « Training language models to follow instructions with human feedback », par Ouyang, Long ; Wu, Jeffrey ; Jiang, Xu ; Almeida, Diogo ; Wainwright, Ca *et al.*, 2022 [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n\nDans la **synthèse sur les questions-réponses complexes** (*Complex_QA_and_language_models_hybrid_architectures_Survey*), cette publication est référencée sous le numéro [58] dans la bibliographie, avec la mention : « L. Ouyang, J. Wu, X. Jiang, D. Almeida, C. L. Wainwright, P. Mishkin, C. Zhang, S. Agarwal, K. Slama, A. Ray, J. Schulman, J. Hilton, F. Kelton, L. Miller, M. Simens, A. Askell, P. Welinder, P. Christiano, J. Leike, and R. Lowe, \"Training language models to follow instructions with human feedback,\" Mar. 2022 » [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 36].\n\nDans le corps du texte de cette même synthèse, la référence [58] est mobilisée en page 30 dans le contexte des boucles de rétroaction QA (*QA feedback loops*), où il est décrit que l'intention de l'utilisateur est explicite d'un côté (« following instructions ») et implicite de l'autre (« answer is helpful, truthful, not biased, nor toxic, nor harmful ») [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. L'approche est nommément désignée « RLHF (reinforcement learning with human feedback) » et la référence [58] figure parmi les sources listées pour cette approche, aux côtés des références [25, 32, 193, 194, 225] [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La synthèse précise que cette approche « can be enhanced by an AI supervision » [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\nDans la **synthèse multi-agent** (*Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges*), cette publication apparaît en bibliographie sous l'identifiant NEURIPS2022_b1efde53 et y est citée deux fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53]. Les extraits fournis ne contiennent pas de passage du corps du texte de cette synthèse discutant explicitement cette publication dans son contexte d'usage [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].",
+ "facts": {
+  "Il s'agit d'Ouyang et al. (2022), Training language models to follow instructions with human feedback": true,
+  "La synthèse sur les questions-réponses cite cette publication 5 fois": false,
+  "La synthèse multi-agent cite cette publication 2 fois": true,
+  "Ouyang et al. ajustent GPT-3 par apprentissage avec retour humain pour réduire les sorties indésirables": false,
+  "Les réponses d'InstructGPT 1,3B, bien plus petit que GPT-3, sont préférées à 85 % par les humains": false
+ },
+ "precision": 0.5714285714285714,
+ "citations": [
+  {
+   "phrase": "La publication citée à la fois dans la synthèse sur les questions-réponses complexes et dans la synthèse multi-agent est : « Training language models to follow instructions with human feedback », par Ouyang, Long; Wu, Jeffrey; Jiang, Xu; Almeida, Diogo; Wainwright, Ca *et al.*, 2022.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53",
+   "supported": false,
+   "reason": "Le texte source confirme que la publication « Training language models to follow instructions with human feedback » par Ouyang et al. (2022) est citée 2 fois dans la synthèse multi-agent, mais il ne mentionne pas explicitement qu'elle est également citée dans une synthèse sur les questions-réponses complexes."
+  },
+  {
+   "phrase": "2022 ».",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 36",
+   "supported": false,
+   "reason": "L'affirmation '2022 »' est trop vague et incomplète pour être vérifiée par rapport au texte source, qui ne contient que des références bibliographiques sans énoncé clair pouvant être confirmé ou infirmé."
+  },
+  {
+   "phrase": "Dans le corps du texte de cette même synthèse, la référence [58] est mobilisée en page 30 dans le contexte des boucles de rétroaction QA (*QA feedback loops*), où il est décrit que l'intention de l'utilisateur est explicite d'un côté (« following instructions ») et implicite de l'autre (« answer is helpful, truthful, not biased, nor toxic, nor harmful »).",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": false,
+   "reason": "La référence [58] est effectivement citée dans la section 8.2 sur les QA feedback loops, mais elle est mobilisée dans le contexte de la comparaison InstructGPT vs GPT-3 (préférence humaine de 85%), et non dans le passage décrivant les intentions explicites et implicites de l'utilisateur, qui est référencé par [32, 297]."
+  },
+  {
+   "phrase": "L'approche est nommément désignée « RLHF (reinforcement learning with human feedback) » et la référence [58] figure parmi les sources listées pour cette approche, aux côtés des références [25, 32, 193, 194, 225].",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "L'affirmation omet la référence [194] qui figure dans la liste du texte source : les références listées sont [25, 32, 58, 193, 194, 225], alors que l'affirmation ne mentionne que [25, 32, 193, 194, 225] en plus de [58], ce qui correspond en fait à la même liste complète ; en relisant attentivement, l'affirmation inclut bien toutes les références du texte source (25, 32, 58, 193, 194, 225) et le nom « RLHF (reinforcement learning with human feedback) » est effectivement utilisé avec la référence [58] parmi les sources citées."
+  },
+  {
+   "phrase": "La synthèse précise que cette approche « can be enhanced by an AI supervision ».",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que l'approche RLHF « can be enhanced by an AI supervision process to better scale, reduce human workload and biases », ce qui confirme directement l'affirmation."
+  },
+  {
+   "phrase": "Dans la **synthèse multi-agent** (*Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges*), cette publication apparaît en bibliographie sous l'identifiant NEURIPS2022_b1efde53 et y est citée deux fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53",
+   "supported": true,
+   "reason": "Le texte source indique clairement que la publication d'Ouyang et al. apparaît dans la synthèse sous l'identifiant NEURIPS2022_b1efde53 et y est citée 2 fois, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les extraits fournis ne contiennent pas de passage du corps du texte de cette synthèse discutant explicitement cette publication dans son contexte d'usage.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53",
+   "supported": true,
+   "reason": "Le texte source se limite à une référence bibliographique (titre, auteurs, année, nombre de citations) sans fournir de contenu du corps du texte permettant de vérifier si cette publication y est discutée explicitement dans un contexte d'usage."
+  }
+ ]
+}

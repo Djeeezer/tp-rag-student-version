@@ -1,0 +1,25 @@
+{
+ "note": "La publication citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent est « Training Language Models to Follow Instructions with Human Feedback » [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022]. \n\nDans la synthèse multi-agent, cette publication est citée sous la référence [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53]. \n\nLes extraits fournis ne précisent pas ce que dit chacune des synthèses sur cette publication, ni le contenu de la synthèse sur les questions-réponses complexes concernant cette référence.",
+ "facts": {
+  "Il s'agit d'Ouyang et al. (2022), Training language models to follow instructions with human feedback": true,
+  "La synthèse sur les questions-réponses cite cette publication 5 fois": true,
+  "La synthèse multi-agent cite cette publication 2 fois": true,
+  "Ouyang et al. ajustent GPT-3 par apprentissage avec retour humain pour réduire les sorties indésirables": true,
+  "Les réponses d'InstructGPT 1,3B, bien plus petit que GPT-3, sont préférées à 85 % par les humains": false
+ },
+ "precision": 0.5,
+ "citations": [
+  {
+   "phrase": "La publication citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent est « Training Language Models to Follow Instructions with Human Feedback ».",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022",
+   "supported": false,
+   "reason": "Le texte source mentionne bien la publication « Training Language Models to Follow Instructions with Human Feedback » comme étant citée par la synthèse sur les questions-réponses complexes (Complex_QA_and_language_models_hybrid_architectures_Survey), mais il ne mentionne pas explicitement la synthèse multi-agent."
+  },
+  {
+   "phrase": "Dans la synthèse multi-agent, cette publication est citée sous la référence.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53",
+   "supported": true,
+   "reason": "Le texte source liste la publication comme référence citée dans le document Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, ce qui indique qu'elle est citée dans cette synthèse."
+  }
+ ]
+}

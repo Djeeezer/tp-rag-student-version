@@ -1,0 +1,116 @@
+{
+ "question": "Quelle est la référence la plus citée par la synthèse sur l'arrimage des conteneurs, quel rôle joue-t-elle, et comment le problème est-il décomposé ?",
+ "note": "### Note de synthèse : La référence dominante dans la planification de l'arrimage des conteneurs\n\n**Référence la plus citée et son rôle**\nLa référence la plus citée par la synthèse sur la planification de l'arrimage des conteneurs est l'article de Pacino et al. (2011) intitulé \"Fast generation of near-optimal plans for eco-efficient stowage of large container vessels\" [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Ce travail est fondamental car il est utilisé comme base pour la décomposition hiérarchique du problème d'arrimage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. L'article introduit une formulation mathématique qui sert de référence pour les comparaisons computationnelles futures [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 41]. Il se concentre sur la génération rapide de plans pour de grands navires, en tenant compte de l'efficacité écologique [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 53].\n\n**Décomposition du problème**\nLe problème complexe d'arrimage est décomposé en deux sous-problèmes distincts pour faciliter la résolution [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]. Cette approche hiérarchique divise le problème en la planification du plan principal (Master Planning Problem - MPP) et la planification des emplacements (Slot Planning Problem - SPP) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\nLe premier sous-problème, le MPP, traite des contraintes de haut niveau telles que la distribution globale du poids, l'utilisation des grues et la consolidation des cargaisons [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Les conteneurs y sont souvent regroupés par poids et types pour créer un plan principal couvrant l'ensemble du voyage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le MPP vise à allouer la cargaison à des sous-sections des baies, appelées blocs, tout en garantissant l'innocuité du navire [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 41].\n\nLe second sous-problème, le SPP, utilise le plan principal comme entrée pour assigner des conteneurs individuels à des emplacements spécifiques dans chaque bloc [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Cette étape satisfait des contraintes de bas niveau comme les règles d'empilement, les contraintes de capacité et les contraintes de surempilage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. La décomposition proposée par Pacino et al. (2011) résout ces problèmes séquentiellement, bien que sans interaction itérative entre le MPP et le SPP [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 17]. Cette décomposition permet de gérer la complexité NP-difficile de l'arrimage en séparant les décisions stratégiques des décisions opérationnelles [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].",
+ "consulted": [
+  "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+  "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+ ],
+ "trace": [
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container stowage planning synthesis'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container stowage problem decomposition'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem', 'n': '5'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Pacino 2011 Fast generation of near-optimal plans eco-efficient stowage', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Pacino et al. (2011) master slot planning decomposition', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Pacino 2011 eco-efficient stowage ballast tanks', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Pacino 2011 formulation variables blocks transport leg', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Pacino 2011 focus larger problem instances complexity SPP constraints', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "référence",
+   "event": "appel répété",
+   "detail": "{'name': 'search_articles', 'arguments': {'query': 'Pacino 2011 formulation variables blocks transport leg', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'}}"
+  },
+  {
+   "agent": "référence",
+   "event": "note",
+   "detail": "### Note de synthèse : La référence dominante dans la planification de l'arrimage des conteneurs\n\n**Référence la plus citée et son rôle**\nLa référence la plus citée par la synthèse sur la planification de l'arrimage des conteneurs est l'article de Pacino et al. (2011) intitulé \"Fast generation of near-optimal plans for eco-efficient stowage of large container vessels\" [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Ce travail est fondamental car il est utilisé comme base pour la décomposition hiérarchique du problème d'arrimage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. L'article introduit une formulation mathématique qui sert de référence pour les comparaisons computationnelles futures [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 41]. Il se concentre sur la génération rapide de plans pour de grands navires, en tenant compte de l'efficacité écologique [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 53].\n\n**Décomposition du problème**\nLe problème complexe d'arrimage est décomposé en deux sous-problèmes distincts pour faciliter la résolution [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]. Cette approche hiérarchique divise le problème en la planification du plan principal (Master Planning Problem - MPP) et la planification des emplacements (Slot Planning Problem - SPP) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\nLe premier sous-problème, le MPP, traite des contraintes de haut niveau telles que la distribution globale du poids, l'utilisation des grues et la consolidation des cargaisons [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Les conteneurs y sont souvent regroupés par poids et types pour créer un plan principal couvrant l'ensemble du voyage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le MPP vise à allouer la cargaison à des sous-sections des baies, appelées blocs, tout en garantissant l'innocuité du navire [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 41].\n\nLe second sous-problème, le SPP, utilise le plan principal comme entrée pour assigner des conteneurs individuels à des emplacements spécifiques dans chaque bloc [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Cette étape satisfait des contraintes de bas niveau comme les règles d'empilement, les contraintes de capacité et les contraintes de surempilage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. La décomposition proposée par Pacino et al. (2011) résout ces problèmes séquentiellement, bien que sans interaction itérative entre le MPP et le SPP [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 17]. Cette décomposition permet de gérer la complexité NP-difficile de l'arrimage en séparant les décisions stratégiques des décisions opérationnelles [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]."
+  }
+ ],
+ "usage": [
+  {
+   "agent": "référence",
+   "prompt_tokens": 1159,
+   "new_tokens": 59,
+   "seconds": 0.7275183200836182
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 3026,
+   "new_tokens": 53,
+   "seconds": 0.6479403972625732
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 3501,
+   "new_tokens": 73,
+   "seconds": 0.7763738632202148
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 4762,
+   "new_tokens": 69,
+   "seconds": 0.7233834266662598
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 5712,
+   "new_tokens": 67,
+   "seconds": 0.7363600730895996
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 7165,
+   "new_tokens": 66,
+   "seconds": 0.631035566329956
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 8419,
+   "new_tokens": 69,
+   "seconds": 0.9312412738800049
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 9585,
+   "new_tokens": 66,
+   "seconds": 0.6266493797302246
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 9666,
+   "new_tokens": 789,
+   "seconds": 6.130582332611084
+  }
+ ]
+}

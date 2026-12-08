@@ -1,0 +1,73 @@
+{
+ "note": "La synthèse sur les surfaces reconfigurables (RIS) pour le ferroviaire vise principalement la bande des ondes millimétriques (mmWave), qui s'étend de 30 à 300 GHz [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. L'objectif est de fournir un environnement radio programmable entre un émetteur et un récepteur en ajustant les décalages de phase et l'amplitude de l'onde incidente [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Cette technologie répond au besoin d'augmenter la capacité des réseaux ferroviaires existants et d'accroître la qualité de service globale, nécessitant des débits de données élevés et une latence faible [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Les RIS sont utilisés pour améliorer la qualité du signal, atténuer les interférences et étendre la zone de couverture, palliant ainsi la forte sensibilité des ondes millimétriques aux blocages [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]. Des études spécifiques mentionnent l'utilisation de fréquences comme 28 GHz et 73 GHz pour la modélisation de canaux dans ces environnements [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3].\n\nLe brevet du corpus traitant d'ondes radio, spécifiquement le moniteur de rayonnement électromagnétique EP0600143, couvre une plage de fréquences de fonctionnement de 0,5 Gigahertz à 40 Gigahertz [brevet:EP0600143]. Le but de cet appareil est de surveiller les zones proches de sources d'énergie radioélectrique (RF) ou micro-ondes de haute puissance [brevet:EP0600143]. Il a pour objet de détecter avec précision le rayonnement RF et d'émettre un alarme dès qu'il perçoit que la puissance dépasse un seuil prédéterminé, informant ainsi les personnes d'une exposition potentielle à des niveaux nocifs [brevet:EP0600143].\n\nConcernant le recouvrement des bandes de fréquences, il existe un chevauchement significatif entre les deux documents. La bande des ondes millimétriques ciblée par les systèmes RIS pour le ferroviaire, définie comme commençant à 30 GHz [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3], se situe intégralement dans la plage de 0,5 à 40 GHz couverte par le moniteur radiométrique du brevet [brevet:EP0600143]. Par conséquent, les fréquences utilisées pour les communications RIS ferroviaires à très haut débit sont incluses dans la plage de fréquences surveillée par le dispositif de sécurité décrit dans le brevet.",
+ "facts": {
+  "La bande des ondes millimétriques (mmWave) va de 30 à 300 GHz": true,
+  "Les RIS servent à étendre la couverture, en particulier quand le lien direct est bloqué": true,
+  "Le brevet EP0600143 décrit un détecteur de rayonnement électromagnétique qui alerte d'un niveau dangereux": false,
+  "Le brevet indique une plage de fonctionnement de 0,5 à 40 GHz": true,
+  "Les deux bandes se recouvrent entre 30 et 40 GHz": false
+ },
+ "precision": 0.6,
+ "citations": [
+  {
+   "phrase": "La synthèse sur les surfaces reconfigurables (RIS) pour le ferroviaire vise principalement la bande des ondes millimétriques (mmWave), qui s'étend de 30 à 300 GHz.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte mentionne que la bande mmWave (30 à 300 GHz) est la bande la plus pertinente pour le déploiement des RIS et que la section III traite des communications ferroviaires assistées par RIS, établissant un lien entre les RIS, les mmWave et le ferroviaire."
+  },
+  {
+   "phrase": "L'objectif est de fournir un environnement radio programmable entre un émetteur et un récepteur en ajustant les décalages de phase et l'amplitude de l'onde incidente.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement : 'The main objective of a RIS is to provide a programmable radio environment between a transmitter (Tx) ... and a receiver (Rx) ... by changing the phase shifts and amplitude of the RIS incident wave', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Cette technologie répond au besoin d'augmenter la capacité des réseaux ferroviaires existants et d'accroître la qualité de service globale, nécessitant des débits de données élevés et une latence faible.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte indique que le besoin de doubler la capacité des réseaux ferroviaires existants et d'accroître la qualité de service globale conduit à une augmentation du besoin de hauts débits et d'échanges de données robustes à faible latence, et présente le RIS comme une solution prometteuse dans ce contexte."
+  },
+  {
+   "phrase": "Les RIS sont utilisés pour améliorer la qualité du signal, atténuer les interférences et étendre la zone de couverture, palliant ainsi la forte sensibilité des ondes millimétriques aux blocages.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4",
+   "supported": true,
+   "reason": "Le texte mentionne explicitement que les RIS améliorent la qualité du signal (signal quality), atténuent les interférences (interference mitigation) et étendent la zone de couverture (extending coverage area), palliant ainsi les problèmes de blocage des communications mmWave."
+  },
+  {
+   "phrase": "Des études spécifiques mentionnent l'utilisation de fréquences comme 28 GHz et 73 GHz pour la modélisation de canaux dans ces environnements.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": false,
+   "reason": "Le texte mentionne les fréquences 28 et 73 GHz dans le contexte du simulateur SimRIS pour la modélisation de canaux RIS en environnements intérieur et extérieur, mais pas spécifiquement dans le contexte des environnements ferroviaires (railway), qui sont décrits séparément dans la section III sans mention de ces fréquences."
+  },
+  {
+   "phrase": "Le brevet du corpus traitant d'ondes radio, spécifiquement le moniteur de rayonnement électromagnétique EP0600143, couvre une plage de fréquences de fonctionnement de 0,5 Gigahertz à 40 Gigahertz.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source mentionne explicitement que 'The operating frequency range of the present invention is 0,5 Gigahertz to 40 Gigahertz', ce qui confirme l'affirmation, mais le numéro de brevet EP0600143 n'est jamais mentionné dans le texte source, ce qui rend impossible la vérification de cette partie de l'affirmation."
+  },
+  {
+   "phrase": "Le but de cet appareil est de surveiller les zones proches de sources d'énergie radioélectrique (RF) ou micro-ondes de haute puissance.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement l'objectif de fournir un moniteur de rayonnement électromagnétique de zone (position fixe) permettant de surveiller une zone proche d'une source d'énergie RF ou micro-ondes de haute puissance."
+  },
+  {
+   "phrase": "Il a pour objet de détecter avec précision le rayonnement RF et d'émettre un alarme dès qu'il perçoit que la puissance dépasse un seuil prédéterminé, informant ainsi les personnes d'une exposition potentielle à des niveaux nocifs.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement l'objectif de fournir un moniteur qui 'accurately detects RF or microwave energy' et 'sends out a warning when irradiated by power exceeding a threshold amount', ainsi que d'alerter les personnes sur la présence de niveaux potentiellement nocifs de radiation électromagnétique."
+  },
+  {
+   "phrase": "La bande des ondes millimétriques ciblée par les systèmes RIS pour le ferroviaire, définie comme commençant à 30 GHz, se situe intégralement dans la plage de 0,5 à 40 GHz couverte par le moniteur radiométrique du brevet.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": false,
+   "reason": "Le texte source définit la bande mmWave comme s'étendant de 30 à 300 GHz, ce qui dépasse largement la plage de 0,5 à 40 GHz mentionnée dans l'affirmation ; la bande mmWave n'est donc pas intégralement contenue dans cette plage."
+  },
+  {
+   "phrase": "La bande des ondes millimétriques ciblée par les systèmes RIS pour le ferroviaire, définie comme commençant à 30 GHz, se situe intégralement dans la plage de 0,5 à 40 GHz couverte par le moniteur radiométrique du brevet.",
+   "citation": "brevet:EP0600143",
+   "supported": false,
+   "reason": "Le texte source mentionne une plage de fonctionnement de 0,5 à 40 GHz, et la bande des ondes millimétriques à partir de 30 GHz (jusqu'à 300 GHz) s'étend bien au-delà de 40 GHz, donc elle n'est pas intégralement contenue dans cette plage."
+  }
+ ]
+}

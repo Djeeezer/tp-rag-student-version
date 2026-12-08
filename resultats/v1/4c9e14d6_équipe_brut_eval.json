@@ -1,0 +1,34 @@
+{
+ "note": "Je ne peux pas déterminer la référence la plus citée par la synthèse sur l'apprentissage par renforcement multi-agent à partir des extraits fournis [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 23]. Les extraits ne contiennent pas de comptage des citations ni de liste exhaustive des références [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 23].\n\nEn revanche, les extraits montrent que la référence [29] (Foerster et al.) est citée pour présenter le cadre Learning with Opponent-Learning Awareness (LOLA), qui prend en compte l'influence de la politique d'un agent sur la mise à jour des paramètres des autres agents et conduit à l'émergence de la coopération dans le dilemme itéré des prisonniers et à la convergence vers l'équilibre de Nash dans les jeux répétés [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 23].\n\nPour répondre précisément à la question, il faudrait disposer du texte complet de la synthèse ou d'un comptage des citations [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 23].",
+ "facts": {
+  "Human-level control through deep reinforcement learning (DQN), Mnih et al., 2015": false,
+  "Elle est citée 26 fois": false
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "Je ne peux pas déterminer la référence la plus citée par la synthèse sur l'apprentissage par renforcement multi-agent à partir des extraits fournis.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 23",
+   "supported": true,
+   "reason": "Le texte source ne fournit aucune information sur le nombre de citations ou la fréquence d'apparition des références, il ne permet donc pas de déterminer laquelle est la plus citée."
+  },
+  {
+   "phrase": "Les extraits ne contiennent pas de comptage des citations ni de liste exhaustive des références.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 23",
+   "supported": true,
+   "reason": "Le texte source présente des descriptions de méthodes et d'applications sans fournir de comptage des citations ni de liste exhaustive des références."
+  },
+  {
+   "phrase": "En revanche, les extraits montrent que la référence [29] (Foerster et al.) est citée pour présenter le cadre Learning with Opponent-Learning Awareness (LOLA), qui prend en compte l'influence de la politique d'un agent sur la mise à jour des paramètres des autres agents et conduit à l'émergence de la coopération dans le dilemme itéré des prisonniers et à la convergence vers l'équilibre de Nash dans les jeux répétés.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 23",
+   "supported": true,
+   "reason": "Le texte source indique que Foerster et al. [29] proposent LOLA, un cadre qui prend en compte l'influence de la politique d'un agent sur la mise à jour des paramètres des autres agents, et que cette méthode conduit à l'émergence de la coopération dans le dilemme itéré des prisonniers et à la convergence vers l'équilibre de Nash dans les jeux répétés."
+  },
+  {
+   "phrase": "Pour répondre précisément à la question, il faudrait disposer du texte complet de la synthèse ou d'un comptage des citations.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 23",
+   "supported": true,
+   "reason": "Le texte source ne contient ni le texte complet de la synthèse ni un comptage des citations, il ne permet donc pas de vérifier précisément l'affirmation."
+  }
+ ]
+}

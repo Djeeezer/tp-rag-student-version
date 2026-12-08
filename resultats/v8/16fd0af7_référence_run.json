@@ -1,0 +1,68 @@
+{
+ "question": "Quels brevets du corpus relèvent de la biologie moléculaire ou du génie génétique ?",
+ "note": "Voici la note de synthèse :\n\n**Brevets relevant de la biologie moléculaire ou du génie génétique dans le corpus**\n\nPlusieurs brevets du corpus relèvent explicitement de la biologie moléculaire ou du génie génétique. Le brevet EP0600893 concerne l'expression de gènes chez des Bacillus, notamment pour l'hyperproduction d'enzymes [brevet:EP0600893]. Le brevet EP0600877 décrit une méthode de criblage de ribozymes capables de cliver de l'ARN, utilisant des vecteurs et des cellules [brevet:EP0600877]. Le brevet EP0668908 porte sur des séquences d'ADN spécifiques de nématodes utilisées pour le diagnostic d'infection, en particulier le gène de la β-tubuline [brevet:EP0668908]. Le brevet EP0636181 concerne l'utilisation d'un gène codant pour l'oxalate oxydase dans la transformation génétique de plantes [brevet:EP0636181]. Enfin, le brevet EP0600865 décrit la production de xylanases, incluant un matériel recombinant d'ADN encodant une β-1,4 endoxylanase [brevet:EP0600865]. Ces brevets couvrent des domaines variés tels que l'expression génétique, le diagnostic moléculaire, la transformation végétale et la production d'enzymes par génie génétique.",
+ "consulted": [
+  "brevet:EP0600865",
+  "brevet:EP0600877",
+  "brevet:EP0600893",
+  "brevet:EP0636181",
+  "brevet:EP0668908"
+ ],
+ "trace": [
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0600893', 'first': '1', 'last': '3'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0600877', 'first': '1', 'last': '3'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0668908', 'first': '1', 'last': '3'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0636181', 'first': '1', 'last': '3'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0600865', 'first': '1', 'last': '3'})"
+  },
+  {
+   "agent": "référence",
+   "event": "note",
+   "detail": "Voici la note de synthèse :\n\n**Brevets relevant de la biologie moléculaire ou du génie génétique dans le corpus**\n\nPlusieurs brevets du corpus relèvent explicitement de la biologie moléculaire ou du génie génétique. Le brevet EP0600893 concerne l'expression de gènes chez des Bacillus, notamment pour l'hyperproduction d'enzymes [brevet:EP0600893]. Le brevet EP0600877 décrit une méthode de criblage de ribozymes capables de cliver de l'ARN, utilisant des vecteurs et des cellules [brevet:EP0600877]. Le brevet EP0668908 porte sur des séquences d'ADN spécifiques de nématodes utilisées pour le diagnostic d'infection, en particulier le gène de la β-tubuline [brevet:EP0668908]. Le brevet EP0636181 concerne l'utilisation d'un gène codant pour l'oxalate oxydase dans la transformation génétique de plantes [brevet:EP0636181]. Enfin, le brevet EP0600865 décrit la production de xylanases, incluant un matériel recombinant d'ADN encodant une β-1,4 endoxylanase [brevet:EP0600865]. Ces brevets couvrent des domaines variés tels que l'expression génétique, le diagnostic moléculaire, la transformation végétale et la production d'enzymes par génie génétique."
+  }
+ ],
+ "usage": [
+  {
+   "agent": "référence",
+   "prompt_tokens": 1144,
+   "new_tokens": 15,
+   "seconds": 1.0229949951171875
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 2406,
+   "new_tokens": 481,
+   "seconds": 2.8250644207000732
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 3981,
+   "new_tokens": 354,
+   "seconds": 4.144506931304932
+  }
+ ]
+}

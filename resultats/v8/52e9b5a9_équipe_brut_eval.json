@@ -1,0 +1,72 @@
+{
+ "note": "# Note de synthèse — Référence la plus citée et décomposition du problème d'arrimage des conteneurs\n\n## Identification de l'article de synthèse\n\nL'article de synthèse identifié est le *Literature Survey on the Container Stowage Planning Problem*, rédigé par Jaike van Twillera, Agnieszka Sivertsenb, Dario Pacinoc et Rune Møller Jensena, affiliés respectivement à l'IT University of Copenhagen, Roskilde University et la Technical University of Denmark [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\n## Référence la plus citée\n\nLa référence la plus citée dans la bibliographie de cette synthèse est Pacino et al. (2011), intitulée *Fast generation of near-optimal plans for eco-efficient stowage of large container vessels*, par Pacino, Dario, Delgado, Alberto, Jensen, RM et Bebbington, Tom, citée 27 fois [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels].\n\n## Rôle de la référence Pacino et al. (2011)\n\nCette référence est explicitement associée à la figure 3 de la synthèse, qui illustre la décomposition hiérarchique du stowage planning en deux sous-problèmes : le Master Planning et le Slot Planning [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\n## Décomposition du problème\n\nLe problème global d'arrimage des conteneurs est décomposé en deux sous-problèmes hiérarchiques [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10] :\n\n1. **Le Master Planning Problem (MPP)** : il traite les contraintes et objectifs de haut niveau, tels que la distribution globale des poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Les conteneurs y sont souvent regroupés par poids et par type, et un plan maître est créé pour l'ensemble des ports du voyage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\n2. **Le Slot Planning Problem (SPP)** : il utilise le MPP comme entrée et, étant donné l'attribution de groupes de conteneurs à chaque bloc, assigne les conteneurs individuels aux emplacements (slots) du bloc pour chaque port séparément [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Cette assignation satisfait uniquement des contraintes de bas niveau, telles que les règles d'empilement, les contraintes de capacité et les contraintes de sur-stowage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. L'ensemble produit un plan d'arrimage complet pour le voyage multi-ports [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\nEn conclusion, la synthèse propose une définition représentative du problème fondée sur plusieurs années de collaborations académiques et industrielles, et formule une agenda de recherche pour chaque branche majeure : single-port planning, multi-port planning, master planning et slot planning [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36].",
+ "facts": {
+  "La référence la plus citée est Pacino et al. (2011), Fast generation of near-optimal plans for eco-efficient stowage of large container vessels": true,
+  "La synthèse reprend de Pacino et al. (2011) la figure de la décomposition hiérarchique du problème": true,
+  "Le problème est décomposé en planification maîtresse (master planning) et planification des emplacements (slot planning)": true,
+  "La planification de l'arrimage est un problème NP-difficile": false
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "L'article de synthèse identifié est le *Literature Survey on the Container Stowage Planning Problem*, rédigé par Jaike van Twillera, Agnieszka Sivertsenb, Dario Pacinoc et Rune Møller Jensena, affiliés respectivement à l'IT University of Copenhagen, Roskilde University et la Technical University of Denmark.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2",
+   "supported": true,
+   "reason": "L'affirmation est correctement confirmée par le texte source : le titre, les quatre auteurs et leurs affiliations (IT University of Copenhagen, Roskilde University, Technical University of Denmark) correspondent exactement à ce qui est indiqué dans l'article."
+  },
+  {
+   "phrase": "(2011), intitulée *Fast generation of near-optimal plans for eco-efficient stowage of large container vessels*, par Pacino, Dario, Delgado, Alberto, Jensen, RM et Bebbington, Tom, citée 27 fois.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels",
+   "supported": true,
+   "reason": "L'affirmation reproduit fidèlement les informations du texte source : le titre, les auteurs (Pacino, Delgado, Jensen, Bebbington), l'année (2011) et le nombre de citations (27 fois) correspondent exactement."
+  },
+  {
+   "phrase": "Cette référence est explicitement associée à la figure 3 de la synthèse, qui illustre la décomposition hiérarchique du stowage planning en deux sous-problèmes : le Master Planning et le Slot Planning.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte mentionne explicitement la Figure 3 comme illustrant la décomposition hiérarchique du stowage planning en Master Planning Problem (MPP) et Slot Planning Problem (SPP), et fait référence à Pacino et al. (2011) pour cette figure."
+  },
+  {
+   "phrase": "Le problème global d'arrimage des conteneurs est décomposé en deux sous-problèmes hiérarchiques  :",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte décrit explicitement la décomposition hiérarchique du problème d'arrimage en deux sous-problèmes : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP), introduite par Wilson and Roach (2000)."
+  },
+  {
+   "phrase": "**Le Master Planning Problem (MPP)** : il traite les contraintes et objectifs de haut niveau, tels que la distribution globale des poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que le MPP adresse les contraintes et objectifs de haut niveau ('high-level constraints and objectives'), notamment la distribution globale des poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les conteneurs y sont souvent regroupés par poids et par type, et un plan maître est créé pour l'ensemble des ports du voyage.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement : « Containers in the MPP are often grouped by their weights and types, and a master plan is created for all the ports in the voyage. »"
+  },
+  {
+   "phrase": "**Le Slot Planning Problem (SPP)** : il utilise le MPP comme entrée et, étant donné l'attribution de groupes de conteneurs à chaque bloc, assigne les conteneurs individuels aux emplacements (slots) du bloc pour chaque port séparément.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement que le SPP utilise le MPP comme entrée et, étant donné l'attribution de groupes de conteneurs à chaque bloc, assigne les conteneurs individuels aux slots du bloc pour chaque port séparément, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Cette assignation satisfait uniquement des contraintes de bas niveau, telles que les règles d'empilement, les contraintes de capacité et les contraintes de sur-stowage.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que pour le SPP, 'The assignment fulfills only low-level constraints, such as stacking rules, capacity constraints, and overstowage constraints', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "L'ensemble produit un plan d'arrimage complet pour le voyage multi-ports.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte indique explicitement que la combinaison du MPP et du SPP « results in a complete (multi-port) stowage plan », ce qui confirme que l'ensemble produit un plan d'arrimage complet pour le voyage multi-ports."
+  },
+  {
+   "phrase": "En conclusion, la synthèse propose une définition représentative du problème fondée sur plusieurs années de collaborations académiques et industrielles, et formule une agenda de recherche pour chaque branche majeure : single-port planning, multi-port planning, master planning et slot planning.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36",
+   "supported": true,
+   "reason": "Le texte source confirme explicitement que la synthèse fournit une définition représentative du problème basée sur plusieurs années de collaborations académiques et industrielles, et propose une agenda de recherche pour chaque branche majeure (single-port planning, multi-port planning, master planning et slot planning)."
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "note": "**Note de synthèse**\n\n**Objet : Menaces sur les réseaux électriques intelligents pilotés par SDN, contrôle d'accès dans le brevet de messagerie par distributeurs de billets, et travaux de Rehmani et al.** [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 1]\n\nLa synthèse d'Agnew, Boamah et McNair traite des réseaux électriques intelligents (smart grids) qui remplacent les réseaux conventionnels en raison de la hausse de la consommation d'électricité, de la dégradation des infrastructures et de problèmes de fiabilité [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 1]. Les smart grids dépendent de leur système de communication pour la communication bidirectionnelle, l'administration côté demande et la tarification en temps réel [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 1]. Les réseaux SD-SG utilisent le SDN pour surveiller et réguler les réseaux de communication globaux du smart grid, le SDN séparant le plan de données (routeurs et commutateurs) du plan de contrôle (logique de routage) et centralisant le contrôle dans le contrôleur SDN [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 1].\n\n**Menaces identifiées.** La synthèse identifie trois menaces émergentes pour la sécurité des réseaux SD-SG : les attaques par déni de service à bas débit (LDoS), les attaques d'usurpation de contrôleur (Controller Impersonation) et les attaques par trou noir (Black Hole Attacks) [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19]. Les attaques LDoS sont une version plus furtive de la nature violente des attaques DDoS [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19]. Les attaques LDoS envoient un trafic à bas débit vers un dispositif ou réseau cible sur une longue période afin de consommer la bande passante, la puissance de calcul et la mémoire pour dégrader la performance ou la disponibilité de la cible [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19]. Les attaques LDoS sont conçues pour éviter la détection en évitant de saturer le système cible avec du trafic, et peuvent contourner les systèmes de détection d'intrusion qui repèrent les attaques à fort volume en envoyant un trafic à faible volume [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19]. Le défi non résolu d'un modèle de défense robuste capable de détecter des attaques nouvelles ou imprévisibles n'a pas encore été réalisé [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19].\n\n**Contrôle d'accès dans le brevet EP0605418.** Le brevet décrit un système où le processeur du réseau de compensation (clearing house) accepte la demande d'accès de l'utilisateur au système de messagerie électronique à partir du système ATM/POS et transmet cette demande au processeur de l'institution financière de l'utilisateur [brevet:EP0605418]. L'identification et l'autorisation de l'utilisateur sont des opérations courantes sur les réseaux ATM et POS, et une fois l'accès approuvé par l'institution financière, un processeur de compensation autorise l'utilisateur à accéder à la fonction de contrôle du service de messagerie électronique [brevet:EP0605418]. Toute réponse ou message entré par l'utilisateur passe par le processeur réseau de compensation vers le processeur de l'institution financière, qui doit autoriser le stockage du message sur le commutateur de messagerie store-and-forward [brevet:EP0605418]. Si le sous-système ATM/POS possède la capacité de conserver l'identité et le code de sécurité de l'utilisateur, il est inutile que l'utilisateur réinsère sa carte de débit ou de crédit et saisisse de nouveau le code de sécurité [brevet:EP0605418].\n\n**Travaux de Rehmani et al.** La synthèse cite les travaux de Rehmani, Davy, Jennings et Assi sous forme de référence bibliographique complète : « Software defined networks-based smart grid communication: A comprehensive survey », IEEE Communications Surveys & Tutorials, vol. 21, no. 3, pp. 2637–2670, 2019 [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/rehmani2019software]. Cette référence est citée 9 fois dans la synthèse [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and",
+ "facts": {
+  "Les attaques par déni de service distribué (DDoS) menacent ces réseaux": false,
+  "L'injection de fausses données menace ces réseaux": false,
+  "Le contrôleur SDN est un point de défaillance unique": false,
+  "Le brevet EP0605418 contrôle l'accès avec une carte lisible par machine et un code secret (PIN) ou un mot de passe": true,
+  "Rehmani et al. ont publié une synthèse sur la communication des réseaux intelligents fondée sur le SDN": true
+ },
+ "precision": 0.6428571428571429,
+ "citations": [
+  {
+   "phrase": "**Objet : Menaces sur les réseaux électriques intelligents pilotés par SDN, contrôle d'accès dans le brevet de messagerie par distributeurs de billets, et travaux de Rehmani et al.**",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 1",
+   "supported": false,
+   "reason": "Le texte source traite des menaces de cybersécurité sur les réseaux SD-SG mais ne mentionne ni les distributeurs de billets, ni le contrôle d'accès dans le brevet de messagerie par distributeurs de billets, ni les travaux de Rehmani et al."
+  },
+  {
+   "phrase": "La synthèse d'Agnew, Boamah et McNair traite des réseaux électriques intelligents (smart grids) qui remplacent les réseaux conventionnels en raison de la hausse de la consommation d'électricité, de la dégradation des infrastructures et de problèmes de fiabilité.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que 'Smart grids are replacing conventional power grids due to rising electricity use, failing infrastructure, and reliability problems', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les smart grids dépendent de leur système de communication pour la communication bidirectionnelle, l'administration côté demande et la tarification en temps réel.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 1",
+   "supported": true,
+   "reason": "Le texte source affirme explicitement que « Two-way communication, demand-side administration, and real-time pricing make smart grids (SGs) dependent on its communication system », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les réseaux SD-SG utilisent le SDN pour surveiller et réguler les réseaux de communication globaux du smart grid, le SDN séparant le plan de données (routeurs et commutateurs) du plan de contrôle (logique de routage) et centralisant le contrôle dans le contrôleur SDN.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les SD-SG utilisent le SDN pour surveiller et réguler les réseaux de communication globaux du SG, que le SDN sépare le plan de données (routeurs et commutateurs) du plan de contrôle (logique de routage), et que le contrôle est centralisé dans le contrôleur SDN."
+  },
+  {
+   "phrase": "**Menaces identifiées.** La synthèse identifie trois menaces émergentes pour la sécurité des réseaux SD-SG : les attaques par déni de service à bas débit (LDoS), les attaques d'usurpation de contrôleur (Controller Impersonation) et les attaques par trou noir (Black Hole Attacks).",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19",
+   "supported": true,
+   "reason": "Le texte source identifie explicitement trois menaces émergentes pour la sécurité du SD-SG : les attaques LDoS, les attaques d'usurpation de contrôleur et les attaques par trou noir, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les attaques LDoS sont une version plus furtive de la nature violente des attaques DDoS.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19",
+   "supported": false,
+   "reason": "Le texte source indique que les attaques LDoS sont une version plus furtive ('stealthier version') des attaques DDoS, mais la phrase est coupée ('the viol') et ne confirme pas explicitement qu'elles sont une version plus furtive de la 'nature violente' des DDoS ; l'affirmation reformule et complète une information qui n'est pas entièrement présente dans le texte."
+  },
+  {
+   "phrase": "Les attaques LDoS envoient un trafic à bas débit vers un dispositif ou réseau cible sur une longue période afin de consommer la bande passante, la puissance de calcul et la mémoire pour dégrader la performance ou la disponibilité de la cible.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19",
+   "supported": false,
+   "reason": "Le texte source mentionne les attaques LDoS comme une menace émergente et les décrit comme une version plus furtive, mais il ne fournit aucune description détaillée de leur fonctionnement (bas débit, consommation de bande passante, puissance de calcul, mémoire, dégradation de performance) — la phrase est coupée avant d'apporter ces précisions."
+  },
+  {
+   "phrase": "Les attaques LDoS sont conçues pour éviter la détection en évitant de saturer le système cible avec du trafic, et peuvent contourner les systèmes de détection d'intrusion qui repèrent les attaques à fort volume en envoyant un trafic à faible volume.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19",
+   "supported": false,
+   "reason": "Le texte mentionne que les attaques LDoS sont une version plus furtive ('stealthier') des attaques DDoS et les liste comme menaces émergentes, mais il est coupé avant de développer en détail leur mécanisme de fonctionnement à faible débit pour contourner les IDS."
+  },
+  {
+   "phrase": "Le défi non résolu d'un modèle de défense robuste capable de détecter des attaques nouvelles ou imprévisibles n'a pas encore été réalisé.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19",
+   "supported": true,
+   "reason": "Le texte affirme explicitement que « the unsolved challenge of a robust defense model for a multi-cyberattack solution capable of detecting novel or unforeseen attacks has not yet been realized », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "**Contrôle d'accès dans le brevet EP0605418.** Le brevet décrit un système où le processeur du réseau de compensation (clearing house) accepte la demande d'accès de l'utilisateur au système de messagerie électronique à partir du système ATM/POS et transmet cette demande au processeur de l'institution financière de l'utilisateur.",
+   "citation": "brevet:EP0605418",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que le processeur du réseau de compensation (clearing house network processor 44) accepte la demande d'accès de l'utilisateur au système de messagerie électronique depuis le système ATM/POS (12) et transmet cette demande au processeur de l'institution financière de l'utilisateur (46), ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "L'identification et l'autorisation de l'utilisateur sont des opérations courantes sur les réseaux ATM et POS, et une fois l'accès approuvé par l'institution financière, un processeur de compensation autorise l'utilisateur à accéder à la fonction de contrôle du service de messagerie électronique.",
+   "citation": "brevet:EP0605418",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les procédures d'identification et d'autorisation sont une opération courante sur les réseaux ATM et POS, et qu'après approbation par l'institution financière, un processeur de compensation (clearing house processor) autorise l'utilisateur à accéder à la fonction de contrôle du service de messagerie électronique."
+  },
+  {
+   "phrase": "Toute réponse ou message entré par l'utilisateur passe par le processeur réseau de compensation vers le processeur de l'institution financière, qui doit autoriser le stockage du message sur le commutateur de messagerie store-and-forward.",
+   "citation": "brevet:EP0605418",
+   "supported": true,
+   "reason": "Le texte source indique explicitement qu'une réponse ou un nouveau message entré par l'utilisateur au terminal passe par le processeur réseau de compensation (clearing house network processor 44) vers le processeur de l'institution financière (user's financial institution processor 46), qui doit autoriser le stockage sur le commutateur de messagerie store-and-forward (store and forward message switch 52)."
+  },
+  {
+   "phrase": "Si le sous-système ATM/POS possède la capacité de conserver l'identité et le code de sécurité de l'utilisateur, il est inutile que l'utilisateur réinsère sa carte de débit ou de crédit et saisisse de nouveau le code de sécurité.",
+   "citation": "brevet:EP0605418",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement : « If the ATM/POS subsystem 14 possesses the ability to retain the user's identity and security code information, it is unnecessary for the user to reinsert the debit or credit card 48 and to reenter the security code », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "2637–2670, 2019.",
+   "citation": "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/rehmani2019software",
+   "supported": false,
+   "reason": "L'affirmation '2637–2670, 2019' correspond à une plage de pages et une année qui pourraient provenir de la référence du texte source, mais elle ne constitue pas une affirmation vérifiable en soi ; il s'agit d'un fragment bibliographique sans contenu propositionnel clair à évaluer."
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "question": "Quels brevets du corpus relèvent de la biologie moléculaire ou du génie génétique ?",
+ "note": "# Note de synthèse : Brevets relevant de la biologie moléculaire ou du génie génétique\n\n## Objet\n\nLe présent corpus a été examiné afin d'identifier les brevets relevant de la biologie moléculaire ou du génie génétique, en justifiant le rattachement de chacun.\n\n## Brevets identifiés\n\n**** – Ce brevet concerne un *Bacillus* destiné à l'hyperproduction d'une enzyme, comprenant un gène structural d'enzyme, une séquence promotrice fonctionnelle sélectionnée parmi les promoteurs *aprE* et *nprE* liés de manière opératoire audit gène, et une combinaison de deux gènes régulateurs transcriptionnels mutés sélectionnée parmi les mutations *catA*, *sacQ(HY)*, *sacU(HY)* et *scoC1* [brevet:EP0600893]. Ce brevet relève du génie génétique par la modification génétique de souches bactériennes et la manipulation de gènes régulateurs transcriptionnels en vue de l'expression de protéines d'intérêt [brevet:EP0600893].\n\n**** – Ce brevet décrit une méthode de criblage de ribozymes pour leur efficacité à cliver l'ARN, comprenant la création d'une pluralité de vecteurs encodant des ribozymes aux séquences différentes, leur introduction dans des cellules possédant un ARN cible, la culture dans un milieu préselectionné et la sélection des cellules survivantes [brevet:EP0600877]. Ce brevet relève de la biologie moléculaire par l'usage de vecteurs, l'expression de ribozymes et la sélection cellulaire [brevet:EP0600877].\n\n**** – Ce brevet porte sur un procédé de diagnostic différencié de l'infection par un nématode spécifique dans le cas d'infections mixtes, utilisant le gène de la β-tubuline du nématode ou une partie dudit gène comme sonde oligonucléotidique et/ou amorce, ladite partie comprenant au moins 10, de préférence au moins 18, nucléotides [brevet:EP0668908]. Ce brevet relève de la biologie moléculaire par l'exploitation de séquences d'ADN à des fins diagnostiques [brevet:EP0668908].\n\n**** – Ce brevet décrit une méthode consistant à conférer à une plante la capacité de dégrader l'oxalate par insertion dans son génome, par transformation génétique, d'un gène encodant une oxalate oxydase, au moyen d'une construction génétique comprenant une séquence promotrice, un peptide de transit, une séquence de gène structural et une séquence terminatrice [brevet:EP0636181]. Ce brevet relève du génie génétique végétal par la transformation génétique et l'expression de gènes d'intérêt agronomique [brevet:EP0636181].\n\n**** – Ce brevet concerne un matériau ADN recombinant comprenant une séquence nucléotidique encodant au moins une forme de maturation d'une β-1,4 endoxylanase d'origine fongique possédant une activité améliorante sur le pain, ladite séquence étant sélectionnée parmi la séquence nucléotidique de la figure n° 1 et des séquences équivalentes [brevet:EP0600865]. Ce brevet relève de la biologie moléculaire par l'usage d'ADN recombinant et l'expression de gènes fongiques [brevet:EP0600865].\n\n## Brevets exclus\n\nLes brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique : [brevet:EP0610186] (régénération de catalyseurs de craquage catalytique en lit fluidisé), [brevet:EP0615422] (appareil de mesure de pression atriale), [brevet:EP0605418] (système de messagerie électronique ATMS/POS), [brevet:EP0608223] (bandage), [brevet:EP0674732] (bloc composite et procédé de fabrication), [brevet:EP0632031] (composé benzoxazine et composition pharmaceutique), [brevet:EP0600858] (préservatif pour usage oral-génital), [brevet:EP0619020] (dosage d'antidépresseurs tricycliques).\n\n## Information manquante\n\nLe titre et la date de dépôt de [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181] et [brevet:EP0600865] ne figurent pas dans les extraits fournis.",
+ "consulted": [
+  "brevet:EP0600865",
+  "brevet:EP0600877",
+  "brevet:EP0600893",
+  "brevet:EP0636181",
+  "brevet:EP0668908"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Liste tous les brevets du corpus qui relèvent de la biologie moléculaire ou du génie génétique (ex. : clonage, expression de gènes, séquençage d'ADN, modification génétique, transgenèse, CRISPR, vectors, plasmides, etc.). Pour chaque brevet identifié, indique son numéro, son titre et un bref résumé justifiant son rattachement à ce domaine."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0600893', 'first': '1', 'last': '3'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0600877', 'first': '1', 'last': '3'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0668908', 'first': '1', 'last': '3'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0636181', 'first': '1', 'last': '3'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0600865', 'first': '1', 'last': '3'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- [brevet:EP0610186] (2000-03-29) : A PROCESS FOR REGENERATING SPENT FLUIDIZED CATALYTIC CRACKING CATALYST [5 revendications]\n- [brevet:EP0615422] (2000-01-19) : APPARATUS FOR THE MEASUREMENT OF ATRIAL PRESSURE [13 revendications]\n- [brevet:EP0605418] (2000-07-05) : ATMS/POS BASED ELECTRONIC MAIL SYSTEM [19 revendications]\n- [brevet:EP0608223] (2000-03-08) : BANDAGE [8 revendications]\n- [brevet:EP0674732] (2000-08-16) : COMPOSITE BLOCK AND PROCESS FOR MANUFACTURING [13 revendications]\n- [brevet:EP0632031] (2000-05-03) : CONDENSED BENZOXA RING COMPOUND, PRODUCTION THEREOF, AND PHARMACEUTICAL COMPOSITION CONTAINING THE SAME [17 revendications]\n- [brevet:EP0600858] (2000-05-17) : CONDOM FOR ORAL-GENITAL USE [9 revendications]\n- [brevet:EP0619020] (2000-11-08) : DETERMINATION OF TRICYCLIC ANTIDEPRESSANT DRUGS IN THE PRESENCE \n\n[brevet:EP0600893]\nRevendication 1 : A Bacillus for use in the hyperproduction of an enzyme comprising: (a) an enzyme structural gene; (b) a functional promoter sequence selected from the group consisting of Bacillus aprE and nprE wherein the promoter is operably linked to the enzyme structural gene; and (c) a combination of two or more mutated transcriptional regulatory genes involved in the transcriptional regulation of the promoter, wherein the combination is selected from the group consisting of a catA mutation and a sacQ(HY) mutation, a catA mutation and a sacU(HY) mutation, a scoC1 mutation and a sacQ(HY) mutation, a scoC1 mutation and a sacU(HY) mutation; a catA mutation, sacQ mutation and a sacU mutation; and a scoC1 mutation, sacQ mutation and a sacU mutation.\n\nRevendication 2 : A Bacillus according to claim 1 wh\n\n[brevet:EP0600877]\nRevendication 1 : A method for screening ribozymes for effectiveness in cleaving RNA comprising: (a) creating a plurality of vectors encoding ribozymes having differing sequences, which ribozymes are to be screened for effectiveness in cleaving RNA containing a target RNA sequence; (b) providing cells that possess an RNA containing the target RNA sequence and that, when the RNA is cleaved by one of the ribozymes in sufficient quantity, survive in a preselected culture medium; (c) providing the cells with the vectors; (d) culturing the cells in the preselected culture medium under conditions wherein the ribozymes are expressed; and (e) selecting cells which survive.\n\nRevendication 2 : A method as claimed in claim 1 wherein the cells provided express a messenger RNA containing the target RNA sequence, whe\n\n[brevet:EP0668908]\nRevendication 1 : A method for differentiated diagnosis of nematode infection with a specific type of nematode useful in the case of mixed nematode infections said method comprising use of a DNA sequence, said DNA sequence being the β-tubulin gene or a part of said gene of said nematode as oligonucleotide probe and/or primer, said part comprising at least 10, preferably at least 18 nucleotides.\n\nRevendication 2 : A method according to claim 1 wherein the specific nematode is Haemonchus contortus and the β-tubulin gene is the β-tubulin gene of Haemonchus contortus .\n\nRevendication 3 : A method according to claim 1 or 2 wherein the probe and/or primer comprises a part of the 3' half of the β-tubulin gene.\n\n[brevet:EP0636181]\nRevendication 1 : A method of imparting the ability to degrade oxalate to a plant comprising inserting into the genome of the said plant by genetic transformation a gene encoding an oxalate oxidase.\n\nRevendication 2 : A method as claimed in claim 1, in which the plant genome is transformed by a gene construct having a promoter sequence, a transit peptide, a structural gene sequence encoding said oxalate oxidase enzyme and a gene terminator sequence.\n\nRevendication 3 : A method as claimed in claim 2 in which the structural gene sequence comprises the DNA sequence of Figure 1.\n\n[brevet:EP0600865]\nRevendication 1 : A recombinant DNA material comprising a nucleotide sequence encoding at least a ripening form of a β-1,4 endoxylanase of fungal origin having bread improving activity, said nucleotide sequence being selected from the group comprising the nucleotide sequence of Figure nr. 1 and equivalent nucleotide sequences such that - the equivalent nucleotide sequence corresponds either to a nucleotide sequence encoding the amino acid sequence of Figure nr 1 or to those parts of the amino acid sequence of Figure nr. 1 essential for an active ripening form of β-1,4 endoxylanase with bread improving activity, said ripening form being selected from the group comprising the mature, the pre, pro and prepro form and/or - the equivalent nucleotide sequence has a complementary strand capable of hybridizing "
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse : Brevets relevant de la biologie moléculaire ou du génie génétique\n\n## Objet\n\nIdentifier, parmi les brevets du corpus, ceux qui relèvent de la biologie moléculaire ou du génie génétique, en justifiant le rattachement de chacun.\n\n## Brevets identifiés\n\n**** – Ce brevet concerne un *Bacillus*destiné à l'hyperproduction d'une enzyme, mettant en œuvre un gène structural d'enzyme, une séquence promotrice fonctionnelle (promoteurs *aprE* et *nprE*) et une combinaison de gènes régulateurs transcriptionnels mutés (mutations *catA*, *sacQ(HY)*, *sacU(HY)*, *scoC1*) [brevet:EP0600893]. Il relève du génie génétique par la manipulation de gènes régulateurs et la modification génétique de souches bactériennes pour l'expression de protéines d'intérêt.\n\n**** – Ce brevet décrit une méthode de criblage de ribozymes pour leur efficacité à cliver l'ARN, comprenant la création de vecteurs encodant des ribozymes, leur introduction dans des cellules et la sélection de cellules survivantes dans un milieu de culture préselectionné [brevet:EP0600877]. Il relève de la biologie moléculaire par l'usage de vecteurs, d'expression de ribozymes et de sélection cellulaire.\n\n**** – Ce brevet porte sur un procédé de diagnostic différencié de l'infection par des nématodes, utilisant le gène de la β-tubuline comme sonde et/ou amorce oligonucléotidique [brevet:EP0668908]. Il relève de la biologie moléculaire par l'exploitation de séquences d'ADN (sondes et amorces) à des fins diagnostiques.\n\n**** – Ce brevet décrit une méthode consistant à conférer à une plante la capacité de dégrader l'oxalate par insertion dans son génome, par transformation génétique, d'un gène encodant une oxalate oxydase, au moyen d'une construction génétique comprenant un promoteur, un peptide de transit, un gène structural et un terminateur [brevet:EP0636181]. Il relève du génie génétique végétal par la transformation génétique et l'expression de gènes d'intérêt agronomique.\n\n**** – Ce brevet concerne un matériau ADN recombinant comprenant une séquence nucléotidique encodant au moins une forme de maturation d'une β-1,4 endoxylanase d'origine fongique possédant une activité améliorante sur le pain [brevet:EP0600865]. Il relève de la biologie moléculaire par l'usage d'ADN recombinant et d'expression de gènes fongiques.\n\n## Brevets exclus\n\nLes brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique : [brevet:EP0610186] (régénération de catalyseurs de craquage catalytique), [brevet:EP0615422] (mesure de pression atriale), [brevet:EP0605418] (système de messagerie ATMS/POS), [brevet:EP0608223] (bandage), [brevet:EP0674732] (bloc composite), [brevet:EP0632031] (composé benzoxazine pharmaceutique), [brevet:EP0600858] (préservatif), [brevet:EP0619020] (dosage d'antidépresseurs tricycliques).\n\n## Information manquante\n\nLe titre et la date de dépôt de [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181] et [brevet:EP0600865] ne figurent pas dans les extraits fournis. Le nombre de revendications de ces brevets n'est pas non plus indiqué.",
+   "consulted": [
+    "brevet:EP0600865",
+    "brevet:EP0600877",
+    "brevet:EP0600893",
+    "brevet:EP0636181",
+    "brevet:EP0668908"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Identifier, parmi les brevets du corpus, ceux qui relèvent de la biologie moléculaire ou du génie génétique, en justifiant le rattachement de chacun. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Il relève du génie génétique par la manipulation de gènes régulateurs et la modification génétique de souches bactériennes pour l'expression de protéines d'intérêt. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Il relève de la biologie moléculaire par l'usage de vecteurs, d'expression de ribozymes et de sélection cellulaire. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Il relève de la biologie moléculaire par l'exploitation de séquences d'ADN (sondes et amorces) à des fins diagnostiques. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Il relève du génie génétique végétal par la transformation génétique et l'expression de gènes d'intérêt agronomique. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Il relève de la biologie moléculaire par l'usage d'ADN recombinant et d'expression de gènes fongiques. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Le nombre de revendications de ces brevets n'est pas non plus indiqué. »"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse : Brevets relevant de la biologie moléculaire ou du génie génétique\n\n## Objet\n\nLe présent corpus a été examiné afin d'identifier les brevets relevant de la biologie moléculaire ou du génie génétique, en justifiant le rattachement de chacun.\n\n## Brevets identifiés\n\n**** – Ce brevet concerne un *Bacillus* destiné à l'hyperproduction d'une enzyme, comprenant un gène structural d'enzyme, une séquence promotrice fonctionnelle sélectionnée parmi les promoteurs *aprE* et *nprE* liés de manière opératoire audit gène, et une combinaison de deux gènes régulateurs transcriptionnels mutés sélectionnée parmi les mutations *catA*, *sacQ(HY)*, *sacU(HY)* et *scoC1* [brevet:EP0600893]. Ce brevet relève du génie génétique par la modification génétique de souches bactériennes et la manipulation de gènes régulateurs transcriptionnels en vue de l'expression de protéines d'intérêt [brevet:EP0600893].\n\n**** – Ce brevet décrit une méthode de criblage de ribozymes pour leur efficacité à cliver l'ARN, comprenant la création d'une pluralité de vecteurs encodant des ribozymes aux séquences différentes, leur introduction dans des cellules possédant un ARN cible, la culture dans un milieu préselectionné et la sélection des cellules survivantes [brevet:EP0600877]. Ce brevet relève de la biologie moléculaire par l'usage de vecteurs, l'expression de ribozymes et la sélection cellulaire [brevet:EP0600877].\n\n**** – Ce brevet porte sur un procédé de diagnostic différencié de l'infection par un nématode spécifique dans le cas d'infections mixtes, utilisant le gène de la β-tubuline du nématode ou une partie dudit gène comme sonde oligonucléotidique et/ou amorce, ladite partie comprenant au moins 10, de préférence au moins 18, nucléotides [brevet:EP0668908]. Ce brevet relève de la biologie moléculaire par l'exploitation de séquences d'ADN à des fins diagnostiques [brevet:EP0668908].\n\n**** – Ce brevet décrit une méthode consistant à conférer à une plante la capacité de dégrader l'oxalate par insertion dans son génome, par transformation génétique, d'un gène encodant une oxalate oxydase, au moyen d'une construction génétique comprenant une séquence promotrice, un peptide de transit, une séquence de gène structural et une séquence terminatrice [brevet:EP0636181]. Ce brevet relève du génie génétique végétal par la transformation génétique et l'expression de gènes d'intérêt agronomique [brevet:EP0636181].\n\n**** – Ce brevet concerne un matériau ADN recombinant comprenant une séquence nucléotidique encodant au moins une forme de maturation d'une β-1,4 endoxylanase d'origine fongique possédant une activité améliorante sur le pain, ladite séquence étant sélectionnée parmi la séquence nucléotidique de la figure n° 1 et des séquences équivalentes [brevet:EP0600865]. Ce brevet relève de la biologie moléculaire par l'usage d'ADN recombinant et l'expression de gènes fongiques [brevet:EP0600865].\n\n## Brevets exclus\n\nLes brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique : [brevet:EP0610186] (régénération de catalyseurs de craquage catalytique en lit fluidisé), [brevet:EP0615422] (appareil de mesure de pression atriale), [brevet:EP0605418] (système de messagerie électronique ATMS/POS), [brevet:EP0608223] (bandage), [brevet:EP0674732] (bloc composite et procédé de fabrication), [brevet:EP0632031] (composé benzoxazine et composition pharmaceutique), [brevet:EP0600858] (préservatif pour usage oral-génital), [brevet:EP0619020] (dosage d'antidépresseurs tricycliques).\n\n## Information manquante\n\nLe titre et la date de dépôt de [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181] et [brevet:EP0600865] ne figurent pas dans les extraits fournis.",
+   "consulted": [
+    "brevet:EP0600865",
+    "brevet:EP0600877",
+    "brevet:EP0600893",
+    "brevet:EP0636181",
+    "brevet:EP0668908"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 205,
+   "new_tokens": 118,
+   "seconds": 1.033522605895996
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 620,
+   "new_tokens": 15,
+   "seconds": 0.46891283988952637
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1882,
+   "new_tokens": 96,
+   "seconds": 0.9414327144622803
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2192,
+   "new_tokens": 236,
+   "seconds": 1.3057770729064941
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 3085,
+   "new_tokens": 954,
+   "seconds": 7.067906856536865
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 1578,
+   "new_tokens": 1018,
+   "seconds": 11.90548825263977
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 755,
+   "new_tokens": 107,
+   "seconds": 0.8267929553985596
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 701,
+   "new_tokens": 60,
+   "seconds": 0.8398935794830322
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 643,
+   "new_tokens": 83,
+   "seconds": 1.011031150817871
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 465,
+   "new_tokens": 106,
+   "seconds": 1.2652263641357422
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 603,
+   "new_tokens": 85,
+   "seconds": 0.8424327373504639
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1616,
+   "new_tokens": 174,
+   "seconds": 1.0537331104278564
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1433,
+   "new_tokens": 66,
+   "seconds": 1.1328303813934326
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 2839,
+   "new_tokens": 1191,
+   "seconds": 5.686501979827881
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "question": "Quelle est la référence la plus citée par la synthèse sur l'arrimage des conteneurs, quel rôle joue-t-elle, et comment le problème est-il décomposé ?",
+ "note": "**Note de synthèse — Référence la plus citée et décomposition du problème d'arrimage des conteneurs**\n\nL'article de synthèse examiné est « Literature Survey on the Container Stowage Planning Problem », écrit par Jaike van Twiller, Agnieszka Sivertsen, Dario Pacino et Rune Møller Jensen [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]. Les auteurs proviennent de plusieurs institutions : Jaike van Twiller et Rune Møller Jensen sont affiliés à l'IT University of Copenhagen (Copenhague, Danemark), Agnieszka Sivertsen à Roskilde University (Danemark) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2], et Dario Pacino à la Technical University of Denmark (DTU, Kgs. Lyngby) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]. L'article est un survey de littérature sur le Container Stowage Planning Problem (CSPP), publié en tant que preprint soumis au European Journal of Operational Research en juillet 2023 [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nSelon les données bibliométriques disponibles, la référence la plus citée de la bibliographie est Pacino et al. (2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », avec 27 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Ce travail traite de la génération rapide de plans quasi-optimaux pour l'arrimage éco-efficace de grands porte-conteneurs, ce qui suggère que l'efficacité computationnelle du processus global d'arrimage constitue un axe central de la recherche [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. La deuxième référence la plus citée est Larsen & Pacino (2021), « A heuristic and a benchmark for the stowage planning problem », avec 21 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem]. Plusieurs références partagent 12 citations, dont Delgado et al. (2012) « A Constraint Programming model for fast optimal stowage of container vessel bays » et Ambrosino et al. (2004) « Stowing a containership: the master bay plan problem » [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays]. Le nombre exact de citations de Wilson and Roach (2000) dans la bibliographie n'est pas précisé dans les données disponibles.\n\nLe travail fondateur qui structure la décomposition du problème est Wilson and Roach (2000), qui a introduit une décomposition hiérarchique du problème d'arrimage pour obtenir une séquence de sous-problèmes interdépendants et traitables, devenue rapidement populaire et largement utilisée dans de nombreuses études (e.g., Kaisar (2006); Pacino (2018)) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Selon cette décomposition, le problème global d'arrimage est divisé en deux sous-problèmes hiérarchiques : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le MPP consiste à assigner des groupes de conteneurs aux zones de stockage du navire (blocs), en traitant les contraintes de haut niveau telles que la distribution du poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le SPP utilise le master plan comme entrée et assigne les conteneurs individuels aux emplacements (slots) dans chaque bloc pour chaque port séparément, en respectant uniquement des contraintes de bas niveau telles que les règles d'empilement, les contraintes de capacité et les contraintes de surempilement (overstowage) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. La revue identifie quatre branches majeures de recherche dans le CSPP : la planification mono-port, la planification multi-port, le master planning et le slot planning [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36].",
+ "consulted": [
+  "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+  "réf:Literature_S",
+  "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Find the scientific review/synthesis paper about container stowage (arrimage des conteneurs / container stowage planning). Identify the most cited reference within that review, its role in the stowage problem decomposition, and how the overall container stowage problem is broken down into sub-problems."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Search the bibliography of the scientific review on container stowage (container stowage planning / stowage problem). List the references with their citation counts, identifying which reference has the highest number of citations, and note the authors and title of that top-cited reference."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : In the bibliography of the container stowage review paper, identify all references that deal with sub-problems of container stowage (e.g., bay allocation, slot assignment, crane scheduling, stability constraints) and note how many citations each has, to understand how the problem is decomposed."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : In the container stowage review/synthesis paper, describe in detail how the container stowage problem is decomposed into sub-problems or phases, and what role the most frequently cited reference plays in that decomposition (e.g., does it address a specific sub-problem, provide a method, or serve as a foundational framework?)."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container stowage planning review'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'master planning slot planning decomposition sub-problems', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'most cited reference', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Wilson Roach hierarchical decomposition', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Pacino et al. 2011', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- L'article de synthèse le plus pertinent est « Literature Survey on the Container Stowage Planning Problem », écrit par Jaike van Twiller, Agnieszka Sivertsen, Dario Pacino et Rune Møller Jensen de l'IT University of Copenhagen. Il fournit un examen complet de la littérature sur le problème de planification de l'arrimage des conteneurs (CSPP) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n- La référence la plus citée et fondatrice dans cette revue est le travail de Wilson and Roach (2000), qui a introduit une décomposition hiérarchique du problème d'arrimage pour obtenir une séquence de sous-problèmes interdépendants et traitables. Cette décomposition est devenue rapidement populaire et largement utilisée dans de nombreuses études (e.g., Kaisar (2006); Pacino (2018)) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n- Selon la décomposition de Wilson and Roach (2000), le problème global d'arrimage est divisé en deux sous-problèmes : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP). Le MPP consiste à assigner des groupes de conteneurs aux zones de stockage du navire (blocs), en traitant les contraintes de haut niveau telles que la distribution du poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n- Le Slot Planning Problem (SPP) utilise le master plan comme entrée et assigne les conteneurs individuels aux emplacements (slots) dans chaque bloc pour chaque port séparément, en respectant uniquement des contraintes de bas niveau telles que les règles d'empilement, les contraintes de capacité et les contraintes de surempilement (overstowage) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n- La revue identifie quatre branches majeures de recherche dans le CSPP : la planification mono-port, la planification multi-port, le master planning et le slot planning. Des décompositions plus récentes sont substituées par des cadres heuristiques tels que les algorithmes génétiques, la recherche à voisinage large (large neighborhood search) ou les heuristiques gloutonnes et tabu-search [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container stowage planning stowage problem'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container stowage'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Literature Survey on the Container Stowage Planning Problem', 'n': '10'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "reference_stats({'article': 'Literature Survey on the Container Stowage Planning Problem'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- La référence la plus citée de la bibliographie est Pacino et al. (2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », avec 27 citations. Les auteurs sont Pacino, Dario ; Delgado, Alberto ; Jensen, RM ; Bebbington, Tom [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels].\n- La deuxième référence la plus citée est Larsen & Pacino (2021), « A heuristic and a benchmark for the stowage planning problem », avec 21 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem].\n- La troisième référence la plus citée est Parreño-Torres et al. (2021), « Solving the generalized multi-port container stowage planning problem by a matheuristic algorithm », avec 13 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm].\n- Plusieurs références partagent 12 citations : Delgado et al. (2012) « A Constraint Programming model for fast optimal stowage of container vessel bays », Ambrosino et al. (2004) « Stowing a containership: the master bay plan problem », et Kang & Kim (2002) « Stowage planning in maritime container transportation » [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays].\n- La bibliographie de la revue compte 212 références au total, dont 88 citées dans le texte, couvrant la période 1974-2023 avec une médiane de 2015. Parmi les références listées, Parreño et al. (2016) « A GRASP algorithm for the container stowage slot planning problem » compte 11 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno2016AProblem]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container stowage review'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container stowage planning'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Literature Survey on the Container Stowage Planning Problem', 'n': '20'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "reference_stats({'article': 'Literature Survey on the Container Stowage Planning Problem'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'article': 'Literature Survey on the Container Stowage Planning Problem', 'query': 'bay allocation slot assignment crane scheduling stability constraints'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- Le problème de l'allocation de baies (bay allocation) est traité par Ambrosino et al. (2004) dans 'Stowing a containership: the master bay plan problem', qui compte 12 citations, indiquant une reconnaissance significative de ce sous-problème dans le domaine du arrimage [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Ambrosino2004StowingProblem].\n- L'optimisation par baies (bay-level stowage) est abordée par Delgado et al. (2012) avec un modèle de programmation par contraintes pour un arrimage optimal rapide des baies de porte-conteneurs, avec 12 citations, ce qui confirme l'importance de la décomposition par baie [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays].\n- Le sous-problème de l'allocation de slots (slot assignment) est spécifiquement traité par Feng et al. (2007) dans 'An Optimal Slot Allocation in Intra Asia Service for Liner Shipping', mais cette référence n'est citée que 0 fois, suggérant une faible influence relative dans la littérature générale sur l'arrimage [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Feng2007AnShipping].\n- Le sous-problème de l'ordonnancement des grues (crane scheduling) est couvert par Boysen et al. (2017) avec un schéma de classification généralisé pour l'ordonnancement de grues avec interférence, mais ces références ne sont citées que 0 fois chacune, indiquant que ce sous-problème est faiblement intégré aux travaux d'arrimage dans cette revue [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Boysen2017AInterferenceb].\n- La génération rapide de plans quasi-optimaux pour l'arrimage éco-efficace de grands porte-conteneurs par Pacino et al. (2011) est la référence la plus citée (27 fois) parmi les références traitant de sous-problèmes, ce qui suggère que l'efficacité computationnelle du processus global d'arrimage est un axe central de la recherche [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container stowage problem decomposition sub-problems phases', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'most cited reference container stowage planning', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'most cited reference container stowage planning problem', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'hierarchical decomposition Wilson Roach container stowage', 'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- Le problème global de stowage (CSPP) est décomposé en deux sous-problèmes hiérarchiques : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP), selon la décomposition introduite par Wilson and Roach (2000) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n- Le travail fondateur de Wilson and Roach (2000) a introduit une décomposition hiérarchique pour obtenir une séquence de sous-problèmes interdépendants tractables, et est devenu rapidement populaire et largement utilisé dans plusieurs études (e.g., Kaisar (2006); Pacino (2018)) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n- Le premier sous-problème, le Master Planning Problem (MPP), consiste à affecter des groupes de conteneurs aux zones de stockage du navire (blocs), en traitant des contraintes de haut niveau telles que la distribution globale du poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n- Le deuxième sous-problème, le Slot Planning Problem (SPP), utilise le MPP comme entrée et affecte les conteneurs individuels aux emplacements (slots) dans chaque bloc pour chaque port séparément, en respectant uniquement des contraintes de bas niveau telles que les règles d'empilement, les contraintes de capacité et les contraintes de surestowage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n- La décomposition hiérarchique de Wilson and Roach (2000) est citée comme travail seminal dans le domaine, et les hybrides de méthodes exactes et basées sur le voisinage s'appuient sur cette décomposition (Wilson and Roach, 2000; Kaisar, 2006) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 16]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse — Référence la plus citée et décomposition du problème d'arrimage des conteneurs**\n\nLa synthèse de référence sur le problème de planification de l'arrimage des conteneurs (CSPP) est « Literature Survey on the Container Stowage Planning Problem », rédigée par Jaike van Twiller, Agnieszka Sivertsen, Dario Pacino et Rune Møller Jensen de l'IT University of Copenhagen [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nSelon les données bibliométriques de la revue, la référence la plus citée est Pacino et al. (2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », avec 27 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Ce travail traite de la génération rapide de plans quasi-optimaux pour l'arrimage éco-efficace de grands porte-conteneurs, ce qui suggère que l'efficacité computationnelle du processus global d'arrimage constitue un axe central de la recherche [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Viennent ensuite Larsen & Pacino (2021) avec 21 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem] et Parreño-Torres et al. (2021) avec 13 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm].\n\nCependant, le travail fondateur qui structure la décomposition du problème est Wilson and Roach (2000), qui a introduit une décomposition hiérarchique du problème d'arrimage pour obtenir une séquence de sous-problèmes interdépendants et traitables, devenue rapidement populaire et largement utilisée dans de nombreuses études [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le nombre exact de citations de Wilson and Roach (2000) dans la bibliographie n'est pas précisé dans les données disponibles.\n\nSelon cette décomposition, le problème global d'arrimage est divisé en deux sous-problèmes hiérarchiques : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le MPP consiste à assigner des groupes de conteneurs aux zones de stockage du navire (blocs), en traitant les contraintes de haut niveau telles que la distribution du poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le SPP utilise le master plan comme entrée et assigne les conteneurs individuels aux emplacements (slots) dans chaque bloc pour chaque port séparément, en respectant uniquement des contraintes de bas niveau telles que les règles d'empilement, les contraintes de capacité et les contraintes de surempilement (overstowage) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\nLa revue identifie quatre branches majeures de recherche dans le CSPP : la planification mono-port, la planification multi-port, le master planning et le slot planning [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36]. Des décompositions plus récentes sont substituées par des cadres heuristiques tels que les algorithmes génétiques, la recherche à voisinage large ou les heuristiques gloutonnes et tabu-search [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36]. La décomposition hiérarchique de Wilson and Roach (2000) est citée comme travail seminal, et les hybrides de méthodes exactes et basées sur le voisinage s'appuient sur cette décomposition [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 16].",
+   "consulted": [
+    "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+    "réf:Literature_S",
+    "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « **Note de synthèse — Référence la plus citée et décomposition du problème d'arrimage des conteneurs** »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Selon les données bibliométriques de la revue, la référence la plus citée est Pacino et al. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Le nombre exact de citations de Wilson and Roach (2000) dans la bibliographie n'est pas précisé dans les données disponibles. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« La synthèse de référence sur le problème de planification de l'arrimage des conteneurs (CSPP) est « Literature Survey on the Container Stowage Planning Problem », rédigée par Jaike van Twiller, Agnieszka Sivertsen, Dario Pacino et Rune Møller Jensen de l'IT University of Copenhagen. » [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2] : L'affirmation est partiellement inexacte : les auteurs proviennent de plusieurs institutions (IT University of Copenhagen, Roskilde University et Technical University of Denmark), et le texte source ne qualifie pas cette synthèse de « synthèse de référence »."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Viennent ensuite Larsen & Pacino (2021) avec 21 citations  et Parreño-Torres et al. » [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem] : Le texte source mentionne bien Larsen & Pacino (2021) avec 21 citations, mais ne fait aucune référence à Parreño-Torres et al., qui n'apparaît pas dans les textes fournis."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Des décompositions plus récentes sont substituées par des cadres heuristiques tels que les algorithmes génétiques, la recherche à voisinage large ou les heuristiques gloutonnes et tabu-search. » [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36] : Le texte source fourni est la conclusion d'un article de synthèse sur le Container Stowage Planning Problem et ne mentionne aucune décomposition, ni aucun cadre heuristique tel que les algorithmes génétiques, la recherche à voisinage large, les heuristiques gloutonnes ou tabu-search."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« La décomposition hiérarchique de Wilson and Roach (2000) est citée comme travail seminal, et les hybrides de méthodes exactes et basées sur le voisinage s'appuient sur cette décomposition. » [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 16] : Le texte attribue la suggestion d'une décomposition hiérarchique à Botter and Brinati (1992), pas à Wilson and Roach (2000). Les hybrides de méthodes exactes et basées sur le voisinage sont cités comme conséquence de cette décomposition hiérarchique (de Botter and Brinati), et Wilson and Roach (2000) est mentionné parmi les auteurs de ces hybrides, mais pas comme originel de la décomposition hiérarchique."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Literature Survey Container Stowage Planning Problem'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- Les auteurs de l'article sont Jaike van Twiller, Agnieszka Sivertsen, Dario Pacino et Rune Møller Jensen, ce qui confirme les noms cités dans l'affirmation [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n- Jaike van Twiller et Rune Møller Jensen sont affiliés à l'IT University of Copenhagen (Copenhague, Danemark), ce qui confirme leur rattachement mentionné dans l'affirmation [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n- Agnieszka Sivertsen est affiliée à Roskilde University (Danemark) et non à l'IT University of Copenhagen, contrairement à ce que pourrait laisser entendre l'affirmation en attribuant tous les auteurs à cette même institution [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n- Dario Pacino est affilié à la Technical University of Denmark (DTU, Kgs. Lyngby), et non à l'IT University of Copenhagen [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n- L'article est bien un survey de littérature sur le Container Stowage Planning Problem (CSPP), publié en tant que preprint soumis au European Journal of Operational Research en juillet 2023 [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'Larsen Pacino 2021', 'article': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- Larsen & Pacino (2021) est bien un article avec 21 citations, intitulé « A heuristic and a benchmark for the stowage planning problem », ce qui confirme la mention « 21 citations » dans la phrase à vérifier [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem].\n- L'auteur de Pacino (2021) est Dario Pacino, qui apparaît également dans plusieurs autres références du corpus (2013, 2018), ce qui suggère qu'il est un contributeur récurrent dans ce domaine [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem].\n- Le corpus ne contient aucune référence nommée « Parreño-Torres et al. », ce qui rend impossible la vérification de cette mention dans la phrase à corriger [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem].\n- L'article Roberti & Pacino (2018) compte 11 citations, ce qui en fait la deuxième référence de Pacino la plus citée après Larsen2021AProblem (21 citations) [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Roberti2018APlans]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse — Référence la plus citée et décomposition du problème d'arrimage des conteneurs**\n\nL'article de synthèse examiné est « Literature Survey on the Container Stowage Planning Problem », écrit par Jaike van Twiller, Agnieszka Sivertsen, Dario Pacino et Rune Møller Jensen [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]. Les auteurs proviennent de plusieurs institutions : Jaike van Twiller et Rune Møller Jensen sont affiliés à l'IT University of Copenhagen (Copenhague, Danemark), Agnieszka Sivertsen à Roskilde University (Danemark) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2], et Dario Pacino à la Technical University of Denmark (DTU, Kgs. Lyngby) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]. L'article est un survey de littérature sur le Container Stowage Planning Problem (CSPP), publié en tant que preprint soumis au European Journal of Operational Research en juillet 2023 [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nSelon les données bibliométriques disponibles, la référence la plus citée de la bibliographie est Pacino et al. (2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », avec 27 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Ce travail traite de la génération rapide de plans quasi-optimaux pour l'arrimage éco-efficace de grands porte-conteneurs, ce qui suggère que l'efficacité computationnelle du processus global d'arrimage constitue un axe central de la recherche [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. La deuxième référence la plus citée est Larsen & Pacino (2021), « A heuristic and a benchmark for the stowage planning problem », avec 21 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem]. Plusieurs références partagent 12 citations, dont Delgado et al. (2012) « A Constraint Programming model for fast optimal stowage of container vessel bays » et Ambrosino et al. (2004) « Stowing a containership: the master bay plan problem » [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays]. Le nombre exact de citations de Wilson and Roach (2000) dans la bibliographie n'est pas précisé dans les données disponibles.\n\nLe travail fondateur qui structure la décomposition du problème est Wilson and Roach (2000), qui a introduit une décomposition hiérarchique du problème d'arrimage pour obtenir une séquence de sous-problèmes interdépendants et traitables, devenue rapidement populaire et largement utilisée dans de nombreuses études (e.g., Kaisar (2006); Pacino (2018)) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Selon cette décomposition, le problème global d'arrimage est divisé en deux sous-problèmes hiérarchiques : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le MPP consiste à assigner des groupes de conteneurs aux zones de stockage du navire (blocs), en traitant les contraintes de haut niveau telles que la distribution du poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le SPP utilise le master plan comme entrée et assigne les conteneurs individuels aux emplacements (slots) dans chaque bloc pour chaque port séparément, en respectant uniquement des contraintes de bas niveau telles que les règles d'empilement, les contraintes de capacité et les contraintes de surempilement (overstowage) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. La revue identifie quatre branches majeures de recherche dans le CSPP : la planification mono-port, la planification multi-port, le master planning et le slot planning [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 36].",
+   "consulted": [
+    "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+    "réf:Literature_S",
+    "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 221,
+   "new_tokens": 306,
+   "seconds": 1.410696268081665
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 547,
+   "new_tokens": 64,
+   "seconds": 0.6875796318054199
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 552,
+   "new_tokens": 60,
+   "seconds": 0.696580171585083
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 556,
+   "new_tokens": 79,
+   "seconds": 0.7223677635192871
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 560,
+   "new_tokens": 86,
+   "seconds": 1.2010202407836914
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1316,
+   "new_tokens": 102,
+   "seconds": 0.7469608783721924
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 817,
+   "new_tokens": 117,
+   "seconds": 0.8314552307128906
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1298,
+   "new_tokens": 86,
+   "seconds": 1.1411559581756592
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2912,
+   "new_tokens": 52,
+   "seconds": 1.1704826354980469
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1648,
+   "new_tokens": 104,
+   "seconds": 1.035386085510254
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 3000,
+   "new_tokens": 48,
+   "seconds": 2.2056124210357666
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2257,
+   "new_tokens": 1200,
+   "seconds": 5.198748350143433
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2577,
+   "new_tokens": 170,
+   "seconds": 1.3190290927886963
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3284,
+   "new_tokens": 118,
+   "seconds": 1.9060773849487305
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1824,
+   "new_tokens": 586,
+   "seconds": 3.4727261066436768
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1596,
+   "new_tokens": 529,
+   "seconds": 2.866591691970825
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 6183,
+   "new_tokens": 47,
+   "seconds": 0.6862528324127197
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 5526,
+   "new_tokens": 55,
+   "seconds": 1.2839794158935547
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2386,
+   "new_tokens": 522,
+   "seconds": 2.4885075092315674
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2196,
+   "new_tokens": 615,
+   "seconds": 4.01367712020874
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 2540,
+   "new_tokens": 958,
+   "seconds": 3.3882243633270264
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 535,
+   "new_tokens": 63,
+   "seconds": 1.1692612171173096
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 206,
+   "new_tokens": 77,
+   "seconds": 1.4775662422180176
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 229,
+   "new_tokens": 98,
+   "seconds": 0.959343433380127
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 188,
+   "new_tokens": 61,
+   "seconds": 1.0249381065368652
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 198,
+   "new_tokens": 45,
+   "seconds": 0.7481899261474609
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 654,
+   "new_tokens": 75,
+   "seconds": 0.9326145648956299
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 628,
+   "new_tokens": 63,
+   "seconds": 1.4320883750915527
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 640,
+   "new_tokens": 82,
+   "seconds": 1.005204439163208
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 655,
+   "new_tokens": 84,
+   "seconds": 0.7179820537567139
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 391,
+   "new_tokens": 72,
+   "seconds": 0.9325997829437256
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 402,
+   "new_tokens": 74,
+   "seconds": 0.855720043182373
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 896,
+   "new_tokens": 121,
+   "seconds": 1.2119004726409912
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 595,
+   "new_tokens": 60,
+   "seconds": 0.8850541114807129
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 574,
+   "new_tokens": 446,
+   "seconds": 2.264545440673828
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1715,
+   "new_tokens": 238,
+   "seconds": 1.469038724899292
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 638,
+   "new_tokens": 437,
+   "seconds": 1.9509778022766113
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1313,
+   "new_tokens": 381,
+   "seconds": 2.8264358043670654
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 556,
+   "new_tokens": 347,
+   "seconds": 4.163728952407837
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 5064,
+   "new_tokens": 1077,
+   "seconds": 5.5893096923828125
+  }
+ ]
+}

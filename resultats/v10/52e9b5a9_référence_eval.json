@@ -1,0 +1,11 @@
+{
+ "note": "<tool_call>\n<function=search_articles>\n<parameter=query>\nPacino 2011 eco-efficient stowage large vessels contribution role benchmark hierarchical decomposition\n</parameter>\n<parameter=source>Literature_Survey_on_the_Container_Stowage_Planning_Problem</parameter>\n</function>\n</tool_call>",
+ "facts": {
+  "La référence la plus citée est Pacino et al. (2011), Fast generation of near-optimal plans for eco-efficient stowage of large container vessels": false,
+  "La synthèse reprend de Pacino et al. (2011) la figure de la décomposition hiérarchique du problème": false,
+  "Le problème est décomposé en planification maîtresse (master planning) et planification des emplacements (slot planning)": true,
+  "La planification de l'arrimage est un problème NP-difficile": false
+ },
+ "precision": 0.0,
+ "citations": []
+}

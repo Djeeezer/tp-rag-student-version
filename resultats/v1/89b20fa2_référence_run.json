@@ -1,0 +1,42 @@
+{
+ "question": "La synthèse sur l'apprentissage d'états quantiques et un brevet de reconnaissance de caractères cherchent tous deux à identifier un objet à partir d'observations. Qu'identifie chacun, et à partir de quoi ?",
+ "note": "<tool_call>\n<function=search_articles><parameter=query>learning quantum states</parameter></tool_call>",
+ "consulted": [],
+ "trace": [
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "list_articles({'query': 'quantum state learning'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "référence",
+   "event": "note",
+   "detail": "<tool_call>\n<function=search_articles><parameter=query>learning quantum states</parameter></tool_call>"
+  }
+ ],
+ "usage": [
+  {
+   "agent": "référence",
+   "prompt_tokens": 594,
+   "new_tokens": 38,
+   "seconds": 0.8134822845458984
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 660,
+   "new_tokens": 26,
+   "seconds": 0.7995669841766357
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 952,
+   "new_tokens": 33,
+   "seconds": 0.8383195400238037
+  }
+ ]
+}

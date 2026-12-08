@@ -1,0 +1,55 @@
+{
+ "note": "**Note de synthèse — Publication commune sur le suivi d'instructions grâce au retour humain**\n\nLa publication citée à la fois dans le contexte de la synthèse sur les questions-réponses complexes et dans celui de la synthèse multi-agent est la référence [58], intitulée « Training language models to follow instructions with human feedback », parue en mars 2022, dont les auteurs sont L. Ouyang, J. Wu, X. Jiang, D. Almeida, C. L. Wainwright, P. Mishkin, C. Zhang, S. Agarwal, K. Slama, A. Ray, J. Schulman, J. Hilton, F. Kelton, L. Miller, M. Simens, A. Askell, P. Welinder, P. Christiano, J. Leike et R. Lowe [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 36].\n\nDans le survey sur les QA complexes, le RLHF (reinforcement learning with human feedback) est identifié comme une technique clé pour le suivi d'instructions et l'alignement des réponses, et la référence [58] y est citée parmi les références associées au RLHF, aux côtés des références [25, 32, 193, 194, 225] [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le RLHF y est décrit comme une technique visant à améliorer l'alignement des réponses aux attentes et valeurs des demandeurs humains dans les systèmes de QA dialogués [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]. Le survey mentionne également qu'InstructGPT (1,3 milliard de paramètres) avec RLHF est préféré à 85 % par les humains par rapport à GPT-3 (175 milliards de paramètres), en s'appuyant sur la référence [58] [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\nDans le survey multi-agent, la référence [58] correspond à l'article d'Ouyang et al. (2022) intitulé « Training language models to follow instructions with human feedback », publié dans Advances in Neural Information Processing Systems, Vol. 35, et il s'agit bien du papier InstructGPT [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37].\n\nEn somme, la publication [58] d'Ouyang et al. est citée dans les deux surveys comme un travail de référence sur le suivi d'instructions par retour humain (RLHF), le survey QA complexes insistant sur son rôle dans l'alignement des réponses et le survey multi-agent confirmant son appartenance au corpus des méthodes d'apprentissage par renforcement multi-agent [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30] [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37].",
+ "facts": {
+  "Il s'agit d'Ouyang et al. (2022), Training language models to follow instructions with human feedback": true,
+  "La synthèse sur les questions-réponses cite cette publication 5 fois": false,
+  "La synthèse multi-agent cite cette publication 2 fois": false,
+  "Ouyang et al. ajustent GPT-3 par apprentissage avec retour humain pour réduire les sorties indésirables": false,
+  "Les réponses d'InstructGPT 1,3B, bien plus petit que GPT-3, sont préférées à 85 % par les humains": true
+ },
+ "precision": 0.42857142857142855,
+ "citations": [
+  {
+   "phrase": "Lowe.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 36",
+   "supported": false,
+   "reason": "Le texte source mentionne 'R. Lowe' comme co-auteur de la référence [58] (Ouyang et al., 'Training language models to follow instructions with human feedback'), mais l'affirmation 'Lowe' isolée ne constitue pas une proposition vérifiable pouvant être appuyée ou infirmée par le texte."
+  },
+  {
+   "phrase": "Dans le survey sur les QA complexes, le RLHF (reinforcement learning with human feedback) est identifié comme une technique clé pour le suivi d'instructions et l'alignement des réponses, et la référence [58] y est citée parmi les références associées au RLHF, aux côtés des références [25, 32, 193, 194, 225].",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement le RLHF comme approche pour l'alignement des réponses (intentions explicites et implicites) et cite la référence [58] parmi les références associées au RLHF, aux côtés de [25, 32, 193, 194, 225], ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "Le RLHF y est décrit comme une technique visant à améliorer l'alignement des réponses aux attentes et valeurs des demandeurs humains dans les systèmes de QA dialogués.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23",
+   "supported": true,
+   "reason": "Le texte décrit explicitement le RLHF comme une technique clé utilisée pour améliorer l'alignement des réponses aux attentes et valeurs des demandeurs humains, avec l'exemple d'un système de QA dialogué où un modérateur humain fournit des retours."
+  },
+  {
+   "phrase": "Le survey mentionne également qu'InstructGPT (1,3 milliard de paramètres) avec RLHF est préféré à 85 % par les humains par rapport à GPT-3 (175 milliards de paramètres), en s'appuyant sur la référence [58].",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les réponses d'InstructGPT 1.3B construit avec RLHF sont préférées à 85% par les humains par rapport à GPT-3 175B, en citant la référence [58]."
+  },
+  {
+   "phrase": "35, et il s'agit bien du papier InstructGPT.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37",
+   "supported": false,
+   "reason": "La référence [140] correspond bien au papier InstructGPT d'Ouyang et al. (2022) sur l'entraînement de modèles de langage avec des retours humains, mais le numéro '35' mentionné dans l'affirmation ne correspond pas à un numéro de référence visible dans le texte source (les références commencent à [129])."
+  },
+  {
+   "phrase": "est citée dans les deux surveys comme un travail de référence sur le suivi d'instructions par retour humain (RLHF), le survey QA complexes insistant sur son rôle dans l'alignement des réponses et le survey multi-agent confirmant son appartenance au corpus des méthodes d'apprentissage par renforcement multi-agent.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": false,
+   "reason": "Le texte source ne mentionne qu'un seul survey (celui de Xavier Daull et al.) et ne fait aucune référence à un 'survey QA complexes' ni à un 'survey multi-agent', ne mentionnant pas non plus le multi-agent learning, ce qui rend impossible la vérification de l'affirmation telle quelle."
+  },
+  {
+   "phrase": "est citée dans les deux surveys comme un travail de référence sur le suivi d'instructions par retour humain (RLHF), le survey QA complexes insistant sur son rôle dans l'alignement des réponses et le survey multi-agent confirmant son appartenance au corpus des méthodes d'apprentissage par renforcement multi-agent.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37",
+   "supported": false,
+   "reason": "Le texte source ne contient que la référence bibliographique [140] d'Ouyang et al. (2022) sur le RLHF, sans mentionner aucun survey ni affirmer qu'il est cité comme travail de référence dans deux surveys spécifiques (QA complexes et multi-agent), et rien dans le texte ne relie ce travail au corpus des méthodes d'apprentissage par renforcement multi-agent."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "note": "La synthèse sur la pression artérielle ne permet pas d'identifier la référence la plus citée [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 11]. Elle ne décrit pas non plus la méthode présentée comme étalon-or pour la mesure de la pression dans le corps [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 16]. Elle ne décrit pas non plus la méthode oscillométrique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 17].\n\nLe brevet EP0615422 utilise le principe oscillométrique pour déterminer la pression artérielle (pression artérielle moyenne du ventricule gauche) [brevet:EP0615422]. Ce principe est appliqué en comparant l'amplitude des oscillations de pression du ballon à son pic [brevet:EP0615422]. La pression moyenne du ballon est utilisée pour approximer la pression moyenne du ventricule gauche lorsque les oscillations sont à leur pic [brevet:EP0615422]. Le brevet décrit l'utilisation d'un ballon de détection (sensing balloon) pour mesurer la pression [brevet:EP0615422]. Le principe oscillométrique est utilisé pour déterminer la pression moyenne du ventricule gauche à partir de la pression moyenne du ballon [brevet:EP0615422].",
+ "facts": {
+  "La référence la plus citée est Kumar et al., Past, present and future of blood pressure measuring instruments and their calibration": false,
+  "La méthode auscultatoire est l'étalon-or pour valider les nouvelles méthodes": false,
+  "La méthode oscillométrique est la technologie la plus répandue des tensiomètres automatiques": false,
+  "Le brevet EP0615422 utilise le principe oscillométrique": true,
+  "Le brevet EP0615422 mesure la pression auriculaire gauche avec un ballonnet placé dans l'œsophage": false
+ },
+ "precision": 0.5,
+ "citations": [
+  {
+   "phrase": "La synthèse sur la pression artérielle ne permet pas d'identifier la référence la plus citée.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 11",
+   "supported": true,
+   "reason": "Le texte source ne fournit aucune information sur le nombre de citations de chaque référence, il ne permet donc pas de déterminer laquelle est la plus citée."
+  },
+  {
+   "phrase": "Elle ne décrit pas non plus la méthode présentée comme étalon-or pour la mesure de la pression dans le corps.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 16",
+   "supported": true,
+   "reason": "Le texte source ne décrit pas la méthode étalon-or pour la mesure de la pression dans le corps; il ne contient que des références bibliographiques sur les sources de biais et les techniques de mesure."
+  },
+  {
+   "phrase": "Elle ne décrit pas non plus la méthode oscillométrique.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 17",
+   "supported": false,
+   "reason": "Le texte source ne décrit pas la méthode oscillométrique, mais il cite une référence ([79]) comparant des valeurs de pression artérielle obtenues par mesures oscillométriques et centrales, ce qui indique qu'elle est mentionnée."
+  },
+  {
+   "phrase": "Le brevet EP0615422 utilise le principe oscillométrique pour déterminer la pression artérielle (pression artérielle moyenne du ventricule gauche).",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source décrit l'utilisation du principe oscillométrique pour déterminer la pression auriculaire gauche (mean left atrial pressure), et non la pression artérielle moyenne du ventricule gauche."
+  },
+  {
+   "phrase": "Ce principe est appliqué en comparant l'amplitude des oscillations de pression du ballon à son pic.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte indique que l'amplitude des oscillations augmente jusqu'à un pic lorsque la pression moyenne du ballon approche la pression moyenne de l'oreillette gauche, ce qui correspond au principe oscillometrique."
+  },
+  {
+   "phrase": "La pression moyenne du ballon est utilisée pour approximer la pression moyenne du ventricule gauche lorsque les oscillations sont à leur pic.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte indique que la pression moyenne du ballon approxime la pression moyenne de l'oreillette gauche (left atrium) lorsque les oscillations sont à leur pic, et non la pression moyenne du ventricule gauche."
+  },
+  {
+   "phrase": "Le brevet décrit l'utilisation d'un ballon de détection (sensing balloon) pour mesurer la pression.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte décrit un ballon (balloon) positionné près de l'atrium gauche dont la pression est mesurée et filtrée pour récupérer la forme d'onde cardiaque."
+  },
+  {
+   "phrase": "Le principe oscillométrique est utilisé pour déterminer la pression moyenne du ventricule gauche à partir de la pression moyenne du ballon.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source décrit l'utilisation du principe oscillométrique pour déterminer la pression moyenne de l'oreillette gauche (left atrial pressure), et non celle du ventricule gauche."
+  }
+ ]
+}

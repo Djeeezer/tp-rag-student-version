@@ -1,0 +1,272 @@
+{
+ "question": "La synthèse sur l'apprentissage d'états quantiques et un brevet de reconnaissance de caractères cherchent tous deux à identifier un objet à partir d'observations. Qu'identifie chacun, et à partir de quoi ?",
+ "note": "# Note de synthèse : Identification d'objets quantiques et de caractères\n\n## Objet de la comparaison\n\nLa synthèse sur l'apprentissage d'états quantiques et le brevet de reconnaissance de caractères abordent tous deux un problème d'identification à partir d'observations, mais portent sur des cibles et des sources d'observation radicalement différentes [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2] [brevet:EP0604687].\n\n## Ce que chaque approche identifie et à partir de quoi\n\n**Apprentissage d'états quantiques.** L'objectif est d'identifier un état quantique inconnu, garantito appartenir à une classe d'états connue de l'algorithme [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. L'algorithme reçoit de nombreuses copies indépendantes de cet état inconnu [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Il extrait ensuite de l'information par des mesures quantiques appliquées sur ces copies [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Le résultat produit est une description suffisamment précise de l'état quantique [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Dans un cadre alternatif appelé « sélection d'hypothèse quantique », l'algorithme dispose de copies d'un état inconnu σ et doit identifier, parmi une collection finie d'états connus {ρ₁, …, ρₘ}, celui qui est le plus proche de σ au sens de la distance en trace [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 18]. La complexité se mesure en nombre de copies utilisées (complexité en échantillons) et en temps de calcul [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2].\n\n**Reconnaissance de caractères (brevet EP0604687).** L'objectif est de reconnaître des caractères tels que des lettres et des chiffres [brevet:EP0604687]. Le système enregistre un motif d'image du caractère à reconnaître sur la surface d'un support [brevet:EP0604687]. À partir de ce plan d'image, il dérive des données de caractéristiques pour chaque point de référence pré-sélectionné, notamment la distance au point de bord le plus proche et la direction du bord en ce point [brevet:EP0604687]. Ces données sont constituées en vecteur de caractéristiques [brevet:EP0604687]. Le caractère est ensuite identifié par comparaison avec des motifs caractéristiques de caractères connus, stockés dans un dictionnaire précompilé ; le caractère reconnu est celui dont le motif présente la meilleure correspondance [brevet:EP0604687].\n\n## Synthèse comparative\n\nLes deux systèmes identifient un objet inconnu — un état quantique ou un caractère écrit — mais les observations diffèrent fondamentalement : des copies mesurées d'un état physique d'une part [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2], un motif d'image numérique d'autre part [brevet:EP0604687]. La nature probabiliste et la complexité exponentielle des mesures quantiques contrastent avec la démarche géométrique déterministe du brevet, fondée sur des points de bord et un dictionnaire de motifs [brevet:EP0604687].",
+ "consulted": [
+  "article:A_survey_on_the_complexity_of_learning_quantum_states",
+  "brevet:EP0604687",
+  "réf:A_survey_on_the_complexity_of_learning_quantum_states"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Find a review or survey article about quantum state learning or quantum state identification. I need to know: what exactly is being identified (e.g., an unknown quantum state), and from what kind of observations or measurements (e.g., copies of the state, measurement outcomes). Provide details on the identification target and the observation model."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Find a European patent related to character recognition (reconnaissance de caractères). I need to know: what exactly is being identified (e.g., handwritten characters, printed text), and from what kind of observations or inputs (e.g., scanned images, sensor data). Provide details on the identification target and the observation source."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Look up the bibliography of review articles on quantum state learning or quantum state identification (quantum state tomography, learning quantum states from measurements). List the key references, authors, and citation counts to identify the most influential works in this area."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'quantum state learning identification review survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'quantum state tomography identification unknown quantum state copies measurements'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'quantum state identification hypothesis selection copies measurement outcomes'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'quantum state tomography observation model independent copies measurements'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'PAC learning quantum states unknown state copies observations'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:A_survey_on_the_complexity_of_learning_quantum_states, p. 1]\nA survey on the complexity of learning quantum states Anurag Anshu Harvard University anuraganshu@fas.harvard.edu Srinivasan Arunachalam IBM Quantum, Almaden Research Center Srinivasan.Arunachalam@ibm.com Abstract We survey various recent results that rigorously study the complexity of learning quantum states. These include progress on quantum tomography, learning physical quantum states, alternate learning models to tomography and learning classical functions encoded as quantum states. We highlight how these results are paving the way for a highly successful theory with a range of exciting open questions. To this end, we distill 25 open questions from these results. 1 Introduction In the last decade, machine learning has received tremendous attention with the success of deep neural networks (or in more generality deep learning) in practically relevant tasks such as natural language processing, speech recognition and\n\n[article:A_survey_on_the_complexity_of_learning_quantum_states, p. 4]\na measurement operator applied onto a copy of the unknown state and the leaves are given by classical bit string, corresponding to measurement labels. Based on the classical output in the leaves, the algorithm outputs an hypothesis state σ. The depth of the tree is the sample complexity of the learning algorithm. Chen et al. [CHL+22a] construct a hard distribution of quantum states based on Gaussian ensemble matrices and their main technical contribution is to show the following: if a separable tomography protocol is run on this hard instance, the leaves of the decision tree above (i.e., the output quantum state σ) is anti-concentrated around the unknown target quantum state if the depth of the tree is o(d3). Proving this anti-concentration is non-trivial, however the proof is fairly short and we refer to their work for more. We conclude this section by discussing a simpler problem than QST: quantum spectrum estimati\n\n[article:A_survey_on_the_complexity_of_learning_quantum_states, p. 18]\nand O’Donnell [BO21] improved the complexity of shadow tomography to ˜O((n·log2 m)/ε2), which simultaneously obtains the best known dependence on each of the parameters n, m, ε. We do not sketch their protocol, but remark on one interesting corollary of shadow tomography is a procedure which they call quantum hypothesis selection. Although not phrased in this language, quantum hypothesis selection can be viewed as agnostic learning quantum states. The setup for quantum agnostic learning states is the following: C is a collection of known quantum states {ρ1, . . . , ρm}, a learning algorithm is provided with copies of an unknown state σ and needs to find ρk ∈ C which is closest to σ in the following sense: output ρk ∈ C such that ∥ρk − σ∥1≤ α · min ρ∈C ∥ρ − σ∥1+ε, (1) for some α. We briefly sketch the reduction from quantum agnostic learning to shadow tomography: consider the two states ρi, ρj in the concept class C,\n\n[article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]\nA general formalism for learning quantum states is as follows. A learning algorithm (which we often refer to as a learner) receives many independent copies of an unknown quantum state - guaranteed to be within a “class” of states (known to the learner). Using quantum measurements, the learner extracts information about the unknown state, and then outputs a sufficiently accurate description of the quantum state. We stress on the three defining notions in this general framework: the class of states, the type of measurement done by the learner and the metric for accuracy. Modifying any one of these parameters can change the quantum learning model in an interesting way and we discuss these models in this survey. The complexity metric associated with these learning models is the quantum sample complexity, defined as the number of copies of the unknown state used by the learning algorithm and quantum time complexity, defin\n\n[article:A_survey_on_the_complexity_of_learning_quantum_states, p. 14]\nThe key bottleneck above is that there is no two dimensional analogue of [LVV15], despite an area law for locally-gapped frustration-free spin systems [AAG22]. 4 Alternate models of learning quantum states In order to perform full state tomography on n qubits we saw that it is necessary and sufficient to obtain Θ(22n) many copies of the unknown state. The exponential scaling of the complexity is prohibitive for experimental demonstrations. of course a natural question is, is it necessary to approximate the unknown state up to small trace distance? In particular, do there exist weaker but still practically useful learning goals, with smaller sample complexity? These questions have led some to consider learning only the ‘useful’ properties of a unknown quantum state. There have been several models of learning quantum states (inspired by computational learning theory) where exponential savings in sample complexity is p"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'character recognition'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0604687', 'first': '1', 'last': '5'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "[brevet:EP0604687]\nA method for deriving character features in a character recognition system for recognising characters, such as letters and digits, the method comprising a step of deriving for each point of a plurality of points in an image plane of image points including a pattern of a character to be recognised feature data indicative of the distance to a nearest boundary point of the pattern, wherein the plurality of points includes a set ( R = {R i /i-1,--,N} ) of preselected points (R i ), called reference points, and the method includes a further step of deriving, for each reference point, further feature data (H(R i )) indicative of the direction of the boundary in its corresponding nearest boundary point.\n\n[brevet:EP0604687]\ncalled reference points, in an image plane of said recorded image pattern, feature data indicative of the distance to a nearest boundary point of the pattern, and feature data indicative of the direction of the boundary in its corresponding nearest boundary point.\n\n[brevet:EP0604687]\ncomparison with similar patterns, which are characteristic of known characters and stored in a previously compiled \"dictionary\". The character to be recognised is read as that known character whose patterns show the best correspondence. A limitation of the pattern features derived in said known recognition technique is its being based on a structural description of the patterns to be recognised. This, however, produces acceptable recognition results only if the patterns to be recognised have a clear structure. This means that said known technique can be sensibly applied only for the recognition of characters from clear handwriting or typing. Another limitation is the variability of the number of features on which the recognition is based, i.e. the number of convex and concave structures in the pattern. This makes it difficult to apply deciders in the recognition, which work with a fixed number of features, such as, for example, those which make use of standard \"feed-forward\" neural -->\n\n[brevet:EP0604687]\nCharacter recognition system for recognising characters such as letters and digits, which system comprises: - means for recording an image pattern of a character to be recognised on the surface of a carrier, - feature derivation means for deriving feature data for a number of character features of the character to be recognised from said recorded image pattern, - checking means (101) for checking the derived feature data against results obtained\n\n[brevet:EP0604687]\nRevendication 1 : A method for deriving character features in a character recognition system for recognising characters, such as letters and digits, the method comprising a step of deriving for each point of a plurality of points in an image plane of image points including a pattern of a character to be recognised feature data indicative of the distance to a nearest boundary point of the pattern, wherein the plurality of points includes a set ( R = {R i /i-1,--,N} ) of preselected points (R i ), called reference points, and the method includes a further step of deriving, for each reference point, further feature data (H(R i )) indicative of the direction of the boundary in its corresponding nearest boundary point.\n\nRevendication 2 : The method according to Claim 1, characterised in that the boundary points are contour points on a filtered contour (C1, C2), the filtered contour being obtained by steps of contour tracing and filtering, preceeding said first deriving step.\n\nRevendication 3 : The method according to Claim 1 or 2, characterised in that the method comprises a step of determining a feature vector ( V = {v n }/n=1,--,2N ) from said feature data and said further feature data, the feature vector including the distance data (D(R i )) and the directional data (H(R i )) for each reference point (R i ) as vector coefficients.\n\nRevendication 4 : The method according to Claim 1, 2 or 3, characterised in that the number of reference points is greater than 70 and less than 120.\n\nRevendication 5 : The method according to any of the Claims 1,--,4, characterised in that the set of reference points includes points randomly distributed in the image plane."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'quantum state tomography'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'learning quantum states from measurements'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'A_survey_on_the_complexity_of_learning_quantum_states', 'n': '10'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "reference_stats({'article': 'A_survey_on_the_complexity_of_learning_quantum_states'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:A_survey_on_the_complexity_of_learning_quantum_states/CPFSGBLPL10] (2010) : Efficient quantum state tomography ; Stephen D. Bartlett, Olivier Landon-Cardinal, David Poulin, and Yi-Kai Liu [cité 2 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/cramer2010efficient] (2010) : Efficient quantum state tomography ; Stephen D Bartlett, Olivier Landon-Cardinal, David Poulin, and Yi-Kai Liu [cité 3 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/aaronson:shadow] (2018) : Shadow tomography of quantum states ; Scott Aaronson [cité 2 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/Kokail2021] (2021) : Entanglement hamiltonian tomography in quantum simulation ; Peter Zoller [cité 2 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/o2016efficient] (2016) : Efficient quantum tomography ; Ryan O'Donnell and John Wright [cité 4 fois]\n\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/ananth2021cryptography] (2021) : Cryptography from pseudorandom quantum states ; Prabhanjan Ananth, Luowen Qian, and Henry Yuen [cité 2 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/Aradlearning] (2019) : Learning a local hamiltonian from local measurements ; Eyal Bairey, Itai Arad, and Netanel H Lindner [cité 1 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/aaronson2007learnability] (2007) : The learnability of quantum states ; Scott Aaronson [cité 3 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/aaronson:shadow] (2018) : Shadow tomography of quantum states ; Scott Aaronson [cité 2 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/aaronson2018online] (2018) : Online learning of quantum states ; Scott Aaronson, Xinyi Chen, Elad Hazan, Satyen Kale, and Ashwin Nayak [cité 3 fois]\n\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/DBLP:journals/corr/abs-2208-07851] (2022) : Optimal algorithms for learning quantum phase states, 2022 ; Srinivasan Arunachalam, Sergey Bravyi, Arkopal Dutt, and Theodore J. Yoder [cité 8 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/DBLP:conf/nips/QuekAS21] (2021) : Private learning implies quantum stability ; Srinivasan Arunachalam, Yihui Quek, and John A. Smolin [cité 7 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/haah2021optimal] (2022) : , Optimal learning of quantum hamiltonians from high-temperature gibbs states. 63rd IEEE Annual Symposium on Foundations of Computer Science, FOCS 2022, Denver, CO, USA, October 31 - November 3, 2022  ; Jeongwan Haah, Robin Kothari, and Ewin Tang [cité 5 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/hinsche2022single] (2022) : A single T -gate makes distribution learning hard ; Dominik Hangleiter, Jean-Pierre Seifert, Jens Eisert, and Ryan Sweke [cité 5 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/lai2022learning] (2022) : Learning quantum circuits of some T gates ; Ching-Yi Lai and Hao-Chung Cheng [cité 5 fois]\n- [réf:A_survey_on_the_complexity_of\n\nA_survey_on_the_complexity_of_learning_quantum_states : 184 références, dont 184 citées dans le texte. Années : 1968-2023, médiane 2018."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse : Identification d'objets quantiques et de caractères\n\n## Objet de la comparaison\n\nLa synthèse sur l'apprentissage d'états quantiques et le brevet de reconnaissance de caractères abordent tous deux un problème d'identification à partir d'observations, mais portent sur des cibles et des sources d'observation radicalement différentes.\n\n## Ce que chaque approche identifie et à partir de quoi\n\n**Apprentissage d'états quantiques.** L'objectif est d'identifier un état quantique inconnu, garantito appartenir à une classe d'états connue de l'algorithme [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. L'algorithme reçoit de nombreuses copies indépendantes de cet état inconnu [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Il extrait ensuite de l'information par des mesures quantiques appliquées sur ces copies [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Le résultat produit est une description suffisamment précise de l'état quantique [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Dans un cadre alternatif appelé « sélection d'hypothèse quantique », l'algorithme dispose de copies d'un état inconnu σ et doit identifier, parmi une collection finie d'états connus {ρ₁, …, ρₘ}, celui qui est le plus proche de σ au sens de la distance en trace [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 18]. La complexité se mesure en nombre de copies utilisées (complexité en échantillons) et en temps de calcul [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2].\n\n**Reconnaissance de caractères (brevet EP0604687).** L'objectif est de reconnaître des caractères tels que des lettres et des chiffres [brevet:EP0604687]. Le système enregistre un motif d'image du caractère à reconnaître sur la surface d'un support [brevet:EP0604687]. À partir de ce plan d'image, il dérive des données de caractéristiques pour chaque point de référence pré-sélectionné, notamment la distance au point de bord le plus proche et la direction du bord en ce point [brevet:EP0604687]. Ces données sont constituées en vecteur de caractéristiques [brevet:EP0604687]. Le caractère识别 est ensuite effectué par comparaison avec des motifs caractéristiques de caractères connus, stockés dans un dictionnaire précompilé ; le caractère reconnu est celui dont le motif présente la meilleure correspondance [brevet:EP0604687].\n\n## Synthèse comparative\n\nLes deux systèmes identifient un objet inconnu — un état quantique ou un caractère écrit — mais les observations diffèrent fondamentalement : des copies mesurées d'un état physique d'une part [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2], un motif d'image numérique d'autre part [brevet:EP0604687]. La nature probabiliste et la complexité exponentielle des mesures quantiques contrastent avec la démarche géométrique déterministe du brevet, fondée sur des points de bord et un dictionnaire de motifs [brevet:EP0604687].",
+   "consulted": [
+    "article:A_survey_on_the_complexity_of_learning_quantum_states",
+    "brevet:EP0604687",
+    "réf:A_survey_on_the_complexity_of_learning_quantum_states"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "phrases non vérifiées",
+   "detail": "['La nature probabiliste et la complexité exponentielle des mesures quantiques contrastent avec la démarche géométrique déterministe du brevet, fondée sur des points de bord et un dictionnaire de motifs.']"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « La synthèse sur l'apprentissage d'états quantiques et le brevet de reconnaissance de caractères abordent tous deux un problème d'identification à partir d'observations, mais portent sur des cibles et des sources d'observation radicalement différentes. »"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse : Identification d'objets quantiques et de caractères\n\n## Objet de la comparaison\n\nLa synthèse sur l'apprentissage d'états quantiques et le brevet de reconnaissance de caractères abordent tous deux un problème d'identification à partir d'observations, mais portent sur des cibles et des sources d'observation radicalement différentes [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2] [brevet:EP0604687].\n\n## Ce que chaque approche identifie et à partir de quoi\n\n**Apprentissage d'états quantiques.** L'objectif est d'identifier un état quantique inconnu, garantito appartenir à une classe d'états connue de l'algorithme [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. L'algorithme reçoit de nombreuses copies indépendantes de cet état inconnu [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Il extrait ensuite de l'information par des mesures quantiques appliquées sur ces copies [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Le résultat produit est une description suffisamment précise de l'état quantique [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2]. Dans un cadre alternatif appelé « sélection d'hypothèse quantique », l'algorithme dispose de copies d'un état inconnu σ et doit identifier, parmi une collection finie d'états connus {ρ₁, …, ρₘ}, celui qui est le plus proche de σ au sens de la distance en trace [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 18]. La complexité se mesure en nombre de copies utilisées (complexité en échantillons) et en temps de calcul [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2].\n\n**Reconnaissance de caractères (brevet EP0604687).** L'objectif est de reconnaître des caractères tels que des lettres et des chiffres [brevet:EP0604687]. Le système enregistre un motif d'image du caractère à reconnaître sur la surface d'un support [brevet:EP0604687]. À partir de ce plan d'image, il dérive des données de caractéristiques pour chaque point de référence pré-sélectionné, notamment la distance au point de bord le plus proche et la direction du bord en ce point [brevet:EP0604687]. Ces données sont constituées en vecteur de caractéristiques [brevet:EP0604687]. Le caractère est ensuite identifié par comparaison avec des motifs caractéristiques de caractères connus, stockés dans un dictionnaire précompilé ; le caractère reconnu est celui dont le motif présente la meilleure correspondance [brevet:EP0604687].\n\n## Synthèse comparative\n\nLes deux systèmes identifient un objet inconnu — un état quantique ou un caractère écrit — mais les observations diffèrent fondamentalement : des copies mesurées d'un état physique d'une part [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 2], un motif d'image numérique d'autre part [brevet:EP0604687]. La nature probabiliste et la complexité exponentielle des mesures quantiques contrastent avec la démarche géométrique déterministe du brevet, fondée sur des points de bord et un dictionnaire de motifs [brevet:EP0604687].",
+   "consulted": [
+    "article:A_survey_on_the_complexity_of_learning_quantum_states",
+    "brevet:EP0604687",
+    "réf:A_survey_on_the_complexity_of_learning_quantum_states"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 229,
+   "new_tokens": 229,
+   "seconds": 1.4164278507232666
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 592,
+   "new_tokens": 51,
+   "seconds": 0.8693945407867432
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 549,
+   "new_tokens": 79,
+   "seconds": 0.9552834033966064
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 550,
+   "new_tokens": 65,
+   "seconds": 1.32295560836792
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1193,
+   "new_tokens": 86,
+   "seconds": 0.8312652111053467
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1237,
+   "new_tokens": 59,
+   "seconds": 1.297560691833496
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2513,
+   "new_tokens": 98,
+   "seconds": 1.6688950061798096
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1689,
+   "new_tokens": 818,
+   "seconds": 9.212772130966187
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2101,
+   "new_tokens": 1045,
+   "seconds": 13.521448135375977
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 5827,
+   "new_tokens": 725,
+   "seconds": 6.66825532913208
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 3392,
+   "new_tokens": 741,
+   "seconds": 7.51261830329895
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 823,
+   "new_tokens": 65,
+   "seconds": 1.237011194229126
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 798,
+   "new_tokens": 49,
+   "seconds": 1.0005948543548584
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 799,
+   "new_tokens": 62,
+   "seconds": 0.9473128318786621
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 796,
+   "new_tokens": 41,
+   "seconds": 1.306518793106079
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1137,
+   "new_tokens": 84,
+   "seconds": 1.1080825328826904
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 805,
+   "new_tokens": 64,
+   "seconds": 1.8882217407226562
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 942,
+   "new_tokens": 58,
+   "seconds": 1.1263554096221924
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 563,
+   "new_tokens": 48,
+   "seconds": 1.760413408279419
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 676,
+   "new_tokens": 84,
+   "seconds": 0.9378471374511719
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 670,
+   "new_tokens": 69,
+   "seconds": 1.0406017303466797
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 732,
+   "new_tokens": 62,
+   "seconds": 1.0994131565093994
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1306,
+   "new_tokens": 103,
+   "seconds": 2.0395474433898926
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 4229,
+   "new_tokens": 772,
+   "seconds": 5.512058973312378
+  }
+ ]
+}

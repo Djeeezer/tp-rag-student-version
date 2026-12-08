@@ -1,0 +1,76 @@
+{
+ "note": "# Note de synthèse — Référence la plus citée dans la synthèse sur l'apprentissage par renforcement multi-agent\n\n## Identification de la synthèse\n\nLa synthèse analysée est l'article intitulé « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », écrit par Ziyuan Zhou, Guanjun Liu et Ying Tang, publié en mai 2023 [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Il s'agit d'un survey de 43 pages, référencé en classification ACM sous « General and reference → Surveys and overviews », déposé sur arXiv (arXiv:2305.10091v1) le 17 mai 2023 [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n\n## Référence la plus citée\n\nSelon les rapports des spécialistes, la référence identifiée comme la plus citée dans la bibliographie de cette synthèse est « Human-level control through deep reinforcement learning » (2015), de Mnih, Volodymyr et Kavukcuoglu, Koray et Silver, David et Rusu, Andrei A et al., citée 26 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn]. Cette qualification de « plus citée » repose sur les rapports fournis ; les données sources ne permettent pas de vérifier de manière exhaustive qu'aucune autre référence n'atteindrait ce même nombre de citations ou davantage [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn].\n\n## Rôle dans la synthèse\n\nCette référence concerne directement le deep reinforcement learning, comme l'indique son titre « Human-level control through deep reinforcement learning » [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn]. Les rapports des spécialistes indiquent qu'elle apparaît dans deux sections distinctes de la synthèse, ce qui confirmerait sa centralité dans les fondements du deep reinforcement learning appliqués au multi-agent [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn]. Le relecteur a toutefois relevé que les données sources disponibles ne mentionnent qu'une seule occurrence de cette référence et ne permettent pas de valider l'affirmation selon laquelle elle apparaîtrait dans deux sections distinctes [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn].\n\n## Autres références fortement citées\n\nLes rapports des spécialistes identifient les références suivantes par nombre décroissant de citations dans la bibliographie de la synthèse : « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » (2017) de Lowe, Ryan et WU, Yi et Tamar, Aviv et Harb, Jean et Pieter Abbeel, OpenAI, citée 14 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg] ; « Proximal policy optimization algorithms » (2017) de Schulman, John et Wolski, Filip et Dhariwal, Prafulla et Radford, Alec, citée 10 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo] ; « Actor-Critic Algorithms » (1999) de Konda, Vijay et Tsitsiklis, John, citée 9 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ac] ; et « Continuous control with deep reinforcement learning » (2015) de Lillicrap, Timothy P et Hunt, Jonathan J et Pritzel, Alexander et Heess, Nico, citée 6 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ddpg].",
+ "facts": {
+  "Human-level control through deep reinforcement learning (DQN), Mnih et al., 2015": true,
+  "Elle est citée 26 fois": true
+ },
+ "precision": 0.45454545454545453,
+ "citations": [
+  {
+   "phrase": "La synthèse analysée est l'article intitulé « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », écrit par Ziyuan Zhou, Guanjun Liu et Ying Tang, publié en mai 2023.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source confirme explicitement le titre de l'article, les trois auteurs (Ziyuan Zhou, Guanjun Liu et Ying Tang) et la date de publication en mai 2023."
+  },
+  {
+   "phrase": "Il s'agit d'un survey de 43 pages, référencé en classification ACM sous « General and reference → Surveys and overviews », déposé sur arXiv (arXiv:2305.10091v1) le 17 mai 2023.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source confirme qu'il s'agit d'un survey de 43 pages, classé en ACM sous « General and reference → Surveys and overviews », et déposé sur arXiv (arXiv:2305.10091v1) le 17 mai 2023."
+  },
+  {
+   "phrase": "Selon les rapports des spécialistes, la référence identifiée comme la plus citée dans la bibliographie de cette synthèse est « Human-level control through deep reinforcement learning » (2015), de Mnih, Volodymyr et Kavukcuoglu, Koray et Silver, David et Rusu, Andrei A et al., citée 26 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn",
+   "supported": true,
+   "reason": "Le texte source indique bien que la référence « Human-level control through deep reinforcement learning » (2015) de Mnih, Kavukcuoglu, Silver, Rusu et al. est citée 26 fois, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Cette qualification de « plus citée » repose sur les rapports fournis; les données sources ne permettent pas de vérifier de manière exhaustive qu'aucune autre référence n'atteindrait ce même nombre de citations ou davantage.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn",
+   "supported": false,
+   "reason": "Le texte source se limite à présenter une référence individuelle avec son nombre de citations (26) sans fournir de classement ni de comparaison avec d'autres références, ce qui ne permet pas de vérifier l'affirmation sur le caractère 'le plus cité'."
+  },
+  {
+   "phrase": "Cette référence concerne directement le deep reinforcement learning, comme l'indique son titre « Human-level control through deep reinforcement learning ».",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn",
+   "supported": true,
+   "reason": "Le titre de la référence mentionne explicitement « deep reinforcement learning » et l'affirmation se contente de relever cette mention, ce qui est directement vérifiable dans le texte source."
+  },
+  {
+   "phrase": "Les rapports des spécialistes indiquent qu'elle apparaît dans deux sections distinctes de la synthèse, ce qui confirmerait sa centralité dans les fondements du deep reinforcement learning appliqués au multi-agent.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn",
+   "supported": false,
+   "reason": "Le texte source ne fournit que la référence bibliographique d'un article (DQN, Mnih et al., 2015) et son nombre de citations, sans aucune information sur des 'rapports de spécialistes', des 'sections distinctes de la synthèse' ou une quelconque centralité dans les fondements du deep reinforcement learning multi-agent."
+  },
+  {
+   "phrase": "Le relecteur a toutefois relevé que les données sources disponibles ne mentionnent qu'une seule occurrence de cette référence et ne permettent pas de valider l'affirmation selon laquelle elle apparaîtrait dans deux sections distinctes.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn",
+   "supported": true,
+   "reason": "Le texte source ne présente qu'une seule occurrence de la référence DQN (2015) dans une section unique, ce qui confirme l'affirmation du relecteur selon laquelle les données ne permettent pas de valider une présence dans deux sections distinctes."
+  },
+  {
+   "phrase": "Les rapports des spécialistes identifient les références suivantes par nombre décroissant de citations dans la bibliographie de la synthèse : « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » (2017) de Lowe, Ryan et WU, Yi et Tamar, Aviv et Harb, Jean et Pieter Abbeel, OpenAI, citée 14 fois; « Proximal policy optimization algorithms » (2017) de Schulman, John et Wolski, Filip et Dhariwal, Prafulla et Radford, Alec, citée 10 fois; « Actor-Critic Algorithms » (1999) de Konda, Vijay et Tsitsiklis, John, citée 9 fois; et « Continuous control with deep reinforcement learning » (2015) de Lillicrap, Timothy P et Hunt, Jonathan J et Pritzel, Alexander et Heess, Nico, citée 6 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg",
+   "supported": false,
+   "reason": "Le texte source ne mentionne que la référence MADDPG (2017) citée 14 fois et ne contient aucune information sur les trois autres références (PPO, Actor-Critic Algorithms, DDPG) ni sur leurs nombres de citations, ce qui rend impossible la vérification du classement complet affiché."
+  },
+  {
+   "phrase": "Les rapports des spécialistes identifient les références suivantes par nombre décroissant de citations dans la bibliographie de la synthèse : « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » (2017) de Lowe, Ryan et WU, Yi et Tamar, Aviv et Harb, Jean et Pieter Abbeel, OpenAI, citée 14 fois; « Proximal policy optimization algorithms » (2017) de Schulman, John et Wolski, Filip et Dhariwal, Prafulla et Radford, Alec, citée 10 fois; « Actor-Critic Algorithms » (1999) de Konda, Vijay et Tsitsiklis, John, citée 9 fois; et « Continuous control with deep reinforcement learning » (2015) de Lillicrap, Timothy P et Hunt, Jonathan J et Pritzel, Alexander et Heess, Nico, citée 6 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo",
+   "supported": false,
+   "reason": "Le texte source ne mentionne que la référence PPO (2017) citée 10 fois et ne contient aucune information sur les trois autres références (Lowe 2017, Konda 1999, Lillicrap 2015) ni sur leur nombre de citations, ce qui ne permet pas de vérifier l'affirmation dans son ensemble."
+  },
+  {
+   "phrase": "Les rapports des spécialistes identifient les références suivantes par nombre décroissant de citations dans la bibliographie de la synthèse : « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » (2017) de Lowe, Ryan et WU, Yi et Tamar, Aviv et Harb, Jean et Pieter Abbeel, OpenAI, citée 14 fois; « Proximal policy optimization algorithms » (2017) de Schulman, John et Wolski, Filip et Dhariwal, Prafulla et Radford, Alec, citée 10 fois; « Actor-Critic Algorithms » (1999) de Konda, Vijay et Tsitsiklis, John, citée 9 fois; et « Continuous control with deep reinforcement learning » (2015) de Lillicrap, Timothy P et Hunt, Jonathan J et Pritzel, Alexander et Heess, Nico, citée 6 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ac",
+   "supported": false,
+   "reason": "Le texte source ne mentionne que la référence « Actor-Critic Algorithms » (1999) de Konda et Tsitsiklis, citée 9 fois, et ne contient aucune information sur les trois autres références (Lowe 2017, Schulman 2017, Lillicrap 2015) ni sur leur classement par nombre décroissant de citations."
+  },
+  {
+   "phrase": "Les rapports des spécialistes identifient les références suivantes par nombre décroissant de citations dans la bibliographie de la synthèse : « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » (2017) de Lowe, Ryan et WU, Yi et Tamar, Aviv et Harb, Jean et Pieter Abbeel, OpenAI, citée 14 fois; « Proximal policy optimization algorithms » (2017) de Schulman, John et Wolski, Filip et Dhariwal, Prafulla et Radford, Alec, citée 10 fois; « Actor-Critic Algorithms » (1999) de Konda, Vijay et Tsitsiklis, John, citée 9 fois; et « Continuous control with deep reinforcement learning » (2015) de Lillicrap, Timothy P et Hunt, Jonathan J et Pritzel, Alexander et Heess, Nico, citée 6 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ddpg",
+   "supported": false,
+   "reason": "Le texte source ne mentionne que la référence DDPG (2015) citée 6 fois, ce qui correspond à la dernière entrée de l'affirmation, mais il ne contient aucune information sur les trois autres références (Lowe 2017, Schulman 2017, Konda 1999) ni sur leur nombre de citations, ni sur le classement par nombre décroissant."
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "question": "Quelle publication sur le suivi d'instructions grâce au retour humain est citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent, et qu'en dit chacune ?",
+ "note": "**Note de synthèse**\n\n**Publication identifiée : « Training Language Models to Follow Instructions with Human Feedback » (Ouyang, Wu, Jiang, Almeida, Wainwright et al., 2022)** [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022]. Cette publication est citée dans les deux synthèses, apparaissant sous la référence pour la synthèse sur les questions-réponses complexes où elle est citée 5 fois [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022], et sous la référence pour la synthèse multi-agent où elle est citée 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n\n**Ce que dit la synthèse sur les questions-réponses complexes**\n\nLa synthèse sur les questions-réponses complexes présente cette publication dans le contexte de l'approche RLHF (reinforcement learning with human feedback), décrite comme une technique permettant de capturer les retours explicites et implicites des utilisateurs et de maximiser la satisfaction de leurs intentions [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le renforcement par retour humain est identifié comme une technique clé pour améliorer les réponses dans les systèmes de QA complexes [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]. L'approche RLHF est présentée comme pouvant être améliorée par une supervision par IA [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\n**Ce que dit la synthèse multi-agent**\n\nLa synthèse multi-agent cite cette publication dans le contexte des défis liés au Human-Cyber-Physical System (HCPS), où les humains sont vus comme un composant essentiel et où la conception des algorithmes MARL doit prendre en compte le facteur humain [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. La référence complète indique que le travail a été publié dans Advances in Neural Information Processing Systems, Vol. 35, Curran Associates, Inc., pages 27730–27744 [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37].",
+ "consulted": [
+  "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Dans la synthèse sur les questions-réponses complexes (complex question answering), identifie toutes les publications citées qui portent sur le suivi d'instructions grâce au retour humain (instruction following with human feedback). Donne le titre exact, les auteurs et l'année de chaque publication trouvée."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Dans la synthèse multi-agent (multi-agent systems), identifie toutes les publications citées qui portent sur le suivi d'instructions grâce au retour humain (instruction following with human feedback). Donne le titre exact, les auteurs et l'année de chaque publication trouvée."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Pour la synthèse sur les questions-réponses complexes (complex question answering), liste toutes les références bibliographiques dont le titre ou le sujet concerne l'instruction following, le retour humain (human feedback/RLHF), ou l'entraînement de modèles de langage à suivre des instructions. Donne les titres complets, auteurs et années."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Pour la synthèse multi-agent (multi-agent systems), liste toutes les références bibliographiques dont le titre ou le sujet concerne l'instruction following, le retour humain (human feedback/RLHF), ou l'entraînement de modèles de langage à suivre des instructions. Donne les titres complets, auteurs et années."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following human feedback', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following with human feedback', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'training language models to follow instructions with human feedback', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction tuning human feedback', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'References', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Bibliography', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'human feedback', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[25]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[32]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[58]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[193]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[194]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[225]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[295]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[296]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[297]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[284]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[182]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[183]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '[150]', 'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey', 'page': '30'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey', 'page': '23'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Complex_QA_and_language_models_hybrid_architectures_Survey', 'page': '40'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Complex_QA_and_language'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 page\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\nfrom task definition or data creation, to final answer assessment. We focus on the QA feedback loops. Human can explicitly v\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\nfrom task definition or data creation, to final answer assessment. We focus on the QA feedback loops. Human can explicitly v\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 36]\nDominican Republic: Association for Computational Linguistics, Nov. 2021, pp. 6594–6604. [57] C. Wu, F. Wu, and Y. Huang, “O\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]\nor evaluation is indirect (later reward). Reinforcement learning with human feedback is a key technique used to improve answ\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35]\nNew York, NY, USA: Association for Computing Machinery, Apr. 2022, pp. 1–22. [30] R. Liu, J. Wei, S. S. Gu, T.-Y. Wu, S. Vos\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 44]\n“Neural Module Networks,” Jul. 2017. [257] C. Hu, X. Li, D. Liu, X. Chen, J. Wang, and X. Liu, “Teacher-Student Architecture\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 22]\ndifferent skills. 5.4.3 Instruction fine-tuning [90, 92, 94] Recent work from Chung et al [90], additional to multi-task lea\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]\nor evaluation is indirect (later reward). Reinforcement learning with human feedback is a key technique used to improve answ\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35]\nof the Fourth International Conference on Natural Language and Speech Processing (ICNLSP 2021). Trento, Italy: Association f\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 35]\nNew York, NY, USA: Association for Computing Machinery, Apr. 2022, pp. 1–22. [30] R. Liu, J. Wei, S. S. Gu, T.-Y. Wu, S. Vos\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 36]\nDominican Republic: Association for Computational Linguistics, Nov. 2021, pp. 6594–6604. [57] C. Wu, F. Wu, and Y. Huang, “O\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 42]\nJ. Clark, C. Berner, S. McCandlish, A. Radford, I. Sutskever, and D. Amodei, “Language Models are Few-Shot Learners,” Jul. 2\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 42]\nC. Olsson, S. Ringer, E. Tran-Johnson, D. Amodei, T. Brown, N. Joseph, S. McCandlish, C. Olah, J. Kaplan, and J. Clark, “Red\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\nsolution is discussed in \"The Expertise Problem: Learning from Specialized Feedback\" [225]. (4) harmlessness vs helpfulness \n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 46]\n46 Xavier Daull, Patrice Bellot, Emmanuel Bruno, Vincent Martin, and Elisabeth Murisasco [295] Z. J. Wang, D. Choi, S. Xu, a\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 46]\n46 Xavier Daull, Patrice Bellot, Emmanuel Bruno, Vincent Martin, and Elisabeth Murisasco [295] Z. J. Wang, D. Choi, S. Xu, a\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 46]\n[cs], Nov. 2021. [305] D. Ribeiro, S. Wang, X. Ma, R. Dong, X. Wei, H. Zhu, X. Chen, Z. Huang, P. Xu, A. Arnold, and D. Roth\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 45]\nNov. 2022. [281] J. Liu, S. Hallinan, X. Lu, P. He, S. Welleck, H. Hajishirzi, and Y. Choi, “Rainier: Reinforced Knowledge I\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 42]\nD. Bahri, V. Q. Tran, Y. Tay, and D. Metzler, “Confident Adaptive Language Modeling,” Oct. 2022. [192] Y. Tay, J. Wei, H. W.\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 47]\nChallenges and Directions,” Sep. 2021. [339] J. Chen, R. Zhang, J. Guo, Y. Fan, and X. Cheng, “FedMatch: Federated Learning \n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 40]\nDec. 2022. [148] F. Pfisterer, J. Thomas, and B. Bischl, “Towards Human Centered AutoML,” Nov. 2019. [149] Z. Sun, L. Li, Y.\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\n30 Xavier Daull, Patrice Bellot, Emmanuel Bruno, Vincent Martin, and Elisabeth Murisasco 8.1 Reinforcement learning methods \n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]\nComplex QA & language models hybrid architectures, Survey 23 5.4.7 Meta learning [93, 175, 176] Meta Learning is the ability\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 40]\n40 Xavier Daull, Patrice Bellot, Emmanuel Bruno, Vincent Martin, and Elisabeth Murisasco [133] C. Zhang, J. Sedoc, L. F. D’H"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following human feedback'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following with human feedback'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'multi-agent systems instruction following human feedback'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following with human feedback multi-agent'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\nfrom task definition or data creation, to final answer assessment. We focus on the QA feedback loops. Human can explicitly validate, rank, correct, provide guidance for improvement, or implicitly rate via click-through. The outcome of each question expect the answer to best fit with the user’s intention [296]. Those intentions are explicit on one side (following instructions) and implicit on the other side (answer is helpful, truthful, not biased, nor toxic, nor harmful) [32, 297]. We therefore need to: • capture user rich explicit and implicit feedback through different human-in-the-loop input feedback. • estimate and maximize user explicit and implicit intentions satisfaction for each answer and also in total through diverse reinforcement learning (RL) techniques. This approach is often called RLHF (reinforcement learning with human feedback) [25, 32, 58, 193, 194, 225], it can be enhanced by an AI supervisio\n\n[article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]\nfrom task definition or data creation, to final answer assessment. We focus on the QA feedback loops. Human can explicitly validate, rank, correct, provide guidance for improvement, or implicitly rate via click-through. The outcome of each question expect the answer to best fit with the user’s intention [296]. Those intentions are explicit on one side (following instructions) and implicit on the other side (answer is helpful, truthful, not biased, nor toxic, nor harmful) [32, 297]. We therefore need to: • capture user rich explicit and implicit feedback through different human-in-the-loop input feedback. • estimate and maximize user explicit and implicit intentions satisfaction for each answer and also in total through diverse reinforcement learning (RL) techniques. This approach is often called RLHF (reinforcement learning with human feedback) [25, 32, 58, 193, 194, 225], it can be enhanced by an AI supervisio\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]\nMulti-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges 29 5 CHALLENGES ON HUMAN-COMPATIBLE MULTI-AGENT REINFORCEMENT LEARNING The Human-Cyber-Physical System (HCPS) is developed based on the Cyber-Physical System (CPS) and integrates computer science, automatic technology, communication science, etc [9, 115]. The applications of MARL summarized in Section 3 of this paper are typical of HCPS. Humans are seen as an essential component of HCPS. Therefore, the design of MARL algorithms needs to take into account the human factor. In addition to the challenges of scalability and non-stationary, MARL in HCPS faces many additional challenges due to the interactions between humans, physical systems, and computer systems. 5.1 Non-stationarity due to Human Intervention Non-stationarity refers to the dynamic changes in the environment or the behavior\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37]\nJohn Vian. 2017. Deep Decentralized Multi-task Multi-Agent Reinforcement Learning under Partial Observability. In Proceedings of the 34th International Conference on Machine Learning (Proceedings of Machine Learning Research, Vol. 70), Doina Precup and Yee Whye Teh (Eds.). PMLR, 2681–2690. https://proceedings.mlr.press/v70/omidshafiei17a.html [140] Long Ouyang, Jeffrey Wu, Xu Jiang, Diogo Almeida, Carroll Wainwright, Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, John Schulman, Jacob Hilton, Fraser Kelton, Luke Miller, Maddie Simens, Amanda Askell, Peter Welinder, Paul F Christiano, Jan Leike, and Ryan Lowe. 2022. Training language models to follow instructions with human feedback. In Advances in Neural Information Processing Systems, S. Koyejo, S. Mohamed, A. Agarwal, D. Belgrave, K. Cho, and A. Oh (Eds.), Vol. 35. Curran Associates, Inc., 27730–27744.\n\nA_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 pages\nA_survey_on_algebraic_dilatations : 33 pages\nA_survey_on_the_complexity_of_learning_quantum_states : 39 pages\nComplex_QA_and_language_models_hybrid_architectures_Survey : 47 pages\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 56 pages\nMacroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature : 109 pages\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 43 pages\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 5 pages\nSketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey : 9 pages"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'instruction following'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'human feedback RLHF'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'training language models to follow instructions'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/alpaca] (2023) : Stanford Alpaca: An Instruction-Following LLaMA Model ; Taori, Rohan and Gulrajani, Ishaan and Zhang, Tianyi and Dubois, Yann and Li, Xu [cité 0 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/REINFORCE] (1992) : Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning ; Williams, Ronald J. [cité 4 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/honovichInstructionInductionFew2022] (2022) : Instruction Induction : From Few Examples to Natural Language Task Descriptions ; Honovich, Or and Shaham, Uri and Bowman, Samuel R. and Levy, Omer [cité 0 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/prasadGrIPSGradientfreeEditbased2022] (2022) : GrIPS : Gradient-free , Edit-based Instruction Search for Prompting Large Language Models ; Prasad, Archiki and Hase, Peter and Zhou, Xiang and Bansal, Mohit [cité 0 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/dwivedi-yuEditEvalInstructionBasedBenchmark2022] (2022) : EditEval : An Instruction-Based Benchmark for Text Improvements ; Dwivedi-Yu , Jane and Schick, Timo and Jiang, Zhengbao and Lomeli, Maria and Lew [cité 0 fois]\n\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/wuRecursivelySummarizingBooks2021] (2021) : Recursively Summarizing Books with Human Feedback ; Wu, Jeff and Ouyang, Long and Ziegler, Daniel M. and Stiennon, Nisan and Lowe, R [cité 0 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/daniels-kochExpertiseProblemLearning2022] (2022) : The Expertise Problem : Learning from Specialized Feedback ; Daniels-Koch , Oliver and Freedman, Rachel [cité 3 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/liuChainHindsightAligns2023] (2023) : Chain of Hindsight Aligns Language Models with Feedback ; Liu, Hao and Sferrazza, Carmelo and Abbeel, Pieter [cité 1 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/nakanoWebGPTBrowserassistedQuestionanswering2022] (2022) : WebGPT : Browser-assisted Question-Answering with Human Feedback ; Nakano, Reiichiro and Hilton, Jacob and Balaji, Suchir and Wu, Jeff and Ouyang,  [cité 4 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/chenPerspectivesIncorporatingExpert2022] (2022) : Perspectives on Incorporating Expert Feedback into Model Updates ; Chen, Valerie and Bhatt, Umang and Heidari, Hoda and Weller, Adrian and Talwalka [cité 0 fois]\n\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022] (2022) : Training Language Models to Follow Instructions with Human Feedback ; Ouyang, Long and Wu, Jeff and Jiang, Xu and Almeida, Diogo and Wainwright, Carro [cité 5 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53] (2022) : Training language models to follow instructions with human feedback ; Ouyang, Long and Wu, Jeffrey and Jiang, Xu and Almeida, Diogo and Wainwright, Ca [cité 2 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/honovichUnnaturalInstructionsTuning2022] (2022) : Unnatural Instructions : Tuning Language Models with ( Almost ) No Human Labor ; Honovich, Or and Scialom, Thomas and Levy, Omer and Schick, Timo [cité 2 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/schickUsingBigLanguage2021] (2021) : Using Big Language Models To Generate Entire Datasets From Scratch ; Schick, Timo [cité 0 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/rivelandGeneralizationSensorimotorNetworks2022] (2022) : Generalization in Sensorimotor Networks Configured with Natural Language Instructions ; Riveland, Reidar and Pouget, Alexandre [cité 0 fois]"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'instruction following language model'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'human feedback reinforcement learning RLHF'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'instruction tuning training language models'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/alpaca] (2023) : Stanford Alpaca: An Instruction-Following LLaMA Model ; Taori, Rohan and Gulrajani, Ishaan and Zhang, Tianyi and Dubois, Yann and Li, Xu [cité 0 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/REINFORCE] (1992) : Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning ; Williams, Ronald J. [cité 4 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/honovichInstructionInductionFew2022] (2022) : Instruction Induction : From Few Examples to Natural Language Task Descriptions ; Honovich, Or and Shaham, Uri and Bowman, Samuel R. and Levy, Omer [cité 0 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/prasadGrIPSGradientfreeEditbased2022] (2022) : GrIPS : Gradient-free , Edit-based Instruction Search for Prompting Large Language Models ; Prasad, Archiki and Hase, Peter and Zhou, Xiang and Bansal, Mohit [cité 0 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/lampleCrosslingualLanguageModel2019] (2019) : Cross-Lingual Language Model Pretraining ; Lample, Guillaume and Conneau, Alexis [cité 2 fois]\n\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/10.1145/3450268.3453525] (2021) : FaiR-IoT: Fairness-Aware Human-in-the-Loop Reinforcement Learning for Harnessing Human Variability in Personalized IoT ; Elmalaki, Salma [cité 1 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/wuRecursivelySummarizingBooks2021] (2021) : Recursively Summarizing Books with Human Feedback ; Wu, Jeff and Ouyang, Long and Ziegler, Daniel M. and Stiennon, Nisan and Lowe, R [cité 0 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/9582667] (2021) : Human-Centered AI using Ethical Causality and Learning Representation for Multi-Agent Deep Reinforcement Learning ; Ho, Joshua and Wang, Chien-Min [cité 1 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/daniels-kochExpertiseProblemLearning2022] (2022) : The Expertise Problem : Learning from Specialized Feedback ; Daniels-Koch , Oliver and Freedman, Rachel [cité 3 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/YU2021487] (2021) : Optimizing task scheduling in human-robot collaboration with deep multi-agent reinforcement learning ; Tian Yu and Jing Huang and Qing Chang [cité 1 fois]\n\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/prasadGrIPSGradientfreeEditbased2022] (2022) : GrIPS : Gradient-free , Edit-based Instruction Search for Prompting Large Language Models ; Prasad, Archiki and Hase, Peter and Zhou, Xiang and Bansal, Mohit [cité 0 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/honovichUnnaturalInstructionsTuning2022] (2022) : Unnatural Instructions : Tuning Language Models with ( Almost ) No Human Labor ; Honovich, Or and Scialom, Thomas and Levy, Omer and Schick, Timo [cité 2 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/osbandFineTuningLanguageModels2022] (2022) : Fine- Tuning Language Models via Epistemic Neural Networks ; Osband, Ian and Asghari, Seyed Mohammad and Van Roy, Benjamin and McAleese, Nat  [cité 0 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/honovichInstructionInductionFew2022] (2022) : Instruction Induction : From Few Examples to Natural Language Task Descriptions ; Honovich, Or and Shaham, Uri and Bowman, Samuel R. and Levy, Omer [cité 0 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/yuAcTuneUncertaintyawareActive2022] (2022) : AcTune : Uncertainty-aware Active Self-Training for Semi-Supervised Active Learning with Pretrained Language Models ; Yu, Yue and Kong, Lingkai and Zhang, Jieyu and Zhang, Rongzhi and Zhang, Chao [cité 1 fois]"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse**\n\n**Publication identifiée : « Training Language Models to Follow Instructions with Human Feedback » (Ouyang, Wu, Jiang, Almeida, Wainwright et al., 2022)**\n\nCette publication est citée dans les deux synthèses. Dans la synthèse sur les questions-réponses complexes, elle apparaît sous la référence et y est citée 5 fois [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022]. Dans la synthèse multi-agent, elle apparaît sous la référence et y est citée 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n\n**Ce que dit la synthèse sur les questions-réponses complexes**\n\nLa synthèse sur les questions-réponses complexes présente cette publication dans le contexte de l'approche RLHF (reinforcement learning with human feedback), décrite comme une technique permettant de capturer les retours explicites et implicites des utilisateurs et de maximiser la satisfaction de leurs intentions [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le renforcement par retour humain est identifié comme une technique clé pour améliorer les réponses dans les systèmes de QA complexes [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]. L'approche RLHF est présentée comme pouvant être améliorée par une supervision par IA [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\n**Ce que dit la synthèse multi-agent**\n\nLa synthèse multi-agent cite cette publication dans le contexte des défis liés au Human-Cyber-Physical System (HCPS), où les humains sont vus comme un composant essentiel et où la conception des algorithmes MARL doit prendre en compte le facteur humain [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. La référence complète indique que le travail a été publié dans Advances in Neural Information Processing Systems, Vol. 35 [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37].",
+   "consulted": [
+    "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « **Publication identifiée : « Training Language Models to Follow Instructions with Human Feedback » (Ouyang, Wu, Jiang, Almeida, Wainwright et al., 2022)** »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Cette publication est citée dans les deux synthèses. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « **Ce que dit la synthèse sur les questions-réponses complexes** »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « La référence complète indique que le travail a été publié dans Advances in Neural Information Processing Systems, Vol. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« 35. » [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37] : L'affirmation '35' ne constitue pas une affirmation vérifiable et ne peut être reliée à aucun contenu des textes sources fournis."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges', 'page': '37'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '35.', 'source': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37]\nMulti-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges 37 [129] Volodymyr Mnih, Adria Puigdomenech Badia, Mehdi Mirza, Alex Graves, Timothy Lillicrap, Tim Harley, David Silver, and Koray Kavukcuoglu. 2016. Asynchronous Methods for Deep Reinforcement Learning. In Proceedings of The 33rd International Conference on Machine Learning (Proceedings of Machine Learning Research, Vol. 48), Maria Florina Balcan and Kilian Q. Weinberger (Eds.). PMLR, New York, New York, USA, 1928–1937. https://proceedings.mlr.press/ v48/mniha16.html [130] Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, and Martin Riedmiller. 2013. Playing atari with deep reinforcement learning. arXiv preprint arXiv:1312.5602 (2013). [131] Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Andrei A Rusu, Joel Veness, Marc G Bellemare, Alex Graves, Martin Riedmiller, Andreas K Fidjeland, Georg Ostrovski, et al. 2015. Human-level control through deep reinforcement learning. nature 518, 7540 (2015), 529–533. [132] Safa Mohamed and Ridha Ejbali. 2021. ADVERSARIAL MULTI-AGENT REINFORCEMENT LEARNING ALGORITHM FOR ANOMALY NETWORK INTRUSION DETECTION SYSTEM. International Journal on Information Technologies & Security 13, 3 (2021). [133] Igor Mordatch, Kendall Lowrey, and Emanuel Todorov. 2015. Ensemble-CIO: Full-body dynamic motion planning that transfers to physical humanoids. In 2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). 5307–5314. https://doi.org/10.1109/IROS.2015.7354126 [134] Zhiyu Mou, Yu Zhang, Feifei Gao, Huangang Wang, Tao Zhang, and Zhu Han. 2021. Deep Reinforcement Learning Based Three-Dimensional Area Coverage With UAV Swarm. IEEE Journal on Selected Areas in Communications 39, 10 (2021), 3160–3176. https://doi.org/10.1109/JSAC.2021.3088718 [135] Navid Naderializadeh, Jaroslaw J. Sydir, Meryem Simsek, and Hosein Nikopour. 2021. Resource Management in Wireless Networks via Multi-Agent Deep Reinforcement Learning. IEEE Transactions on Wireless Communications 20, 6 (2021), 3507–3523. https://doi.org/10.1109/TWC.2021.3051163 [136] Thanh Thi Nguyen, Ngoc Duy Nguyen, and Saeid Nahavandi. 2020. Deep Reinforcement Learning for Multiagent Systems: A Review of Challenges, Solutions, and Applications. IEEE Transactions on Cybernetics 50, 9 (2020), 3826–3839. https://doi.org/10\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37]\nIn Advances in Neural Information Processing Systems, S. Koyejo, S. Mohamed, A. Agarwal, D. Belgrave, K. Cho, and A. Oh (Eds.), Vol. 35. Curran Associates, Inc., 27730–27744. https://proceedings. neurips.cc/paper_files/paper/2022/file/b1efde53be364a73914f58805a001731-Paper-Conference.pdf [141] Xinlei Pan, Weiyao Wang, Xiaoshuai Zhang, Bo Li, Jinfeng Yi, and Dawn Song. 2019. How You Act Tells a Lot: Privacy-Leaking Attack on Deep Reinforcement Learning. In Proceedings of the 18th International Conference on Autonomous Agents and MultiAgent Systems (Montreal QC, Canada) (AAMAS ’19). International Foundation for Autonomous Agents and Multiagent Systems, Richland, SC, 368–376. [142] Nicolas Papernot, Patrick McDaniel, Somesh Jha, Matt Fredrikson, Z. Berkay Celik, and Ananthram Swami. 2016. The Limitations of Deep Learning in Adversarial Settings. In 2016 IEEE European Symposium on Security and Privacy (EuroS&P). 372–387. https://doi.org/10.1109/EuroSP.2016.36 [143] Yagna Patel. 2018.\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 39]\nTrust Region Policy Optimization. In Proceedings of the 32nd International Conference on Machine Learning (Proceedings of Machine Learning Research, Vol. 37), Francis Bach and David Blei (Eds.). PMLR, Lille, France, 1889–1897. https://proceedings. mlr.press/v37/schulman15.html [169] John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. 2017. Proximal policy optimization algorithms. arXiv preprint arXiv:1707.06347 (2017). [170] Clara Schumacher and Dirk Ifenthaler. 2021. Investigating prompts for supporting students’ self-regulation – A remaining challenge for learning analytics approaches? The Internet and Higher Education 49 (2021), 100791. https://doi.org/10.1016/j.iheduc.2020.100791 [171] Jaemin Seo, Y-S Na, B Kim, CY Lee, MS Park, SJ Park, and YH Lee. 2021. Feedforward beta control in the KSTAR tokamak by deep reinforcement learning. Nuclear Fusion 61, 10 (2021), 106010. [172] Arturo Servin and Daniel Kudenko. 2008. Multi-Agent Reinforcement Learning for\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 43]\npatients under intensive care. BMC Medical Informatics and Decision Making 21, 1 (17 Dec 2021), 350. https://doi.org/10.1186/s12911-021-01712-6 [250] Ming Zhou, Jun Luo, Julian V"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse**\n\n**Publication identifiée : « Training Language Models to Follow Instructions with Human Feedback » (Ouyang, Wu, Jiang, Almeida, Wainwright et al., 2022)** [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022]. Cette publication est citée dans les deux synthèses, apparaissant sous la référence pour la synthèse sur les questions-réponses complexes où elle est citée 5 fois [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022], et sous la référence pour la synthèse multi-agent où elle est citée 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n\n**Ce que dit la synthèse sur les questions-réponses complexes**\n\nLa synthèse sur les questions-réponses complexes présente cette publication dans le contexte de l'approche RLHF (reinforcement learning with human feedback), décrite comme une technique permettant de capturer les retours explicites et implicites des utilisateurs et de maximiser la satisfaction de leurs intentions [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le renforcement par retour humain est identifié comme une technique clé pour améliorer les réponses dans les systèmes de QA complexes [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]. L'approche RLHF est présentée comme pouvant être améliorée par une supervision par IA [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\n**Ce que dit la synthèse multi-agent**\n\nLa synthèse multi-agent cite cette publication dans le contexte des défis liés au Human-Cyber-Physical System (HCPS), où les humains sont vus comme un composant essentiel et où la conception des algorithmes MARL doit prendre en compte le facteur humain [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. La référence complète indique que le travail a été publié dans Advances in Neural Information Processing Systems, Vol. 35, Curran Associates, Inc., pages 27730–27744 [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37].",
+   "consulted": [
+    "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 224,
+   "new_tokens": 301,
+   "seconds": 5.683182954788208
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 567,
+   "new_tokens": 82,
+   "seconds": 0.8857753276824951
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 543,
+   "new_tokens": 32,
+   "seconds": 0.9112155437469482
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 538,
+   "new_tokens": 85,
+   "seconds": 0.9647202491760254
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 562,
+   "new_tokens": 121,
+   "seconds": 1.1469614505767822
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 808,
+   "new_tokens": 89,
+   "seconds": 1.4187843799591064
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2583,
+   "new_tokens": 31,
+   "seconds": 1.4297492504119873
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3547,
+   "new_tokens": 70,
+   "seconds": 0.9273598194122314
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1838,
+   "new_tokens": 1193,
+   "seconds": 8.884025812149048
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 4507,
+   "new_tokens": 55,
+   "seconds": 0.9848182201385498
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1864,
+   "new_tokens": 956,
+   "seconds": 10.971674919128418
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1847,
+   "new_tokens": 1200,
+   "seconds": 12.662913084030151
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 33629,
+   "new_tokens": 767,
+   "seconds": 8.864232540130615
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 5734,
+   "new_tokens": 563,
+   "seconds": 3.6139707565307617
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 194,
+   "new_tokens": 64,
+   "seconds": 0.6709389686584473
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 199,
+   "new_tokens": 38,
+   "seconds": 1.6671810150146484
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1096,
+   "new_tokens": 63,
+   "seconds": 0.9315059185028076
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1134,
+   "new_tokens": 82,
+   "seconds": 1.3202564716339111
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1056,
+   "new_tokens": 41,
+   "seconds": 1.355459213256836
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 861,
+   "new_tokens": 60,
+   "seconds": 1.2547476291656494
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1967,
+   "new_tokens": 41,
+   "seconds": 1.2179286479949951
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 535,
+   "new_tokens": 79,
+   "seconds": 1.6500780582427979
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2086,
+   "new_tokens": 50,
+   "seconds": 1.3246982097625732
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3494,
+   "new_tokens": 181,
+   "seconds": 3.7060158252716064
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 8220,
+   "new_tokens": 607,
+   "seconds": 5.104556083679199
+  }
+ ]
+}

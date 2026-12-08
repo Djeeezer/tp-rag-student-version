@@ -1,0 +1,61 @@
+{
+ "note": "# Note de synthèse — Brevets relevant de la biologie moléculaire ou du génie génétique\n\nLe brevet EP0600893, intitulé « GENE EXPRESSION IN BACILLI », porte sur l'expression de gènes dans des bactéries du genre *Bacillus*, ce qui relève directement de la biologie moléculaire et du génie génétique [brevet:EP0600893].\n\nLe brevet EP0600877, intitulé « SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA », concerne la sélection de ribozymes capables de cliver de l'ARN cible, un sujet relevant de la biologie moléculaire et de la catalyse ARN [brevet:EP0600877].\n\nLe brevet EP0668908, intitulé « SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE », décrit un procédé de diagnostic différencié de l'infection par un nématode spécifique, utilisant le gène β-tubuline ou une partie de ce gène comme sonde et/ou amorce oligonucléotidique [brevet:EP0668908]. Le nématode spécifique mentionné dans les revendications dépendantes est *Haemonchus contortus*, et le gène β-tubuline utilisé est celui de *Haemonchus contortus* [brevet:EP0668908]. La sonde et/ou l'amorce peut comprendre une partie de la moitié 3' du gène β-tubuline, et peut être spécifique à l'espèce [brevet:EP0668908]. Le brevet couvre également l'utilisation de primers conservés chez divers nématodes, positionnés de manière à ce que le produit d'amplification ait une longueur spécifique à chaque espèce de nématode [brevet:EP0668908].\n\nLe brevet EP0636181, intitulé « USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS », traite de l'utilisation d'un gène encodant l'oxalate oxydase pour la transformation de plantes, ce qui relève du génie génétique et de la transgenèse végétale [brevet:EP0636181].\n\nLe brevet EP0600865, intitulé « XYLANASE PRODUCTION », concerne la production de xylanase, une enzyme dont la production implique typiquement des techniques d'expression de gènes ou de biologie moléculaire pour la production protéique [brevet:EP0600865].",
+ "facts": {
+  "Expression de gènes chez les bacilles (EP0600893)": true,
+  "Sélection de ribozymes (EP0600877)": true,
+  "Séquences d'ADN de nématode pour le diagnostic (EP0668908)": true,
+  "Gène de l'oxalate oxydase chez les plantes (EP0636181)": true,
+  "Production de xylanase (EP0600865)": true
+ },
+ "precision": 0.875,
+ "citations": [
+  {
+   "phrase": "Le brevet EP0600893, intitulé « GENE EXPRESSION IN BACILLI », porte sur l'expression de gènes dans des bactéries du genre *Bacillus*, ce qui relève directement de la biologie moléculaire et du génie génétique.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte source décrit un procédé d'hyperproduction d'enzymes dans des Bacillus impliquant la construction de souches génétiquement modifiées avec des promoteurs, des gènes structuraux et des mutations régulatrices transcriptionnelles, ce qui relève directement de la biologie moléculaire et du génie génétique."
+  },
+  {
+   "phrase": "Le brevet EP0600877, intitulé « SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA », concerne la sélection de ribozymes capables de cliver de l'ARN cible, un sujet relevant de la biologie moléculaire et de la catalyse ARN.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement un invention concernant le criblage (screening) de ribozymes pour déterminer lesquels sont les plus efficaces pour cliver un ARN cible, ce qui correspond exactement au sujet décrit dans l'affirmation."
+  },
+  {
+   "phrase": "Le brevet EP0668908, intitulé « SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE », décrit un procédé de diagnostic différencié de l'infection par un nématode spécifique, utilisant le gène β-tubuline ou une partie de ce gène comme sonde et/ou amorce oligonucléotidique.",
+   "citation": "brevet:EP0668908",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement un procédé de diagnostic différencié de l'infection par un nématode spécifique utilisant le gène β-tubuline ou une partie de ce gène comme sonde et/ou amorce oligonucléotidique, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Le nématode spécifique mentionné dans les revendications dépendantes est *Haemonchus contortus*, et le gène β-tubuline utilisé est celui de *Haemonchus contortus*.",
+   "citation": "brevet:EP0668908",
+   "supported": true,
+   "reason": "Le texte source indique explicitement dans la revendication dépendante : « A method according to claim 1 wherein the specific nematode is Haemonchus contortus and the β-tubulin gene is the β-tubulin gene of Haemonchus contortus », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La sonde et/ou l'amorce peut comprendre une partie de la moitié 3' du gène β-tubuline, et peut être spécifique à l'espèce.",
+   "citation": "brevet:EP0668908",
+   "supported": true,
+   "reason": "Le texte indique explicitement qu'une sonde oligonucléotide comprenant une partie de la séquence DNA de la moitié 3' du gène β-tubuline peut détecter spécifiquement un nématode (Trichostrongylus colubriformis), et que les différences dans la moitié 3' des gènes β-tubuline rendent possible une PCR spécifique à l'espèce, tandis que des parties du gène β-tubuline peuvent aussi servir comme amorces."
+  },
+  {
+   "phrase": "Le brevet couvre également l'utilisation de primers conservés chez divers nématodes, positionnés de manière à ce que le produit d'amplification ait une longueur spécifique à chaque espèce de nématode.",
+   "citation": "brevet:EP0668908",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement une méthode utilisant des primers conservés chez divers nématodes, positionnés dans la séquence du gène β-tubuline de manière à ce que le produit d'amplification ait une longueur spécifique à chaque espèce de nématode."
+  },
+  {
+   "phrase": "Le brevet EP0636181, intitulé « USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS », traite de l'utilisation d'un gène encodant l'oxalate oxydase pour la transformation de plantes, ce qui relève du génie génétique et de la transgenèse végétale.",
+   "citation": "brevet:EP0636181",
+   "supported": false,
+   "reason": "Le texte source décrit une méthode d'impartition de la capacité à dégrader l'oxalate à une plante par insertion d'un gène encodant l'oxalate oxydase dans le génome par transformation génétique, ce qui correspond au domaine du génie génétique et de la transgenèse végétale, mais il ne mentionne pas le numéro de brevet EP0636181 ni son titre exact."
+  },
+  {
+   "phrase": "Le brevet EP0600865, intitulé « XYLANASE PRODUCTION », concerne la production de xylanase, une enzyme dont la production implique typiquement des techniques d'expression de gènes ou de biologie moléculaire pour la production protéique.",
+   "citation": "brevet:EP0600865",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement l'identification et le clonage du gène xylA codant une xylanase, sa transformation dans des cellules hôtes pour expression, l'utilisation de vecteurs d'expression et de séquences signal, ce qui confirme que la production de xylanase implique des techniques de biologie moléculaire et d'expression de gènes."
+  }
+ ]
+}

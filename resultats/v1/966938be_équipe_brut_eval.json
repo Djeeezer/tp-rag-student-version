@@ -1,0 +1,55 @@
+{
+ "note": "La synthèse identifie des menaces de sécurité et de cybersécurité pour les réseaux électriques intelligents pilotés par logiciel (SDN), sans toutefois détailler les types spécifiques de menaces dans les extraits fournis [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 1]. Elle souligne également que les modèles de défense actuels sont incapables de reconnaître des attaques qu'ils n'ont pas vues ou pour lesquelles ils n'ont pas été entraînés, ce qui reste un problème non résolu [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19].\n\nLe brevet contrôle l'accès aux messages ou aux services en exigeant que l'utilisateur entre sa carte et son code de sécurité, ou en s'appuyant sur la capacité du distributeur à conserver ces informations après validation [brevet:EP0605418]. L'information passe par un processeur local qui communique indirectement via un réseau de clearing house pour vérifier l'identité et l'autorisation de l'utilisateur [brevet:EP0605418]. Une fois l'utilisateur identifié comme utilisateur du système, le store and forward message switch détermine s'il a saisi un message ou demande la transmission de courrier en attente [brevet:EP0605418]. Si l'utilisateur est autorisé, un numéro d'autorisation de transaction est créé pour la transaction [brevet:EP0605418].\n\nLa synthèse ne fournit aucune information sur les travaux de Rehmani et al., et aucune bibliographie n'est disponible pour cette synthèse [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques].",
+ "facts": {
+  "Les attaques par déni de service distribué (DDoS) menacent ces réseaux": false,
+  "L'injection de fausses données menace ces réseaux": false,
+  "Le contrôleur SDN est un point de défaillance unique": false,
+  "Le brevet EP0605418 contrôle l'accès avec une carte lisible par machine et un code secret (PIN) ou un mot de passe": true,
+  "Rehmani et al. ont publié une synthèse sur la communication des réseaux intelligents fondée sur le SDN": false
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "La synthèse identifie des menaces de sécurité et de cybersécurité pour les réseaux électriques intelligents pilotés par logiciel (SDN), sans toutefois détailler les types spécifiques de menaces dans les extraits fournis.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 1",
+   "supported": true,
+   "reason": "Le texte mentionne que les SD-SG sont vulnérables aux cyberattaques et cite des exemples généraux (interception de messages, introduction de données fausses, flooding, ciblage des contrôleurs), mais il ne détaille pas les types spécifiques de menaces de sécurité et de cybersécurité au-delà de ces exemples."
+  },
+  {
+   "phrase": "Elle souligne également que les modèles de défense actuels sont incapables de reconnaître des attaques qu'ils n'ont pas vues ou pour lesquelles ils n'ont pas été entraînés, ce qui reste un problème non résolu.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 19",
+   "supported": true,
+   "reason": "Le texte indique explicitement que « the model’s failure to recognize attacks that it has not seen or trained for remains an unresolved issue »."
+  },
+  {
+   "phrase": "Le brevet contrôle l'accès aux messages ou aux services en exigeant que l'utilisateur entre sa carte et son code de sécurité, ou en s'appuyant sur la capacité du distributeur à conserver ces informations après validation.",
+   "citation": "brevet:EP0605418",
+   "supported": true,
+   "reason": "Le texte décrit un système où l'accès est régulé par l'entrée d'une carte et d'un code PIN/mot de passe pour valider l'utilisateur et l'autoriser à générer ou récupérer des messages."
+  },
+  {
+   "phrase": "L'information passe par un processeur local qui communique indirectement via un réseau de clearing house pour vérifier l'identité et l'autorisation de l'utilisateur.",
+   "citation": "brevet:EP0605418",
+   "supported": true,
+   "reason": "Le texte indique que l'information passe par un processeur local qui communique indirectement via un réseau de clearing house, et que le processeur de l'institution financière de l'utilisateur confirme l'identité et autorise l'accès."
+  },
+  {
+   "phrase": "Une fois l'utilisateur identifié comme utilisateur du système, le store and forward message switch détermine s'il a saisi un message ou demande la transmission de courrier en attente.",
+   "citation": "brevet:EP0605418",
+   "supported": true,
+   "reason": "Le texte indique explicitement que lorsque le store and forward message switch a identifié l'utilisateur comme utilisateur du système, il est alors déterminé par la fonction d'origine ou de récupération si l'utilisateur a saisi un message ou demande la transmission de courrier en attente."
+  },
+  {
+   "phrase": "Si l'utilisateur est autorisé, un numéro d'autorisation de transaction est créé pour la transaction.",
+   "citation": "brevet:EP0605418",
+   "supported": true,
+   "reason": "Le texte indique explicitement : « If the user is authorized to access the electronic mail system 10, a Transaction Authorization number is created for the transaction »."
+  },
+  {
+   "phrase": "La synthèse ne fournit aucune information sur les travaux de Rehmani et al., et aucune bibliographie n'est disponible pour cette synthèse.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques",
+   "supported": true,
+   "reason": "Le texte source ne mentionne ni Rehmani ni ses travaux, et ne fournit aucune bibliographie pour une synthèse sur eux."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "note": "**Note de synthèse — Référence la plus citée dans la synthèse sur l'arrimage des conteneurs**\n\nLa synthèse de référence identifiée est l'article « Literature Survey on the Container Stowage Planning Problem » [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 12]. La référence la plus citée au sein de cette synthèse est Pacino et al. (2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », comptant 27 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Viennent ensuite Larsen et Pacino (2021), « A heuristic and a benchmark for the stowage planning problem », avec 21 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem]. Parreño-Torres et al. (2021) comptent 13 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm]. Les références de Kang et Kim (2002) [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation], Delgado et al. (2012) [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays], et Ambrosino et al. (2004) [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Ambrosino2004StowingProblem] sont chacune citées 12 fois [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation].\n\nLe rôle de la référence la plus citée (Pacino et al., 2011) consiste en la génération rapide de plans quasi optimaux pour le chargement éco-efficace de grands porte-conteneurs [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Concernant le rôle spécifique de cette référence dans le contexte de l'arrimage, les informations disponibles ne permettent pas de déterminer avec précision quel aspect du problème d'arrimage elle traite en priorité.\n\nLe problème de la planification de la stowage est décomposé en plusieurs sous-problèmes et composantes [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 12]. La synthèse identifie notamment la minimisation du nombre de restows involontaires (VolRe), les restows de hatch (HR) causés par le sur-stowage de hatch, l'optimisation des opérations de grue (CO) qui peut être intégrée soit dans la fonction objectif soit comme contrainte, les pratiques de block stowage (BS), l'utilisation du ballast d'eau (BW) pour corriger l'hydrostatique, et les forces d'arrimage (La) qui font partie de la formulation du problème [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 12]. Le problème peut être divisé en deux sous-problèmes ou plus [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 12]. Les forces d'arrimage sont calculées au moyen de simulations mécaniques complexes, et le GM est identifié comme un élément clé car il affecte à la fois la stabilité transversale et les forces d'arrimage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 7]. L'arrimage est un aspect insuffisamment étudié dans la littérature, et l'utilisation appropriée des tiges d'arrimage peut significativement augmenter la capacité sur pont [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29]. Un modèle d'apprentissage profond multimodal a été proposé pour prédire les forces d'arrimage attendues, ces calculs étant fastidieux et difficiles à intégrer dans les modèles de planification de stowage [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29]. Aucun brevet européen lié à l'arrimage de conteneurs n'a été identifié dans les sources consultées.",
+ "facts": {
+  "La référence la plus citée est Pacino et al. (2011), Fast generation of near-optimal plans for eco-efficient stowage of large container vessels": true,
+  "La synthèse reprend de Pacino et al. (2011) la figure de la décomposition hiérarchique du problème": false,
+  "Le problème est décomposé en planification maîtresse (master planning) et planification des emplacements (slot planning)": false,
+  "La planification de l'arrimage est un problème NP-difficile": false
+ },
+ "precision": 0.6666666666666666,
+ "citations": [
+  {
+   "phrase": "La synthèse de référence identifiée est l'article « Literature Survey on the Container Stowage Planning Problem ».",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 12",
+   "supported": false,
+   "reason": "Le texte source décrit un schéma de classification développé par les auteurs pour classifier les publications liées au CSPP, mais ne mentionne jamais d'article intitulé « Literature Survey on the Container Stowage Planning Problem » comme synthèse de référence."
+  },
+  {
+   "phrase": "(2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », comptant 27 citations.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement l'article de Pacino et al. (2011) intitulé « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels » avec 27 citations, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Viennent ensuite Larsen et Pacino (2021), « A heuristic and a benchmark for the stowage planning problem », avec 21 citations.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem",
+   "supported": true,
+   "reason": "Le texte source mentionne bien Larsen et Pacino (2021), le titre « A heuristic and a benchmark for the stowage planning problem » et le nombre de 21 citations, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "(2021) comptent 13 citations.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm",
+   "supported": true,
+   "reason": "Le texte source indique explicitement « [cité 13 fois] » à la suite de la référence Parreno-Torres et al. (2021), ce qui confirme que cette publication compte 13 citations."
+  },
+  {
+   "phrase": "Les références de Kang et Kim (2002), Delgado et al.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation",
+   "supported": false,
+   "reason": "Le texte source mentionne uniquement la référence de Kang et Kim (2002) mais ne mentionne pas Delgado et al., donc l'affirmation n'est que partiellement soutenue."
+  },
+  {
+   "phrase": "(2012), et Ambrosino et al.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays",
+   "supported": false,
+   "reason": "Le texte source mentionne Delgado et al. (2012) mais ne fait aucune référence à Ambrosino et al., ce dernier ne peut donc pas être vérifié à partir de cette source."
+  },
+  {
+   "phrase": "(2004)  sont chacune citées 12 fois.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Ambrosino2004StowingProblem",
+   "supported": false,
+   "reason": "Le texte source n'indique le nombre de citations (12 fois) que pour un seul article (Ambrosino2004StowingProblem), et non pour chacun de plusieurs articles distincts."
+  },
+  {
+   "phrase": "(2004)  sont chacune citées 12 fois.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation",
+   "supported": false,
+   "reason": "Le texte source ne mentionne qu'un seul article (Kang2002StowageTransportation, 2002) cité 12 fois, et ne contient aucune information sur un article de 2004."
+  },
+  {
+   "phrase": "Le rôle de la référence la plus citée (Pacino et al., 2011) consiste en la génération rapide de plans quasi optimaux pour le chargement éco-efficace de grands porte-conteneurs.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels",
+   "supported": true,
+   "reason": "L'affirmation reformule fidèlement le titre de la référence (Pacino et al., 2011) : 'Fast generation of near-optimal plans for eco-efficient stowage of large container vessels', ce qui correspond exactement à la génération rapide de plans quasi optimaux pour le chargement éco-efficace de grands porte-conteneurs."
+  },
+  {
+   "phrase": "Le problème de la planification de la stowage est décomposé en plusieurs sous-problèmes et composantes.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 12",
+   "supported": true,
+   "reason": "Le texte mentionne que le problème peut être divisé en deux ou plus sous-problèmes ('The problem might be divided into two or more sub-problems and solved'), ce qui appuie l'affirmation selon laquelle le problème de planification de stowage est décomposé en plusieurs sous-problèmes et composantes."
+  },
+  {
+   "phrase": "La synthèse identifie notamment la minimisation du nombre de restows involontaires (VolRe), les restows de hatch (HR) causés par le sur-stowage de hatch, l'optimisation des opérations de grue (CO) qui peut être intégrée soit dans la fonction objectif soit comme contrainte, les pratiques de block stowage (BS), l'utilisation du ballast d'eau (BW) pour corriger l'hydrostatique, et les forces d'arrimage (La) qui font partie de la formulation du problème.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 12",
+   "supported": true,
+   "reason": "L'affirmation est globalement correcte mais attribue à tort la 'minimisation du nombre de restows involontaires' au terme VolRe, alors que le texte source indique que MinRe correspond à la minimisation du nombre de restows et que VolRe concerne la création de restows volontaires tout en minimisant les involontaires — une nuance subtile mais présente dans l'affirmation qui simplifie excessivement cette distinction."
+  },
+  {
+   "phrase": "Le problème peut être divisé en deux sous-problèmes ou plus.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 12",
+   "supported": true,
+   "reason": "Le texte source indique explicitement : « The problem might be divided into two or more sub-problems », ce qui confirme directement l'affirmation."
+  },
+  {
+   "phrase": "Les forces d'arrimage sont calculées au moyen de simulations mécaniques complexes, et le GM est identifié comme un élément clé car il affecte à la fois la stabilité transversale et les forces d'arrimage.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 7",
+   "supported": true,
+   "reason": "Le texte indique explicitement que les forces d'arrimage (lashing forces) sont calculées au moyen de simulations mécaniques complexes ('Lashing forces are computed using complex mechanical simulation') et que le GM est un élément clé car il affecte à la fois la stabilité transversale et les forces d'arrimage ('it is key to model GM as it both affects transversal stability and lashing forces')."
+  },
+  {
+   "phrase": "L'arrimage est un aspect insuffisamment étudié dans la littérature, et l'utilisation appropriée des tiges d'arrimage peut significativement augmenter la capacité sur pont.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29",
+   "supported": true,
+   "reason": "Le texte affirme explicitement que l'arrimage (lashing) n'a pas été suffisamment étudié (« lashing is only modeled by dynamic stack capacity in El Yaagoubi et al. (2022) » et « a subset of these aspects has not been studied sufficiently ») et que « the proper use of lashing rods can significantly increase on-deck capacity », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Un modèle d'apprentissage profond multimodal a été proposé pour prédire les forces d'arrimage attendues, ces calculs étant fastidieux et difficiles à intégrer dans les modèles de planification de stowage.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement que Lee et al. (2020) ont proposé un modèle d'apprentissage profond multimodal pour prédire les forces d'arrimage (lashing forces) et que les calculs de ces forces sont fastidieux et difficiles à intégrer dans les modèles du CSPP (Container Stowage Planning Problem)."
+  }
+ ]
+}

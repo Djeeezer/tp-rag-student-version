@@ -1,0 +1,61 @@
+{
+ "note": "**Note de synthèse**\n\n**Publication identifiée : « Training Language Models to Follow Instructions with Human Feedback » (Ouyang, Wu, Jiang, Almeida, Wainwright et al., 2022)** [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022]. Cette publication est citée dans les deux synthèses, apparaissant sous la référence pour la synthèse sur les questions-réponses complexes où elle est citée 5 fois [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022], et sous la référence pour la synthèse multi-agent où elle est citée 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n\n**Ce que dit la synthèse sur les questions-réponses complexes**\n\nLa synthèse sur les questions-réponses complexes présente cette publication dans le contexte de l'approche RLHF (reinforcement learning with human feedback), décrite comme une technique permettant de capturer les retours explicites et implicites des utilisateurs et de maximiser la satisfaction de leurs intentions [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le renforcement par retour humain est identifié comme une technique clé pour améliorer les réponses dans les systèmes de QA complexes [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]. L'approche RLHF est présentée comme pouvant être améliorée par une supervision par IA [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\n**Ce que dit la synthèse multi-agent**\n\nLa synthèse multi-agent cite cette publication dans le contexte des défis liés au Human-Cyber-Physical System (HCPS), où les humains sont vus comme un composant essentiel et où la conception des algorithmes MARL doit prendre en compte le facteur humain [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. La référence complète indique que le travail a été publié dans Advances in Neural Information Processing Systems, Vol. 35, Curran Associates, Inc., pages 27730–27744 [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37].",
+ "facts": {
+  "Il s'agit d'Ouyang et al. (2022), Training language models to follow instructions with human feedback": true,
+  "La synthèse sur les questions-réponses cite cette publication 5 fois": true,
+  "La synthèse multi-agent cite cette publication 2 fois": true,
+  "Ouyang et al. ajustent GPT-3 par apprentissage avec retour humain pour réduire les sorties indésirables": false,
+  "Les réponses d'InstructGPT 1,3B, bien plus petit que GPT-3, sont préférées à 85 % par les humains": false
+ },
+ "precision": 0.625,
+ "citations": [
+  {
+   "phrase": "**Publication identifiée : « Training Language Models to Follow Instructions with Human Feedback » (Ouyang, Wu, Jiang, Almeida, Wainwright et al., 2022)**.",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement le titre « Training Language Models to Follow Instructions with Human Feedback », les auteurs Ouyang, Wu, Jiang, Almeida, Wainwright et l'année 2022, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Cette publication est citée dans les deux synthèses, apparaissant sous la référence pour la synthèse sur les questions-réponses complexes où elle est citée 5 fois, et sous la référence pour la synthèse multi-agent où elle est citée 2 fois.",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022",
+   "supported": false,
+   "reason": "Le texte source ne mentionne qu'une seule synthèse (Complex_QA_and_language_models_hybrid_architectures_Survey) et un seul nombre de citations (5 fois), sans aucune mention d'une synthèse multi-agent ni d'une deuxième citation à 2 fois."
+  },
+  {
+   "phrase": "Cette publication est citée dans les deux synthèses, apparaissant sous la référence pour la synthèse sur les questions-réponses complexes où elle est citée 5 fois, et sous la référence pour la synthèse multi-agent où elle est citée 2 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53",
+   "supported": false,
+   "reason": "Le texte source confirme que la publication est citée 2 fois dans la synthèse multi-agent, mais ne mentionne aucune synthèse sur les questions-réponses complexes ni aucun compteur de 5 citations, ce qui ne permet pas de valider l'ensemble de l'affirmation."
+  },
+  {
+   "phrase": "La synthèse sur les questions-réponses complexes présente cette publication dans le contexte de l'approche RLHF (reinforcement learning with human feedback), décrite comme une technique permettant de capturer les retours explicites et implicites des utilisateurs et de maximiser la satisfaction de leurs intentions.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement le RLHF comme une approche visant à capturer les retours explicites et implicites des utilisateurs ('capture user rich explicit and implicit feedback') et à maximiser la satisfaction de leurs intentions ('estimate and maximize user explicit and implicit intentions satisfaction'), dans le contexte des systèmes de questions-réponses (QA)."
+  },
+  {
+   "phrase": "Le renforcement par retour humain est identifié comme une technique clé pour améliorer les réponses dans les systèmes de QA complexes.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23",
+   "supported": true,
+   "reason": "Le texte indique explicitement que le 'Reinforcement learning with human feedback' est une technique clé ('key technique') utilisée pour améliorer l'alignement des réponses aux attentes des utilisateurs, et qu'il s'agit d'un élément clé du futur design des systèmes CQA."
+  },
+  {
+   "phrase": "L'approche RLHF est présentée comme pouvant être améliorée par une supervision par IA.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte indique explicitement que l'approche RLHF « can be enhanced by an AI supervision process to better scale, reduce human workload and biases »."
+  },
+  {
+   "phrase": "La synthèse multi-agent cite cette publication dans le contexte des défis liés au Human-Cyber-Physical System (HCPS), où les humains sont vus comme un composant essentiel et où la conception des algorithmes MARL doit prendre en compte le facteur humain.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que 'Humans are seen as an essential component of HCPS' et que 'the design of MARL algorithms needs to take into account the human factor', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "35, Curran Associates, Inc., pages 27730–27744.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37",
+   "supported": false,
+   "reason": "L'affirmation '35, Curran Associates, Inc., pages 27730–27744' correspond à un fragment de la référence [140] (Ouyang et al., 2022) qui mentionne 'Vol. 35. Curran Associates, Inc., 27730–27744', mais elle est un extrait partiel sans assertion complète vérifiable en tant que telle."
+  }
+ ]
+}

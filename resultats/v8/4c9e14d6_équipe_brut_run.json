@@ -1,0 +1,283 @@
+{
+ "question": "Quelle est la référence la plus citée par la synthèse sur l'apprentissage par renforcement multi-agent, et quel rôle joue-t-elle dans la synthèse ?",
+ "note": "**Note de synthèse**\n\nLa synthèse identifiée est l'article intitulé « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », rédigé par Ziyuan Zhou et Guanjun Liu (Tongji University, China) et Ying Tang (Rowan University, USA), publié en mai 2023 sur 43 pages [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. L'article vise à passer en revue les méthodes et applications du MARL et à dégager les tendances de recherche et perspectives pour la prochaine décennie [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n\nParmi les références citées dans cette synthèse, la plus citée est celle identifiée par, intitulée « Human-level control through deep reinforcement learning », publiée en 2015 par Mnih, Volodymyr, Kavukcuoglu, Koray, Silver, David, Rusu, Andrei A et al., et citée 26 fois dans la synthèse [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn]. Les références suivantes les plus citées sont « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » de Lowe, Ryan et al. (2017), citée 14 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg], et « Proximal policy optimization algorithms » de Schulman, John et al. (2017), citée 10 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo].\n\nLe rôle de la référence [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn] dans la synthèse est celui de fondement théorique et méthodologique [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. L'introduction de la synthèse mentionne que Mnih et al. proposent le Deep Reinforcement Learning (DRL), combinant l'apprentissage par renforcement avec la capacité de raisonnement et le Deep Learning, et que les performances de l'agent entraîné surpassent les méthodes antérieures [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. La synthèse structure sa section « Methods » autour d'abord du RL mono-agent puis du MARL [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3].",
+ "consulted": [
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Trouver la synthèse scientifique (survey/review) portant sur l'apprentissage par renforcement multi-agent (multi-agent reinforcement learning). Identifier son titre, ses auteurs et son contenu général."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Pour la synthèse sur l'apprentissage par renforcement multi-agent (multi-agent reinforcement learning) identifiée, lister les références les plus citées avec leur titre, leurs auteurs et leur nombre de citations, classées par ordre décroissant de citations."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Pour la synthèse sur l'apprentissage par renforcement multi-agent (multi-agent reinforcement learning), identifier la référence la plus citée et décrire le rôle précis qu'elle joue dans la synthèse (fondement théorique, méthode, benchmark, comparaison, etc.)."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'multi-agent reinforcement learning survey review'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges', 'page': '1'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]\nMulti-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges ZIYUAN ZHOU and GUANJUN LIU∗, Tongji University, China YING TANG, Rowan University, USA Multi-agent reinforcement learning (MARL) is a widely used Artificial Intelligence (AI) technique. However, current studies and applications need to address its scalability, non-stationarity, and trustworthiness. This paper aims to review methods and applications and point out research trends and visionary prospects for the next decade. First, this paper summarizes the basic methods and application scenarios of MARL. Second, this paper outlines the corresponding research methods and their limitations on safety, robustness, generalization, and ethical constraints that need to be addressed in the practical applications of MARL. In particular, we believe that trustworthy MARL will become a hot research topic in the next decade. In addition, we suggest that considering human interaction is essential for the\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 33]\nMulti-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges 33 [51] Xu HE, Bo An, Yanghua Li, Haikai Chen, Rundong Wang, Xinrun Wang, Runsheng Yu, Xin Li, and Zhirong Wang. 2020. Learning to Collaborate in Multi-Module Recommendation via Multi-Agent Reinforcement Learning without Communication. In Proceedings of the 14th ACM Conference on Recommender Systems (Virtual Event, Brazil) (RecSys ’20). Association for Computing Machinery, New York, NY, USA, 210–219. https://doi.org/10.1145/3383313.3412233 [52] Pablo Hernandez-Leal, Bilal Kartal, and Matthew E Taylor. 2018. Is multiagent deep reinforcement learning the answer or the question? A brief survey. learning 21 (2018), 22. [53] Alexandre Heuillet, Fabien Couthouis, and Natalia Díaz-Rodríguez. 2022. Collective eXplainable AI: Explaining Cooperative Strategies and Agent Contribution in Multiagent Reinforcement Learning With Shapley Values. IEEE Computational Intelligence Magazine 17, 1 (2022), 59–71.\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 32]\n2021. Multi-agent constrained policy optimisation. arXiv preprint arXiv:2110.02793 (2021). [39] Shangding Gu, Long Yang, Yali Du, Guang Chen, Florian Walter, Jun Wang, Yaodong\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]\nMulti-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges ZIYUAN ZHOU and GUANJUN LIU∗, Tongji University, China YING TANG, Rowan University, USA Multi-agent reinforcement learning (MARL) is a widely used Artificial Intelligence (AI) technique. However, current studies and applications need to address its scalability, non-stationarity, and trustworthiness. This paper aims to review methods and applications and point out research trends and visionary prospects for the next decade. First, this paper summarizes the basic methods and application scenarios of MARL. Second, this paper outlines the corresponding research methods and their limitations on safety, robustness, generalization, and ethical constraints that need to be addressed in the practical applications of MARL. In particular, we believe that trustworthy MARL will become a hot research topic in the next decade. In addition, we suggest that considering human interaction is essential for the practical application of MARL in various societies. Therefore, this paper also analyzes the challenges while MARL is applied to human-machine interaction. CCS Concepts: • General and reference → Surveys and overviews; • Computing methodologies → Robotic planning; • Hardware → Safety critical systems; • Security and privacy → Human and societal aspects of security and privacy. Additional Key Words and Phrases: Multi-agent Reinforcement Learning, Smart Transportation, Smart Education, Smart manufacturing, Unmanned Aerial Vehicles, Financial Trade, Network Security, Intelligent Information System, Robustness, Safety, Generalization, Ethical Constraint ACM Reference Format: Ziyuan Zhou, Guanjun Liu, and Ying Tang. 2023. Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges. 1, 1 (May 2023), 43 pages. https://doi.org/10.1145/nnnnnnn.nnnnnnn 1 INTRODUCTION Reinforcement Learning (RL) is extensively explored due to its tremendous potential in solving sequence decision tasks [88, 107, 129, 131, 168, 169, 197, 216, 218]. Kaelbling et al. pointed out in 1996 [76] that RL will be widely used in game playing and robotics. Mnih et al. [130] propose Deep Reinforcement Learning (DRL) to combine reinforcement learning with reasoning ability and Deep Learning (RL) with representative capacity, and the performance of the trained agent outperformed t"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'multi-agent reinforcement learning'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges', 'n': '10'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing] (2018) : Optimizing market making using multi-agent reinforcement learning ; Patel, Yagna [cité 3 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/bao2019fairness] (2019) : Fairness in multi-agent reinforcement learning for stock trading ; Bao, Wenhang [cité 2 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/kapoor2018multi] (2018) : Multi-agent reinforcement learning: A report on challenges and approaches ; Kapoor, Sanyam [cité 1 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maac] (2019) : Actor-Attention-Critic for Multi-Agent Reinforcement Learning ; Iqbal, Shariq and Sha, Fei [cité 2 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/hu2022sparse] (2022) : Sparse adversarial attack in multi-agent reinforcement learning ; Hu, Yizheng and Zhang, Zhihua [cité 1 fois]\n\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn] (2015) : Human-level control through deep reinforcement learning ; Mnih, Volodymyr and Kavukcuoglu, Koray and Silver, David and Rusu, Andrei A and  [cité 26 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg] (2017) : Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments ; Lowe, Ryan and WU, YI and Tamar, Aviv and Harb, Jean and Pieter Abbeel, OpenAI a [cité 14 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo] (2017) : Proximal policy optimization algorithms ; Schulman, John and Wolski, Filip and Dhariwal, Prafulla and Radford, Alec and Kl [cité 10 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ac] (1999) : Actor-Critic Algorithms ; Konda, Vijay and Tsitsiklis, John [cité 9 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ddpg] (2015) : Continuous control with deep reinforcement learning ; Lillicrap, Timothy P and Hunt, Jonathan J and Pritzel, Alexander and Heess, Nico [cité 6 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/9993797] (2022) : MARL Sim2real Transfer: Merging Physical Reality With Digital Virtuality in Metaverse ; Shi, Haoran and Liu, Guanjun and Zhang, Kaiwen and Zhou, Ziyuan and Wang, Jiacun [cité 5 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/10.1145/3383455.3422570] (2021) : Multi-Agent Reinforcement Learning in a Realistic Limit Order Book Market Simulation ; Karpe, Micha \" e l and Fang, Jin and Ma, Zhongyao and Wang, Chen [cité 4 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/trustRL] (2022) : Trustworthy reinforcement learning against intrinsic vulnerabilities: Robustness, safety, and generalizability ; Xu, Mengdi and Liu, Zuxin and Huang, Peide and Ding, Wenhao and Cen, Zhepeng and [cité 4 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/doubleq] (2016) : Deep reinforcement learning with double q-learning ; Van Hasselt, Hado and Guez, Arthur and Silver, David [cité 4 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_an"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'multi-agent reinforcement learning survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges', 'source': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 pages\nA_survey_on_algebraic_dilatations : 33 pages\nA_survey_on_the_complexity_of_learning_quantum_states : 39 pages\nComplex_QA_and_language_models_hybrid_architectures_Survey : 47 pages\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 56 pages\nMacroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature : 109 pages\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 43 pages\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 5 pages\nSketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey : 9 pages\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 33]\nMulti-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges 33 [51] Xu HE, Bo An, Yanghua Li, Haikai Chen, Rundong Wang, Xinrun Wang, Runsheng Yu, Xin Li, and Zhirong Wang. 2020. Learning to Collaborate in Multi-Module Recommendation via Multi-Agent Reinforcement Learning without Communication. In Proceedings of the 14th ACM Conference on Recommender Systems (Virtual Event, Brazil) (RecSys ’20). Association for Computing Machinery, New York, NY, USA, 210–219. https://doi.org/10.1145/3383313.3412233 [52] Pablo Hernandez-Leal, Bilal Kartal, and Matthew E Taylor. 2018. Is multiagent deep reinforcement learning the answer or the question? A brief survey. learning 21 (2018), 22. [53] Alexandre Heuillet, Fabien Couthouis, and Natalia Díaz-Rodríguez. 2022. Collective eXplainable AI: Explaining Cooperative Strategies and Agent Contribution in Multiagent Reinforcement Learning With Shapley Values. IEEE Computational Intelligence Magazine 17, 1 (2022), 59–71.\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]\nMulti-Agent Reinforcement Learnin\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3]\nMulti-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges 3 Methods Single-agent Reinforcement Learning Multi-agent Reinforcement Learning Applications of Multi-agent Reinforcement Learning Smart Transportation Smart Education Smart Manufacturing Traffic light control Auto-driving Job shop scheduling Industrial robots Preventive maintenance Unmanned Aerial Vehicles Intelligent Information System Cluster control Environmental monitoring Collaborative transportation Natural language processing Programming generation Recommend system Network Security Intrusion detection Resource optimization Visionary Prospects of Multi-agent Reinforcement Learning Safe MARL Optimization Formal methods Robustness in MARL Test Train Generalization in MARL Multi-tasks transfer Sim2Real Others Learning with Ethical Constraint Privacy Fairness Transparency Challenges on Human-Compatible Multi-agent Reinforcement Learning Trustworthy Human-Machine Intercation\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]\nMulti-Agent Reinforcement Learning: Methods, Ap\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3]\nMulti-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges 3 Methods Single-agent Reinforcement Learning Multi-agent Reinforcement Learning Applications of Multi-agent Reinforcement Learning Smart Transportation Smart Education Smart Manufacturing Traffic light control Auto-driving Job shop scheduling Industrial robots Preventive maintenance Unmanned Aerial Vehicles Intelligent Information System Cluster control Environmental monitoring Collaborative transportation Natural language processing Programming generation Recommend system Network Security Intrusion detection Resource optimization Visionary Prospects of Multi-agent Reinforcement Learning Safe MARL Optimization Formal methods Robustness in MARL Test Train Generalization in MARL Multi-tasks transfer Sim2Real Others Learning with Ethical Constraint Privacy Fairness Transparency Challenges on Human-Compatible Multi-agent Reinforcement Learning Trustworthy Human-Machine Intercation\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]\nMulti-Agent Reinforcement Learning: Methods, Ap"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse**\n\n**Objet : Référence la plus citée dans la synthèse sur l'apprentissage par renforcement multi-agent et rôle qu'elle y joue**\n\nLa synthèse identifiée est l'article intitulé « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », rédigé par Ziyuan Zhou, Guanjun Liu (Tongji University, China) et Ying Tang (Rowan University, USA), publié en mai 2023 sur 43 pages [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. L'article vise à passer en revue les méthodes et applications de l'apprentissage par renforcement multi-agent (MARL) et à dégager les tendances de recherche et perspectives pour la prochaine décennie [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n\nParmi les références citées dans cette synthèse, la plus citée est celle identifiée par, intitulée « Human-level control through deep reinforcement learning », publiée en 2015 par Mnih, Volodymyr, Kavukcuoglu, Koray, Silver, David, Rusu, Andrei A et al., et citée 26 fois dans la synthèse [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn]. Cette référence est suivie de loin par (« Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments », Lowe, Ryan et al., 2017, cité 14 fois) et [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo] (« Proximal policy optimization algorithms », Schulman, John et al., 2017, cité 10 fois) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg].\n\nLe rôle de la référence [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn] dans la synthèse est celui de fondement théorique et méthodologique. En effet, l'introduction de la synthèse mentionne explicitement que Mnih et al. proposent le Deep Reinforcement Learning (DRL), combinant l'apprentissage par renforcement avec la capacité de raisonnement et le Deep Learning, et que les performances de l'agent entraîné surpassent les méthodes antérieures [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. La synthèse structure son propos autour des méthodes de MARL, allant du RL mono-agent vers le MARL, ce qui confirme que la référence [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn] sert de socle conceptuel sur lequel les méthodes multi-agent sont ensuite construites et comparées [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3]. Sa fréquence de citation très supérieure (26 occurrences) aux autres références confirme ce rôle central de référence fondatrice dans la synthèse.",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « **Objet : Référence la plus citée dans la synthèse sur l'apprentissage par renforcement multi-agent et rôle qu'elle y joue** »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « En effet, l'introduction de la synthèse mentionne explicitement que Mnih et al. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Sa fréquence de citation très supérieure (26 occurrences) aux autres références confirme ce rôle central de référence fondatrice dans la synthèse. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Cette référence est suivie de loin par (« Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments », Lowe, Ryan et al., 2017, cité 14 fois) et  (« Proximal policy optimization algorithms », Schulman, John et al., 2017, cité 10 fois). » [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo, réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg] : L'affirmation est une comparaison de citations entre les deux références, mais les textes sources ne contiennent aucune information établissant qu'une autre référence les précède ni qu'elles sont 'suivies de loin' par quoi que ce soit. Le classement implicite n'est pas explicitement contenu dans les données fournies."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« La synthèse structure son propos autour des méthodes de MARL, allant du RL mono-agent vers le MARL, ce qui confirme que la référence  sert de socle conceptuel sur lequel les méthodes multi-agent sont ensuite construites et comparées. » [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn, article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3] : Le texte source montre que la section 2 (Methods) commence par le RL mono-agent (2.1) avant d'aborder le MARL (2.2), mais rien dans les extraits ne confirme explicitement que la référence DQN sert de 'socle conceptuel' sur lequel les méthodes multi-agent sont construites et comparées ; cette affirmation est une interprétation raisonnable mais non explicitement contenue dans les textes."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo', 'n': '10'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn] (2015) : Human-level control through deep reinforcement learning ; Mnih, Volodymyr and Kavukcuoglu, Koray and Silver, David and Rusu, Andrei A and  [cité 26 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg] (2017) : Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments ; Lowe, Ryan and WU, YI and Tamar, Aviv and Harb, Jean and Pieter Abbeel, OpenAI a [cité 14 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo] (2017) : Proximal policy optimization algorithms ; Schulman, John and Wolski, Filip and Dhariwal, Prafulla and Radford, Alec and Kl [cité 10 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ac] (1999) : Actor-Critic Algorithms ; Konda, Vijay and Tsitsiklis, John [cité 9 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ddpg] (2015) : Continuous control with deep reinforcement learning ; Lillicrap, Timothy P and Hunt, Jonathan J and Pritzel, Alexander and Heess, Nico [cité 6 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/9993797] (2022) : MARL Sim2real Transfer: Merging Physical Reality With Digital Virtuality in Metaverse ; Shi, Haoran and Liu, Guanjun and Zhang, Kaiwen and Zhou, Ziyuan and Wang, Jiacun [cité 5 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/10.1145/3383455.3422570] (2021) : Multi-Agent Reinforcement Learning in a Realistic Limit Order Book Market Simulation ; Karpe, Micha \" e l and Fang, Jin and Ma, Zhongyao and Wang, Chen [cité 4 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/trustRL] (2022) : Trustworthy reinforcement learning against intrinsic vulnerabilities: Robustness, safety, and generalizability ; Xu, Mengdi and Liu, Zuxin and Huang, Peide and Ding, Wenhao and Cen, Zhepeng and [cité 4 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/doubleq] (2016) : Deep reinforcement learning with double q-learning ; Van Hasselt, Hado and Guez, Arthur and Silver, David [cité 4 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/REINFORCE] (1992) : Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning ; Williams, Ronald J. [cité 4 fois]"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "aucun outil appelé",
+   "detail": "Je ne peux pas vérifier cette affirmation avec les outils disponibles, car ils ne permettent pas de compter les citations dans le corps du texte. Voici ce que j'ai pu constater :\n\n**Vérification effectuée :**\n- L'article « Multi-Agent Reinforcement Learning Methods Applications Visionary Prospects and Challenges » existe bien dans le corpus\n- L'article « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » (Lowe, Ryan et al., 2017) est présent dans le corpus\n- L'article « Proximal policy optimization algorithms » (Schulman, John et al., 2017) est présent dans le corpus\n\n**Problème :** Les outils disponibles (search_references, most_cited, reference_stats) permettent d'identifier les références citées dans la bibliographie, mais pas de compter le nombre de citations dans le corps du texte. Je ne peux donc pas vérifier les nombres \"cité 14 fois\" et \"cité 10 fois\".\n\n**Recommandation :** Pour vérifier ces nombres de citations, il faudrait consulter directement le texte de l'article « Multi-Agent Reinforcement Learning Methods Applications Visionary Prospects and Challenges » et compter manuellement les occurrences de chaque référence.\n\n**Conclusion :** Je ne peux pas confirmer ni infirmer l'affirmation avec les outils actuels."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse**\n\nLa synthèse identifiée est l'article intitulé « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », rédigé par Ziyuan Zhou et Guanjun Liu (Tongji University, China) et Ying Tang (Rowan University, USA), publié en mai 2023 sur 43 pages [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. L'article vise à passer en revue les méthodes et applications du MARL et à dégager les tendances de recherche et perspectives pour la prochaine décennie [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n\nParmi les références citées dans cette synthèse, la plus citée est celle identifiée par, intitulée « Human-level control through deep reinforcement learning », publiée en 2015 par Mnih, Volodymyr, Kavukcuoglu, Koray, Silver, David, Rusu, Andrei A et al., et citée 26 fois dans la synthèse [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn]. Les références suivantes les plus citées sont « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » de Lowe, Ryan et al. (2017), citée 14 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg], et « Proximal policy optimization algorithms » de Schulman, John et al. (2017), citée 10 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo].\n\nLe rôle de la référence [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn] dans la synthèse est celui de fondement théorique et méthodologique [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. L'introduction de la synthèse mentionne que Mnih et al. proposent le Deep Reinforcement Learning (DRL), combinant l'apprentissage par renforcement avec la capacité de raisonnement et le Deep Learning, et que les performances de l'agent entraîné surpassent les méthodes antérieures [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. La synthèse structure sa section « Methods » autour d'abord du RL mono-agent puis du MARL [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3].",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 216,
+   "new_tokens": 190,
+   "seconds": 1.4983017444610596
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 552,
+   "new_tokens": 28,
+   "seconds": 0.5766849517822266
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 537,
+   "new_tokens": 70,
+   "seconds": 0.8874201774597168
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 523,
+   "new_tokens": 30,
+   "seconds": 1.1182763576507568
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 920,
+   "new_tokens": 59,
+   "seconds": 0.8553614616394043
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1994,
+   "new_tokens": 72,
+   "seconds": 1.129669427871704
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1831,
+   "new_tokens": 57,
+   "seconds": 1.1859920024871826
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3178,
+   "new_tokens": 44,
+   "seconds": 0.9231853485107422
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2864,
+   "new_tokens": 414,
+   "seconds": 4.6195807456970215
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3998,
+   "new_tokens": 65,
+   "seconds": 1.4485540390014648
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1780,
+   "new_tokens": 856,
+   "seconds": 9.515598773956299
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 3691,
+   "new_tokens": 761,
+   "seconds": 3.7436575889587402
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1107,
+   "new_tokens": 53,
+   "seconds": 1.0420327186584473
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1076,
+   "new_tokens": 41,
+   "seconds": 1.4317221641540527
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 251,
+   "new_tokens": 45,
+   "seconds": 0.6318497657775879
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 321,
+   "new_tokens": 78,
+   "seconds": 4.1404900550842285
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 192,
+   "new_tokens": 84,
+   "seconds": 1.7545509338378906
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1082,
+   "new_tokens": 56,
+   "seconds": 2.1192328929901123
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 859,
+   "new_tokens": 102,
+   "seconds": 2.4539976119995117
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 613,
+   "new_tokens": 103,
+   "seconds": 1.4900100231170654
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 614,
+   "new_tokens": 280,
+   "seconds": 1.9003336429595947
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1475,
+   "new_tokens": 452,
+   "seconds": 3.424138307571411
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 5836,
+   "new_tokens": 637,
+   "seconds": 4.716366767883301
+  }
+ ]
+}

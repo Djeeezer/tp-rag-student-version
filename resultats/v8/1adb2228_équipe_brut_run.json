@@ -1,0 +1,338 @@
+{
+ "question": "Le corpus contient-il un brevet fondé sur l'apprentissage par renforcement, la technique étudiée par la synthèse multi-agent ? Quels défis cette synthèse met-elle en avant ?",
+ "note": "**Note de synthèse**\n\n**Existence d'un brevet fondé sur l'apprentissage par renforcement dans le corpus**\n\nLe corpus ne contient aucun brevet européen dont le titre ou le résumé mentionne explicitement l'« apprentissage par renforcement » ou le « reinforcement learning » [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Les brevets européens listés dans le corpus portent sur des domaines variés tels que la reconnaissance de caractères, la régénération de catalyseurs ou la mesure de pression atriale, sans lien identifié avec l'apprentissage par renforcement [brevet:EP0604687]. Parmi les 270 références de la synthèse multi-agent, dont 266 citées dans le texte, aucune n'est identifiée comme un brevet dans les données disponibles [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn].\n\n**Défis mis en avant par la synthèse multi-agent sur l'apprentissage par renforcement**\n\nLa synthèse identifie trois défis fondamentaux de l'apprentissage par renforcement multi-agent (MARL) : la scalabilité, la non-stationnarité et la fiabilité (trustworthiness) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. En ce qui concerne la fiabilité, quatre aspects sont examinés : la sécurité, la robustesse, la généralisation et l'apprentissage sous contraintes éthiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. Les recherches sur le MARL fiable restent à un stade préliminaire malgré l'augmentation du nombre d'agents qui accroît la difficulté de cette recherche [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2].\n\nLa synthèse met également en exergue des défis spécifiques liés à l'intégration du facteur humain dans les systèmes cyber-physiques humains (HCPS) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. Quatre défis sont alors formulés pour l'interaction homme-machine : le caractère non-markovien dû à l'intervention humaine, la diversité des comportements humains, l'hétérogénéité complexe et la scalabilité multi-humains et multi-machines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. La non-stationnarité, définie comme les changements dynamiques de l'environnement ou du comportement des agents au fil du temps, constitue un problème central lorsque des humains interviennent dans le système [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. Les auteurs estiment par ailleurs que le MARL fiable deviendra un sujet de recherche majeur au cours de la prochaine décennie [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].",
+ "consulted": [
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "brevet:EP0600877",
+  "brevet:EP0604687",
+  "brevet:EP0605418",
+  "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Identifie la synthèse multi-agent qui étudie l'apprentissage par renforcement (reinforcement learning). Décris les défis et problèmes majeurs que cette synthèse met en avant dans le domaine de l'apprentissage par renforcement multi-agent."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Cherche dans le corpus les brevets européens dont le titre ou le résumé mentionne explicitement le 'reinforcement learning' ou l'apprentissage par renforcement. Pour chaque brevet trouvé, indique son titre, son numéro et un résumé de son contenu."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Cherche dans le corpus les brevets européens liés aux systèmes multi-agents combinés à des techniques d'apprentissage automatique ou d'intelligence artificielle. Indique s'il existe un lien entre ces brevets et l'apprentissage par renforcement."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Parmi les références citées dans la synthèse multi-agent sur l'apprentissage par renforcement, identifie celles qui sont des brevets (patents). Liste les auteurs, titres et informations disponibles sur ces références de type brevet."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'multi-agent reinforcement learning survey challenges'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'reinforcement learning multi-agent systems review'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]\nMulti-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges 29 5 CHALLENGES ON HUMAN-COMPATIBLE MULTI-AGENT REINFORCEMENT LEARNING The Human-Cyber-Physical System (HCPS) is developed based on the Cyber-Physical System (CPS) and integrates computer science, automatic technology, communication science, etc [9, 115]. The applications of MARL summarized in Section 3 of this paper are typical of HCPS. Humans are seen as an essential component of HCPS. Therefore, the design of MARL algorithms needs to take into account the human factor. In addition to the challenges of scalability and non-stationary, MARL in HCPS faces many additional challenges due to the interactions between humans, physical systems, and computer systems. 5.1 Non-stationarity due to Human Intervention Non-stationarity refers to the dynamic changes in the environment or the behavior of agents over time. The existing MARL is based on SG, where the number of agents remains constant during\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]\nalso increases, which increases the difficulty of researching trustworthy MARL. Currently, there is a portion of research on trustworthy MARL, but it is still in the early stages. To promote the development of this field, we conduct a comprehensive investigation of trustworthy multi-agent reinforcement learning from four aspects, including safety, robustness, generalization, and learning with ethical constraints. By integrating human aspects, it is necessary to take into consideration not just agent collaboration but also the interaction between intelligent physical information systems and human civilization. In relation to MARL for human-machine interaction, we present four challenges: nonMarkovian due to human intervention, diversity of human behavior, complex heterogeneity, and scalability of multi-human and multi-machines. The difference between this paper and other related reviews are listed in Table 1. The outline of this paper is shown in Fig. 1. The rest of this survey is\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 3]\ntransfer Sim2Real Others Learning with Ethical Constraint Privacy Fairness Transparency Challenges on Human-Compatible Multi-agent Reinforcement Learning Trustworthy Human-Machine \n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]\nMulti-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges ZIYUAN ZHOU and GUANJUN LIU∗, Tongji University, China YING TANG, Rowan University, USA Multi-agent reinforcement learning (MARL) is a widely used Artificial Intelligence (AI) technique. However, current studies and applications need to address its scalability, non-stationarity, and trustworthiness. This paper aims to review methods and applications and point out research trends and visionary prospects for the next decade. First, this paper summarizes the basic methods and application scenarios of MARL. Second, this paper outlines the corresponding research methods and their limitations on safety, robustness, generalization, and ethical constraints that need to be addressed in the practical applications of MARL. In particular, we believe that trustworthy MARL will become a hot research topic in the next decade. In addition, we suggest that considering human interaction is essential for the\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 32]\n2021. Multi-agent constrained policy optimisation. arXiv preprint arXiv:2110.02793 (2021). [39] Shangding Gu, Long Yang, Yali Du, Guang Chen, Florian Walter, Jun Wang, Yaodong Yang, and Alois Knoll. 2022. A review of safe reinforcement learning: Methods, theory and applications. arXiv preprint arXiv:2205.10330 (2022). [40] Tao Gui, Peng Liu, Qi Zhang, Liang Zhu, Minlong Peng, Yunhua Zhou, and Xuanjing Huang. 2019. Mention Recommendation in Twitter with Cooperative Multi-Agent Reinforcement Learning (SIGIR’19). Association for Computing Machinery, New York, NY, USA, 535–544. https://doi.org/10.1145/3331184.3331237 [41] Jun Guo, Yonghong Chen, Yihang Hao, Zixin Yin, Yin Yu, and Simin Li. 2022. Towards Comprehensive Testing on the Robustness of Cooperative Multi-Agent Reinforcement Learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops. 115–122. [42] Junfeng Guo, Ang Li, and Cong Liu. 2022. Backdoor detection in reinforcement\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 23]\nMulti-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges 23 attacks. The framework generates adversarial attacks on agent observations to help"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reinforcement learning'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "[brevet:EP0604687]\nA method for deriving character features in a character recognition system for recognising characters, such as letters and digits, the method comprising a step of deriving for each point of a plurality of points in an image plane of image points including a pattern of a character to be recognised feature data indicative of the distance to a nearest boundary point of the pattern, wherein the plurality of points includes a set ( R = {R i /i-1,--,N} ) of preselected points (R i ), called reference points, and the method includes a further step of deriving, for each reference point, further feature data (H(R i )) indicative of the direction of the boundary in its corresponding nearest boundary point.\n\n[brevet:EP0604687]\ncalled reference points, in an image plane of said recorded image pattern, feature data indicative of the distance to a nearest boundary point of the pattern, and feature data indicative of the direction of the boundary in its corresponding nearest boundary point.\n\n[brevet:EP0600877]\nA method as claimed in any preceding claim, wherein the expression of the ribozyme is under the control of a lac operator.\n\n[brevet:EP0600877]\nA method as claimed in any of claims 2 to 12, wherein bacterial cells are provided which express a messenger RNA which contains a cleavage site in a hairpin loop of ermC leader messenger RNA, cleavage of --> this site by a ribozyme causes a change in structure of the ermC messenger RNA and frees a ribosome binding site to allow synthesis of methylase, which in sufficient quantity causes the cell to survive in preselected culture media containing macrolide-lincosamide-streptogramin B (MLS) antibiotic.\n\n- [brevet:EP0610186] (2000-03-29) : A PROCESS FOR REGENERATING SPENT FLUIDIZED CATALYTIC CRACKING CATALYST [5 revendications]\n- [brevet:EP0615422] (2000-01-19) : APPARATUS FOR THE MEASUREMENT OF ATRIAL PRESSURE [13 revendications]\n- [brevet:EP0605418] (2000-07-05) : ATMS/POS BASED ELECTRONIC MAIL SYSTEM [19 revendications]\n- [brevet:EP0608223] (2000-03-08) : BANDAGE [8 revendications]\n- [brevet:EP0674732] (2000-08-16) : COMPOSITE BLOCK AND PROCESS FOR MANUFACTURING [13 revendications]\n- [brevet:EP0632031] (2000-05-03) : CONDENSED BENZOXA RING COMPOUND, PRODUCTION THEREOF, AND PHARMACEUTICAL COMPOSITION CONTAINING THE SAME [17 revendications]\n- [brevet:EP0600858] (2000-05-17) : CONDOM FOR ORAL-GENITAL USE [9 revendications]\n- [brevet:EP0619020] (2000-11-08) : DETERMINATION OF TRICYCLIC ANTIDEPRESSANT DRUGS IN THE PRESENCE OF INTERFERING SUBSTANCES [30 revendications]\n- [brevet:EP0612463] (2000-05-24) : DEVICE FOR FORMATION OF A FILM ON THE WALLS OF HOLES IN PRINTED CIRCUIT BOARDS [8 revendications]\n- [brevet:EP0639149] (2000-03-29) : DISPENSING APPARATUS UTILIZING A PRESSURE GENERATOR [6 revendications]\n- [brevet:EP0614422] (2000-03-22) : DUAL PISTON STRUT [14 revendications]\n- [brevet:EP0611955] (2000-01-12) : Device for the examination of flow motion inside cylindrical components [9 revendications]\n- [brevet:EP0600143] (2000-01-19) : Electromagnetic radiation monitor [23 revendications]\n- [brevet:EP0600893] (2000-03-22) : GENE EXPRESSION IN BACILLI [11 revendications]\n- [brevet:EP0619773] (2000-03-15) : METHOD AND DEVICE FOR MANUFACTURING CONSTRUCTION BLOCKS FROM A HYDRAULIC BINDER SUCH AS PLASTER, AN INERT FILLER SUCH AS SAND, AND WATER [15 revendications]\n- [brevet:EP0693879] (2000-07-19) : MICROWAVE TURNTABLE CONVECTION HEATER [0 revendications]\n- [brevet:EP0604687] (2000-04-19) : Method for deriving character features in a character recognition system [8 revendications]\n- [brevet:EP0612246] (2000-08-30) : PHARMACEUTICAL COMPOSITIONS OF GALLIUM COMPLEXES OF 3-HYDROXY-4-PYRONES [40 revendications]\n- [brevet:EP0605422] (2000-03-08) : SAFETY SYRINGE ASSEMBLY WITH RADIALLY DEFORMABLE BODY [6 revendications]\n- [brevet:EP0600877] (2000-01-26) : SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA [26 revendications]\n- [brevet:EP0668908] (2000-05-03) : SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE [19 revendications]\n- [brevet:EP0644972] (2000-08-16) : SYSTEM FOR FIXING JUXTAPOSED AND PARALLEL SLA"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'multi-agent system machine learning artificial intelligence'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- [brevet:EP0610186] (2000-03-29) : A PROCESS FOR REGENERATING SPENT FLUIDIZED CATALYTIC CRACKING CATALYST [5 revendications]\n- [brevet:EP0615422] (2000-01-19) : APPARATUS FOR THE MEASUREMENT OF ATRIAL PRESSURE [13 revendications]\n- [brevet:EP0605418] (2000-07-05) : ATMS/POS BASED ELECTRONIC MAIL SYSTEM [19 revendications]\n- [brevet:EP0608223] (2000-03-08) : BANDAGE [8 revendications]\n- [brevet:EP0674732] (2000-08-16) : COMPOSITE BLOCK AND PROCESS FOR MANUFACTURING [13 revendications]\n- [brevet:EP0632031] (2000-05-03) : CONDENSED BENZOXA RING COMPOUND, PRODUCTION THEREOF, AND PHARMACEUTICAL COMPOSITION CONTAINING THE SAME [17 revendications]\n- [brevet:EP0600858] (2000-05-17) : CONDOM FOR ORAL-GENITAL USE [9 revendications]\n- [brevet:EP0619020] (2000-11-08) : DETERMINATION OF TRICYCLIC ANTIDEPRESSANT DRUGS IN THE PRESENCE OF INTERFERING SUBSTANCES [30 revendications]\n- [brevet:EP0612463] (2000-05-24) : DEVICE FOR FORMATION OF A FILM ON THE WALLS OF HOLES IN PRINTED CIRCUIT BOARDS [8 revendications]\n- [brevet:EP0639149] (2000-03-29) : DISPENSING APPARATUS UTILIZING A PRESSURE GENERATOR [6 revendications]\n- [brevet:EP0614422] (2000-03-22) : DUAL PISTON STRUT [14 revendications]\n- [brevet:EP0611955] (2000-01-12) : Device for the examination of flow motion inside cylindrical components [9 revendications]\n- [brevet:EP0600143] (2000-01-19) : Electromagnetic radiation monitor [23 revendications]\n- [brevet:EP0600893] (2000-03-22) : GENE EXPRESSION IN BACILLI [11 revendications]\n- [brevet:EP0619773] (2000-03-15) : METHOD AND DEVICE FOR MANUFACTURING CONSTRUCTION BLOCKS FROM A HYDRAULIC BINDER SUCH AS PLASTER, AN INERT FILLER SUCH AS SAND, AND WATER [15 revendications]\n- [brevet:EP0693879] (2000-07-19) : MICROWAVE TURNTABLE CONVECTION HEATER [0 revendications]\n- [brevet:EP0604687] (2000-04-19) : Method for deriving character features in a character recognition system [8 revendications]\n- [brevet:EP0612246] (2000-08-30) : PHARMACEUTICAL COMPOSITIONS OF GALLIUM COMPLEXES OF 3-HYDROXY-4-PYRONES [40 revendications]\n- [brevet:EP0605422] (2000-03-08) : SAFETY SYRINGE ASSEMBLY WITH RADIALLY DEFORMABLE BODY [6 revendications]\n- [brevet:EP0600877] (2000-01-26) : SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA [26 revendications]\n- [brevet:EP0668908] (2000-05-03) : SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE [19 revendications]\n- [brevet:EP0644972] (2000-08-16) : SYSTEM FOR FIXING JUXTAPOSED AND PARALLEL SLA\n\n[brevet:EP0604687]\nCharacter recognition system for recognising characters such as letters and digits, which system comprises: - means for recording an image pattern of a character to be recognised on the surface of a carrier, - feature derivation means for deriving feature data for a number of character features of the character to be recognised from said recorded image pattern, - checking means (101) for checking the derived feature data against results obtained previously on a set of known characters, and --> for outputting checking results, - deciding means (102), for deciding, on the basis of the checking results, which known character the character to be recognised is recognised as, wherein the feature derivation means (FD) include deriving means for deriving, for each point of a set of preselected points, called reference points, in an image plane of said recorded image pattern, feature data indicative of the distance to a nearest boundary point of the pattern, and feature data indicative of the\n\n[brevet:EP0605418]\nthe number of separate ATM/POS systems 12 capable of accessing the store and forward message switch 52. Though each major component of the electronic mail system 10 is illustrated in the present embodiment as being in communication with a separate processor to perform the necessary system functions, normal computer capabilities allow a single processor to provide all, or any subset, of the functions described above for the electronic mail system 10. For example, the ATM institution processor 18 alone could provide the functions described for it together with the functions for the clearing house network processor 44, for the user's financial institution processor 46, and for the store and forward message switch 52 including interaction with multiple external E-Mail networks. In such a unified electronic mail system 10, the relationships among the various functions remain the same. However, such a unified electronic mail system 10 omits the data communication networks 42, 62 and 64.\n\n[brevet:EP0604687]\nand puts the filtered contour description thus obtained into a third memory M3. Stored in a fourth memory M4 is a list with coordinate data of the reference points R i of the set RP. The process FD carries out the feature derivation for all the reference --> points from the list in the fourth memory M4 on the filtered contour description present in the third memory, and outputs the feature vector V thus found. The feature vector V is subseque"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'multi-agent reinforcement learning'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'patent'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges', 'n': '100'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "reference_stats({'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing] (2018) : Optimizing market making using multi-agent reinforcement learning ; Patel, Yagna [cité 3 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/bao2019fairness] (2019) : Fairness in multi-agent reinforcement learning for stock trading ; Bao, Wenhang [cité 2 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/kapoor2018multi] (2018) : Multi-agent reinforcement learning: A report on challenges and approaches ; Kapoor, Sanyam [cité 1 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maac] (2019) : Actor-Attention-Critic for Multi-Agent Reinforcement Learning ; Iqbal, Shariq and Sha, Fei [cité 2 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/hu2022sparse] (2022) : Sparse adversarial attack in multi-agent reinforcement learning ; Hu, Yizheng and Zhang, Zhihua [cité 1 fois]\n\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/niBuildLinksProblems2020] (2020) : Build Links Between Problems and Solutions in the Patent ; Ni, Xin and Samet, Ahmed and Cavallucci, Denis [cité 0 fois]\n\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn] (2015) : Human-level control through deep reinforcement learning ; Mnih, Volodymyr and Kavukcuoglu, Koray and Silver, David and Rusu, Andrei A and  [cité 26 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg] (2017) : Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments ; Lowe, Ryan and WU, YI and Tamar, Aviv and Harb, Jean and Pieter Abbeel, OpenAI a [cité 14 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo] (2017) : Proximal policy optimization algorithms ; Schulman, John and Wolski, Filip and Dhariwal, Prafulla and Radford, Alec and Kl [cité 10 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ac] (1999) : Actor-Critic Algorithms ; Konda, Vijay and Tsitsiklis, John [cité 9 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ddpg] (2015) : Continuous control with deep reinforcement learning ; Lillicrap, Timothy P and Hunt, Jonathan J and Pritzel, Alexander and Heess, Nico [cité 6 foi\n\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 270 références, dont 266 citées dans le texte. Années : 1992-2023, médiane 2021."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse**\n\n**Existence d'un brevet fondé sur l'apprentissage par renforcement dans le corpus**\n\nLe corpus ne contient aucun brevet européen dont le titre ou le résumé mentionne explicitement l'« apprentissage par renforcement » ou le « reinforcement learning » [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Aucun des brevets listés dans le corpus ne présente de lien identifié avec cette technique, et aucun brevet n'est cité parmi les références bibliographiques de la synthèse multi-agent [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing]. La synthèse compte 270 références, mais aucune d'entre elles n'est classée comme un brevet dans les données disponibles [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn]. Par conséquent, le corpus ne permet pas d'établir de connexion entre les brevets européens et l'apprentissage par renforcement multi-agent.\n\n**Défis mis en avant par la synthèse multi-agent sur l'apprentissage par renforcement**\n\nLa synthèse identifie trois défis fondamentaux de l'apprentissage par renforcement multi-agent (MARL) : la scalabilité, la non-stationnarité et la fiabilité (trustworthiness) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. En ce qui concerne la fiabilité, quatre aspects sont examinés : la sécurité, la robustesse, la généralisation et l'apprentissage sous contraintes éthiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. Les recherches sur le MARL fiable restent à un stade préliminaire malgré l'augmentation du nombre d'agents qui accroît la difficulté de cette recherche [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2].\n\nLa synthèse met également en exergue des défis spécifiques liés à l'intégration du facteur humain dans les systèmes cyber-physiques humains (HCPS) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. Quatre défis sont alors formulés pour l'interaction homme-machine : le caractère non-markovien dû à l'intervention humaine, la diversité des comportements humains, l'hétérogénéité complexe et la scalabilité multi-humains et multi-machines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. La non-stationnarité, définie comme les changements dynamiques de l'environnement ou du comportement des agents au fil du temps, constitue un problème central lorsque des humains interviennent dans le système [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. Les auteurs estiment par ailleurs que le MARL fiable deviendra un sujet de recherche majeur au cours de la prochaine décennie [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "brevet:EP0600877",
+    "brevet:EP0604687",
+    "brevet:EP0605418",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « **Existence d'un brevet fondé sur l'apprentissage par renforcement dans le corpus** »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Par conséquent, le corpus ne permet pas d'établir de connexion entre les brevets européens et l'apprentissage par renforcement multi-agent. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « **Défis mis en avant par la synthèse multi-agent sur l'apprentissage par renforcement** »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Aucun des brevets listés dans le corpus ne présente de lien identifié avec cette technique, et aucun brevet n'est cité parmi les références bibliographiques de la synthèse multi-agent. » [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing] : Le texte source ne mentionne que le travail de Patel (2018) sur le market making par apprentissage renforcé multi-agent ; il ne contient aucune information sur des brevets, leur lien ou leur absence de citation dans la synthèse, rendant l'affirmation non vérifiable à partir de ce texte."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« La synthèse compte 270 références, mais aucune d'entre elles n'est classée comme un brevet dans les données disponibles. » [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn] : Le texte source ne mentionne qu'un seul article (DQN, 2015) et ne fournit aucune information sur un total de 270 références ni sur leur classification (brevet ou autre)."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "aucun outil appelé",
+   "detail": "Je ne peux pas confirmer cette affirmation car les outils à ma disposition sont conçus pour analyser les références bibliographiques (articles, auteurs, statistiques) et non pour identifier ou vérifier la présence de brevets dans le corpus.\n\nD'après les informations disponibles concernant l'article **Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing** :\n*   Cet article possède une bibliographie riche en références académiques [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing].\n*   Les références les plus citées incluent des travaux fondateurs comme *Watkins & Dayan* (1992) ou *Littman* (1994) [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing/most_cited].\n\nCependant, je n'ai aucune visibilité sur les **brevets** listés dans le corpus ni sur leur lien éventuel avec la technique décrite dans la synthèse. Par conséquent, l'affirmation selon laquelle « aucun brevet n'est cité » ou qu'il n'y a « aucun lien identifié » ne peut être vérifiée avec les outils actuels."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "reference_stats({'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'patent', 'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 270 références, dont 266 citées dans le texte. Années : 1992-2023, médiane 2021."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse**\n\n**Existence d'un brevet fondé sur l'apprentissage par renforcement dans le corpus**\n\nLe corpus ne contient aucun brevet européen dont le titre ou le résumé mentionne explicitement l'« apprentissage par renforcement » ou le « reinforcement learning » [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Les brevets européens listés dans le corpus portent sur des domaines variés tels que la reconnaissance de caractères, la régénération de catalyseurs ou la mesure de pression atriale, sans lien identifié avec l'apprentissage par renforcement [brevet:EP0604687]. Parmi les 270 références de la synthèse multi-agent, dont 266 citées dans le texte, aucune n'est identifiée comme un brevet dans les données disponibles [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn].\n\n**Défis mis en avant par la synthèse multi-agent sur l'apprentissage par renforcement**\n\nLa synthèse identifie trois défis fondamentaux de l'apprentissage par renforcement multi-agent (MARL) : la scalabilité, la non-stationnarité et la fiabilité (trustworthiness) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. En ce qui concerne la fiabilité, quatre aspects sont examinés : la sécurité, la robustesse, la généralisation et l'apprentissage sous contraintes éthiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. Les recherches sur le MARL fiable restent à un stade préliminaire malgré l'augmentation du nombre d'agents qui accroît la difficulté de cette recherche [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2].\n\nLa synthèse met également en exergue des défis spécifiques liés à l'intégration du facteur humain dans les systèmes cyber-physiques humains (HCPS) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. Quatre défis sont alors formulés pour l'interaction homme-machine : le caractère non-markovien dû à l'intervention humaine, la diversité des comportements humains, l'hétérogénéité complexe et la scalabilité multi-humains et multi-machines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2]. La non-stationnarité, définie comme les changements dynamiques de l'environnement ou du comportement des agents au fil du temps, constitue un problème central lorsque des humains interviennent dans le système [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. Les auteurs estiment par ailleurs que le MARL fiable deviendra un sujet de recherche majeur au cours de la prochaine décennie [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "brevet:EP0600877",
+    "brevet:EP0604687",
+    "brevet:EP0605418",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 220,
+   "new_tokens": 262,
+   "seconds": 1.4566879272460938
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 579,
+   "new_tokens": 79,
+   "seconds": 0.6890790462493896
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 548,
+   "new_tokens": 75,
+   "seconds": 0.8668227195739746
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 579,
+   "new_tokens": 28,
+   "seconds": 0.8833410739898682
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 536,
+   "new_tokens": 60,
+   "seconds": 1.2128443717956543
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 997,
+   "new_tokens": 54,
+   "seconds": 0.8281693458557129
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1032,
+   "new_tokens": 105,
+   "seconds": 1.7436974048614502
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2259,
+   "new_tokens": 440,
+   "seconds": 2.0468688011169434
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2764,
+   "new_tokens": 797,
+   "seconds": 4.856728792190552
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2707,
+   "new_tokens": 860,
+   "seconds": 3.078979015350342
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2559,
+   "new_tokens": 522,
+   "seconds": 3.8799140453338623
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 5506,
+   "new_tokens": 726,
+   "seconds": 3.5922434329986572
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1067,
+   "new_tokens": 59,
+   "seconds": 0.9884681701660156
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 190,
+   "new_tokens": 78,
+   "seconds": 0.6826915740966797
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 199,
+   "new_tokens": 57,
+   "seconds": 1.5274395942687988
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1077,
+   "new_tokens": 64,
+   "seconds": 0.7537705898284912
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 778,
+   "new_tokens": 51,
+   "seconds": 0.643113374710083
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 776,
+   "new_tokens": 79,
+   "seconds": 2.2077744007110596
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 840,
+   "new_tokens": 86,
+   "seconds": 1.0890417098999023
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 797,
+   "new_tokens": 64,
+   "seconds": 1.9686341285705566
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 851,
+   "new_tokens": 72,
+   "seconds": 0.9486069679260254
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1061,
+   "new_tokens": 46,
+   "seconds": 0.5447380542755127
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 570,
+   "new_tokens": 150,
+   "seconds": 1.066481590270996
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 585,
+   "new_tokens": 288,
+   "seconds": 1.75504732131958
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 774,
+   "new_tokens": 241,
+   "seconds": 3.9452922344207764
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 6738,
+   "new_tokens": 701,
+   "seconds": 2.662024736404419
+  }
+ ]
+}

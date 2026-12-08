@@ -1,0 +1,31 @@
+{
+ "note": "Je ne peux pas identifier la référence la plus citée dans la synthèse sur la pression artérielle, car les extraits fournis ne contiennent pas la liste des références ni les informations permettant d'identifier celle qui est citée le plus souvent [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\nLa méthode présentée comme étalon-or est la méthode auscultatoire, qui « remains the gold standard for validating novel BP measurement methods » [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\nLe brevet EP0615422 utilise le principe oscillométrique pour déterminer la pression moyenne de l'oreillette gauche « in accordance with the oscillometric principle » [brevet:EP0615422].",
+ "facts": {
+  "La référence la plus citée est Kumar et al., Past, present and future of blood pressure measuring instruments and their calibration": false,
+  "La méthode auscultatoire est l'étalon-or pour valider les nouvelles méthodes": true,
+  "La méthode oscillométrique est la technologie la plus répandue des tensiomètres automatiques": false,
+  "Le brevet EP0615422 utilise le principe oscillométrique": true,
+  "Le brevet EP0615422 mesure la pression auriculaire gauche avec un ballonnet placé dans l'œsophage": true
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "Je ne peux pas identifier la référence la plus citée dans la synthèse sur la pression artérielle, car les extraits fournis ne contiennent pas la liste des références ni les informations permettant d'identifier celle qui est citée le plus souvent.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte source contient des citations entre crochets (ex. [24], [27], [22], [28], [29], [30], [31], [32], [33], [34], [35]) mais ne fournit pas la liste complète des références ni le décompte des citations, donc il ne permet pas d'identifier la référence la plus citée."
+  },
+  {
+   "phrase": "La méthode présentée comme étalon-or est la méthode auscultatoire, qui « remains the gold standard for validating novel BP measurement methods ».",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique explicitement que la méthode auscultatoire \"remains the gold standard for validating novel BP measurement methods\"."
+  },
+  {
+   "phrase": "Le brevet EP0615422 utilise le principe oscillométrique pour déterminer la pression moyenne de l'oreillette gauche « in accordance with the oscillometric principle ».",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement que la pression moyenne de l'oreillette gauche est déterminée « in accordance with the oscillometric principle » et décrit le principe oscillométrique appliqué à la pression du ballon."
+  }
+ ]
+}

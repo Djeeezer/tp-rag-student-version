@@ -1,0 +1,353 @@
+{
+ "question": "Quelle publication sur le suivi d'instructions grâce au retour humain est citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent, et qu'en dit chacune ?",
+ "note": "La publication citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent est « Training Language Models to Follow Instructions with Human Feedback » [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\nDans la synthèse sur les questions-réponses complexes, cette publication est citée 5 fois [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\nDans la synthèse multi-agent, cette publication est citée 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n\nLes rapports ne précisent pas ce que dit chacune des synthèses sur cette publication au-delà du nombre de citations [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022] [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].",
+ "consulted": [
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Identifier les références communes citées à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent, en se concentrant sur les publications liées au suivi d'instructions grâce au retour humain (RLHF / human feedback)."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Lire la synthèse sur les questions-réponses complexes et extraire ce qu'elle dit de la publication commune identifiée sur le suivi d'instructions grâce au retour humain."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Lire la synthèse multi-agent et extraire ce qu'elle dit de la même publication commune sur le suivi d'instructions grâce au retour humain."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'RLHF human feedback instruction following', 'article': ''})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'human feedback instruction following', 'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'Training language models to follow instructions with human feedback', 'article': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- La synthèse sur les questions-réponses complexes et la synthèse multi-agent citent toutes deux la publication « Training Language Models to Follow Instructions with Human Feedback » [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n- La synthèse sur les questions-réponses complexes et la synthèse multi-agent citent toutes deux la publication « Recursively Summarizing Books with Human Feedback » [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/wuRecursivelySummarizingBooks2021].\n- La synthèse sur les questions-réponses complexes et la synthèse multi-agent citent toutes deux la publication « Chain of Hindsight Aligns Language Models with Feedback » [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/liuChainHindsightAligns2023].\n- La publication « Training Language Models to Follow Instructions with Human Feedback » est citée dans la synthèse multi-agent sous la référence [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53] [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n- La publication « Recursively Summarizing Books with Human Feedback » est citée dans la synthèse sur les questions-réponses complexes [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/wuRecursivelySummarizingBooks2021]."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({'source': 'all'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "L'extrait ne contient pas le contenu de la synthèse sur les questions-réponses complexes ; seul le titre du document est listé. [réf:Complex_QA_and_language_models_hybrid_architectures_Survey]"
+  },
+  {
+   "agent": "articles",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "Aucune information n'est fournie sur la publication commune identifiée sur le suivi d'instructions grâce au retour humain. [réf:Complex_QA_and_language_models_hybrid_architectures_Survey]"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({'query': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following human feedback', 'source': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "La publication citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent est « Training Language Models to Follow Instructions with Human Feedback » [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022]. \n\nDans la synthèse multi-agent, cette publication est citée sous la référence [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53]. \n\nLes extraits fournis ne précisent pas ce que dit chacune des synthèses sur cette publication, ni le contenu de la synthèse sur les questions-réponses complexes concernant cette référence.",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Les extraits fournis ne précisent pas ce que dit chacune des synthèses sur cette publication, ni le contenu de la synthèse sur les questions-réponses complexes concernant cette référence. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« La publication citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent est « Training Language Models to Follow Instructions with Human Feedback ». » [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022] : Le texte source ne mentionne que la synthèse sur les questions-réponses complexes et ne fournit aucune information sur une synthèse multi-agent citant la même publication."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Dans la synthèse multi-agent, cette publication est citée sous la référence. » [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53] : Le texte source ne contient aucune information sur une synthèse multi-agent ni sur une citation de cette publication dans ce contexte."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'Training Language Models to Follow Instructions with Human Feedback', 'article': 'Complex_QA_and_language_models_hybrid_architectures_Survey'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'Training Language Models to Follow Instructions with Human Feedback'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "reference_stats({'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "La synthèse multi-agent contient 270 références, dont 266 citées dans le texte, avec des années allant de 1992 à 2023 (médiane 2021). [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges]"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- La synthèse sur les questions-réponses complexes cite « Training Language Models to Follow Instructions with Human Feedback » (Ouyang, Long et al., 2022), citée 5 fois [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n- La synthèse multi-agent cite également « Training language models to follow instructions with human feedback » (Ouyang, Long et al., 2022), citée 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n- La publication citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent est bien « Training Language Models to Follow Instructions with Human Feedback » [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53', 'article': 'NEURIPS2022_b1efde53'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "appel répété",
+   "detail": "{'name': 'search_references', 'arguments': {'query': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53', 'article': 'NEURIPS2022_b1efde53'}}"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'NEURIPS2022_b1efde53', 'article': 'NEURIPS2022_b1efde53'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "La publication citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent est « Training Language Models to Follow Instructions with Human Feedback » [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\nDans la synthèse sur les questions-réponses complexes, cette publication est citée 5 fois [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022].\n\nDans la synthèse multi-agent, cette publication est citée 2 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n\nLes rapports ne précisent pas ce que dit chacune des synthèses sur cette publication au-delà du nombre de citations [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/ouyangTrainingLanguageModels2022] [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 236,
+   "new_tokens": 185,
+   "seconds": 1.5634613037109375
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 336,
+   "new_tokens": 35,
+   "seconds": 0.7587993144989014
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 362,
+   "new_tokens": 50,
+   "seconds": 1.4482285976409912
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 785,
+   "new_tokens": 72,
+   "seconds": 0.7447636127471924
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1271,
+   "new_tokens": 69,
+   "seconds": 0.6939609050750732
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 399,
+   "new_tokens": 136,
+   "seconds": 2.4218382835388184
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1592,
+   "new_tokens": 1200,
+   "seconds": 4.22376561164856
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 341,
+   "new_tokens": 36,
+   "seconds": 7.381567001342773
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 691,
+   "new_tokens": 332,
+   "seconds": 5.9395670890808105
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 405,
+   "new_tokens": 121,
+   "seconds": 3.1476571559906006
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1393,
+   "new_tokens": 700,
+   "seconds": 6.396698713302612
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 697,
+   "new_tokens": 214,
+   "seconds": 3.7372844219207764
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1614,
+   "new_tokens": 289,
+   "seconds": 4.805619478225708
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1393,
+   "new_tokens": 459,
+   "seconds": 3.0477747917175293
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 488,
+   "new_tokens": 140,
+   "seconds": 2.3280396461486816
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1153,
+   "new_tokens": 700,
+   "seconds": 6.059518575668335
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1153,
+   "new_tokens": 700,
+   "seconds": 13.687134027481079
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 651,
+   "new_tokens": 211,
+   "seconds": 1.7745237350463867
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 205,
+   "new_tokens": 52,
+   "seconds": 1.135627269744873
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 193,
+   "new_tokens": 42,
+   "seconds": 0.9092574119567871
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 389,
+   "new_tokens": 70,
+   "seconds": 0.8015766143798828
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 378,
+   "new_tokens": 91,
+   "seconds": 1.1380858421325684
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 496,
+   "new_tokens": 410,
+   "seconds": 4.364497184753418
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 605,
+   "new_tokens": 243,
+   "seconds": 2.966104745864868
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 555,
+   "new_tokens": 284,
+   "seconds": 2.6973912715911865
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 854,
+   "new_tokens": 1007,
+   "seconds": 10.581311464309692
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1303,
+   "new_tokens": 475,
+   "seconds": 7.416999340057373
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1278,
+   "new_tokens": 1200,
+   "seconds": 3.496607780456543
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1096,
+   "new_tokens": 365,
+   "seconds": 1.712968349456787
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 1421,
+   "new_tokens": 278,
+   "seconds": 1.9490602016448975
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "question": "Quels brevets du corpus relèvent de la biologie moléculaire ou du génie génétique ?",
+ "note": "# Note de synthèse — Brevets relevant de la biologie moléculaire ou du génie génétique\n\n**Objet :** Recensement des brevets du corpus relevant de la biologie moléculaire ou du génie génétique.\n\n---\n\nCinq brevets du corpus ont été identifiés comme relevant de la biologie moléculaire ou du génie génétique.\n\n**1. Brevet EP0600893 — « GENE EXPRESSION IN BACILLI »**\nCe brevet concerne l'expression de gènes chez des bactéries du genre *Bacillus*, ce qui relève directement de la biologie moléculaire [brevet:EP0600893].\n\n**2. Brevet EP0600877 — « SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA »**\nCe brevet porte sur la sélection de ribozymes capables de cliver de l'ARN cible, une technique relevant du génie génétique et de la biologie moléculaire des acides nucléiques [brevet:EP0600877].\n\n**3. Brevet EP0668908 — « SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE »**\nCe brevet concerne des séquences d'ADN spécifiques utilisées à des fins de diagnostic moléculaire, ce qui relève de la biologie moléculaire et du génie génétique [brevet:EP0668908].\n\n**4. Brevet EP0636181 — « USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS »**\nCe brevet décrit l'utilisation d'un gène codant une oxalate oxydase pour la transformation génétique de plantes, ce qui relève du génie génétique et de la transgenèse végétale [brevet:EP0636181].\n\n**5. Brevet EP0600865 — « XYLANASE PRODUCTION »**\nCe brevet concerne la production d'une enzyme (xylanase) par voie biologique, ce qui implique généralement des techniques d'expression de gènes ou de génie génétique [brevet:EP0600865].\n\n---\n\n**Conclusion :** Le corpus compte au moins cinq brevets relevant de la biologie moléculaire ou du génie génétique, couvrant des domaines variés tels que l'expression de gènes chez les bactéries, la sélection de ribozymes, le diagnostic moléculaire par séquences d'ADN, la transgenèse végétale et la production enzymatique par voies biologiques.",
+ "consulted": [],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Liste tous les brevets du corpus qui relèvent de la biologie moléculaire ou du génie génétique (ex. : clonage, expression de gènes, séquençage d'ADN, modification génétique, transgenèse, CRISPR, vectors, plasmides, etc.). Pour chaque brevet identifié, indique son numéro, son titre et un bref résumé justifiant son rattachement à ce domaine."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Le brevet EP0600893, intitulé « GENE EXPRESSION IN BACILLI », relève directement de la biologie moléculaire car il concerne l'expression de gènes chez des bactéries du genre Bacillus [brevet:EP0600893].\n- Le brevet EP0600877, intitulé « SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA », relève de la biologie moléculaire : il porte sur la sélection de ribozymes capables de cliver de l'ARN cible, une technique relevant du génie génétique et de la biologie moléculaire des acides nucléiques [brevet:EP0600877].\n- Le brevet EP0668908, intitulé « SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE », relève de la biologie moléculaire et du génie génétique car il concerne des séquences d'ADN spécifiques utilisées à des fins de diagnostic moléculaire [brevet:EP0668908].\n- Le brevet EP0636181, intitulé « USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS », relève du génie génétique et de la transgenèse végétale : il décrit l'utilisation d'un gène codant une oxalate oxydase pour la transformation génétique de plantes [brevet:EP0636181].\n- Le brevet EP0600865, intitulé « XYLANASE PRODUCTION », relève de la biologie moléculaire dans la mesure où la production d'une enzyme (xylanase) par voie biologique implique généralement des techniques d'expression de gènes ou de génie génétique [brevet:EP0600865]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse — Brevets relevant de la biologie moléculaire ou du génie génétique\n\n**Objet :** Recensement des brevets du corpus relevant de la biologie moléculaire ou du génie génétique.\n\n---\n\nCinq brevets du corpus ont été identifiés comme relevant de la biologie moléculaire ou du génie génétique.\n\n**1. Brevet EP0600893 — « GENE EXPRESSION IN BACILLI »**\nCe brevet concerne l'expression de gènes chez des bactéries du genre *Bacillus*, ce qui relève directement de la biologie moléculaire [brevet:EP0600893].\n\n**2. Brevet EP0600877 — « SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA »**\nCe brevet porte sur la sélection de ribozymes capables de cliver de l'ARN cible, une technique relevant du génie génétique et de la biologie moléculaire des acides nucléiques [brevet:EP0600877].\n\n**3. Brevet EP0668908 — « SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE »**\nCe brevet concerne des séquences d'ADN spécifiques utilisées à des fins de diagnostic moléculaire, ce qui relève de la biologie moléculaire et du génie génétique [brevet:EP0668908].\n\n**4. Brevet EP0636181 — « USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS »**\nCe brevet décrit l'utilisation d'un gène codant une oxalate oxydase pour la transformation génétique de plantes, ce qui relève du génie génétique et de la transgenèse végétale [brevet:EP0636181].\n\n**5. Brevet EP0600865 — « XYLANASE PRODUCTION »**\nCe brevet concerne la production d'une enzyme (xylanase) par voie biologique, ce qui implique généralement des techniques d'expression de gènes ou de génie génétique [brevet:EP0600865].\n\n---\n\n**Conclusion :** Le corpus compte au moins cinq brevets relevant de la biologie moléculaire ou du génie génétique, couvrant des domaines variés tels que l'expression de gènes chez les bactéries, la sélection de ribozymes, le diagnostic moléculaire par séquences d'ADN, la transgenèse végétale et la production enzymatique par voies biologiques.",
+   "consulted": []
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 205,
+   "new_tokens": 118,
+   "seconds": 1.2731308937072754
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 620,
+   "new_tokens": 15,
+   "seconds": 1.2654244899749756
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1882,
+   "new_tokens": 441,
+   "seconds": 3.5233139991760254
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1474,
+   "new_tokens": 465,
+   "seconds": 3.1947879791259766
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 705,
+   "new_tokens": 592,
+   "seconds": 2.403122901916504
+  }
+ ]
+}

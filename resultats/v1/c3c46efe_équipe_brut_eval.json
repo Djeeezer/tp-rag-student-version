@@ -1,0 +1,67 @@
+{
+ "note": "**Note de synthèse**\n\nLa synthèse scientifique sur les surfaces reconfigurables (RIS) pour le ferroviaire vise les communications mmWave, dans le but d'améliorer la qualité du signal, d'étendre la couverture et la connectivité dans un environnement ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Elle souligne que l'exploration de la bande des ondes millimétriques (mmWave) est une technologie clé pour répondre à la demande croissante de haut débit [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Elle mentionne également que la taille limitée des RIS en dessous de 6 GHz rend leur déploiement inefficace dans cette bande [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3]. Elle indique aussi qu'une étude des caractéristiques de propagation du terahertz est nécessaire pour utiliser les RIS à ces fréquences [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3].\n\nLe brevet européen EP0600143 vise la plage de fréquences de 0,5 Gigahertz à 40 Gigahertz, dans le but de fournir un détecteur de rayonnement électromagnétique (portable ou fixe) capable de détecter avec précision les ondes RF ou micro-ondes et d'émettre une alarme lorsque le niveau d'énergie dépasse un seuil prédéterminé [brevet:EP0600143].\n\nCes bandes se recouvrent partiellement : la synthèse mentionne les communications mmWave et les fréquences inférieures à 6 GHz, tandis que le brevet couvre de 0,5 GHz à 40 GHz [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3] [brevet:EP0600143]. Cependant, les objectifs diffèrent : la synthèse vise la communication et l'extension de couverture ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tandis que le brevet vise la détection de rayonnement électromagnétique et l'alerte d'exposition [brevet:EP0600143].",
+ "facts": {
+  "La bande des ondes millimétriques (mmWave) va de 30 à 300 GHz": false,
+  "Les RIS servent à étendre la couverture, en particulier quand le lien direct est bloqué": true,
+  "Le brevet EP0600143 décrit un détecteur de rayonnement électromagnétique qui alerte d'un niveau dangereux": true,
+  "Le brevet indique une plage de fonctionnement de 0,5 à 40 GHz": true,
+  "Les deux bandes se recouvrent entre 30 et 40 GHz": false
+ },
+ "precision": 0.7777777777777778,
+ "citations": [
+  {
+   "phrase": "La synthèse scientifique sur les surfaces reconfigurables (RIS) pour le ferroviaire vise les communications mmWave, dans le but d'améliorer la qualité du signal, d'étendre la couverture et la connectivité dans un environnement ferroviaire.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte indique que l'exploration des bandes mmWave est une clé pour répondre à la demande croissante de données dans le ferroviaire, et que les RIS améliorent la qualité du signal et étendent la couverture, notamment lorsque le lien direct est bloqué."
+  },
+  {
+   "phrase": "Elle souligne que l'exploration de la bande des ondes millimétriques (mmWave) est une technologie clé pour répondre à la demande croissante de haut débit.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte indique explicitement que la demande de haut débit augmente et que l’exploration de la bande mmWave est une technologie clé pour répondre à cette demande."
+  },
+  {
+   "phrase": "Elle mentionne également que la taille limitée des RIS en dessous de 6 GHz rend leur déploiement inefficace dans cette bande.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que les auteurs de [23] discutent de la limitation de taille des RIS en basses fréquences en dessous de 6 GHz, ce qui rend leur déploiement dans cette bande inefficace."
+  },
+  {
+   "phrase": "Elle indique aussi qu'une étude des caractéristiques de propagation du terahertz est nécessaire pour utiliser les RIS à ces fréquences.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": true,
+   "reason": "Le texte indique explicitement : \"A study of the specific propagation characteristics of the terahertz band is needed to use RIS in these frequencies\"."
+  },
+  {
+   "phrase": "Le brevet européen EP0600143 vise la plage de fréquences de 0,5 Gigahertz à 40 Gigahertz, dans le but de fournir un détecteur de rayonnement électromagnétique (portable ou fixe) capable de détecter avec précision les ondes RF ou micro-ondes et d'émettre une alarme lorsque le niveau d'énergie dépasse un seuil prédéterminé.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement que la plage de fréquences de fonctionnement est de 0,5 à 40 Gigahertz, et décrit des moniteurs (fixes et portables) conçus pour détecter le rayonnement RF/micro-ondes et déclencher une alarme lorsque le seuil est dépassé."
+  },
+  {
+   "phrase": "Ces bandes se recouvrent partiellement : la synthèse mentionne les communications mmWave et les fréquences inférieures à 6 GHz, tandis que le brevet couvre de 0,5 GHz à 40 GHz.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 3",
+   "supported": false,
+   "reason": "Le texte source mentionne les communications mmWave (30 à 300 GHz) et les fréquences inférieures à 6 GHz, mais ne mentionne pas le brevet ni sa plage de 0,5 GHz à 40 GHz. Il ne permet donc pas de confirmer le recouvrement partiel avec le brevet."
+  },
+  {
+   "phrase": "Ces bandes se recouvrent partiellement : la synthèse mentionne les communications mmWave et les fréquences inférieures à 6 GHz, tandis que le brevet couvre de 0,5 GHz à 40 GHz.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source indique que la plage de fréquences de fonctionnement est de 0,5 GHz à 40 GHz, ce qui couvre les communications mmWave et les fréquences inférieures à 6 GHz, confirmant ainsi le chevauchement partiel des bandes."
+  },
+  {
+   "phrase": "Cependant, les objectifs diffèrent : la synthèse vise la communication et l'extension de couverture ferroviaire, tandis que le brevet vise la détection de rayonnement électromagnétique et l'alerte d'exposition.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": false,
+   "reason": "Le texte source décrit les objectifs de la RIS pour la communication ferroviaire et l'extension de couverture, mais ne mentionne pas le brevet ni la détection de rayonnement électromagnétique et l'alerte d'exposition."
+  },
+  {
+   "phrase": "Cependant, les objectifs diffèrent : la synthèse vise la communication et l'extension de couverture ferroviaire, tandis que le brevet vise la détection de rayonnement électromagnétique et l'alerte d'exposition.",
+   "citation": "brevet:EP0600143",
+   "supported": true,
+   "reason": "Le texte source décrit des objectifs liés à la détection de rayonnement électromagnétique et à l'alerte d'exposition, sans mentionner la communication ou l'extension de couverture ferroviaire."
+  }
+ ]
+}

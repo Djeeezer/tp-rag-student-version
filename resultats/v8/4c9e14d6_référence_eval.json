@@ -1,0 +1,9 @@
+{
+ "note": "<tool_call>\n<function=search_articles><parameter=query>\nDQN algorithm</parameter><parameter=source>\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges\n</parameter></function>\n</tool_call>",
+ "facts": {
+  "Human-level control through deep reinforcement learning (DQN), Mnih et al., 2015": false,
+  "Elle est citée 26 fois": false
+ },
+ "precision": 0.0,
+ "citations": []
+}

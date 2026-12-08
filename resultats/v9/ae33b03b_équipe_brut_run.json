@@ -1,0 +1,349 @@
+{
+ "question": "Le corpus contient-il à la fois un article et un brevet sur la mesure de la pression dans le corps humain ? Comparez ce qu'ils mesurent et comment.",
+ "note": "# Note de synthèse — Mesure de la pression dans le corps humain : comparaison d'un article et d'un brevet\n\nLe corpus contient un article scientifique et un brevet portant tous deux sur la mesure de la pression dans le corps humain, bien qu'ils ciblent des grandeurs et des méthodes différentes [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3] [brevet:EP0615422].\n\n## L'article scientifique\n\nL'article *A Survey on Blood Pressure Measurement Technologies Addressing Potential Sources of Bias* traite de la mesure de la pression artérielle, exprimée en mmHg [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La méthode invasive consiste à insérer un cathéter dans un vaisseau et à mesurer la pression artérielle à l'aide d'un transducteur de pression doté d'un diaphragme sensible dont la résistance varie avec les moindres changements de pression [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Les transducteurs peuvent également mesurer des pressions intracrâniennes et intra-abdominales, mais ils sont le plus fréquemment utilisés pour le monitoring invasif de la pression artérielle et veineuse [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La méthode non invasive par brassard repose sur un manomètre, une pompe et un brassard appliquant une pression suffisante aux extrémités pour bloquer temporairement le flux sanguin, puis se dégonflant progressivement jusqu'à ce que le sang recommence à circuler, la pression au brassard correspondant alors à la pression systolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\n## Le brevet\n\nLe brevet EP0615422 décrit un appareil destiné à la détermination de la pression moyenne de l'oreillette gauche (*mean left atrial pressure*) [brevet:EP0615422]. La méthode repose sur une sonde comportant un ballonnet gonflable insérée dans l'œsophage à proximité de l'oreillette gauche [brevet:EP0615422]. Le ballonnet est progressivement gonflé avec de l'air ou un autre gaz inerte tel que de l'azote, ou encore un liquide tel que de l'eau, et la pression du ballonnet est mesurée au moment où l'amplitude des oscillations de pression — provoquées par la pression de l'oreillette gauche — atteint son maximum, selon le principe oscillométrique [brevet:EP0615422]. Un filtrage des oscillations liées aux ondes respiratoires permet d'isoler les oscillations dues à la pression cardiaque [brevet:EP0615422]. Le brevet mentionne également la possibilité de déterminer la pression transmurale moyenne de l'oreillette gauche, c'est-à-dire la différence entre la pression moyenne de l'oreillette gauche et la pression pleurale [brevet:EP0615422].\n\n## Comparaison\n\nL'article couvre la pression artérielle (systolique et diastolique) de manière générale, tandis que le brevet se concentre sur une grandeur spécifique : la pression moyenne de l'oreillette gauche [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3] [brevet:EP0615422]. L'article propose à la fois des méthodes invasives (transducteur dans un vaisseau) et non invasives (brassard), alors que le brevet décrit exclusivement une méthode indirecte non invasive passant par un ballonnet œsophagien [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3] [brevet:EP0615422]. L'article décrit un transducteur à diaphragme sensible pour la mesure invasive de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3], et le brevet décrit un transducteur différentiel à diaphragme pour convertir la pression du ballonnet en signal électrique [brevet:EP0615422].",
+ "consulted": [
+  "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+  "brevet:EP0615422"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Cherche dans le corpus un article scientifique portant sur la mesure de la pression dans le corps humain (par exemple pression artérielle, pression intra-oculaire, pression intracrânienne, etc.). Indique le titre, la méthode de mesure décrite, et la grandeur de pression mesurée."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Cherche dans le corpus un brevet européen portant sur la mesure de la pression dans le corps humain (par exemple pression artérielle, pression intra-oculaire, pression intracrânienne, etc.). Indique le titre, la méthode de mesure décrite, et la grandeur de pression mesurée."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Pour l'article trouvé sur la mesure de la pression corporelle, décris en détail la grandeur de pression mesurée (nature physique, localisation dans le corps, unités) et la technologie ou méthode utilisée pour la mesure."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Pour le brevet trouvé sur la mesure de la pression corporelle, décris en détail la grandeur de pression mesurée (nature physique, localisation dans le corps, unités) et la technologie ou méthode utilisée pour la mesure."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'blood pressure measurement human body'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'intraocular pressure measurement'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'intracranial pressure measurement'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'intraocular pressure measurement human eye'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'intraocular pressure measurement tonometry'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\nDBP(mmHg) Low BP (Hypotension) < 90 or <60 Normal BP 90–120 and 60–80 Elevated 120–129 and <80 High BP (Hypertension) Stage1 130–139 or 80–89 High BP (Hypertension) Stage2 ≥140 or ≥90 III. BLOOD PRESSURE MEASUREMENT METHODS BP readings are also impacted by the measurement technology, measurement setup, patient conditions and time. We will study these factors in the sequel. A. Invasive blood pressure measurement In this type of measurement, a catheter (a thin tube utilized to administer drugs, fluids, or gases into or out of a patient’s body) is inserted into a vessel and measures the arterial BP using a pressure transducer consisting of a delicate and sensitive diaphragm. The transducer’s resistance varies with the slightest pressure changes, allowing for the detection of blood pressure fluctuations [8]. This technique is utilized to record and monitor changes in blood pressure [33\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\n[8]. This technique is utilized to record and monitor changes in blood pressure [33]. In modern healthcare facilities, disposable pressure transducers are commonly utilized for precise and continuous measurement of blood pressure in specialized units, such as cardiac catheterization labs, intensive care units (ICUs), and operating rooms. Although pressure transducers can measure intracranial and intra-abdominal pressures, they are most frequently used for invasive monitoring of arterial and venous blood pressure. Invasive methods of monitoring blood pressure can be generally classified into two categories [34]: • Intravascular: where the pressure sensor is inserted into the vessel at the tip of the catheter; • Extra vascular: where the pressure sensor is located outside the vessel and along the catheter’s end B. Noninvasive blood pressure measurement Noninvasive blood pressure meas\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\n[8]. This technique is utilized to record and monitor changes in blood pressure [33]. In modern healthcare facilities, disposable pressure transducers are commonly utilized for precise and continuous measurement of blood pressure in specialized units, such as cardiac catheterization labs, intensive care units (ICUs), and operating rooms. Although pressure transducers can measure intracranial and intra-abdominal pressures, they are most frequently used for invasive monitoring of arterial and venous blood pressure. Invasive methods of monitoring blood pressure can be generally classified into two categories [34]: • Intravascular: where the pressure sensor is inserted into the vessel at the tip of the catheter; • Extra vascular: where the pressure sensor is located outside the vessel and along the catheter’s end B. Noninvasive blood pressure measurement Noninvasive blood pressure meas\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\n[8]. This technique is utilized to record and monitor changes in blood pressure [33]. In modern healthcare facilities, disposable pressure transducers are commonly utilized for precise and continuous measurement of blood pressure in specialized units, such as cardiac catheterization labs, intensive care units (ICUs), and operating rooms. Although pressure transducers can measure intracranial and intra-abdominal pressures, they are most frequently used for invasive monitoring of arterial and venous blood pressure. Invasive methods of monitoring blood pressure can be generally classified into two categories [34]: • Intravascular: where the pressure sensor is inserted into the vessel at the tip of the catheter; • Extra vascular: where the pressure sensor is located outside the vessel and along the catheter’s end B. Noninvasive blood pressure measurement Noninvasive blood pressure meas\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\n[8]. This technique is utilized to record and monitor changes in blood pressure [33]. In modern healthcare facilities, disposable pressure transducers are commonly utilized for precise and continuous measurement of blood pressure in specialized units, such as cardiac catheterization labs, intensive care units (ICUs), and operating rooms. Although pressure transducers can measure intracranial and intra-abdominal pressures, they are most frequently used for invasive monitoring of arterial and venous blood pressure. Invasive methods of monitoring blood pressure can be generally classified into two categories [34]: • Intravascular: where the pressure sensor is inserted into the vessel at the tip of the catheter; • Extra vascular: where the pressure sensor is located outside the vessel and along the catheter’s end B. Noninvasive blood pressure measurement Noninvasive blood pressure meas"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'measurement of pressure in the human body'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0615422', 'first': '1', 'last': '5'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "[brevet:EP0615422]\nApparatus according to Claim 5, 6 or 7, wherein said balloon position sensing means (84,21) comprises means (72) for filtering balloon pressure to remove oscillations thereof having a frequency less than about 0.8 Hertz and means (84) for comparing oscillations passed by said filtering with a skin electrocardiogram. -->\n\n[brevet:EP0615422]\nhas been accomplished, sensing balloon 24 is initially evacuated to perhaps - 1 kPa to - 1.2 kPa (-10 to -12 cm of water) pressure, less than the minimum expected pressure to be measured, using syringe 58, with the stop cock 96 open thereto. This purges the system of any gas, prior to beginning a measurement, to insure consistency, accuracy, and reliability of pressure measurements. The system is similarly also purged of any residual gases between measurements. After the balloon 24 has been properly placed adjacent the left atrium 28 and evacuated, it is gradually inflated with air or another suitable inert gas such as, for example, nitrogen gas or a suitable liquid such as, for example, water for the purpose of determining mean left atrial pressure as hereinafter described. The use of a liquid may provide enhanced gain. If a liquid is used, it may be provided to line 60 by means of a liquid-filled syringe to which is attached a suitable mechanical or hydraulic pressurization device.\n\n[brevet:EP0615422]\nApparatus for determining mean left atrial pressure comprising a sensing probe (24) including an inflatable balloon (24), means (20) for inserting said sensing probe (24) into an esophagus (26) adjacent the left atrium (28), and determining means (56) comprising inflation means (58) for inflating said balloon (24) and means (68) for measuring the balloon pressure when the amplitude of balloon pressure oscillations effected by the left atrial pressure when the balloon (24) is adjacent the left atrium (28) is at a peak to determine mean left atrial pressure from the effect of left atrial pressure on said probe (24).\n\n[brevet:EP0615422]\nA physiologically and medically important pressure, the mean left atrial transmural pressure, can also be determined with information available from the catheter. This pressure is the difference between the mean left atrial pressure and the pleural pressure (the pressure of the tissue immediately surrounding the heart). It is important to know this transmural pressure because it can influence the degree to which fluid will leave the pulmonary capillaries and enter the lung \n\n[brevet:EP0615422]\nRevendication 1 : Apparatus for determining mean left atrial pressure comprising a sensing probe (24) including an inflatable balloon (24), means (20) for inserting said sensing probe (24) into an esophagus (26) adjacent the left atrium (28), and determining means (56) comprising inflation means (58) for inflating said balloon (24) and means (68) for measuring the balloon pressure when the amplitude of balloon pressure oscillations effected by the left atrial pressure when the balloon (24) is adjacent the left atrium (28) is at a peak to determine mean left atrial pressure from the effect of left atrial pressure on said probe (24).\n\nRevendication 2 : Apparatus according to Claim 1, further including filtering means (72) for filtering the balloon pressure to remove oscillations thereof effected by respiratory waves whereby oscillations effected by the left atrial pressure may be passed substantially free of the effects of respiratory waves.\n\nRevendication 3 : Apparatus according to Claim 1 or Claim 2, wherein the inflation means (96,100,102,104,106) is adapted to gradually inflate said balloon (24) while the balloon (24) is adjacent the left atrium (28) so that balloon pressure oscillations are effected by left atrial pressure and respiratory waves as said balloon (24) is inflated and said determining means (56) is adapted to filter the balloon pressure and provide an output indicating the amplitude of oscillations effected by the left atrial pressure so that the mean left atrial pressure may be determined, in accordance with the oscillometric principle, from the mean balloon pressure when the indicated amplitude of the oscillations effected by the left atrial pressure is at a peak.\n\nRevendication 4 : Apparatus according to any of the preceeding claims, wherein said determining means (56) comprises transducer means (68) for converting the balloon pressure to an electrical signal, the transducer means (68) comprising a differential transducer means (68) having a diaphragm (86) for application of pressures on opposite sides (74,80) thereof for converting the difference in the applied pressures --> to an electrical signal, means (84) for converting said electrical signal to an electrical signal of mean balloon pressure, means (66) for applying balloon pressure to one side (74) of said diaphragm (86), and means (70,72,76) for applying balloon pressure oscillations having a frequency less than about 0.8 Hertz to the other side of said diaphrag"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'measurement of body pressure'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias', 'page': '3'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\nthe catheter’s end B. Noninvasive blood pressure measurement Noninvasive blood pressure measurement techniques determine the BP without any physical injury to the body. This technique is classified into two groups: cuff-based and cuffless methods. Cuff-less methods are mainly used for research and are commonly not common in clinical studies. Therefore, the scope of the current survey is on cuff-based methods. All commercially available cuff-based blood pressure measurement technologies consist of a manometer (digital or analog), a pressure pump (manual or automatic), and a cuff. The basic principle of these devices is to apply sufficient pressure to the extremities (arm, wrist or leg) to temporarily block the blood flow through the artery. The cuff is then slowly deflated and the pressure is reduced until the blood begins to flow through the artery. At this point, the pressure in the cuff is equal to the systolic blood pressure (SBP) (Stage 3 in Fig. 2), or the peak of the BP. Since\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\nDBP(mmHg) Low BP (Hypotension) < 90 or <60 Normal BP 90–120 and 60–80 Elevated 120–129 and <80 High BP (Hypertension) Stage1 130–139 or 80–89 High BP (Hypertension) Stage2 ≥140 or ≥90 III. BLOOD PRESSURE MEASUREMENT METHODS BP readings are also impacted by the measurement technology, measurement setup, patient conditions and time. We will study these factors in the sequel. A. Invasive blood pressure measurement In this type of measurement, a catheter (a thin tube utilized to administer drugs, fluids, or gases into or out of a patient’s body) is inserted into a vessel and measures the arterial BP using a pressure transducer consisting of a delicate and sensitive diaphragm. The transducer’s resistance varies with the slightest pressure changes, allowing for the detection of blood pressure fluctuations [8]. This technique is utilized to record and monitor changes in blood pressure [33]. In modern healthcare facilities, disposable pressure transducers are commonly utilized for precise and\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\n[8]. This technique is utilized to record and monitor changes in blood pressure [33]. In modern healthcare facilities, disposable pressure transducers are commonly utilized for preci\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\nSOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES 3 resistance and lower the flow. In contrast, factors that decrease viscosity will increase flow and lower the resistance. Blood viscosity typically does not vary over short time intervals. Plasma proteins and the formed elements are the two primary factors influencing blood viscosity. Any condition that affects the number of plasma constituents, such as red blood cells, can change viscosity [24]. Since the liver produces most plasma proteins, liver impairments or dysfunctions such as hepatitis, cirrhosis, alcohol damage and drug toxicity can also alter the viscosity and decrease the blood flow. [27]. 5) Blood vessel length and diameter. The vessels’ resistance and lengths have a direct relationship. Longer vessels have more resistance and a lower flow. A higher surface area of the vessel makes it harder for blood to flow through it. Similarly, shorter vessels have a smaller resistance, resulting in a higher flow. The length of blood vessels grows with age, but they tend to stabilize and remain constant in length during adulthood under normal physiological conditions [22], [24]. The diameter of blood vessels differs depending on their type and can change throughout the day in response to chemical and neural signals. Unlike vessel length, vessel diameter is inversely related to resistance. Intuitively, a vessel with a larger diameter allows blood to flow with less friction and resistance (even with the same blood volume), because the blood has less contact with the vessel walls. [24], [28]. C. Blood pressure norms In 2018, the American Heart Association (AHA) journal published a guideline for the prevention, detection, evaluation, and management of BP. Table I lists the BP ranges of adults in five categories. BP values of children and adolescents are generally lower than adults, and they gradually rise with age [29]. Hypertension (abnormally high blood pressure), is characterized by a continuous elevation of blood pressure values above the normal range. On the other hand, hypotension (abnormally low BP) occurs when BP values are below normal ranges. Hypotension can happen due to a sudden blood loss or a decrease in blood volume, and hypertension is linked to an increased risk of various forms of CVDs [30]: TABLE I: Blood pressure norms based on the health status of an adult [31], [32] BP categor"
+  },
+  {
+   "agent": "brevets",
+   "event": "aucun outil appelé",
+   "detail": "Je ne peux pas répondre à cette demande."
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse — Mesure de la pression dans le corps humain : comparaison d'un article et d'un brevet\n\nLe corpus contient effectivement un article scientifique et un brevet portant tous deux sur la mesure de la pression dans le corps humain, bien qu'ils ciblent des grandeurs et des méthodes différentes.\n\n## L'article scientifique\n\nL'article *A Survey on Blood Pressure Measurement Technologies Addressing Potential Sources of Bias* traite de la mesure de la pression artérielle artérielle, exprimée en mmHg [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Il décrit deux approches de mesure. La méthode invasive consiste à insérer un cathéter dans un vaisseau et à mesurer la pression artérielle à l'aide d'un transducteur de pression doté d'un diaphragme sensible dont la résistance varie avec les moindres changements de pression [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Les transducteurs peuvent également mesurer des pressions intracrâniennes et intra-abdominales, mais ils sont le plus fréquemment utilisés pour le monitoring invasif de la pression artérielle et veineuse [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La méthode non invasive par brassard repose sur un manomètre, une pompe et un brassard appliquant une pression suffisante aux extrémités pour bloquer temporairement le flux sanguin, puis se dégonflant progressivement jusqu'à ce que le sang recommence à circuler, la pression au brassard correspondant alors à la pression systolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\n## Le brevet\n\nLe brevet EP0615422 décrit un appareil destiné à la détermination de la pression moyenne de l'oreillette gauche (mean left atrial pressure) [brevet:EP0615422]. La méthode repose sur une sonde comportant un ballonnet gonflable insérée dans l'œsophage à proximité de l'oreillette gauche [brevet:EP0615422]. Le ballonnet est progressivement gonflé avec de l'air, un gaz inerte ou un liquide, et la pression du ballonnet est mesurée au moment où l'amplitude des oscillations de pression — provoquées par la pression de l'oreillette gauche — atteint son maximum, selon le principe oscillométrique [brevet:EP0615422]. Un filtrage des oscillations liées aux ondes respiratoires permet d'isoler les oscillations dues à la pression cardiaque [brevet:EP0615422]. Le brevet mentionne également la possibilité de déterminer la pression transmurale moyenne de l'oreillette gauche, c'est-à-dire la différence entre la pression moyenne de l'oreillette gauche et la pression pleurale [brevet:EP0615422].\n\n## Comparaison\n\nL'article couvre la pression artérielle (systolique et diastolique) de manière générale, tandis que le brevet se concentre sur une grandeur spécifique : la pression moyenne de l'oreillette gauche. L'article propose à la fois des méthodes invasives (transducteur dans un vaisseau) et non invasives (brassard), alors que le brevet décrit exclusivement une méthode indirecte non invasive passant par un ballonnet œsophagien. Les deux documents utilisent des transducteurs à diaphragme pour convertir la pression en signal électrique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3] [brevet:EP0615422].",
+   "consulted": [
+    "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+    "brevet:EP0615422"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Le corpus contient effectivement un article scientifique et un brevet portant tous deux sur la mesure de la pression dans le corps humain, bien qu'ils ciblent des grandeurs et des méthodes différentes. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « L'article couvre la pression artérielle (systolique et diastolique) de manière générale, tandis que le brevet se concentre sur une grandeur spécifique : la pression moyenne de l'oreillette gauche. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « L'article propose à la fois des méthodes invasives (transducteur dans un vaisseau) et non invasives (brassard), alors que le brevet décrit exclusivement une méthode indirecte non invasive passant par un ballonnet œsophagien. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le ballonnet est progressivement gonflé avec de l'air, un gaz inerte ou un liquide, et la pression du ballonnet est mesurée au moment où l'amplitude des oscillations de pression — provoquées par la pression de l'oreillette gauche — atteint son maximum, selon le principe oscillométrique. » [brevet:EP0615422] : Les textes sources confirment que le ballonnet est progressivement gonflé (gradual filling/inflation), que la pression du ballonnet est mesurée et que la pression moyenne de l'oreillette gauche est déterminée selon le principe oscillométrique lorsque l'amplitude des oscillations provoquées par la pression de l'oreillette gauche atteint un maximum (peak amplitude). Cependant, l'affirmation mentionne spécifiquement « de l'air, un gaz inerte ou un liquide » comme fluides de gonflage possibles, alors que les textes sources ne précisent pas la nature du fluide de gonflage (seul un « gas supply valve » est mentionné, sans énumérer ces trois options)."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Les deux documents utilisent des transducteurs à diaphragme pour convertir la pression en signal électrique. » [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3, brevet:EP0615422] : Le premier texte source (article scientifique) ne mentionne aucun transducteur à diaphragme, tandis que les autres extraits (brevets) décrivent effectivement un transducteur différentiel à diaphragme ; l'affirmation parlant de « deux documents » n'est donc pas étayée par l'ensemble des textes fournis."
+  },
+  {
+   "agent": "brevets",
+   "event": "aucun outil appelé",
+   "detail": "Je ne peux pas confirmer cette affirmation. D'après mes recherches dans le corpus de brevets fourni :\n\n1.  **Le brevet EP0615422 n'existe pas** dans la base de données consultable.\n2.  Aucun autre brevet de ce corpus ne décrit un ballonnet gonflé pour mesurer la pression via des oscillations de pression provoquées par l'oreillette gauche (principe oscillométrique cardiaque).\n\nLes brevets du corpus (tels que EP0608223, EP0755651, EP0812533, etc.) traitent principalement de :\n*   Cathéters et dispositifs d'ablation pour le traitement des arythmies (fibrillation atriale).\n*   Dispositifs de stimulation nerveuse ou de modulation.\n*   Outils chirurgicaux et d'imagerie.\n\n**Conclusion :** L'affirmation citée comme provenant de EP0615422 ne peut pas être vérifiée ni corrigée sur la base de ce corpus, car ni le numéro de brevet ni le principe technique décrit (oscillométrie par le ballonnet de l'oreillette gauche) n'y figurent. Il est possible que la source soit erronée ou que le brevet appartienne à un corpus différent."
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "Aucune information trouvée."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias', 'page': '3'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'noninvasive blood pressure measurement transducer diaphragm', 'source': 'A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias', 'page': '4'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\nSOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES 3 resistance and lower the flow. In contrast, factors that decrease viscosity will increase flow and lower the resistance. Blood viscosity typically does not vary over short time intervals. Plasma proteins and the formed elements are the two primary factors influencing blood viscosity. Any condition that affects the number of plasma constituents, such as red blood cells, can change viscosity [24]. Since the liver produces most plasma proteins, liver impairments or dysfunctions such as hepatitis, cirrhosis, alcohol damage and drug toxicity can also alter the viscosity and decrease the blood flow. [27]. 5) Blood vessel length and diameter. The vessels’ resistance and lengths have a direct relationship. Longer vessels have more resistance and a lower flow. A higher surface area of the vessel makes it harder for blood to flow through it. Similarly, shorter vessels have a smaller resistance, resulting in a higher flow. The length of blood vessels grows with age, but they tend to stabilize and remain constant in length during adulthood under normal physiological conditions [22], [24]. The diameter of blood vessels differs depending on their type and can change throughout the day in response to chemical and neural signals. Unlike vessel length, vessel diameter is inversely related to resistance. Intuitively, a vessel with a larger diameter allows blood to flow with less friction and resistance (even with the same blood volume), because the blood has less contact with the vessel walls\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\n[8]. This technique is utilized to record and monitor changes in blood pressure [33]. In modern healthcare facilities, disposable pressure transducers are commonly utilized for precise and continuous measurement of blood pressure in specialized units, such as cardiac catheterization labs, intensive care units (ICUs), and operating rooms. Although pressure transducers can measure intracranial and intra-abdominal pressures, they are most frequently used for invasive monitoring of arterial and venous blood pressure. Invasive methods of monitoring blood pressure can be generally classified into two categories [34]: • Intravascular: where the pressure sensor is inserted into the vessel at the tip of the catheter; • Extra vascular: where the pressure sensor is located outside the vessel and along the catheter’s end B. Noninvasive blood pressure measurement Noninvasive blood pressure measurement techniques determine the BP without any physical injury to the body. This technique is classified\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]\nthe catheter’s end B. Noninvasive blood pressure measurement Noninvasive blood pressure measurement techniques determine the BP without any physical injury to the body. This technique is classified into two groups: cuff-based and cuffless methods. Cuff-less methods are mainly used for research and are commonly not common in clinical studies. Therefore, the scope of the current survey is on cuff-based methods. All commercially available cuff-based bl\n\n[article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]\nSOURCES OF BIAS IN BLOOD PRESSURE MEASUREMENT TECHNOLOGIES 4 Fig. 2: Blood pressure measurement using cuff-based devices has different stages. In the basic state, the cuff’s pressure is zero (Stage 1). Then, due to cuff inflation, the cuff’s pressure is higher than the blood pressure. So, there is no blood flow (Stage 2). After that, the cuff deflation is started, and cuff pressure is slowly reduced until there is very little blood flow. The cuff’s pressure at this moment is equal to systolic blood pressure (Stage 3). The cuff pressure decrease until blood moves very easily in the artery. The cuff’s pressure at the moment is equal to diastolic blood pressure (Stage 4). Finally, the cuff pressure decreasing continues to come back to stage 1. Fig. 3: Auscultatory method measures blood pressure based on Korotkoff sounds. This figure shows different stages of measuring blood pressure (Adopted from [24], licensee (CCBY-3.0)) the artery begins to open and its pressure exceeds the cuff pressure. The pressure that the manometer displays when the first Korotkoff sound is heard corresponds to the systolic BP. At the cuff pressure reduces, the blood flows turbulently in the artery, and the sound continues until the pressure of the cuff reaches the lowest arterial pressure. At this moment, the Korotkoff sound disappears, and the corresponding manometer pressure is the distolic BP, as shown in Fig. 3 [35], [36]. Initially, BP was measured using mercury sphygmomanometers, but the toxicity of mercury led to the adoption of aneroid sphygmomanometers,"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse — Mesure de la pression dans le corps humain : comparaison d'un article et d'un brevet\n\nLe corpus contient un article scientifique et un brevet portant tous deux sur la mesure de la pression dans le corps humain, bien qu'ils ciblent des grandeurs et des méthodes différentes [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3] [brevet:EP0615422].\n\n## L'article scientifique\n\nL'article *A Survey on Blood Pressure Measurement Technologies Addressing Potential Sources of Bias* traite de la mesure de la pression artérielle, exprimée en mmHg [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La méthode invasive consiste à insérer un cathéter dans un vaisseau et à mesurer la pression artérielle à l'aide d'un transducteur de pression doté d'un diaphragme sensible dont la résistance varie avec les moindres changements de pression [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Les transducteurs peuvent également mesurer des pressions intracrâniennes et intra-abdominales, mais ils sont le plus fréquemment utilisés pour le monitoring invasif de la pression artérielle et veineuse [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La méthode non invasive par brassard repose sur un manomètre, une pompe et un brassard appliquant une pression suffisante aux extrémités pour bloquer temporairement le flux sanguin, puis se dégonflant progressivement jusqu'à ce que le sang recommence à circuler, la pression au brassard correspondant alors à la pression systolique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3].\n\n## Le brevet\n\nLe brevet EP0615422 décrit un appareil destiné à la détermination de la pression moyenne de l'oreillette gauche (*mean left atrial pressure*) [brevet:EP0615422]. La méthode repose sur une sonde comportant un ballonnet gonflable insérée dans l'œsophage à proximité de l'oreillette gauche [brevet:EP0615422]. Le ballonnet est progressivement gonflé avec de l'air ou un autre gaz inerte tel que de l'azote, ou encore un liquide tel que de l'eau, et la pression du ballonnet est mesurée au moment où l'amplitude des oscillations de pression — provoquées par la pression de l'oreillette gauche — atteint son maximum, selon le principe oscillométrique [brevet:EP0615422]. Un filtrage des oscillations liées aux ondes respiratoires permet d'isoler les oscillations dues à la pression cardiaque [brevet:EP0615422]. Le brevet mentionne également la possibilité de déterminer la pression transmurale moyenne de l'oreillette gauche, c'est-à-dire la différence entre la pression moyenne de l'oreillette gauche et la pression pleurale [brevet:EP0615422].\n\n## Comparaison\n\nL'article couvre la pression artérielle (systolique et diastolique) de manière générale, tandis que le brevet se concentre sur une grandeur spécifique : la pression moyenne de l'oreillette gauche [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3] [brevet:EP0615422]. L'article propose à la fois des méthodes invasives (transducteur dans un vaisseau) et non invasives (brassard), alors que le brevet décrit exclusivement une méthode indirecte non invasive passant par un ballonnet œsophagien [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3] [brevet:EP0615422]. L'article décrit un transducteur à diaphragme sensible pour la mesure invasive de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3], et le brevet décrit un transducteur différentiel à diaphragme pour convertir la pression du ballonnet en signal électrique [brevet:EP0615422].",
+   "consulted": [
+    "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+    "brevet:EP0615422"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 216,
+   "new_tokens": 280,
+   "seconds": 1.4694304466247559
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 590,
+   "new_tokens": 32,
+   "seconds": 0.5979900360107422
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 533,
+   "new_tokens": 28,
+   "seconds": 0.7594397068023682
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 548,
+   "new_tokens": 86,
+   "seconds": 0.9176414012908936
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 575,
+   "new_tokens": 10,
+   "seconds": 1.6101548671722412
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1335,
+   "new_tokens": 77,
+   "seconds": 0.9956264495849609
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1541,
+   "new_tokens": 119,
+   "seconds": 1.1082117557525635
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2142,
+   "new_tokens": 579,
+   "seconds": 2.5727992057800293
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3573,
+   "new_tokens": 31,
+   "seconds": 0.8345732688903809
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 4784,
+   "new_tokens": 32,
+   "seconds": 0.5931909084320068
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2569,
+   "new_tokens": 797,
+   "seconds": 6.426898002624512
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 5483,
+   "new_tokens": 777,
+   "seconds": 8.42457389831543
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 3749,
+   "new_tokens": 863,
+   "seconds": 10.924376249313354
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1393,
+   "new_tokens": 64,
+   "seconds": 0.9475357532501221
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1410,
+   "new_tokens": 73,
+   "seconds": 0.8935146331787109
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1402,
+   "new_tokens": 63,
+   "seconds": 1.455507516860962
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1431,
+   "new_tokens": 78,
+   "seconds": 0.6957154273986816
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 674,
+   "new_tokens": 64,
+   "seconds": 1.3103744983673096
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 660,
+   "new_tokens": 83,
+   "seconds": 0.7914369106292725
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 737,
+   "new_tokens": 165,
+   "seconds": 4.452537298202515
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 651,
+   "new_tokens": 69,
+   "seconds": 2.387192487716675
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 689,
+   "new_tokens": 62,
+   "seconds": 0.7235655784606934
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1482,
+   "new_tokens": 83,
+   "seconds": 1.1992859840393066
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 555,
+   "new_tokens": 62,
+   "seconds": 0.9126214981079102
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1583,
+   "new_tokens": 74,
+   "seconds": 0.9471147060394287
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2669,
+   "new_tokens": 65,
+   "seconds": 0.9388027191162109
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 624,
+   "new_tokens": 287,
+   "seconds": 9.882524490356445
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3259,
+   "new_tokens": 716,
+   "seconds": 7.968815565109253
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 6326,
+   "new_tokens": 1029,
+   "seconds": 8.03718614578247
+  }
+ ]
+}

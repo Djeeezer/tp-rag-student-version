@@ -1,0 +1,124 @@
+{
+ "note": "Le corpus contient bien à la fois un article et un brevet sur la mesure de la pression dans le corps humain [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1] [brevet:EP0615422]. L'article traite de la mesure de la pression artérielle (BP), qui est un signe vital essentiel pour évaluer la santé cardiovasculaire [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1]. Le brevet EP0615422 traite de la mesure de la pression artérielle moyenne dans l'oreillette gauche (left atrial pressure) [brevet:EP0615422].\n\nL'article décrit une mesure invasive utilisant des transducteurs de pression jetables pour une mesure précise et continue dans des unités spécialisées (laboratoires de cathétérisme cardiaque, unités de soins intensifs, salles d'opération) [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Il décrit également une mesure non invasive divisée en méthodes à brassard et sans brassard, déterminant la pression artérielle sans blessure physique [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La méthode oscilloscopique, la plus populaire pour les appareils automatisés, utilise un capteur de pression pour mesurer la pression artérielle pulsatile dans l'artère pendant l'inflation et la déflation du brassard [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Les sphygmomanomètres à mercure restent populaires dans les milieux cliniques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. Les sphygmomanomètres hybrides automatisent la détection des sons de Korotkoff et l'affichage de la pression systolique (SBP), de la pression diastolique (DSP) et du rythme cardiaque (pulse rate) sur des moniteurs numériques [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4].\n\nLe brevet EP0615422 localise le dispositif dans l'œsophage, adjacent à l'oreillette gauche (left atrium) [brevet:EP0615422]. Le principe de mesure consiste à insérer un ballon (24) adjacent à l'atrium gauche (28) et à mesurer la pression du ballonnet lorsque l'amplitude des oscillations de pression est à son pic [brevet:EP0615422]. Le dispositif utilise un ballonnet gonflable (sensing balloon) inséré dans l'œsophage, gonflé avec de l'air, du gaz inerte ou un liquide, et des moyens de mesure de la pression du ballonnet [brevet:EP0615422]. Le système filtre les oscillations de pression du ballonnet pour éliminer les oscillations de fréquence inférieure à 0,8 Hertz et compare les oscillations passées par le filtre avec un électrocardiogramme cutané pour détecter la position du ballonnet [brevet:EP0615422].\n\nEn comparaison, l'article couvre la mesure de la pression artérielle dans un contexte général de santé cardiovasculaire, avec des méthodes invasives et non invasives [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1] [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3], tandis que le brevet cible spécifiquement la pression artérielle moyenne dans l'oreillette gauche, via un ballon adjacent à l'atrium gauche [brevet:EP0615422]. L'article utilise des transducteurs de pression, des capteurs de pression et des sphygmomanomètres [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3] [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4], tandis que le brevet utilise un ballonnet gonflable et un filtre de fréquence [brevet:EP0615422].",
+ "facts": {
+  "La synthèse porte sur la mesure de la pression artérielle et ses biais": true,
+  "Le brevet EP0615422 porte sur un appareil de mesure de la pression auriculaire (atrial pressure)": true
+ },
+ "precision": 0.6842105263157895,
+ "citations": [
+  {
+   "phrase": "Le corpus contient bien à la fois un article et un brevet sur la mesure de la pression dans le corps humain.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1",
+   "supported": false,
+   "reason": "Le texte source ne mentionne qu'un article de revue sur les sources de biais dans les technologies de mesure de la pression artérielle, sans aucune référence à un brevet."
+  },
+  {
+   "phrase": "Le corpus contient bien à la fois un article et un brevet sur la mesure de la pression dans le corps humain.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source présente des revendications de brevet (Claim 5, 6, 7) et des détails techniques d'un appareil pour la mesure de pression/position de ballon dans le corps humain, mais ne contient pas d'article distinct sur ce sujet."
+  },
+  {
+   "phrase": "L'article traite de la mesure de la pression artérielle (BP), qui est un signe vital essentiel pour évaluer la santé cardiovasculaire.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1",
+   "supported": true,
+   "reason": "Le texte indique que la pression artérielle est un signe vital qui offre des informations importantes sur la santé globale, en particulier le bien-être cardiovasculaire."
+  },
+  {
+   "phrase": "Le brevet EP0615422 traite de la mesure de la pression artérielle moyenne dans l'oreillette gauche (left atrial pressure).",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit une méthode pour déterminer la pression artérielle moyenne dans l'oreillette gauche (mean left atrial pressure), notamment par l'oscillometric principle et la soustraction de la pression pleurale."
+  },
+  {
+   "phrase": "L'article décrit une mesure invasive utilisant des transducteurs de pression jetables pour une mesure précise et continue dans des unités spécialisées (laboratoires de cathétérisme cardiaque, unités de soins intensifs, salles d'opération).",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que dans les établissements modernes, les transducteurs de pression jetables sont couramment utilisés pour une mesure précise et continue de la pression artérielle dans des unités spécialisées comme les laboratoires de cathétérisme cardiaque, les unités de soins intensifs et les salles d'opération."
+  },
+  {
+   "phrase": "Il décrit également une mesure non invasive divisée en méthodes à brassard et sans brassard, déterminant la pression artérielle sans blessure physique.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que les méthodes non invasives déterminent la BP sans blessure physique et sont classées en deux groupes : cuff-based et cuffless."
+  },
+  {
+   "phrase": "La méthode oscilloscopique, la plus populaire pour les appareils automatisés, utilise un capteur de pression pour mesurer la pression artérielle pulsatile dans l'artère pendant l'inflation et la déflation du brassard.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4",
+   "supported": true,
+   "reason": "Le texte indique que la méthode oscillometric est la plus populaire pour les appareils automatisés et qu'elle utilise un capteur de pression pour mesurer la pression artérielle pulsatile pendant l'inflation et la déflation du brassard."
+  },
+  {
+   "phrase": "Les sphygmomanomètres à mercure restent populaires dans les milieux cliniques.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4",
+   "supported": true,
+   "reason": "Le texte indique explicitement que les sphygmomanomètres à mercure restent populaires dans les milieux cliniques."
+  },
+  {
+   "phrase": "Les sphygmomanomètres hybrides automatisent la détection des sons de Korotkoff et l'affichage de la pression systolique (SBP), de la pression diastolique (DSP) et du rythme cardiaque (pulse rate) sur des moniteurs numériques.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4",
+   "supported": true,
+   "reason": "Le texte indique que les sphygmomanomètres hybrides automatisent la détection des sons de Korotkoff et l'affichage de la SBP, DSP et du pulse rate sur des moniteurs numériques."
+  },
+  {
+   "phrase": "Le brevet EP0615422 localise le dispositif dans l'œsophage, adjacent à l'oreillette gauche (left atrium).",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte indique que le ballon est inséré dans l'œsophage et positionné adjacent à l'oreillette gauche pour en mesurer la pression."
+  },
+  {
+   "phrase": "Le principe de mesure consiste à insérer un ballon (24) adjacent à l'atrium gauche (28) et à mesurer la pression du ballonnet lorsque l'amplitude des oscillations de pression est à son pic.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte décrit l'insertion du ballon adjacent à l'atrium gauche, son inflation progressive et la détermination de la pression moyenne en identifiant le pic d'amplitude des oscillations de pression."
+  },
+  {
+   "phrase": "Le dispositif utilise un ballonnet gonflable (sensing balloon) inséré dans l'œsophage, gonflé avec de l'air, du gaz inerte ou un liquide, et des moyens de mesure de la pression du ballonnet.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte mentionne un ballonnet (balloon 24) gonflé avec de l'air via une seringue et des moyens de mesure de la pression (differential pressure transducer), ce qui correspond à l'affirmation."
+  },
+  {
+   "phrase": "Le système filtre les oscillations de pression du ballonnet pour éliminer les oscillations de fréquence inférieure à 0,8 Hertz et compare les oscillations passées par le filtre avec un électrocardiogramme cutané pour détecter la position du ballonnet.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source indique que le filtre élimine les oscillations de fréquence inférieure à 0,8 Hertz (et non supérieure), et que les oscillations passées sont comparées à un électrocardiogramme cutané pour récupérer la forme d'onde cardiaque, pas pour détecter la position du ballonnet."
+  },
+  {
+   "phrase": "En comparaison, l'article couvre la mesure de la pression artérielle dans un contexte général de santé cardiovasculaire, avec des méthodes invasives et non invasives, tandis que le brevet cible spécifiquement la pression artérielle moyenne dans l'oreillette gauche, via un ballon adjacent à l'atrium gauche.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 1",
+   "supported": false,
+   "reason": "Le texte source se concentre sur les sources de biais dans les technologies de mesure de la pression artérielle, notamment les dispositifs à brassard, et ne mentionne pas la pression artérielle moyenne dans l'oreillette gauche ni les ballons adjacents à l'atrium gauche."
+  },
+  {
+   "phrase": "En comparaison, l'article couvre la mesure de la pression artérielle dans un contexte général de santé cardiovasculaire, avec des méthodes invasives et non invasives, tandis que le brevet cible spécifiquement la pression artérielle moyenne dans l'oreillette gauche, via un ballon adjacent à l'atrium gauche.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte source couvre bien la mesure de la pression artérielle dans un contexte général de santé cardiovasculaire, avec des méthodes invasives et non invasives, mais il ne mentionne pas la pression artérielle moyenne dans l'oreillette gauche ni un ballon adjacent à l'atrium gauche."
+  },
+  {
+   "phrase": "En comparaison, l'article couvre la mesure de la pression artérielle dans un contexte général de santé cardiovasculaire, avec des méthodes invasives et non invasives, tandis que le brevet cible spécifiquement la pression artérielle moyenne dans l'oreillette gauche, via un ballon adjacent à l'atrium gauche.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit un dispositif pour déterminer non invasivement la pression transmurale moyenne de l'oreillette gauche via un ballon adjacent à l'atrium gauche, ce qui correspond à la cible spécifique du brevet, mais ne mentionne pas de contexte général de santé cardiovasculaire ni de méthodes invasives comparatives."
+  },
+  {
+   "phrase": "L'article utilise des transducteurs de pression, des capteurs de pression et des sphygmomanomètres, tandis que le brevet utilise un ballonnet gonflable et un filtre de fréquence.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": false,
+   "reason": "Le texte mentionne des transducteurs/capteurs de pression et des manomètres/manchettes, mais ne mentionne ni sphygmomanomètres ni brevet avec ballonnet gonflable/filtre de fréquence."
+  },
+  {
+   "phrase": "L'article utilise des transducteurs de pression, des capteurs de pression et des sphygmomanomètres, tandis que le brevet utilise un ballonnet gonflable et un filtre de fréquence.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4",
+   "supported": true,
+   "reason": "Le texte source mentionne bien les transducteurs de pression, les capteurs de pression et les sphygmomanomètres, mais il ne mentionne ni le ballonnet gonflable ni le filtre de fréquence du brevet."
+  },
+  {
+   "phrase": "L'article utilise des transducteurs de pression, des capteurs de pression et des sphygmomanomètres, tandis que le brevet utilise un ballonnet gonflable et un filtre de fréquence.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source décrit un ballonnet gonflable, un filtre de fréquence et un transducteur différentiel, mais ne mentionne pas de capteurs de pression ou de sphygmomanomètres."
+  }
+ ]
+}

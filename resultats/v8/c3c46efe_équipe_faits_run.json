@@ -1,0 +1,346 @@
+{
+ "question": "La synthèse sur les surfaces reconfigurables (RIS) pour le ferroviaire et un brevet du corpus traitent d'ondes radio. Quelles bandes de fréquences chacun vise-t-il, dans quel but, et ces bandes se recouvrent-elles ?",
+ "note": "# Note de synthèse — Bandes de fréquences ciblées par la RIS ferroviaire et le brevet du corpus\n\n## Périmètre de l'article de synthèse sur les RIS ferroviaires\n\nL'article de synthèse ciblé traite des **bandes millimétriques (mmWave)** comme fréquence principale pour les communications ferroviaires, motivé par la pénurie de spectre aux fréquences traditionnelles et le besoin croissant de hauts débits [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'objectif est de pallier la forte sensibilité des ondes mmWave au blocage (*blocking*) et à l'atténuation en transformant le canal de propagation aléatoire en un environnement radio contrôlable et programmable [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Les défis de propagation adressés incluent la forte perte de pénétration et la sensibilité au blocage, mentionnés dès le résumé [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], ainsi que les blocages fréquents causés par les trains à grande vitesse et la réduction de l'atténuation du signal, évoqués en page 4 dans le contexte de références distinctes [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]. Le besoin à combler est le doublement de la capacité des réseaux ferroviaires existants et l'augmentation de la qualité de service face à la demande croissante en débits élevés pour le streaming vidéo, l'IoT et les échanges de données à faible latence [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Les RIS améliorent la qualité du signal et étendent la zone de couverture en ajustant la phase et l'amplitude de l'onde incidente pour la réfléchir vers la direction cible, notamment lorsque le lien direct est bloqué [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n\n## Périmètre du brevet du corpus\n\nAucun brevet du corpus ne traite explicitement d'ondes radio dans le contexte des chemins de fer ou du transport ferroviaire [brevet:EP0600143]. Le seul brevet lié aux ondes radio identifié dans le corpus est EP0600143, qui décrit deux types de moniteurs : un moniteur de zone couvrant la plage de 0,5 GHz à 40 GHz, et un moniteur personnel à bande large dont la fréquence préférée est de 2 GHz à 18 GHz lorsqu'il est porté par un utilisateur en espace libre [brevet:EP0600143]. L'objectif du brevet est de détecter avec précision le rayonnement RF sans être affecté par la diffusion corporelle causée par le corps du porteur, et de fournir une alarme audible et un indicateur visuel en cas d'exposition dépassant un seuil prédéterminé [brevet:EP0600143]. Le défi adressé est l'indépendance vis-à-vis de l'environnement opérationnel : la diffusion des ondes par le corps fausse les mesures, et le brevet utilise un matériau à pertes graduées en trois couches pour atténuer cette interférence [brevet:EP0600143].\n\n## Recouvrement des bandes de fréquences\n\nL'article de synthèse sur les RIS ferroviaires cible les bandes millimétriques (mmWave) sans indiquer de bornes fréquentielles numériques précises dans les extraits disponibles [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Le brevet EP0600143 couvre une plage de 0,5 GHz à 40 GHz pour le moniteur de zone et une fréquence préférée de 2 GHz à 18 GHz pour le moniteur personnel [brevet:EP0600143]. Aucune information précise sur les fréquences exactes ciblées par l'article de synthèse n'est disponible dans les extraits fournis pour confirmer un recouvrement chiffré avec le brevet. Par ailleurs, les deux documents poursuivent des finalités radicalement distinctes : les RIS ferroviaires visent l'amélioration de la communication sans fil pour le transport ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tandis que le brevet EP0600143 vise la protection individuelle contre l'exposition aux champs électromagnétiques [brevet:EP0600143]. Aucun recouvrement fonctionnel entre les deux applications n'est identifié dans le corpus.",
+ "consulted": [
+  "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+  "brevet:EP0600143",
+  "brevet:EP0612463",
+  "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Find the synthesis/review article about reconfigurable intelligent surfaces (RIS) applied to railways or rail transport. Report: (1) the frequency bands it targets, (2) the stated purpose or objective of using RIS in the railway context, and (3) any specific radio propagation challenges it addresses."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Find the European patent in the corpus that deals with radio waves in the context of railways or rail transport (possibly related to reconfigurable surfaces, wireless communication for trains, or similar). Report: (1) the frequency bands it targets, (2) the stated purpose or objective of the invention, and (3) the specific radio propagation or communication challenge it addresses."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Look up the bibliography of the synthesis article about reconfigurable intelligent surfaces (RIS) for railways. Check whether any of the cited references are patents or relate to patent literature, and report the number of citations and key authors of the synthesis."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'reconfigurable intelligent surfaces railways rail transport'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'RIS railway communication survey review'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- L'article cible les bandes millimétriques (mmWave) comme fréquence principale pour les communications ferroviaires, en raison de la pénurie de spectre aux fréquences traditionnelles et du besoin croissant de hauts débits [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n- L'objectif principal de l'utilisation des RIS dans le contexte ferroviaire est de résoudre le problème de la forte sensibilité des ondes mmWave au blocage et à l'atténuation, en transformant le canal de propagation aléatoire en un environnement radio contrôlable et programmable [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n- Les défis de propagation spécifiques adressés incluent : la forte perte de pénétration des mmWave, la sensibilité aux effets de masquage (blockage), l'atténuation élevée, et les blocages fréquents causés par les trains à grande vitesse [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4].\n- Le besoin à combler est la doublement de la capacité des réseaux ferroviaires existants et l'augmentation de la qualité de service, face à la demande croissante en débits élevés pour le streaming vidéo, l'IoT et les échanges de données à faible latence [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n- Les RIS améliorent la qualité du signal et étendent la zone de couverture en ajustant la phase et l'amplitude de l'onde incidente pour la réfléchir vers la direction cible, notamment lorsque le lien direct est bloqué [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'radio waves railway rail transport reconfigurable surface'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'wireless communication train railway radio propagation'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Aucun brevet du corpus ne traite explicitement d'ondes radio dans le contexte des chemins de fer ou du transport ferroviaire. Le seul brevet lié aux ondes radio est EP0600143, qui concerne un moniteur personnel de radiation électromagnétique (RF), sans rapport avec les chemins de fer [brevet:EP0600143].\n- Le brevet EP0600143 couvre une plage de fréquences de 0,5 GHz à 40 GHz, avec une fréquence préférée de 2 GHz à 18 GHz lorsqu'il est porté par un utilisateur en espace libre [brevet:EP0600143].\n- L'objectif du brevet EP0600143 est de détecter avec précision le rayonnement RF sans être affecté par la diffusion corporelle (body scattering) causée par le corps du porteur, et de fournir une alarme audible et un indicateur visuel (LED) en cas d'exposition dépassant un seuil prédéterminé [brevet:EP0600143].\n- Le défi de propagation radio adressé par EP0600143 est l'indépendance vis-à-vis de l'environnement opérationnel : la diffusion des ondes par le corps du porteur fausse les mesures, et le brevet utilise un matériau à pertes graduées (graduated lossy material) en trois couches pour atténuer cette interférence [brevet:EP0600143].\n- La liste des brevets du corpus ne contient aucun titre ou description mentionnant les chemins de fer, le transport ferroviaire, les trains, les surfaces reconfigurables ou la communication sans fil ferroviaire [brevet:EP0600143]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'reconfigurable intelligent surfaces RIS railways'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "reference_stats({'article': 'reconfigurable intelligent surfaces railways'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey', 'n': '10'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'patent', 'article': 'Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "L'article de synthèse sur les RIS pour les chemins de fer contient 49 références au total, dont 43 sont citées dans le texte. Les années couvertes vont de 2008 à 2023, avec une médiane de 2021. [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey]"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- Parmi les extraits fournis, aucun brevet (patent) n'apparaît dans la bibliographie. Toutes les références listées sont des articles académiques ou conférences (IEEE, etc.), sans mention de littérature relative aux brevets [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/9606297].\n- Les références les plus citées dans le texte incluent : Alfattani et al. (2021, cité 5 fois), Nguyen et al. (2022, cité 3 fois), Habib et al. (2023, cité 3 fois), ainsi que plusieurs références citées 2 fois (Huang et al., Zhang et al., Berbineau et al., Zhang Jiayi et al., Guo et al., Di Renzo et al.) [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/alfattani2021link].\n- Parmi les auteurs clés identifiés dans les références les plus citées figurent : Alfattani Safwan, Jaafar Wael, Hmamouche Yassine, Yanikomeroglu Hal (cité 5 fois) ; Nguyen Nhan T., Wu Qingqing (cité 3 fois) ; Habib Aline, Khaled Israa, El Falou Ammar, Langlais Charlotte (cité 3 fois) [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/habib2023extended].\n- Des auteurs liés au contexte ferroviaire apparaissent dans la bibliographie, notamment Berbineau Marion et Behaegel Romain pour un modèle de canal en environnement ferroviaire (cité 2 fois), et Zhang Jiayi, Liu Heng, Wu Qingqing pour les communications à grande vitesse assistées par RIS (cité 2 fois) [réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey/Berbineau2021]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse — Bandes de fréquences ciblées par la RIS ferroviaire et le brevet du corpus\n\n## Périmètre de l'article de synthèse sur les RIS ferroviaires\n\nL'article de synthèse ciblé traite des **bandes millimétriques (mmWave)** comme fréquence principale pour les communications ferroviaires, motivé par la pénurie de spectre aux fréquences traditionnelles et le besoin croissant de hauts débits [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'objectif est de pallier la forte sensibilité des ondes mmWave au blocage et à l'atténuation en transformant le canal de propagation aléatoire en un environnement radio contrôlable et programmable [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Les défis spécifiques adressés incluent la forte perte de pénétration, la sensibilité aux effets de masquage (*blockage*), l'atténuation élevée et les blocages fréquents causés par les trains à grande vitesse [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]. Le besoin à combler est le doublement de la capacité des réseaux ferroviaires existants et l'augmentation de la qualité de service face à la demande croissante en débits élevés pour le streaming vidéo, l'IoT et les échanges de données à faible latence [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Les RIS améliorent la qualité du signal et étendent la zone de couverture en ajustant la phase et l'amplitude de l'onde incidente pour la réfléchir vers la direction cible, notamment lorsque le lien direct est bloqué [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n\n## Périmètre du brevet du corpus\n\nAucun brevet du corpus ne traite explicitement d'ondes radio dans le contexte des chemins de fer ou du transport ferroviaire [brevet:EP0600143]. Le seul brevet lié aux ondes radio est EP0600143, qui couvre une plage de fréquences de **0,5 GHz à 40 GHz**, avec une fréquence préférée de 2 GHz à 18 GHz lorsqu'il est porté par un utilisateur en espace libre [brevet:EP0600143]. Son objectif est de détecter avec précision le rayonnement RF sans être affecté par la diffusion corporelle causée par le corps du porteur, et de fournir une alarme audible et un indicateur visuel en cas d'exposition dépassant un seuil prédéterminé [brevet:EP0600143]. Le défi adressé est l'indépendance vis-à-vis de l'environnement opérationnel : la diffusion des ondes par le corps fausse les mesures, et le brevet utilise un matériau à pertes graduées en trois couches pour atténuer cette interférence [brevet:EP0600143].\n\n## Recouvrement des bandes de fréquences\n\nLes bandes millimétriques utilisées par les systèmes RIS ferroviaires se situent typiquement au-delà de 24 GHz. La plage de 0,5 GHz à 40 GHz couverte par le brevet EP0600143 englobe donc partiellement ces bandes millimétriques, mais aucune information précise sur les fréquences exactes ciblées par l'article de synthèse n'est disponible dans les extraits fournis pour confirmer un recouvrement chiffré. Par ailleurs, les deux documents poursuivent des finalités radicalement distinctes : les RIS ferroviaires visent l'amélioration de la communication sans fil pour le transport ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tandis que le brevet EP0600143 vise la protection individuelle contre l'exposition aux champs électromagnétiques [brevet:EP0600143]. Aucun recouvrement fonctionnel entre les deux applications n'est identifié dans le corpus.",
+   "consulted": [
+    "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+    "brevet:EP0600143",
+    "brevet:EP0612463",
+    "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Les bandes millimétriques utilisées par les systèmes RIS ferroviaires se situent typiquement au-delà de 24 GHz. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « La plage de 0,5 GHz à 40 GHz couverte par le brevet EP0600143 englobe donc partiellement ces bandes millimétriques, mais aucune information précise sur les fréquences exactes ciblées par l'article de synthèse n'est disponible dans les extraits fournis pour confirmer un recouvrement chiffré. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Les défis spécifiques adressés incluent la forte perte de pénétration, la sensibilité aux effets de masquage (*blockage*), l'atténuation élevée et les blocages fréquents causés par les trains à grande vitesse. » [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4] : Le texte mentionne les blocages fréquents (frequent blockages), la réduction de l'atténuation du signal (reducing signal attenuation) et les problèmes de masquage (blockage problems), mais ne mentionne pas explicitement de 'forte perte de pénétration' (strong penetration loss), ce qui rend l'affirmation partiellement non appuyée."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le seul brevet lié aux ondes radio est EP0600143, qui couvre une plage de fréquences de **0,5 GHz à 40 GHz**, avec une fréquence préférée de 2 GHz à 18 GHz lorsqu'il est porté par un utilisateur en espace libre. » [brevet:EP0600143] : L'affirmation mentionne un numéro de brevet spécifique (EP0600143) et affirme qu'il s'agit du 'seul brevet lié aux ondes radio', information qui n'apparaît nulle part dans les textes sources fournis."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'high-speed railway communications challenges penetration loss blockage attenuation'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'reconfigurable intelligent surface railway communications'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- La forte perte de pénétration (high penetration loss) rend les ondes millimétriques très sensibles au blocage, ce qui limite leur zone de couverture. Ce fait est mentionné en page 1 (résumé), et non en page 4 [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n- Les blocages fréquents causés par les trains à grande vitesse sont mentionnés en page 4, dans le contexte de la référence [33] sur les réseaux HSR en mmWave [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4].\n- La réduction de l'atténuation du signal (reducing signal attenuation) est mentionnée en page 4, mais dans le contexte des travaux de la référence [34] sur l'utilisation du RIS sur les trains à grande vitesse, et non comme un défi général listé dans un même passage [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4].\n- La phrase citée regroupe des informations issues de passages distincts du document : la forte perte de pénétration et la sensibilité au blocage proviennent de la page 1, tandis que les blocages fréquents et l'atténuation proviennent de la page 4. La citation attribuant l'ensemble à la page 4 est donc partiellement inexacte [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n- Le terme utilisé dans l'article est « blocking » (blocage) et non « blockage » (masquage). La traduction par « effets de masquage (blockage) » est inexacte ; le terme correct serait « blocage (blocking) » [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'radio waves frequency range'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "read_claims({'patent': 'EP0600143'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- La plage de fréquences de fonctionnement du brevet EP0600143 est de 0,5 GHz à 40 GHz, ce qui confirme cette partie de l'affirmation [brevet:EP0600143].\n- La fréquence préférée de 2 GHz à 18 GHz s'applique lorsque le moniteur personnel à bande large (personal monitor) est porté par un utilisateur et qu'il se trouve en espace libre, et non pour le moniteur de zone (area monitor) qui couvre la plage 0,5–40 GHz [brevet:EP0600143].\n- Le brevet EP0600143 décrit deux types de moniteurs : un moniteur de zone (area electromagnetic radiation monitor) avec plage de 0,5 à 40 GHz, et un moniteur personnel à bande large (broadband personal monitor) avec fréquence préférée de 2 à 18 GHz lorsqu'il est porté par un utilisateur en espace libre [brevet:EP0600143].\n- L'affirmation qualifie la plage de 2–18 GHz de « fréquence préférée lorsqu'il est porté par un utilisateur en espace libre », ce qui est conforme au texte du brevet qui dit « preferably between 2 Gigahertz and 18 Gigahertz when the monitor is worn by a user and when it is standing in free space » [brevet:EP0600143].\n- L'affirmation présente à tort la plage 0,5–40 GHz et la fréquence préférée 2–18 GHz comme se rapportant au même dispositif, alors que dans le brevet, la plage 0,5–40 GHz concerne le moniteur de zone à position fixe, tandis que la fréquence préférée 2–18 GHz concerne le moniteur personnel portable [brevet:EP0600143]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse — Bandes de fréquences ciblées par la RIS ferroviaire et le brevet du corpus\n\n## Périmètre de l'article de synthèse sur les RIS ferroviaires\n\nL'article de synthèse ciblé traite des **bandes millimétriques (mmWave)** comme fréquence principale pour les communications ferroviaires, motivé par la pénurie de spectre aux fréquences traditionnelles et le besoin croissant de hauts débits [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'objectif est de pallier la forte sensibilité des ondes mmWave au blocage (*blocking*) et à l'atténuation en transformant le canal de propagation aléatoire en un environnement radio contrôlable et programmable [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Les défis de propagation adressés incluent la forte perte de pénétration et la sensibilité au blocage, mentionnés dès le résumé [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], ainsi que les blocages fréquents causés par les trains à grande vitesse et la réduction de l'atténuation du signal, évoqués en page 4 dans le contexte de références distinctes [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 4]. Le besoin à combler est le doublement de la capacité des réseaux ferroviaires existants et l'augmentation de la qualité de service face à la demande croissante en débits élevés pour le streaming vidéo, l'IoT et les échanges de données à faible latence [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Les RIS améliorent la qualité du signal et étendent la zone de couverture en ajustant la phase et l'amplitude de l'onde incidente pour la réfléchir vers la direction cible, notamment lorsque le lien direct est bloqué [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n\n## Périmètre du brevet du corpus\n\nAucun brevet du corpus ne traite explicitement d'ondes radio dans le contexte des chemins de fer ou du transport ferroviaire [brevet:EP0600143]. Le seul brevet lié aux ondes radio identifié dans le corpus est EP0600143, qui décrit deux types de moniteurs : un moniteur de zone couvrant la plage de 0,5 GHz à 40 GHz, et un moniteur personnel à bande large dont la fréquence préférée est de 2 GHz à 18 GHz lorsqu'il est porté par un utilisateur en espace libre [brevet:EP0600143]. L'objectif du brevet est de détecter avec précision le rayonnement RF sans être affecté par la diffusion corporelle causée par le corps du porteur, et de fournir une alarme audible et un indicateur visuel en cas d'exposition dépassant un seuil prédéterminé [brevet:EP0600143]. Le défi adressé est l'indépendance vis-à-vis de l'environnement opérationnel : la diffusion des ondes par le corps fausse les mesures, et le brevet utilise un matériau à pertes graduées en trois couches pour atténuer cette interférence [brevet:EP0600143].\n\n## Recouvrement des bandes de fréquences\n\nL'article de synthèse sur les RIS ferroviaires cible les bandes millimétriques (mmWave) sans indiquer de bornes fréquentielles numériques précises dans les extraits disponibles [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Le brevet EP0600143 couvre une plage de 0,5 GHz à 40 GHz pour le moniteur de zone et une fréquence préférée de 2 GHz à 18 GHz pour le moniteur personnel [brevet:EP0600143]. Aucune information précise sur les fréquences exactes ciblées par l'article de synthèse n'est disponible dans les extraits fournis pour confirmer un recouvrement chiffré avec le brevet. Par ailleurs, les deux documents poursuivent des finalités radicalement distinctes : les RIS ferroviaires visent l'amélioration de la communication sans fil pour le transport ferroviaire [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1], tandis que le brevet EP0600143 vise la protection individuelle contre l'exposition aux champs électromagnétiques [brevet:EP0600143]. Aucun recouvrement fonctionnel entre les deux applications n'est identifié dans le corpus.",
+   "consulted": [
+    "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey",
+    "brevet:EP0600143",
+    "brevet:EP0612463",
+    "réf:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 239,
+   "new_tokens": 236,
+   "seconds": 2.019968032836914
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 547,
+   "new_tokens": 61,
+   "seconds": 1.1154282093048096
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 550,
+   "new_tokens": 95,
+   "seconds": 1.2166829109191895
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 601,
+   "new_tokens": 88,
+   "seconds": 1.566784143447876
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1081,
+   "new_tokens": 149,
+   "seconds": 1.153545618057251
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2240,
+   "new_tokens": 36,
+   "seconds": 0.6022396087646484
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 3502,
+   "new_tokens": 80,
+   "seconds": 1.916663646697998
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2545,
+   "new_tokens": 797,
+   "seconds": 2.702326774597168
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2093,
+   "new_tokens": 1200,
+   "seconds": 5.501899003982544
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2678,
+   "new_tokens": 495,
+   "seconds": 3.544072389602661
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1955,
+   "new_tokens": 505,
+   "seconds": 4.535067796707153
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1480,
+   "new_tokens": 622,
+   "seconds": 4.720347881317139
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 1656,
+   "new_tokens": 929,
+   "seconds": 8.370653867721558
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1092,
+   "new_tokens": 60,
+   "seconds": 1.8166534900665283
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1084,
+   "new_tokens": 75,
+   "seconds": 1.7016518115997314
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1268,
+   "new_tokens": 92,
+   "seconds": 1.3383100032806396
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1096,
+   "new_tokens": 84,
+   "seconds": 1.486238956451416
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1084,
+   "new_tokens": 63,
+   "seconds": 1.474066972732544
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 587,
+   "new_tokens": 77,
+   "seconds": 1.322465419769287
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 850,
+   "new_tokens": 66,
+   "seconds": 2.07285213470459
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 693,
+   "new_tokens": 118,
+   "seconds": 2.168964385986328
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 728,
+   "new_tokens": 87,
+   "seconds": 4.869613885879517
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1299,
+   "new_tokens": 70,
+   "seconds": 0.6607041358947754
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 617,
+   "new_tokens": 99,
+   "seconds": 0.7869462966918945
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 577,
+   "new_tokens": 102,
+   "seconds": 1.2236392498016357
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2128,
+   "new_tokens": 703,
+   "seconds": 3.938387870788574
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1653,
+   "new_tokens": 510,
+   "seconds": 2.7809784412384033
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2603,
+   "new_tokens": 848,
+   "seconds": 4.0023345947265625
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1981,
+   "new_tokens": 528,
+   "seconds": 3.6394500732421875
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 4070,
+   "new_tokens": 1066,
+   "seconds": 4.15147066116333
+  }
+ ]
+}

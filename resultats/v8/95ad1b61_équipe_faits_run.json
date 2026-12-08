@@ -1,0 +1,342 @@
+{
+ "question": "Quelle publication sur le suivi d'instructions grâce au retour humain est citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent, et qu'en dit chacune ?",
+ "note": "# Note de synthèse : la publication d'Ouyang et al. sur le suivi d'instructions par retour humain\n\n## Identification de la publication commune\n\nLa publication citée à la fois dans la synthèse sur les questions-réponses complexes et dans la synthèse multi-agent est : L. Ouyang, J. Wu, X. Jiang, D. Almeida, C. L. Wainwright, P. Mishkin, C. Zhang, S. Agarwal, K. Slama, A. Ray, J. Schulman, J. Hilton, F. Kelton, L. Miller, M. Simens, A. Askell, P. Welinder, P. Christiano, J. Leike, and R. Lowe, « Training language models to follow instructions with human feedback », Mar. 2022 [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 36].\n\n## Ce que dit la synthèse sur les questions-réponses complexes\n\nDans cette synthèse, la référence [58] est citée explicitement dans le contexte du RLHF (*reinforcement learning with human feedback*), aux côtés des références [25, 32, 193, 194, 225] [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le RLHF y est décrit comme une technique clé pour améliorer l'alignement des réponses aux attentes et valeurs des demandeurs humains, dans le contexte des systèmes de QA dialogaux [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]. La référence [58] est mobilisée pour démontrer que les réponses générées par le modèle InstructGPT 1.3B, construit avec RLHF, sont préférées à 85 % par les humains par rapport à GPT-3 avec 175B paramètres [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\n## Ce que dit la synthèse multi-agent\n\nDans cette synthèse, Ouyang et al. [140] sont cités comme ayant introduit le RLHF pour fine-tuner GPT-3 afin de réduire les sorties indésirables, en proposant le modèle InstructGPT, et en soulignant l'importance du feedback humain pour aligner les LLM sur les intentions humaines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10]. L'article mentionne InstructGPT comme un modèle de langage utilisant le feedback humain pour rapprocher les sorties des grands modèles de langage de l'intention humaine [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10].\n\n## Analyse comparative\n\nLa synthèse QA met l'accent sur la performance mesurée, à savoir la préférence humaine à 85 % malgré un modèle 100 fois plus petit [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La synthèse multi-agent insiste sur la finalité d'alignement des LLM sur les intentions humaines dans un contexte d'apprentissage par renforcement multi-agent [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10].",
+ "consulted": [
+  "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : In the synthesis on complex question answering (or multi-hop QA), find any publication cited that deals with following instructions through human feedback (e.g., RLHF, instruction tuning, human feedback). Provide the full reference and the exact context or sentence in which it is cited."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : In the multi-agent synthesis, find any publication cited that deals with following instructions through human feedback (e.g., RLHF, instruction tuning, human feedback). Provide the full reference and the exact context or sentence in which it is cited."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : For the synthesis on complex question answering, search the bibliography for any reference related to 'following instructions', 'human feedback', 'RLHF', 'instruction tuning', or 'reinforcement learning from human feedback'. List the full bibliographic entry (authors, title, year, venue) and citation count if available."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : For the multi-agent synthesis, search the bibliography for any reference related to 'following instructions', 'human feedback', 'RLHF', 'instruction tuning', or 'reinforcement learning from human feedback'. List the full bibliographic entry (authors, title, year, venue) and citation count if available."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'human feedback reinforcement learning instruction following'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'RLHF instruction tuning complex question answering'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Ouyang 2022 training language models follow instructions human feedback'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'InstructGPT instruction tuning human feedback'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- La publication [58] correspond à la référence complète : L. Ouyang, J. Wu, X. Jiang, D. Almeida, C. L. Wainwright, P. Mishkin, C. Zhang, S. Agarwal, K. Slama, A. Ray, J. Schulman, J. Hilton, F. Kelton, L. Miller, M. Simens, A. Askell, P. Welinder, P. Christiano, J. Leike, and R. Lowe, « Training language models to follow instructions with human feedback », Mar. 2022 [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 36].\n- La référence [58] est citée explicitement dans le contexte du RLHF (reinforcement learning with human feedback), aux côtés des références [25, 32, 193, 194, 225] [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n- La référence [58] est citée pour démontrer que les réponses générées par le modèle InstructGPT 1.3B (construit avec RLHF) sont préférées à 85% par les humains par rapport à GPT-3 avec 175B paramètres [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n- Le RLHF est décrit comme une technique clé pour améliorer l'alignement des réponses aux attentes et valeurs des demandeurs humains, dans le contexte des systèmes de QA dialogaux [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23].\n- L'article Multi-Agent RL mentionne instructGPT comme un modèle de langage utilisant le feedback humain pour rapprocher les sorties des grands modèles de langage de l'intention humaine [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10]."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'following instructions through human feedback RLHF instruction tuning'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Ouyang et al RLHF human feedback fine-tune GPT-3 InstructGPT'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Multi-Agent Reinforcement Learning Methods Applications Visionary Prospects and Challenges references'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- L'article sur les QA complexes cite la référence [58] (Ouyang et al., InstructGPT) comme publication clé sur le RLHF, indiquant que les réponses générées par InstructGPT 1.3B (100 fois plus petit que GPT-3 175B) sont préférées par les humains à 85% grâce au RLHF [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n- Ouyang et al. [140] sont cités dans l'article Multi-Agent RL comme ayant introduit le RLHF pour fine-tuner GPT-3 afin de réduire les sorties indésirables, proposant le modèle InstructGPT, en soulignant l'importance du feedback humain pour aligner les LLM sur les intentions humaines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10].\n- L'approche RLHF est associée aux références [25, 32, 58, 193, 194, 225] dans l'article sur les QA complexes, dont Anthropic et al. [25] qui introduisent des techniques de feedback humain et IA (SL-CAI, RL-CAI, RLAIF) pour réduire le besoin de labelers humains [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n- L'inverse reinforcement learning [182] est cité comme approche permettant au modèle linguistique d'inférer une fonction de récompense à partir de feedback humain indirect, ce qui constitue une variante du suivi d'instructions par feedback humain [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n- La référence [58] est citée à deux reprises dans le même article sur les QA complexes : d'abord dans la liste des références RLHF [25, 32, 58, 193, 194, 225], puis spécifiquement pour démontrer la supériorité d'InstructGPT construit avec RLHF par rapport à GPT-3 [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'following instructions'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'human feedback'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'RLHF'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'instruction tuning'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'reinforcement learning from human feedback'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- Stanford Alpaca (2023) de Taori, Rohan et al. est un modèle LLaMA affiné pour suivre des instructions ('An Instruction-Following LLaMA Model'), directement lié à l'instruction tuning [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/alpaca].\n- WebGPT (2022) de Nakano, Reiichiro et al. présente une approche de question-réponse assistée par navigateur avec rétroaction humaine ('Browser-assisted Question-Answering with Human Feedback'), citée 4 fois [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/nakanoWebGPTBrowserassistedQuestionanswering2022].\n- The Flan Collection (2023) de Longpre, Shayne et al. traite de la conception de données et de méthodes pour un instruction tuning efficace ('Designing Data and Methods for Effective Instruction Tuning') [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/longpreFlanCollectionDesigning2023].\n- Recursively Summarizing Books with Human Feedback (2021) de Wu, Jeff et al. utilise la rétroaction humaine pour le résumé automatique de livres, approach liée au RLHF [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/wuRecursivelySummarizingBooks2021].\n- Chain of Hindsight Aligns Language Models with Feedback (2023) de Liu, Hao et al. propose d'aligner les modèles de langage via une chaîne de rétroaction, citée 1 fois [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/liuChainHindsightAligns2023]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'following instructions'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'human feedback'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'RLHF'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'instruction tuning'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'reinforcement learning from human feedback'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- Stanford Alpaca (2023) par Taori, Rohan et al. est un modèle LLaMA affiné pour suivre des instructions (instruction-following), directement lié au thème de l'instruction tuning [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/alpaca].\n- « Recursively Summarizing Books with Human Feedback » (2021) par Wu, Jeff, Ouyang Long, Ziegler, Stiennon et al. traite explicitement de l'utilisation du retour humain (human feedback) dans le cadre du RLHF appliqué au résumé de textes [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/wuRecursivelySummarizingBooks2021].\n- « The Flan Collection : Designing Data and Methods for Effective Instruction Tuning » (2023) par Longpre, Shayne et al. est une référence centrale sur l'instruction tuning, couvrant la conception de données et méthodes pour améliorer l'alignement des modèles via des instructions [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/longpreFlanCollectionDesigning2023].\n- WebGPT (2022) par Nakano, Reiichiro et al. combine navigation assistée par navigateur et question-réponse avec retour humain (human feedback), approachant le paradigme RLHF pour les tâches de QA sur le web [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/nakanoWebGPTBrowserassistedQuestionanswering2022].\n- « Chain of Hindsight Aligns Language Models with Feedback » (2023) par Liu, Hao et al. propose une méthode d'alignement des modèles de langage basée sur des chaînes de rétroaction (feedback), en lien direct avec le RLHF et l'alignement par apprentissage renforcé [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/liuChainHindsightAligns2023]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse : la publication d'Ouyang et al. sur le suivi d'instructions par retour humain\n\n## Identification de la publication commune\n\nLa publication citée à la fois dans la synthèse sur les questions-réponses complexes et dans la synthèse multi-agent est : L. Ouyang, J. Wu, X. Jiang, D. Almeida, C. L. Wainwright, P. Mishkin, C. Zhang, S. Agarwal, K. Slama, A. Ray, J. Schulman, J. Hilton, F. Kelton, L. Miller, M. Simens, A. Askell, P. Welinder, P. Christiano, J. Leike, and R. Lowe, « Training language models to follow instructions with human feedback », Mar. 2022 [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 36].\n\n## Ce que dit la synthèse sur les questions-réponses complexes\n\nDans cette synthèse, la référence [58] est citée explicitement dans le contexte du RLHF (*reinforcement learning with human feedback*), aux côtés des références [25, 32, 193, 194, 225] [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le RLHF y est décrit comme une technique clé pour améliorer l'alignement des réponses aux attentes et valeurs des demandeurs humains, dans le contexte des systèmes de QA dialogaux [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]. La référence [58] est mobilisée pour démontrer que les réponses générées par le modèle InstructGPT 1.3B, construit avec RLHF, sont préférées à 85 % par les humains par rapport à GPT-3 avec 175B paramètres [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\n## Ce que dit la synthèse multi-agent\n\nDans cette synthèse, Ouyang et al. [140] sont cités comme ayant introduit le RLHF pour fine-tuner GPT-3 afin de réduire les sorties indésirables, en proposant le modèle InstructGPT, et en soulignant l'importance du feedback humain pour aligner les LLM sur les intentions humaines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10]. L'article mentionne InstructGPT comme un modèle de langage utilisant le feedback humain pour rapprocher les sorties des grands modèles de langage de l'intention humaine [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10].\n\n## Analyse comparative\n\nLes deux synthèses convergent sur l'importance centrale du travail d'Ouyang et al. pour le paradigme RLHF, mais soulignent des aspects différents : la synthèse QA met l'accent sur la performance mesurée (préférence humaine à 85 % malgré un modèle 100 fois plus petit), tandis que la synthèse multi-agent insiste sur la finalité d'alignement des LLM sur les intentions humaines dans un contexte d'apprentissage par renforcement multi-agent.",
+   "consulted": [
+    "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « sur le suivi d'instructions par retour humain »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « La publication citée à la fois dans la synthèse sur les questions-réponses complexes et dans la synthèse multi-agent est : L. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Lowe, « Training language models to follow instructions with human feedback », Mar. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Les deux synthèses convergent sur l'importance centrale du travail d'Ouyang et al. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « pour le paradigme RLHF, mais soulignent des aspects différents : la synthèse QA met l'accent sur la performance mesurée (préférence humaine à 85 % malgré un modèle 100 fois plus petit), tandis que la synthèse multi-agent insiste sur la finalité d'alignement des LLM sur les intentions humaines dans un contexte d'apprentissage par renforcement multi-agent. »"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "# Note de synthèse : la publication d'Ouyang et al. sur le suivi d'instructions par retour humain\n\n## Identification de la publication commune\n\nLa publication citée à la fois dans la synthèse sur les questions-réponses complexes et dans la synthèse multi-agent est : L. Ouyang, J. Wu, X. Jiang, D. Almeida, C. L. Wainwright, P. Mishkin, C. Zhang, S. Agarwal, K. Slama, A. Ray, J. Schulman, J. Hilton, F. Kelton, L. Miller, M. Simens, A. Askell, P. Welinder, P. Christiano, J. Leike, and R. Lowe, « Training language models to follow instructions with human feedback », Mar. 2022 [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 36].\n\n## Ce que dit la synthèse sur les questions-réponses complexes\n\nDans cette synthèse, la référence [58] est citée explicitement dans le contexte du RLHF (*reinforcement learning with human feedback*), aux côtés des références [25, 32, 193, 194, 225] [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le RLHF y est décrit comme une technique clé pour améliorer l'alignement des réponses aux attentes et valeurs des demandeurs humains, dans le contexte des systèmes de QA dialogaux [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23]. La référence [58] est mobilisée pour démontrer que les réponses générées par le modèle InstructGPT 1.3B, construit avec RLHF, sont préférées à 85 % par les humains par rapport à GPT-3 avec 175B paramètres [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\n## Ce que dit la synthèse multi-agent\n\nDans cette synthèse, Ouyang et al. [140] sont cités comme ayant introduit le RLHF pour fine-tuner GPT-3 afin de réduire les sorties indésirables, en proposant le modèle InstructGPT, et en soulignant l'importance du feedback humain pour aligner les LLM sur les intentions humaines [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10]. L'article mentionne InstructGPT comme un modèle de langage utilisant le feedback humain pour rapprocher les sorties des grands modèles de langage de l'intention humaine [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10].\n\n## Analyse comparative\n\nLa synthèse QA met l'accent sur la performance mesurée, à savoir la préférence humaine à 85 % malgré un modèle 100 fois plus petit [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. La synthèse multi-agent insiste sur la finalité d'alignement des LLM sur les intentions humaines dans un contexte d'apprentissage par renforcement multi-agent [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10].",
+   "consulted": [
+    "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 224,
+   "new_tokens": 286,
+   "seconds": 6.716218709945679
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 563,
+   "new_tokens": 151,
+   "seconds": 1.140235424041748
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 561,
+   "new_tokens": 156,
+   "seconds": 1.221235990524292
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 539,
+   "new_tokens": 91,
+   "seconds": 1.247891902923584
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 532,
+   "new_tokens": 33,
+   "seconds": 1.8873860836029053
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2528,
+   "new_tokens": 70,
+   "seconds": 0.7064039707183838
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1558,
+   "new_tokens": 74,
+   "seconds": 1.1769201755523682
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2589,
+   "new_tokens": 38,
+   "seconds": 0.864269495010376
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2292,
+   "new_tokens": 1200,
+   "seconds": 8.338788270950317
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2294,
+   "new_tokens": 1200,
+   "seconds": 9.339597702026367
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3520,
+   "new_tokens": 39,
+   "seconds": 2.191385269165039
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1774,
+   "new_tokens": 485,
+   "seconds": 4.200187921524048
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2104,
+   "new_tokens": 700,
+   "seconds": 2.612534284591675
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 5120,
+   "new_tokens": 428,
+   "seconds": 10.18658995628357
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2119,
+   "new_tokens": 482,
+   "seconds": 1.8655681610107422
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2104,
+   "new_tokens": 608,
+   "seconds": 9.11558198928833
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1772,
+   "new_tokens": 700,
+   "seconds": 16.701048374176025
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1772,
+   "new_tokens": 539,
+   "seconds": 4.740257740020752
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 2221,
+   "new_tokens": 714,
+   "seconds": 2.667954206466675
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1970,
+   "new_tokens": 73,
+   "seconds": 1.791947364807129
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1094,
+   "new_tokens": 78,
+   "seconds": 1.0443356037139893
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1147,
+   "new_tokens": 63,
+   "seconds": 1.2352285385131836
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1099,
+   "new_tokens": 73,
+   "seconds": 0.7969918251037598
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 986,
+   "new_tokens": 82,
+   "seconds": 2.8172991275787354
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 956,
+   "new_tokens": 76,
+   "seconds": 1.417085886001587
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 3166,
+   "new_tokens": 730,
+   "seconds": 3.9886467456817627
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "note": "# Note de synthèse : Brevets relevant de la biologie moléculaire ou du génie génétique\n\n## Objet\n\nLe présent corpus a été examiné afin d'identifier les brevets relevant de la biologie moléculaire ou du génie génétique, en justifiant le rattachement de chacun.\n\n## Brevets identifiés\n\n**** – Ce brevet concerne un *Bacillus* destiné à l'hyperproduction d'une enzyme, comprenant un gène structural d'enzyme, une séquence promotrice fonctionnelle sélectionnée parmi les promoteurs *aprE* et *nprE* liés de manière opératoire audit gène, et une combinaison de deux gènes régulateurs transcriptionnels mutés sélectionnée parmi les mutations *catA*, *sacQ(HY)*, *sacU(HY)* et *scoC1* [brevet:EP0600893]. Ce brevet relève du génie génétique par la modification génétique de souches bactériennes et la manipulation de gènes régulateurs transcriptionnels en vue de l'expression de protéines d'intérêt [brevet:EP0600893].\n\n**** – Ce brevet décrit une méthode de criblage de ribozymes pour leur efficacité à cliver l'ARN, comprenant la création d'une pluralité de vecteurs encodant des ribozymes aux séquences différentes, leur introduction dans des cellules possédant un ARN cible, la culture dans un milieu préselectionné et la sélection des cellules survivantes [brevet:EP0600877]. Ce brevet relève de la biologie moléculaire par l'usage de vecteurs, l'expression de ribozymes et la sélection cellulaire [brevet:EP0600877].\n\n**** – Ce brevet porte sur un procédé de diagnostic différencié de l'infection par un nématode spécifique dans le cas d'infections mixtes, utilisant le gène de la β-tubuline du nématode ou une partie dudit gène comme sonde oligonucléotidique et/ou amorce, ladite partie comprenant au moins 10, de préférence au moins 18, nucléotides [brevet:EP0668908]. Ce brevet relève de la biologie moléculaire par l'exploitation de séquences d'ADN à des fins diagnostiques [brevet:EP0668908].\n\n**** – Ce brevet décrit une méthode consistant à conférer à une plante la capacité de dégrader l'oxalate par insertion dans son génome, par transformation génétique, d'un gène encodant une oxalate oxydase, au moyen d'une construction génétique comprenant une séquence promotrice, un peptide de transit, une séquence de gène structural et une séquence terminatrice [brevet:EP0636181]. Ce brevet relève du génie génétique végétal par la transformation génétique et l'expression de gènes d'intérêt agronomique [brevet:EP0636181].\n\n**** – Ce brevet concerne un matériau ADN recombinant comprenant une séquence nucléotidique encodant au moins une forme de maturation d'une β-1,4 endoxylanase d'origine fongique possédant une activité améliorante sur le pain, ladite séquence étant sélectionnée parmi la séquence nucléotidique de la figure n° 1 et des séquences équivalentes [brevet:EP0600865]. Ce brevet relève de la biologie moléculaire par l'usage d'ADN recombinant et l'expression de gènes fongiques [brevet:EP0600865].\n\n## Brevets exclus\n\nLes brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique : [brevet:EP0610186] (régénération de catalyseurs de craquage catalytique en lit fluidisé), [brevet:EP0615422] (appareil de mesure de pression atriale), [brevet:EP0605418] (système de messagerie électronique ATMS/POS), [brevet:EP0608223] (bandage), [brevet:EP0674732] (bloc composite et procédé de fabrication), [brevet:EP0632031] (composé benzoxazine et composition pharmaceutique), [brevet:EP0600858] (préservatif pour usage oral-génital), [brevet:EP0619020] (dosage d'antidépresseurs tricycliques).\n\n## Information manquante\n\nLe titre et la date de dépôt de [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181] et [brevet:EP0600865] ne figurent pas dans les extraits fournis.",
+ "facts": {
+  "Expression de gènes chez les bacilles (EP0600893)": false,
+  "Sélection de ribozymes (EP0600877)": true,
+  "Séquences d'ADN de nématode pour le diagnostic (EP0668908)": true,
+  "Gène de l'oxalate oxydase chez les plantes (EP0636181)": true,
+  "Production de xylanase (EP0600865)": true
+ },
+ "precision": 0.43478260869565216,
+ "citations": [
+  {
+   "phrase": "**** – Ce brevet concerne un *Bacillus* destiné à l'hyperproduction d'une enzyme, comprenant un gène structural d'enzyme, une séquence promotrice fonctionnelle sélectionnée parmi les promoteurs *aprE* et *nprE* liés de manière opératoire audit gène, et une combinaison de deux gènes régulateurs transcriptionnels mutés sélectionnée parmi les mutations *catA*, *sacQ(HY)*, *sacU(HY)* et *scoC1*.",
+   "citation": "brevet:EP0600893",
+   "supported": false,
+   "reason": "L'affirmation présente les mutations catA, sacQ(HY), sacU(HY) et scoC1 comme des gènes régulateurs individuels mutés, alors que le texte source décrit des combinaisons spécifiques de deux mutations (ou plus) sélectionnées parmi des paires précises (catA+sacQ(HY), catA+sacU(HY), scoC1+sacQ(HY), scoC1+sacU(HY)) ou des triplets, et non une sélection individuelle parmi ces quatre mutations."
+  },
+  {
+   "phrase": "Ce brevet relève du génie génétique par la modification génétique de souches bactériennes et la manipulation de gènes régulateurs transcriptionnels en vue de l'expression de protéines d'intérêt.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte décrit explicitement la construction de souches Bacillus portant des combinaisons de mutations dans des gènes régulateurs transcriptionnels (hpr, sacQ, sacU, abrB, scoC1, etc.) et l'utilisation de vecteurs et de promoteurs fonctionnels pour l'expression d'enzymes, ce qui relève directement du génie génétique."
+  },
+  {
+   "phrase": "**** – Ce brevet décrit une méthode de criblage de ribozymes pour leur efficacité à cliver l'ARN, comprenant la création d'une pluralité de vecteurs encodant des ribozymes aux séquences différentes, leur introduction dans des cellules possédant un ARN cible, la culture dans un milieu préselectionné et la sélection des cellules survivantes.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "L'affirmation résume fidèlement la méthode de criblage décrite dans le texte source : création de vecteurs encodant des ribozymes aux séquences différentes, introduction dans des cellules possédant un ARN cible, culture dans un milieu préselectionné et sélection des cellules survivantes, ce qui correspond exactement aux étapes (a) à (e) du brevet."
+  },
+  {
+   "phrase": "Ce brevet relève de la biologie moléculaire par l'usage de vecteurs, l'expression de ribozymes et la sélection cellulaire.",
+   "citation": "brevet:EP0600877",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement l'usage de plasmides comme vecteurs, l'expression de ribozymes (ribozyme alpha et beta) à partir de plasmides recombinants, et leur introduction dans des cellules E. coli, ce qui relève bien de la biologie moléculaire, bien que la sélection cellulaire ne soit pas explicitement décrite dans les extraits fournis."
+  },
+  {
+   "phrase": "**** – Ce brevet porte sur un procédé de diagnostic différencié de l'infection par un nématode spécifique dans le cas d'infections mixtes, utilisant le gène de la β-tubuline du nématode ou une partie dudit gène comme sonde oligonucléotidique et/ou amorce, ladite partie comprenant au moins 10, de préférence au moins 18, nucléotides.",
+   "citation": "brevet:EP0668908",
+   "supported": true,
+   "reason": "Le texte source contient explicitement un revendication décrivant un procédé de diagnostic différencié de l'infection par un nématode spécifique dans le cas d'infections mixtes, utilisant le gène β-tubuline ou une partie dudit gène comme sonde oligonucléotidique et/ou amorce, comprenant au moins 10, de préférence au moins 18 nucléotides."
+  },
+  {
+   "phrase": "Ce brevet relève de la biologie moléculaire par l'exploitation de séquences d'ADN à des fins diagnostiques.",
+   "citation": "brevet:EP0668908",
+   "supported": false,
+   "reason": "Le texte source décrit des techniques de biologie moléculaire (clonage d'ADN, digestion partielle, hybridation, amplification par PCR avec des primers de β-tubuline), mais ne mentionne pas explicitement d'exploitation à des fins diagnostiques ; il s'agit plutôt de construction d'une carte physique du génome de C. elegans et de méthodes de détection d'ADN nématodes, ce qui pourrait inclure un usage diagnostique mais n'est pas affirmé comme tel dans le texte."
+  },
+  {
+   "phrase": "**** – Ce brevet décrit une méthode consistant à conférer à une plante la capacité de dégrader l'oxalate par insertion dans son génome, par transformation génétique, d'un gène encodant une oxalate oxydase, au moyen d'une construction génétique comprenant une séquence promotrice, un peptide de transit, une séquence de gène structural et une séquence terminatrice.",
+   "citation": "brevet:EP0636181",
+   "supported": true,
+   "reason": "L'affirmation résume fidèlement les revendications 1 et 2 du brevet : la méthode d'insertion d'un gène encodant une oxalate oxydase dans le génome d'une plante par transformation génétique, ainsi que la construction génétique comprenant un promoteur, un peptide de transit, une séquence structurale et un terminateur."
+  },
+  {
+   "phrase": "Ce brevet relève du génie génétique végétal par la transformation génétique et l'expression de gènes d'intérêt agronomique.",
+   "citation": "brevet:EP0636181",
+   "supported": true,
+   "reason": "Le texte décrit explicitement l'amélioration génétique de plantes par des techniques d'ADN recombinant, incluant la transformation médiée par Agrobacterium, le clonage du gène d'oxalate oxidase pour la tolérance aux maladies, et la construction de vecteurs de sécrétion pour la transformation du tournesol, ce qui correspond pleinement au génie génétique végétal et à l'expression de gènes d'intérêt agronomique."
+  },
+  {
+   "phrase": "**** – Ce brevet concerne un matériau ADN recombinant comprenant une séquence nucléotidique encodant au moins une forme de maturation d'une β-1,4 endoxylanase d'origine fongique possédant une activité améliorante sur le pain, ladite séquence étant sélectionnée parmi la séquence nucléotidique de la figure n° 1 et des séquences équivalentes.",
+   "citation": "brevet:EP0600865",
+   "supported": true,
+   "reason": "L'affirmation résume fidèlement le contenu de la revendication 1 du texte source, qui décrit précisément un matériau ADN recombinant comprenant une séquence nucléotidique encodant au moins une forme de maturation d'une β-1,4 endoxylanase d'origine fongique avec activité améliorante sur le pain, sélectionnée parmi la séquence de la figure n° 1 et des séquences équivalentes."
+  },
+  {
+   "phrase": "Ce brevet relève de la biologie moléculaire par l'usage d'ADN recombinant et l'expression de gènes fongiques.",
+   "citation": "brevet:EP0600865",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement l'ADN recombinant, la technologie de l'ADN recombinant, l'expression de gènes dans des hôtes fongiques (notamment Aspergillus) et l'utilisation de séquences codant des xylanases d'origine fongique, ce qui confirme le lien avec la biologie moléculaire et l'expression de gènes fongiques."
+  },
+  {
+   "phrase": "Les brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique :  (régénération de catalyseurs de craquage catalytique en lit fluidisé),  (appareil de mesure de pression atriale),  (système de messagerie électronique ATMS/POS),  (bandage),  (bloc composite et procédé de fabrication),  (composé benzoxazine et composition pharmaceutique),  (préservatif pour usage oral-génital),  (dosage d'antidépresseurs tricycliques).",
+   "citation": "brevet:EP0610186",
+   "supported": false,
+   "reason": "Le texte source ne traite que de la régénération de catalyseurs de craquage catalytique en lit fluidisé (procédés FCC) et ne mentionne aucun des autres brevets listés dans l'affirmation (appareil de mesure de pression atriale, système de messagerie ATMS/POS, bandage, bloc composite, composé benzoxazine, préservatif, dosage d'antidépresseurs tricycliques), ne permettant pas de vérifier si ceux-ci relèvent ou non de la biologie moléculaire ou du génie génétique."
+  },
+  {
+   "phrase": "Les brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique :  (régénération de catalyseurs de craquage catalytique en lit fluidisé),  (appareil de mesure de pression atriale),  (système de messagerie électronique ATMS/POS),  (bandage),  (bloc composite et procédé de fabrication),  (composé benzoxazine et composition pharmaceutique),  (préservatif pour usage oral-génital),  (dosage d'antidépresseurs tricycliques).",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source ne concerne que l'appareil de mesure de pression atriale gauche et ne fournit aucune information sur les autres brevets mentionnés (régénération de catalyseurs, système ATMS/POS, bandage, bloc composite, composé benzoxazine, préservatif, dosage d'antidépresseurs), ne permettant pas de vérifier l'affirmation dans son ensemble."
+  },
+  {
+   "phrase": "Les brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique :  (régénération de catalyseurs de craquage catalytique en lit fluidisé),  (appareil de mesure de pression atriale),  (système de messagerie électronique ATMS/POS),  (bandage),  (bloc composite et procédé de fabrication),  (composé benzoxazine et composition pharmaceutique),  (préservatif pour usage oral-génital),  (dosage d'antidépresseurs tricycliques).",
+   "citation": "brevet:EP0605418",
+   "supported": false,
+   "reason": "Le texte source décrit un système de messagerie électronique accessible via des terminaux ATM/POS, ce qui confirme que ce brevet ne relève pas de la biologie moléculaire ou du génie génétique, mais il ne fournit aucune information sur les sept autres brevets mentionnés dans l'affirmation."
+  },
+  {
+   "phrase": "Les brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique :  (régénération de catalyseurs de craquage catalytique en lit fluidisé),  (appareil de mesure de pression atriale),  (système de messagerie électronique ATMS/POS),  (bandage),  (bloc composite et procédé de fabrication),  (composé benzoxazine et composition pharmaceutique),  (préservatif pour usage oral-génital),  (dosage d'antidépresseurs tricycliques).",
+   "citation": "brevet:EP0608223",
+   "supported": false,
+   "reason": "Le texte source décrit un bandage élastique avec un premier membre en couche élastique recouverte d'un matériau tissé et un second membre avec des éléments crochets, ce qui confirme que le bandage relève des dispositifs mécaniques et non de la biologie moléculaire ou du génie génétique, mais il ne couvre pas les autres brevets mentionnés dans l'affirmation."
+  },
+  {
+   "phrase": "Les brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique :  (régénération de catalyseurs de craquage catalytique en lit fluidisé),  (appareil de mesure de pression atriale),  (système de messagerie électronique ATMS/POS),  (bandage),  (bloc composite et procédé de fabrication),  (composé benzoxazine et composition pharmaceutique),  (préservatif pour usage oral-génital),  (dosage d'antidépresseurs tricycliques).",
+   "citation": "brevet:EP0674732",
+   "supported": false,
+   "reason": "Le texte source ne traite que de brevets liés aux revêtements routiers (bitume, caoutchouc, béton polymère) et ne mentionne aucun des huit sujets listés dans l'affirmation (craquage catalytique, mesure de pression atriale, messagerie électronique, bandage, bloc composite, benzoxazine, préservatif, antidépresseurs), ce qui rend impossible la vérification de l'affirmation à partir de ce texte."
+  },
+  {
+   "phrase": "Les brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique :  (régénération de catalyseurs de craquage catalytique en lit fluidisé),  (appareil de mesure de pression atriale),  (système de messagerie électronique ATMS/POS),  (bandage),  (bloc composite et procédé de fabrication),  (composé benzoxazine et composition pharmaceutique),  (préservatif pour usage oral-génital),  (dosage d'antidépresseurs tricycliques).",
+   "citation": "brevet:EP0632031",
+   "supported": false,
+   "reason": "Le texte source concerne des dérivés de benzoxazole ou de 2,3-dihydrobenzofuran et leur activité inhibitrice de l'ACAT, sans mentionner aucun des brevets listés dans l'affirmation (craquage catalytique, mesure de pression atriale, messagerie ATMS/POS, bandage, bloc composite, benzoxazine, préservatif oral-génital, dosage d'antidépresseurs tricycliques)."
+  },
+  {
+   "phrase": "Les brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique :  (régénération de catalyseurs de craquage catalytique en lit fluidisé),  (appareil de mesure de pression atriale),  (système de messagerie électronique ATMS/POS),  (bandage),  (bloc composite et procédé de fabrication),  (composé benzoxazine et composition pharmaceutique),  (préservatif pour usage oral-génital),  (dosage d'antidépresseurs tricycliques).",
+   "citation": "brevet:EP0600858",
+   "supported": false,
+   "reason": "Le texte source décrit un préservatif pour usage oral-génital (dispositif mécanique), ce qui confirme qu'il ne relève pas de la biologie moléculaire ou du génie génétique, mais il ne couvre que partiellement l'affirmation en ne mentionnant qu'un seul des huit brevets listés."
+  },
+  {
+   "phrase": "Les brevets suivants ne relèvent pas de la biologie moléculaire ou du génie génétique :  (régénération de catalyseurs de craquage catalytique en lit fluidisé),  (appareil de mesure de pression atriale),  (système de messagerie électronique ATMS/POS),  (bandage),  (bloc composite et procédé de fabrication),  (composé benzoxazine et composition pharmaceutique),  (préservatif pour usage oral-génital),  (dosage d'antidépresseurs tricycliques).",
+   "citation": "brevet:EP0619020",
+   "supported": false,
+   "reason": "Le texte source ne mentionne que des brevets liés à l'immunoanalyse, au dosage d'antidépresseurs tricycliques et à la chromatographie, mais ne fait aucune référence aux brevets sur la régénération de catalyseurs en lit fluidisé, l'appareil de mesure de pression atriale, le système ATMS/POS, le bandage, le bloc composite, le composé benzoxazine ou le préservatif oral-génital, rendant impossible la vérification complète de l'affirmation."
+  },
+  {
+   "phrase": "Le titre et la date de dépôt de,,,  et  ne figurent pas dans les extraits fournis.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte source ne contient que des revendications de brevet sans aucun titre ni date de dépôt, ce qui confirme l'affirmation."
+  },
+  {
+   "phrase": "Le titre et la date de dépôt de,,,  et  ne figurent pas dans les extraits fournis.",
+   "citation": "brevet:EP0600877",
+   "supported": false,
+   "reason": "Le texte source est une liste de références bibliographiques (titres d'articles, auteurs, journaux, années de publication) et ne contient aucune information sur des titres ou dates de dépôt pour les entités mentionnées dans l'affirmation."
+  },
+  {
+   "phrase": "Le titre et la date de dépôt de,,,  et  ne figurent pas dans les extraits fournis.",
+   "citation": "brevet:EP0668908",
+   "supported": false,
+   "reason": "L'affirmation mentionne des titres et dates de dépôt qui ne sont pas visibles dans les extraits, mais le texte source contient effectivement des références bibliques (Brenner et al. 1986, Maniatis et al. 1982, Frischauf et al. 1983) avec des titres et dates de publication, ce qui rend l'affirmation ambiguë et non vérifiable dans son ensemble."
+  },
+  {
+   "phrase": "Le titre et la date de dépôt de,,,  et  ne figurent pas dans les extraits fournis.",
+   "citation": "brevet:EP0636181",
+   "supported": false,
+   "reason": "L'affirmation est une observation méta sur l'absence d'informations (titre, date de dépôt) dans les extraits fournis, et il est effectivement vrai qu'aucun titre ni date de dépôt n'apparaît dans le texte source, mais cette affirmation ne peut être vérifiée ni infirmée par le contenu même du texte source — elle porte sur ce qui manque, ce qui est une constatation triviale et non une affirmation que le texte appuie ou non."
+  },
+  {
+   "phrase": "Le titre et la date de dépôt de,,,  et  ne figurent pas dans les extraits fournis.",
+   "citation": "brevet:EP0600865",
+   "supported": true,
+   "reason": "Les extraits fournis sont des revendications de brevet sans titre ni date de dépôt, ce qui confirme que ces informations n'y figurent pas."
+  }
+ ]
+}

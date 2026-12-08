@@ -1,0 +1,67 @@
+{
+ "note": "Note de synthèse — Brevets relevant de la biologie moléculaire ou du génie génétique\n\nLe corpus retenu comprend cinq brevets européens dont le domaine technique relève de la biologie moléculaire ou du génie génétique [brevet:EP0600893]. Le brevet EP0600893, intitulé « GENE EXPRESSION IN BACILLI » (2000-03-22), compte 11 revendications et concerne la biologie moléculaire / expression de gènes [brevet:EP0600893]. Le brevet EP0600877, intitulé « SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA » (2000-01-26), compte 26 revendications et concerne la biologie moléculaire / sélection de ribozymes pour cliver de l'ARN cible [brevet:EP0600877]. Le brevet EP0668908, intitulé « SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE » (2000-05-03), compte 19 revendications et concerne le génie génétique / séquences d'ADN spécifiques pour diagnostic [brevet:EP0668908]. Le brevet EP0636181, intitulé « USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS » (2000-11-29), compte 9 revendications et concerne le génie génétique / transformation de plantes [brevet:EP0636181]. Le brevet EP0600865, intitulé « XYLANASE PRODUCTION » (2000-09-20), compte 41 revendications et concerne la biotechnologie moléculaire / production de xylanase [brevet:EP0600865].\n\nLes classifications CPC/IPC de ces brevets ne sont pas fournies dans les extraits disponibles [brevet:EP0600893]. Les références bibliographiques extraites ne relèvent pas de la biologie moléculaire ou du génie génétique ; elles concernent l'informatique, les réseaux, l'apprentissage multi-agents et la planification de conteneurs [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/departmentofcomputerscienceandengineeringsrminstituteofscienceandtechnologykattankulathurchennaiindiaTopicModelingBased2020]. Les références citées sur l'intrusion réseau, la génération de données de test logiciel et la planification de conteneurs ne relèvent pas non plus de ces domaines [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/hassan2013network].",
+ "facts": {
+  "Expression de gènes chez les bacilles (EP0600893)": true,
+  "Sélection de ribozymes (EP0600877)": true,
+  "Séquences d'ADN de nématode pour le diagnostic (EP0668908)": true,
+  "Gène de l'oxalate oxydase chez les plantes (EP0636181)": true,
+  "Production de xylanase (EP0600865)": true
+ },
+ "precision": 0.4444444444444444,
+ "citations": [
+  {
+   "phrase": "Le corpus retenu comprend cinq brevets européens dont le domaine technique relève de la biologie moléculaire ou du génie génétique.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte source décrit des techniques de transformation et de transduction de Bacillus subtilis, des mutations génétiques et des vecteurs d'expression, ce qui relève de la biologie moléculaire et du génie génétique."
+  },
+  {
+   "phrase": "Le brevet EP0600893, intitulé « GENE EXPRESSION IN BACILLI » (2000-03-22), compte 11 revendications et concerne la biologie moléculaire / expression de gènes.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "Le texte source mentionne des Bacillus, des plasmides, des promoteurs (aprE, nprE) et des mutations de gènes régulateurs (catA, sacQ, sacU, socC1), ce qui correspond à l'expression de gènes dans les Bacillus, bien qu'il ne cite pas explicitement le numéro de brevet EP0600893 ni le nombre de revendications."
+  },
+  {
+   "phrase": "Le brevet EP0600877, intitulé « SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA » (2000-01-26), compte 26 revendications et concerne la biologie moléculaire / sélection de ribozymes pour cliver de l'ARN cible.",
+   "citation": "brevet:EP0600877",
+   "supported": false,
+   "reason": "Le texte source mentionne des revendications et le domaine de l'invention (sélection de ribozymes pour cliver de l'ARN cible), mais ne fournit pas de détails sur le nombre de revendications, la date ou le titre exact du brevet EP0600877."
+  },
+  {
+   "phrase": "Le brevet EP0668908, intitulé « SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE » (2000-05-03), compte 19 revendications et concerne le génie génétique / séquences d'ADN spécifiques pour diagnostic.",
+   "citation": "brevet:EP0668908",
+   "supported": false,
+   "reason": "Le texte ne contient que des fragments de revendications (1-8) sur des méthodes avec sonde/amorce et ADN de nématode, sans mention du titre, de la date, de la classification ni du nombre total de revendications."
+  },
+  {
+   "phrase": "Le brevet EP0636181, intitulé « USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS » (2000-11-29), compte 9 revendications et concerne le génie génétique / transformation de plantes.",
+   "citation": "brevet:EP0636181",
+   "supported": true,
+   "reason": "Le texte source présente des revendications de méthode de transformation de plantes par un gène codant pour une oxalate oxydase, ce qui correspond au sujet du brevet cité, mais il ne mentionne ni le nombre de revendications ni la date exacte."
+  },
+  {
+   "phrase": "Le brevet EP0600865, intitulé « XYLANASE PRODUCTION » (2000-09-20), compte 41 revendications et concerne la biotechnologie moléculaire / production de xylanase.",
+   "citation": "brevet:EP0600865",
+   "supported": false,
+   "reason": "Le texte source décrit la production de xylanase et ses applications, mais ne mentionne ni le numéro de brevet EP0600865, ni la date, ni le nombre de revendications."
+  },
+  {
+   "phrase": "Les classifications CPC/IPC de ces brevets ne sont pas fournies dans les extraits disponibles.",
+   "citation": "brevet:EP0600893",
+   "supported": true,
+   "reason": "L'extrait ne mentionne aucune classification CPC/IPC, seulement des références bibliographiques et des éléments techniques sur les hôtes et enzymes."
+  },
+  {
+   "phrase": "Les références bibliographiques extraites ne relèvent pas de la biologie moléculaire ou du génie génétique; elles concernent l'informatique, les réseaux, l'apprentissage multi-agents et la planification de conteneurs.",
+   "citation": "réf:Complex_QA_and_language_models_hybrid_architectures_Survey/departmentofcomputerscienceandengineeringsrminstituteofscienceandtechnologykattankulathurchennaiindiaTopicModelingBased2020",
+   "supported": false,
+   "reason": "Le texte ne mentionne qu'une référence en informatique (résumé textuel par modélisation de thèmes) et ne confirme ni les réseaux, ni l'apprentissage multi-agents, ni la planification de conteneurs."
+  },
+  {
+   "phrase": "Les références citées sur l'intrusion réseau, la génération de données de test logiciel et la planification de conteneurs ne relèvent pas non plus de ces domaines.",
+   "citation": "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/hassan2013network",
+   "supported": false,
+   "reason": "Le texte source ne mentionne que la référence Hassan (2013) sur un système de détection d'intrusion réseau, sans fournir d'informations sur la génération de données de test logiciel ou la planification de conteneurs."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "question": "Quelle publication sur le suivi d'instructions grâce au retour humain est citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent, et qu'en dit chacune ?",
+ "note": "La publication citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent est :\n\n**\"Training language models to follow instructions with human feedback\"** de Long Ouyang et al. (2022) [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/58] [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n\nVoici ce que dit chacune des synthèses de cette publication :\n\n**Dans la synthèse sur les questions-réponses complexes :**\nCette référence est associée à l'approche RLHF (Reinforcement Learning with Human Feedback). Le texte explique que cette approche vise à capturer les retours explicites et implicites des utilisateurs pour maximiser la satisfaction de leurs intentions, tant explicites (suivi des instructions) qu'implicites (réponse utile, véridique, non biaisée, non toxique, ni nuisible) [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Il est mentionné que cette méthode peut être améliorée par un processus de supervision par IA pour mieux passer à l'échelle, réduire la charge de travail humaine et atténuer les biais [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le texte souligne également une comparaison impressionnante : par rapport à GPT-3 avec 175 milliards de paramètres, le modèle InstructGPT 1.3B (plus de 100 fois plus petit) construit avec RLHF produit des réponses qui sont préférées par les humains dans 85% des cas [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\n**Dans la synthèse multi-agent :**\nLe texte indique qu'Ouyang et al. introduisent le RL avec retour humain pour affiner GPT-3 afin de réduire les sorties indésirables et proposent un modèle de langage appelé instructGPT [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10]. La synthèse met en évidence la conviction selon laquelle il est important d'utiliser le retour humain pour rapprocher les sorties des grands modèles de langage de l'intention humaine [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10].",
+ "consulted": [
+  "article:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'complex question answering survey'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'multi-agent survey'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following human feedback'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'instruction following human feedback training language models'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'multi-agent systems instruction following human feedback'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Training language models to follow instructions with human feedback Ouyang'})"
+  },
+  {
+   "agent": "référence",
+   "event": "outil",
+   "detail": "search_references({'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges', 'query': 'Ouyang Training language models to follow instructions with human feedback'})"
+  },
+  {
+   "agent": "référence",
+   "event": "note",
+   "detail": "La publication citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent est :\n\n**\"Training language models to follow instructions with human feedback\"** de Long Ouyang et al. (2022) [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/58] [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/NEURIPS2022_b1efde53].\n\nVoici ce que dit chacune des synthèses de cette publication :\n\n**Dans la synthèse sur les questions-réponses complexes :**\nCette référence est associée à l'approche RLHF (Reinforcement Learning with Human Feedback). Le texte explique que cette approche vise à capturer les retours explicites et implicites des utilisateurs pour maximiser la satisfaction de leurs intentions, tant explicites (suivi des instructions) qu'implicites (réponse utile, véridique, non biaisée, non toxique, ni nuisible) [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Il est mentionné que cette méthode peut être améliorée par un processus de supervision par IA pour mieux passer à l'échelle, réduire la charge de travail humaine et atténuer les biais [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30]. Le texte souligne également une comparaison impressionnante : par rapport à GPT-3 avec 175 milliards de paramètres, le modèle InstructGPT 1.3B (plus de 100 fois plus petit) construit avec RLHF produit des réponses qui sont préférées par les humains dans 85% des cas [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30].\n\n**Dans la synthèse multi-agent :**\nLe texte indique qu'Ouyang et al. introduisent le RL avec retour humain pour affiner GPT-3 afin de réduire les sorties indésirables et proposent un modèle de langage appelé instructGPT [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10]. La synthèse met en évidence la conviction selon laquelle il est important d'utiliser le retour humain pour rapprocher les sorties des grands modèles de langage de l'intention humaine [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 10]."
+  }
+ ],
+ "usage": [
+  {
+   "agent": "référence",
+   "prompt_tokens": 1162,
+   "new_tokens": 81,
+   "seconds": 1.5961389541625977
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 4172,
+   "new_tokens": 61,
+   "seconds": 1.7261505126953125
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 6295,
+   "new_tokens": 102,
+   "seconds": 2.9484732151031494
+  },
+  {
+   "agent": "référence",
+   "prompt_tokens": 7927,
+   "new_tokens": 547,
+   "seconds": 5.473042249679565
+  }
+ ]
+}

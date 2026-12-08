@@ -1,0 +1,25 @@
+{
+ "note": "Je ne peux pas répondre à cette question avec les informations fournies. Les extraits disponibles ne mentionnent pas explicitement une publication unique sur le suivi d'instructions grâce au retour humain citée à la fois par la synthèse sur les questions-réponses complexes et par la synthèse multi-agent.\n\nPour la synthèse sur les questions-réponses complexes, le retour humain sert à capturer les intentions explicites et implicites de l'utilisateur, et le RLHF (reinforcement learning with human feedback) est présenté comme une technique clé pour améliorer l'alignement des réponses aux attentes et valeurs des humains [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30], [article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23].\n\nPour la synthèse multi-agent, aucun extrait n'est fourni, donc je ne peux pas dire ce qu'elle en dit.",
+ "facts": {
+  "Il s'agit d'Ouyang et al. (2022), Training language models to follow instructions with human feedback": false,
+  "La synthèse sur les questions-réponses cite cette publication 5 fois": false,
+  "La synthèse multi-agent cite cette publication 2 fois": false,
+  "Ouyang et al. ajustent GPT-3 par apprentissage avec retour humain pour réduire les sorties indésirables": true,
+  "Les réponses d'InstructGPT 1,3B, bien plus petit que GPT-3, sont préférées à 85 % par les humains": false
+ },
+ "precision": 1.0,
+ "citations": [
+  {
+   "phrase": "Pour la synthèse sur les questions-réponses complexes, le retour humain sert à capturer les intentions explicites et implicites de l'utilisateur, et le RLHF (reinforcement learning with human feedback) est présenté comme une technique clé pour améliorer l'alignement des réponses aux attentes et valeurs des humains,.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 30",
+   "supported": true,
+   "reason": "Le texte indique que le retour humain capture les intentions explicites et implicites de l'utilisateur et que le RLHF est utilisé pour estimer et maximiser la satisfaction de ces intentions, ce qui appuie l'affirmation."
+  },
+  {
+   "phrase": "Pour la synthèse sur les questions-réponses complexes, le retour humain sert à capturer les intentions explicites et implicites de l'utilisateur, et le RLHF (reinforcement learning with human feedback) est présenté comme une technique clé pour améliorer l'alignement des réponses aux attentes et valeurs des humains,.",
+   "citation": "article:Complex_QA_and_language_models_hybrid_architectures_Survey, p. 23",
+   "supported": true,
+   "reason": "Le texte mentionne explicitement que le RLHF est une technique clé pour améliorer l'alignement des réponses aux attentes et valeurs des humains dans les systèmes QA, mais il ne mentionne pas que le retour humain sert à capturer les intentions explicites et implicites de l'utilisateur."
+  }
+ ]
+}

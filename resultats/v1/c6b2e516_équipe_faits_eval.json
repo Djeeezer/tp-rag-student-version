@@ -1,0 +1,11 @@
+{
+ "note": "Les rapports fournis ne contiennent ni le texte de la synthèse sur les RIS pour le ferroviaire ni les citations associées ; je ne peux donc pas identifier la référence la plus citée, ce qu’elle porte ni comment la synthèse l’utilise. Aucune citation n’est disponible dans les rapports pour appuyer cette affirmation, et je ne peux pas en inventer.",
+ "facts": {
+  "La référence la plus citée est Alfattani et al., Link budget analysis for reconfigurable smart surfaces in aerial platforms": false,
+  "Cette référence est citée 5 fois": true,
+  "Cette référence porte sur des plateformes aériennes": false,
+  "La synthèse s'appuie sur elle pour distinguer la réflexion spéculaire de la réflexion diffuse (scattering)": true
+ },
+ "precision": 0.0,
+ "citations": []
+}

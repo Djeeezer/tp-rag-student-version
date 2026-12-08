@@ -1,0 +1,91 @@
+{
+ "note": "**Note de synthèse – Mesure de la pression artérielle : références, méthode étalon-or et brevet oscillométrique**\n\nLa synthèse examinée est l'article « A Survey on Blood Pressure Measurement Technologies Addressing Potential Sources of Bias », qui compte 208 références au total, dont 185 citées dans le texte, couvrant les années 1903-2023 avec une médiane de 2013 [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Kumar2021-em]. La référence la plus citée de cette synthèse est Kumar et al. (2020), intitulée « Past, present and future of blood pressure measuring instruments and their calibration », avec 21 citations [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Kumar2021-em]. Viennent ensuite Muntner et al. (2019) avec 15 citations [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/muntner2019measurement], puis Ogedegbe & Pickering (2010) avec 14 citations [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/ogedegbe2010principles].\n\nConcernant la méthode de référence, la synthèse désigne la méthode auscultatoire comme l'étalon-or pour la validation des nouvelles méthodes de mesure de la pression artérielle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. Cette méthode remonte à la fin du XVIIIe siècle [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3]. La synthèse décrit également la méthode oscillométrique, qui utilise des algorithmes propriétaires — communs aux dispositifs commerciaux — pour estimer la pression artérielle à partir des mesures, ce qui constitue un inconvénient de cette approche [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5]. La mesure oscillométrique indirecte nécessite un étalonnage pour être associée aux valeurs réelles de pression artérielle systolique et diastolique, car la pression artérielle moyenne est d'abord calculée avant d'obtenir les valeurs finales [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4]. L'article propose par ailleurs l'utilisation d'algorithmes basés sur l'apprentissage automatique dans la nouvelle génération d'appareils de mesure à brassard pour détecter et corriger les biais [article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 14].\n\nEnfin, le brevet EP0615422 met en œuvre le principe oscillométrique décrit dans la synthèse, appliqué à la détermination de la pression artérielle moyenne de l'oreillette gauche [brevet:EP0615422]. L'invention propose une technique moins invasive, sans ponction artérielle, utilisant une sonde avec un ballon gonflable inséré dans l'œsophage [brevet:EP0615422]. Le principe oscillométrique y est mis en œuvre en déterminant la pression moyenne de l'oreillette gauche par référence à la pression moyenne du ballon, lorsque l'amplitude des oscillations de pression du ballon est à son maximum [brevet:EP0615422]. Un filtre élimine les oscillations de fréquence inférieure à environ 0,8 Hertz, et les oscillations filtrées sont comparées à un électrocardiogramme cutané pour la détection de la position du ballon [brevet:EP0615422].",
+ "facts": {
+  "La référence la plus citée est Kumar et al., Past, present and future of blood pressure measuring instruments and their calibration": true,
+  "La méthode auscultatoire est l'étalon-or pour valider les nouvelles méthodes": true,
+  "La méthode oscillométrique est la technologie la plus répandue des tensiomètres automatiques": false,
+  "Le brevet EP0615422 utilise le principe oscillométrique": true,
+  "Le brevet EP0615422 mesure la pression auriculaire gauche avec un ballonnet placé dans l'œsophage": true
+ },
+ "precision": 0.5384615384615384,
+ "citations": [
+  {
+   "phrase": "La synthèse examinée est l'article « A Survey on Blood Pressure Measurement Technologies Addressing Potential Sources of Bias », qui compte 208 références au total, dont 185 citées dans le texte, couvrant les années 1903-2023 avec une médiane de 2013.",
+   "citation": "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Kumar2021-em",
+   "supported": false,
+   "reason": "Le texte source mentionne un article différent (Kumar2021-em, 2020) avec 21 citations et un titre distinct ('Past, present and future of blood pressure measuring instruments and their calibration'), et ne fournit aucune information sur 208 références, 185 citées, une couverture 1903-2023 ou une médiane de 2013."
+  },
+  {
+   "phrase": "(2020), intitulée « Past, present and future of blood pressure measuring instruments and their calibration », avec 21 citations.",
+   "citation": "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/Kumar2021-em",
+   "supported": true,
+   "reason": "Le texte source mentionne bien un travail de Kumar et al. (2020) intitulé « Past, present and future of blood pressure measuring instruments and their calibration » avec 21 citations, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "(2019) avec 15 citations, puis Ogedegbe & Pickering (2010) avec 14 citations.",
+   "citation": "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/muntner2019measurement",
+   "supported": false,
+   "reason": "Le texte source confirme uniquement les informations relatives à Muntner et al. (2019) avec 15 citations, mais ne mentionne en rien Ogedegbe & Pickering (2010) ni son nombre de citations (14), ce qui rend impossible la vérification de cette partie de l'affirmation."
+  },
+  {
+   "phrase": "(2019) avec 15 citations, puis Ogedegbe & Pickering (2010) avec 14 citations.",
+   "citation": "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/ogedegbe2010principles",
+   "supported": false,
+   "reason": "Le texte source ne mentionne qu'Ogedegbe & Pickering (2010) avec 14 citations, ce qui correspond à la seconde partie de l'affirmation, mais ne fournit aucune information sur un texte de 2019 avec 15 citations, rendant la comparaison incomplète et non vérifiable."
+  },
+  {
+   "phrase": "Concernant la méthode de référence, la synthèse désigne la méthode auscultatoire comme l'étalon-or pour la validation des nouvelles méthodes de mesure de la pression artérielle.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la méthode auscultatoire « dates back to the late 18th century and remains the gold standard for validating novel BP measurement methods », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Cette méthode remonte à la fin du XVIIIe siècle.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 3",
+   "supported": true,
+   "reason": "Le texte indique que la méthode auscultatoire remonte à la fin du XVIIIe siècle ('This method dates back to the late 18th century'), ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La synthèse décrit également la méthode oscillométrique, qui utilise des algorithmes propriétaires — communs aux dispositifs commerciaux — pour estimer la pression artérielle à partir des mesures, ce qui constitue un inconvénient de cette approche.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 5",
+   "supported": false,
+   "reason": "Le texte source indique que les dispositifs oscillométriques commerciaux utilisent des algorithmes différents et généralement propriétaires pour estimer la PA, ce qui constitue un inconvénient et une source intrinsèque de biais — mais l'affirmation qualifie ces algorithmes de « communs », alors que le texte souligne qu'ils sont différents d'un fabricant à l'autre."
+  },
+  {
+   "phrase": "La mesure oscillométrique indirecte nécessite un étalonnage pour être associée aux valeurs réelles de pression artérielle systolique et diastolique, car la pression artérielle moyenne est d'abord calculée avant d'obtenir les valeurs finales.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 4",
+   "supported": true,
+   "reason": "Le texte indique explicitement que « Due to the indirect nature of this approach, the measured pressure value requires calibration to be mapped to the actual systolic and diastolic BPs » et que la pression artérielle moyenne est d'abord obtenue via le traitement du signal avant de déterminer les valeurs de PA systolique et diastolique."
+  },
+  {
+   "phrase": "L'article propose par ailleurs l'utilisation d'algorithmes basés sur l'apprentissage automatique dans la nouvelle génération d'appareils de mesure à brassard pour détecter et corriger les biais.",
+   "citation": "article:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias, p. 14",
+   "supported": true,
+   "reason": "La légende de la Fig. 8 mentionne explicitement « The proposed idea of using ML-based algorithms in the new generation of cuff-based blood pressure measurement devices to detect bias and correct blood pressure values », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Enfin, le brevet EP0615422 met en œuvre le principe oscillométrique décrit dans la synthèse, appliqué à la détermination de la pression artérielle moyenne de l'oreillette gauche.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source décrit l'application du principe oscillométrique à la détermination de la pression moyenne de l'oreillette gauche (mean left atrial pressure), et non de la pression artérielle moyenne, ce qui constitue une différence substantielle."
+  },
+  {
+   "phrase": "L'invention propose une technique moins invasive, sans ponction artérielle, utilisant une sonde avec un ballon gonflable inséré dans l'œsophage.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement une technique moins invasive sans ponction artérielle, utilisant un ballon gonflable inséré dans l'œsophage pour déterminer la pression moyenne du oreillette gauche, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Le principe oscillométrique y est mis en œuvre en déterminant la pression moyenne de l'oreillette gauche par référence à la pression moyenne du ballon, lorsque l'amplitude des oscillations de pression du ballon est à son maximum.",
+   "citation": "brevet:EP0615422",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que, conformément au principe oscillométrique, la pression moyenne de l'oreillette gauche est déterminée à partir de la pression moyenne du ballon lorsque l'amplitude des oscillations est à son maximum (peak), ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Un filtre élimine les oscillations de fréquence inférieure à environ 0,8 Hertz, et les oscillations filtrées sont comparées à un électrocardiogramme cutané pour la détection de la position du ballon.",
+   "citation": "brevet:EP0615422",
+   "supported": false,
+   "reason": "Le texte source décrit un filtre qui élimine les oscillations supérieures à 0,8 Hz (et non inférieures), et la comparaison avec un ECG cutané est mentionnée dans la revendication source mais le filtre passe les basses fréquences (respiratoire) pour récupérer la forme d'onde cardiaque, ce qui contredit l'affirmation sur les fréquences filtrées."
+  }
+ ]
+}

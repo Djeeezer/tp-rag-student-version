@@ -1,0 +1,54 @@
+{
+ "note": "### Note de synthèse\n\n**Le corpus ne contient aucun brevet fondé sur l'apprentissage par renforcement.** Une recherche par mots-clés (« reinforcement learning », « multi-agent », « artificial intelligence », « learning ») dans la base de brevets européens ne retourne que des résultats hors sujet : le brevet EP0604687 mentionne un algorithme d'entraînement par rétropropagation (« back propagation containing algorithm ») pour un système de reconnaissance de caractères, mais il s'agit d'un réseau de neurones supervisé, non d'un apprentissage par renforcement [brevet:EP0604687]. Aucun autre brevet du corpus ne fait référence à l'apprentissage par renforcement ou au multi-agent.\n\n**La synthèse multi-agent identifiée est un article de revue**, intitulé « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », qui définit l'apprentissage par renforcement multi-agent (MARL) comme une technique d'intelligence artificielle largement utilisée [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Cette synthèse met en avant plusieurs défis majeurs :\n\n1. **Fiabilité (trustworthiness)** : la recherche sur le MARL fiable est encore à ses débuts et couvre quatre aspects — sécurité, robustesse, généralisation et contraintes éthiques [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2].\n\n2. **Scalabilité et non-stationnarité** : l'augmentation du nombre d'agents fait croître exponentiellement l'espace d'action conjoint, ce qui rend la scalabilité des algorithmes MARL insuffisante [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 30].\n\n3. **Robustesse aux attaques adverses** : des attaques adverses éparses sur les systèmes c-MARL réduisent significativement la performance, ce qui souligne la nécessité d'algorithmes plus robustes [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 22].\n\n4. **Généralisation et transfert Sim2Real** : les différences entre environnement simulé et monde réel créent un gap de performance, rendant le transfert de politiques un défi ouvert [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 25].\n\n5. **Défis liés à l'interaction humain-machine (HCPS)** : la non-stationnarité causée par l'intervention humaine, la diversité du comportement humain, l'hétérogénéité complexe des systèmes HCPS, et la scalabilité multi-humains/multi-machines constituent quatre défis supplémentaires pour le MARL en contexte sociétal [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2].",
+ "facts": {
+  "Aucun brevet du corpus ne porte sur l'apprentissage par renforcement": true,
+  "Le passage à l'échelle est un défi de l'apprentissage par renforcement multi-agent": true,
+  "La non-stationnarité est un défi de l'apprentissage par renforcement multi-agent": true,
+  "La fiabilité (trustworthiness) est un défi de l'apprentissage par renforcement multi-agent": true
+ },
+ "precision": 0.7142857142857143,
+ "citations": [
+  {
+   "phrase": "**Le corpus ne contient aucun brevet fondé sur l'apprentissage par renforcement.** Une recherche par mots-clés (« reinforcement learning », « multi-agent », « artificial intelligence », « learning ») dans la base de brevets européens ne retourne que des résultats hors sujet : le brevet EP0604687 mentionne un algorithme d'entraînement par rétropropagation (« back propagation containing algorithm ») pour un système de reconnaissance de caractères, mais il s'agit d'un réseau de neurones supervisé, non d'un apprentissage par renforcement.",
+   "citation": "brevet:EP0604687",
+   "supported": false,
+   "reason": "Le texte source mentionne des réseaux de neurones ('feed-forward' neural nets) et des méthodes de reconnaissance de caractères supervisées, mais ne contient aucune information permettant de vérifier l'affirmation globale sur l'absence de brevets fondés sur l'apprentissage par renforcement dans une base de données de brevets européens."
+  },
+  {
+   "phrase": "**La synthèse multi-agent identifiée est un article de revue**, intitulé « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », qui définit l'apprentissage par renforcement multi-agent (MARL) comme une technique d'intelligence artificielle largement utilisée.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source confirme que l'article est bien un survey/review (mentionnant 'Surveys and overviews' dans les CCS Concepts et 'This paper aims to review methods and applications') et définit le MARL comme 'a widely used Artificial Intelligence (AI) technique'."
+  },
+  {
+   "phrase": "**Fiabilité (trustworthiness)** : la recherche sur le MARL fiable est encore à ses débuts et couvre quatre aspects — sécurité, robustesse, généralisation et contraintes éthiques.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la recherche sur le MARL fiable est encore à ses débuts ('it is still in the early stages') et que les auteurs conduisent une investigation complète couvrant quatre aspects : sécurité, robustesse, généralisation et contraintes éthiques ('safety, robustness, generalization, and learning with ethical constraints')."
+  },
+  {
+   "phrase": "**Scalabilité et non-stationnarité** : l'augmentation du nombre d'agents fait croître exponentiellement l'espace d'action conjoint, ce qui rend la scalabilité des algorithmes MARL insuffisante.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 30",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que « as the number of agents increases, the joint action space of agents grows exponentially, which makes the scalability of MARL algorithms poor », ce qui correspond directement à l'affirmation, bien que le terme « non-stationnarité » ne soit pas mentionné dans le passage."
+  },
+  {
+   "phrase": "**Robustesse aux attaques adverses** : des attaques adverses éparses sur les systèmes c-MARL réduisent significativement la performance, ce qui souligne la nécessité d'algorithmes plus robustes.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 22",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que Hu et Zhang [57] proposent une attaque adverses éparses (sparse adversarial attack) sur les systèmes c-MARL, qui réduit significativement la performance lorsqu'on n'attaque que quelques agents à quelques pas de temps, soulignant ainsi la nécessité d'algorithmes c-MARL plus robustes."
+  },
+  {
+   "phrase": "**Généralisation et transfert Sim2Real** : les différences entre environnement simulé et monde réel créent un gap de performance, rendant le transfert de politiques un défi ouvert.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 25",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les différences entre l'environnement simulé et le monde réel peuvent créer un gap de performance (performance gap), rendant le transfert de politiques un défi, et que les chercheurs étudient des méthodes Sim2Real pour minimiser ce gap."
+  },
+  {
+   "phrase": "**Défis liés à l'interaction humain-machine (HCPS)** : la non-stationnarité causée par l'intervention humaine, la diversité du comportement humain, l'hétérogénéité complexe des systèmes HCPS, et la scalabilité multi-humains/multi-machines constituent quatre défis supplémentaires pour le MARL en contexte sociétal.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 2",
+   "supported": false,
+   "reason": "Le texte source mentionne explicitement quatre défis pour le MARL en interaction humain-machine : la non-Markovianité due à l'intervention humaine (et non la non-stationnarité), la diversité du comportement humain, l'hétérogénéité complexe, et la scalabilité multi-humains/multi-machines. L'affirmation substitue 'non-stationnarité' à 'non-Markovianité' et introduit le terme 'HCPS' et le contexte 'sociétal' qui ne figurent pas dans le texte source."
+  }
+ ]
+}

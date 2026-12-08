@@ -1,0 +1,12 @@
+{
+ "note": "<tool_call>\n<function=search_articles><parameter=query>RIS low frequencies below 6 GHz</parameter></function>\n</tool_call>",
+ "facts": {
+  "La bande des ondes millimétriques (mmWave) va de 30 à 300 GHz": true,
+  "Les RIS servent à étendre la couverture, en particulier quand le lien direct est bloqué": true,
+  "Le brevet EP0600143 décrit un détecteur de rayonnement électromagnétique qui alerte d'un niveau dangereux": true,
+  "Le brevet indique une plage de fonctionnement de 0,5 à 40 GHz": true,
+  "Les deux bandes se recouvrent entre 30 et 40 GHz": false
+ },
+ "precision": 0.0,
+ "citations": []
+}

@@ -1,0 +1,204 @@
+{
+ "question": "Le corpus contient-il un brevet fondé sur l'apprentissage par renforcement, la technique étudiée par la synthèse multi-agent ? Quels défis cette synthèse met-elle en avant ?",
+ "note": "Le corpus ne contient pas de brevet fondé sur l'apprentissage par renforcement lié à la synthèse multi-agent [brevet:EP0600877]. Le brevet EP0600877 concerne la synthèse et le criblage de ribozymes mutants, et non l'apprentissage par renforcement [brevet:EP0600877]. La méthode décrite utilise une synthèse automatisée de l'ADN par ajout séquentiel de nucléotides, avec incorporation aléatoire de nucléotides mutants [brevet:EP0600877]. Les oligonucléotides synthétisés sont hybridés à un second oligonucléotide et clonés dans un plasmide pour la production de ribozymes mutants [brevet:EP0600877]. Les extraits ne contiennent aucune information technique sur la synthèse multi-agent ni sur l'apprentissage par renforcement [brevet:EP0600877].\n\nLa synthèse multi-agent met en avant plusieurs défis méthodologiques et techniques. Les études et applications actuelles de MARL doivent relever les défis de la scalabilité, de la non-stationnarité et de la fiabilité (trustworthiness) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Les limitations des méthodes de recherche correspondantes concernent la sécurité, la robustesse, la généralisation et les contraintes éthiques à adresser dans les applications pratiques de MARL [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Dans les systèmes cyber-physiques humains (HCPS), MARL fait face à des défis supplémentaires dus aux interactions entre les humains, les systèmes physiques et les systèmes informatiques, en plus des défis de scalabilité et de non-stationnarité [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. La non-stationnarité due à l'intervention humaine est un défi majeur, car les changements dynamiques dans l'environnement ou le comportement des agents au fil du temps remettent en cause les hypothèses des méthodes MARL existantes basées sur SG (où le nombre d'agents reste constant) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. La communication entre agents est un enjeu technique : les agents doivent apprendre à communiquer efficacement (par exemple via CommNet ou des mécanismes bidirectionnels) pour coordonner leurs actions dans des tâches coopératives [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 6].",
+ "consulted": [
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "brevet:EP0600877",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Dans les synthèses scientifiques (en anglais), identifier celles qui étudient la synthèse multi-agent et l'apprentissage par renforcement, et en extraire les défis méthodologiques et techniques mis en avant (par exemple coordination, scalabilité, stabilité d'apprentissage, communication entre agents, évaluation)."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Dans les brevets européens (en anglais), vérifier s'il existe un brevet fondé sur l'apprentissage par renforcement lié à la synthèse multi-agent, et en donner les références et le résumé technique."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Dans les bibliographies des synthèses scientifiques (en anglais), identifier les références, auteurs et nombre de citations des travaux sur la synthèse multi-agent et l'apprentissage par renforcement, afin de repérer les sources clés et leur impact."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({'source': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'multi-agent reinforcement learning challenges coordination scalability stability communication evaluation', 'source': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "- Les études et applications actuelles de MARL doivent relever les défis de la scalabilité, de la non-stationnarité et de la fiabilité (trustworthiness) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n- Les limitations des méthodes de recherche correspondantes concernent la sécurité, la robustesse, la généralisation et les contraintes éthiques à adresser dans les applications pratiques de MARL [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n- Dans les systèmes cyber-physiques humains (HCPS), MARL fait face à des défis supplémentaires dus aux interactions entre les humains, les systèmes physiques et les systèmes informatiques, en plus des défis de scalabilité et de non-stationnarité [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29].\n- La non-stationnarité due à l'intervention humaine est un défi majeur, car les changements dynamiques dans l'environnement ou le comportement des agents au fil du temps remettent en cause les hypothèses des méthodes MARL existantes basées sur SG (où le nombre d'agents reste constant) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29].\n- La communication entre agents est un enjeu technique : les agents doivent apprendre à communiquer efficacement (par exemple via CommNet ou des mécanismes bidirectionnels) pour coordonner leurs actions dans des tâches coopératives [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 6]."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'reinforcement learning multi-agent synthesis'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- Aucun brevet européen en anglais lié à l'apprentissage par renforcement ou à la synthèse multi-agent n'est présent dans les extraits fournis [brevet:EP0600877].\n- Le brevet EP0600877 concerne la synthèse et le criblage de ribozymes mutants, et non l'apprentissage par renforcement [brevet:EP0600877].\n- La méthode décrite utilise une synthèse automatisée de l'ADN par ajout séquentiel de nucléotides, avec incorporation aléatoire de nucléotides mutants [brevet:EP0600877].\n- Les oligonucléotides synthétisés sont hybridés à un second oligonucléotide et clonés dans un plasmide pour la production de ribozymes mutants [brevet:EP0600877].\n- Les extraits ne contiennent aucune information technique sur la synthèse multi-agent ni sur l'apprentissage par renforcement [brevet:EP0600877]."
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'multi-agent synthesis reinforcement learning', 'article': ''})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges', 'n': '5'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "reference_stats({'article': 'Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "fait rejeté (citation absente des extraits)",
+   "detail": "La synthèse couvre 270 références (266 citées dans le texte), avec des années allant de 1992 à 2023 et une médiane de 2021. [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges]"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- Le travail le plus cité sur l'apprentissage par renforcement est « Human-level control through deep reinforcement learning » (Mnih, Volodymyr et al.), cité 26 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn].\n- « Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments » (Lowe, Ryan et al.) est cité 14 fois, suivi de « Proximal policy optimization algorithms » (Schulman, John et al.) cité 10 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg].\n- « Actor-Critic Algorithms » (Konda, Vijay and Tsitsiklis, John) est cité 9 fois, et « Continuous control with deep reinforcement learning » (Lillicrap, Timothy P et al.) est cité 6 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ac].\n- Parmi les travaux sur la synthèse multi-agent, « Optimizing market making using multi-agent reinforcement learning » (Patel, Yagna) est cité 3 fois, tandis que « Fairness in multi-agent reinforcement learning for stock trading » (Bao, Wenhang) et « Actor-Attention-Critic for Multi-Agent Reinforcement Learning » (Iqbal, Shariq and Sha, Fei) sont cités 2 fois chacun [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/patel2018optimizing]."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "brevet:EP0600877",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "La note ne contient aucune citation au format imposé."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "Le corpus ne contient pas de brevet fondé sur l'apprentissage par renforcement lié à la synthèse multi-agent [brevet:EP0600877]. Le brevet EP0600877 concerne la synthèse et le criblage de ribozymes mutants, et non l'apprentissage par renforcement [brevet:EP0600877]. La méthode décrite utilise une synthèse automatisée de l'ADN par ajout séquentiel de nucléotides, avec incorporation aléatoire de nucléotides mutants [brevet:EP0600877]. Les oligonucléotides synthétisés sont hybridés à un second oligonucléotide et clonés dans un plasmide pour la production de ribozymes mutants [brevet:EP0600877]. Les extraits ne contiennent aucune information technique sur la synthèse multi-agent ni sur l'apprentissage par renforcement [brevet:EP0600877].\n\nLa synthèse multi-agent met en avant plusieurs défis méthodologiques et techniques. Les études et applications actuelles de MARL doivent relever les défis de la scalabilité, de la non-stationnarité et de la fiabilité (trustworthiness) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Les limitations des méthodes de recherche correspondantes concernent la sécurité, la robustesse, la généralisation et les contraintes éthiques à adresser dans les applications pratiques de MARL [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Dans les systèmes cyber-physiques humains (HCPS), MARL fait face à des défis supplémentaires dus aux interactions entre les humains, les systèmes physiques et les systèmes informatiques, en plus des défis de scalabilité et de non-stationnarité [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. La non-stationnarité due à l'intervention humaine est un défi majeur, car les changements dynamiques dans l'environnement ou le comportement des agents au fil du temps remettent en cause les hypothèses des méthodes MARL existantes basées sur SG (où le nombre d'agents reste constant) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 29]. La communication entre agents est un enjeu technique : les agents doivent apprendre à communiquer efficacement (par exemple via CommNet ou des mécanismes bidirectionnels) pour coordonner leurs actions dans des tâches coopératives [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 6].",
+   "consulted": [
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "brevet:EP0600877",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 238,
+   "new_tokens": 234,
+   "seconds": 3.0517070293426514
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 372,
+   "new_tokens": 35,
+   "seconds": 0.6862328052520752
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 441,
+   "new_tokens": 26,
+   "seconds": 0.946688175201416
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 356,
+   "new_tokens": 50,
+   "seconds": 2.419642210006714
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 733,
+   "new_tokens": 80,
+   "seconds": 2.100917100906372
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 759,
+   "new_tokens": 69,
+   "seconds": 1.667078971862793
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 357,
+   "new_tokens": 288,
+   "seconds": 5.511730432510376
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1228,
+   "new_tokens": 59,
+   "seconds": 1.6534216403961182
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1624,
+   "new_tokens": 78,
+   "seconds": 1.6125855445861816
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1168,
+   "new_tokens": 36,
+   "seconds": 0.5906217098236084
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 978,
+   "new_tokens": 301,
+   "seconds": 2.49065899848938
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1195,
+   "new_tokens": 1200,
+   "seconds": 4.2851269245147705
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1131,
+   "new_tokens": 500,
+   "seconds": 4.26850700378418
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1009,
+   "new_tokens": 539,
+   "seconds": 3.0660579204559326
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 1427,
+   "new_tokens": 1200,
+   "seconds": 15.903594732284546
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 1478,
+   "new_tokens": 636,
+   "seconds": 4.786468267440796
+  }
+ ]
+}

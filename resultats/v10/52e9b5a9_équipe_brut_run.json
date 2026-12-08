@@ -1,0 +1,473 @@
+{
+ "question": "Quelle est la référence la plus citée par la synthèse sur l'arrimage des conteneurs, quel rôle joue-t-elle, et comment le problème est-il décomposé ?",
+ "note": "**Note de synthèse — Référence la plus citée et décomposition du problème dans la synthèse sur l'arrimage des conteneurs**\n\nLa synthèse de référence identifiée est l'article « Literature Survey on the Container Stowage Planning Problem », rédigé par Jaike van Twiller et Rune Møller Jensen (IT University of Copenhagen), Agnieszka Sivertsen (Roskilde University) et Dario Pacino (Technical University of Denmark) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]. Cet article dresse un panorama de la littérature sur le problème de planification de la stowage des conteneurs, dont la NP-difficulté rend la maximisation de l'utilisation des navires particulièrement complexe [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nParmi les références citées dans cette synthèse, celle qui revient le plus est Pacino et al. (2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », comptabilisée à 27 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Viennent ensuite Larsen et Pacino (2021), « A heuristic and a benchmark for the stowage planning problem », avec 21 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem], puis Parreño-Torres et al. (2021), « Solving the generalized multi-port container stowage planning problem by a matheuristic algorithm », avec 13 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm]. Les travaux de Kang et Kim (2002) sont cités 12 fois [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation], tout comme ceux de Delgado et al. (2012) [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays].\n\nLe rôle joué par la référence la plus citée, Pacino et al. (2011), est celui d'apport méthodologique dans la génération rapide de plans quasi optimaux pour le chargement éco-efficace des grands porte-conteneurs [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Dario Pacino figure parmi les co-auteurs de la synthèse elle-même [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nConcernant la décomposition du problème, le travail fondateur de Wilson et Roach (2000) a introduit une décomposition hiérarchique permettant d'obtenir une séquence de sous-problèmes interdépendants et traitables [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Cette approche est rapidement devenue populaire et largement utilisée dans plusieurs études, notamment par Kaisar (2006) et Pacino (2018) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le problème est ainsi divisé en deux sous-problèmes : le premier est nommé « Master Planning Problem » (MPP), dont la solution (un master plan) est l'affectation de groupes de conteneurs aux zones de stockage du navire [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le second sous-problème est le « Slot Planning Problem » (SPP), qui complète cette décomposition hiérarchique en deux niveaux [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nEnfin, la synthèse identifie des lacunes dans la modélisation de l'arrimage : les forces d'arrimage (lashing forces) ne sont que faiblement explorées dans la littérature, leur modélisation par capacité dynamique de pile n'ayant été réalisée que par El Yaagoubi et al. (2022) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29]. Les aspects tels que les forces d'arrimage n'ont pas encore été explorés dans le benchmark existant, qui se concentre sur le SPP spécifique aux blocs sous pont [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35]. La question de savoir dans quelle mesure le calcul mécanique des forces d'arrimage peut être simplifié pour faciliter la mise en œuvre d'algorithmes de résolution constitue un champ encore inexploré [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35].",
+ "consulted": [
+  "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+  "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques",
+  "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+  "réf:A_survey_on_the_complexity_of_learning_quantum_states",
+  "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Find review papers or survey articles about container lashing/securement (arrimage des conteneurs) in maritime shipping. Identify the main review/synthesis paper on this topic and describe how the problem is decomposed or structured in the paper (e.g., sub-problems, categories, sections, methodology breakdown). Provide the title, authors, and any key reference numbers or citation labels used in the paper."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Search for bibliographies of review/survey papers on container lashing or container securement in maritime shipping. For each reference found, provide the full citation, authors, and number of citations. Identify which reference is the most cited."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Look for bibliographic entries related to container lashing, container securing, cargo securing on ships, or container stowage. For each entry, provide the reference details, authors, and citation count. Identify the most cited reference in this domain."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Search for review or survey papers on container lashing systems, container securing equipment, or container stowage optimization. For the main review paper found, identify which specific reference or publication it cites most frequently or considers as the foundational/most important reference, and explain what role that reference plays in the review (e.g., provides the mathematical model, defines the classification, introduces the methodology)."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container lashing securement maritime shipping review'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container securing problem decomposition sub-problems'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'lashing equipment optimization review survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '\"container lashing\" OR \"lashing securement\" OR \"arrimage des conteneurs\"'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': '\"lashing rods\" \"lashing equipment\" review'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 52]\nJ.Y., 2020. Lashing Force Prediction Model with Multimodal Deep Learning and AutoML for Stowage Planning Automation in Containerships. Logistics 5, 1. doi:10.3390/logistics5010001. Li, J., Zhang, Y., Liu, Z., Liang, X., 2020. Optimizing the Stowage Planning and Block Relocation Problem in Inland Container Shipping. IEEE Access 8, 207499–207514. doi:10.1109/ACCESS.2020.3037675. Li, J., Zhang, Y., Ma, J., Ji, S., 2018. Multi-Port Stowage Planning for Inland Container Liner Shipping Considering Weight Uncertainties. IEEE Access 6, 66468–66480. doi:10.1109/ACCESS.2018.2878308. Liu, F., Low, M.Y.H., Hsu, W.J., Huang, S.Y., Zeng, M., Win, C.A., 2011. Randomized algorithm with tabu search for multi-objective optimization of large containership stowage p\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]\nquence planners (Serban and Carp, 2017). Survey papers (Zhang et al., 2008), decision support tools (Martin et al., 1988; Saginaw and Perakis, 1989) and instance generators (Cruz-reyes et al., 2013) are not discussed in this classification either. To reduce the complexity of the problem, the seminal work of Wilson and Roach (2000) introduced a hierarchical decomposition to obtain a sequence of tractable interdependent sub-problems. It quickly became popular and widely used in several studies (e.g., Kaisar (2006); Pacino (2018)). For that reason, the authors propose a division of the problem into two sub-problems as shown in Figure 3. The first sub-problem is named the Master Planning Problem (MPP) and its solution (a master plan) is the assignmen\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29]\nareas in a bay, but also suggestions of slots in which containers could be placed, and vice versa for containers and potential slots. The BDDs performed well in real-life instances. 5. Research Agenda In light of this review, we present our conclusions on the state-of-the-art and propose possible areas of future research. We will do so by starting to describe the challenges with respect to problem representation. As mentioned in Section 2, the included combinatorial aspects should be representative of the real-world problem. From Section 4 it can be derived that a subset of these aspects has not been studied sufficiently. For instance, we believe that lashing is only modeled by dynamic stack capacity in El Yaagoubi et al. (2022), while Shields (1\n\nA_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 pages\nA_survey_on_algebraic_dilatations : 33 pages\nA_survey_on_the_complexity_of_learning_quantum_states : 39 pages\nComplex_QA_and_language_models_hybrid_architectures_Survey : 47 pages\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 56 pages\nMacroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature : 109 pages\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 43 pages\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 5 pages\nSketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey : 9 pages\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35]\nbenchmarks, slot planning reached a high level of quality, and the problem, as currently defined, is (at least from an industrial point of view) solved. The benchmark, however, focuses on the SPP specific to below deck blocks. Aspects such as lashing forces have not been explored yet. Lashing forces are particularly interesting as little knowledge is currently available. The position of the container on deck, not only depends on its weight and the general load condition, but also on the type of lashing equipment available on the vessel. To which degree the mechanical calculation of the lashing forces can be simplified, and which assumption can be made to better implement solution algorithms is a field yet unexplored. The inclusion of lashing cons\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29]\nareas in a bay, but also suggestions of slots in which containers could be placed, and vice versa for containers and potential slots. The BDDs performed well in real-life instances. 5. Research Agenda In light of this review, we present our conclusions on the state-of-the-art and propose possible areas of future research. We will do so by starting to describe the challenges with respect to problem representation. As mentioned in Section 2, the included combinatorial aspects should be representative of the real-world problem. From Section 4 it can be derived that a subset of these aspects has not been studied sufficiently. For instance, we believe that lashing is only modeled by dynamic stack capacity in El Yaagoubi et al. (2022), while Shields (1"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container lashing securement maritime shipping review survey'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container securing lashing equipment review'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container lashing review survey', 'article': 'Literature Survey on the Container Stowage Planning Problem'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Literature Survey on the Container Stowage Planning Problem', 'n': '10'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Fazi2019AShipping] (2019) : A decision-support framework for the stowage of maritime containers in inland shipping ; Fazi, Stefano [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation] (2002) : Stowage planning in maritime container transportation ; Kang, J-G and Kim, Y-D [cité 12 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Martins2009ContainerShippingb] (2009) : Container Stowage Problem Solution for Short Sea Shipping ; Martins, Paulo Triunfante and Lobo, Victor J A S and Vairinhos, Valter [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Martins2009ContainerShipping] (2009) : Container Stowage Problem Solution for Short Sea Shipping ; Martins, Paulo Triunfante and Lobo, Victor J a S and Vairinhos, Valter [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Franzkeit2020StowageReview] (2020) : Stowage Planning for Inland Container Vessels: A Literature Review ; Franzkeit, Janna and Schwientek, Anne and Jahn, Carlos [cité 0 fois]\n\n- [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/alharbi2016securing] (2016) : Securing ARP in software defined networks ; Alharbi, Talal and Durando, Dario and Pakzad, Farzaneh and Portmann, Marius [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Franzkeit2020StowageReview] (2020) : Stowage Planning for Inland Container Vessels: A Literature Review ; Franzkeit, Janna and Schwientek, Anne and Jahn, Carlos [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Lee2020LashingContainerships] (2020) : Lashing Force Prediction Model with Multimodal Deep Learning and AutoML for Stowage Planning Automation in Containerships ; Lee, Chaemin and Lee, Mun Keong and Shin, Jae Young [cité 1 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Lee2020LashingContainershipsb] (2020) : Lashing Force Prediction Model with Multimodal Deep Learning and AutoML for Stowage Planning Automation in Containerships ; Lee, Chaemin and Lee, Mun Keong and Shin, Jae Young [cité 0 fois]\n- [réf:A_survey_on_the_complexity_of_learning_quantum_states/tang2018quantuminspired] (2021) : Physical Review Letters , 127(6):060503, 2021 ; Ewin Tang [\n\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Franzkeit2020StowageReview] (2020) : Stowage Planning for Inland Container Vessels: A Literature Review ; Franzkeit, Janna and Schwientek, Anne and Jahn, Carlos [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Lee2020LashingContainerships] (2020) : Lashing Force Prediction Model with Multimodal Deep Learning and AutoML for Stowage Planning Automation in Containerships ; Lee, Chaemin and Lee, Mun Keong and Shin, Jae Young [cité 1 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Lee2020LashingContainershipsb] (2020) : Lashing Force Prediction Model with Multimodal Deep Learning and AutoML for Stowage Planning Automation in Containerships ; Lee, Chaemin and Lee, Mun Keong and Shin, Jae Young [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Li2018StochasticWeight] (2018) : Stochastic programming decision for inland container liner route stowage planning with uncertain container weight ; Li, Jun and Zhang, Yu and Ji, Sanyou and Ma, Jie [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Zhang2008] (2008) : Review of containership stowage plans for full ro\n\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels] (2011) : Fast generation of near-optimal plans for eco-efficient stowage of large container vessels ; Pacino, Dario and Delgado, Alberto and Jensen, RM and Bebbington, Tom [cité 27 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem] (2021) : A heuristic and a benchmark for the stowage planning problem ; Larsen, Rune and Pacino, Dario [cité 21 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm] (2021) : Solving the generalized multi-port container stowage planning problem by a matheuristic algorithm ; Parre n o-Torres, Consuelo and C alık, Hatice and Alvarez-Valdes, Ramon and Ruiz [cité 13 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays] (2012) : A Constraint Programming model for fast optimal stowage of container vessel bays ; Delgado, Alberto and Jensen, Rune Møller and Janstrup, Kira and Rose, Trine Høye [cité 12 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Ambrosino2004StowingProblem] (2004) : Stowing a containership: the master bay plan problem ; Ambrosino, Daniela and Scio"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container lashing securing cargo ships'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'container stowage optimization'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'cargo securing maritime transport'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "most_cited({'article': 'Literature Survey on the Container Stowage Planning Problem', 'n': '10'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/DeweyEldridgeBeliech1974AShips] (1974) : A proposed method for efficient pre-load planning for containerized cargo ships ; Dewey Eldridge Beliech, Jr. [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Nugroho2004Case-basedShips] (2004) : Case-based stowage planning for container ships ; Nugroho, Setyo [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Wilson1997TheProblem.] (1997) : The application of artificial intelligence techniques to the deep-sea container-ship cargo stowage problem. ; Wilson, ID [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Houtsma2018DesigningShips] (2018) : Designing a Decision Support System for Container Stowage Planning on Barge Ships ; Houtsma, G J [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Wu2021ResearchShips] (2021) : Research on intelligent loading system for container ships ; Wu, Qingcai and Xia, Qiucheng and Wu, Maochuan [cité 1 fois]\n\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Wilson1999PrinciplesPlanning] (1999) : Principles of combinatorial optimization applied to container-ship stowage planning ; Wilson, ID and Roach, PA [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Santosa2018SolvingPSO] (2018) : Solving the Container Stowage Problem (CSP) using Particle Swarm Optimization (PSO) ; Santosa, Matsaini and Santosa, Budi [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Wang2019JointPlanning] (2019) : Joint Optimization of Multi-Port Container Selection and Stowage Planning ; Wang, Ning and Li, Xiaoyu and Wang, Bo [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/PinheiroLeiteBenedito2015EvolutionaryProblem] (2015) : Evolutionary Algorithm and Ant Colony Optimization for a Container Stowage Problem ; Pinheiro Leite Benedito, Marcelo and Gustavo dos Santos, André [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Wang2022Many-ObjectiveNSGA-III] (2022) : Many-Objective Container Stowage Optimization Based on Improved NSGA-III ; Wang, Yuchuang and Shi, Guoyou and Hirayama, Katsutoshi [cité 0 fois]\n\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Helo2021ContainershipIndicators] (2021) : Containership cargo profiles, cargo systems, and stowage capacity: key performance indicators ; Helo, Petri and Paukku, Henri and Sairanen, Tero [cité 0 fois]\n- [réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias/M3] (2011) : The circulatory system and oxygen transport ; Pittman, Roland N [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation] (2002) : Stowage planning in maritime container transportation ; Kang, J-G and Kim, Y-D [cité 12 fois]\n- [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/alharbi2016securing] (2016) : Securing ARP in software defined networks ; Alharbi, Talal and Durando, Dario and Pakzad, Farzaneh and Portmann, Marius [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Fazi2019AShipping] (2019) : A decision-support framework for the stowage of maritime containers in inland shipping ; Fazi, Stefano [cité 0 fois]\n\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels] (2011) : Fast generation of near-optimal plans for eco-efficient stowage of large container vessels ; Pacino, Dario and Delgado, Alberto and Jensen, RM and Bebbington, Tom [cité 27 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem] (2021) : A heuristic and a benchmark for the stowage planning problem ; Larsen, Rune and Pacino, Dario [cité 21 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm] (2021) : Solving the generalized multi-port container stowage planning problem by a matheuristic algorithm ; Parre n o-Torres, Consuelo and C alık, Hatice and Alvarez-Valdes, Ramon and Ruiz [cité 13 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays] (2012) : A Constraint Programming model for fast optimal stowage of container vessel bays ; Delgado, Alberto and Jensen, Rune Møller and Janstrup, Kira and Rose, Trine Høye [cité 12 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Ambrosino2004StowingProblem] (2004) : Stowing a containership: the master bay plan problem ; Ambrosino, Daniela and Scio"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container lashing systems review survey'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container securing equipment review'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'container stowage optimization survey review'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Avrachenkov Konstantinovs Avachev stowage planning'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Ambrosino Stringa Stowage planning'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'Gelarek Dereli stowage planning'})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem', 'page': '14'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29]\nareas in a bay, but also suggestions of slots in which containers could be placed, and vice versa for containers and potential slots. The BDDs performed well in real-life instances. 5. Research Agenda In light of this review, we present our conclusions on the state-of-the-art and propose possible areas of future research. We will do so by starting to describe the challenges with respect to problem representation. As mentioned in Section 2, the included combinatorial aspects should be representative of the real-world problem. From Section 4 it can be derived that a subset of these aspects has not been studied sufficiently. For ins\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29]\nareas in a bay, but also suggestions of slots in which containers could be placed, and vice versa for containers and potential slots. The BDDs performed well in real-life instances. 5. Research Agenda In light of this review, we present our conclusions on the state-of-the-art and propose possible areas of future research. We will do so by starting to describe the challenges with respect to problem representation. As mentioned in Section 2, the included combinatorial aspects should be representative of the real-world problem. From Section 4 it can be derived that a subset of these aspects has not been studied sufficiently. For ins\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]\nLiterature Survey on the Container Stowage Planning Problem Jaike van Twillera, Agnieszka Sivertsenb, Dario Pacinoc,∗, Rune Møller Jensena aIT University of Copenhagen, Rued Langgaards Vej 7, Copenhagen, 2300, Denmark bRoskilde University, Universitetsvej 1, Roskilde, 4000, Denmark cTechnical University of Denmark, Bygningstorvet 116B, Kgs. Lyngby, 2800, Denmark Abstract Container shipping drives the global economy and is an eco-friendly mode of transportation. A key objective is to maximize the utilization of vessels, which is challenging due to the NP-hardness of stowage planning. This article surveys the literature on the Conta\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 50]\nDing, D., Chou, M.C., 2015. Stowage Planning for Container Ships: A Heuristic Algorithm to Reduce the Number of Shifts. European Journal of Operational Research URL: , doi:10.1016/j.ejor.2015.03.044. Dubrovsky, O., Levitin, G., Penn, M., 2002. A genetic algorithm with a compact solution encoding for the container ship stowage problem. Journal of Heuristics 8, 585–599. URL: , doi:10.1023/A:1020373709350. El Yaagoubi, A., Charhbili, M., Boukachour, J., El Hilali Alaoui, A., 2022. Multi-objective optimization of the 3D container stowage planning problem in a barge convoy system. Computers & Operations Research , 105796URL: , doi:10.\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 47]\nProblem, in: Experimental Algorithms. Springer Berlin Heidelberg. volume 6049, pp. 314–325. URL: , doi:10.1007/978-3-642-13193-6{\\_}27. Ambrosino, D., Paolucci, M., Sciomachen, A., 2015a. A MIP Heuristic for Multi Port Stowage Planning. Transportation Research Procedia 10, 725– 734. URL: , doi:10.1016/j.trpro.2015.09.026. Ambrosino, D., Paolucci, M., Sciomachen, A., 2015b. Computational evaluation of a MIP model for multi-port stowage planning problems. Soft Computing doi:10.1007/s00500-015-1879-y. Ambrosino, D., Paolucci, M., Sciomachen, A., 2015c. Experimental evaluation of mixed integer programming models for the multi-port ma\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 4]\ncalls. The primary objective of the CSPP is to load all booked cargo by maximizing the available capacity of the vessel. The secondary objective is to minimize terminal fees and the operational costs of the vessel. Finally, since cargo bookings are uncertain, stowage plans must be robust and allow many different cargo compositions in future ports. The complexity of stowage planning is due to the large size of container vessels that today can be more than 24,000 twenty-foot equivalent units (TEU) and a myriad of interacting seaworthiness requirements. To understand the essence of these combinatorial aspects, we need some physical i\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 14]\nThe vast majority of the literature focuses on the minimization of time at port, either in the form of the time spent moving containers or in the minimization of the number of restows. Only a subset of the studies, though, includes the modeling of restows due to hatch covers (Cho, 1981; Delgado et al., 2012b; Zhu et al., 2020; Larsen and Pacino, 2021), only Larsen and Pacino (2021) and Sciomachen and Tanfani (2007) includes workload distribution of the quay cranes, and a block stowage strategy is proposed in Larsen and Pacino (2021). All the mathematical models proposed for the single-port stowage planning problem use, or adapt, "
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse — Référence la plus citée et décomposition du problème dans la synthèse sur l'arrimage des conteneurs**\n\nLa synthèse de référence identifiée est l'article « Literature Survey on the Container Stowage Planning Problem », rédigé par Jaike van Twiller, Agnieszka Sivertsen, Dario Pacino et Rune Møller Jensen, rattachés respectivement à l'AIT University of Copenhagen, Roskilde University et la Technical University of Denmark [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]. Cet article dresse un panorama de la littérature sur le problème de planification de la stowage des conteneurs, dont la NP-difficulté rend la maximisation de l'utilisation des navires particulièrement complexe [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nParmi les références citées dans cette synthèse, celle qui revient le plus est Pacino et al. (2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », comptabilisée à 27 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Viennent ensuite Larsen et Pacino (2021), « A heuristic and a benchmark for the stowage planning problem », avec 21 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem], puis Parreño-Torres et al. (2021), « Solving the generalized multi-port container stowage planning problem by a matheuristic algorithm », avec 13 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm]. Les travaux de Kang et Kim (2002) et de Delgado et al. (2012) sont chacun cités 12 fois [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation] [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays].\n\nLe rôle joué par la référence la plus citée, Pacino et al. (2011), est celui d'apport méthodologique majeur dans la génération rapide de plans quasi optimaux pour le chargement éco-efficace des grands porte-conteneurs [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. L'auteur Dario Pacino figure par ailleurs parmi les co-auteurs de la synthèse elle-même [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2], ce qui suggère une contribution fondatrice tant sur le plan scientifique que structurel.\n\nConcernant la décomposition du problème, le travail fondateur de Wilson et Roach (2000) a introduit une décomposition hiérarchique permettant d'obtenir une séquence de sous-problèmes interdépendants et traitables [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Cette approche est rapidement devenue populaire et largement utilisée dans plusieurs études, notamment par Kaisar (2006) et Pacino (2018) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le problème est ainsi divisé en deux sous-problèmes : le premier est nommé « Master Planning Problem » (MPP), dont la solution constitue un « master plan » définissant l'affectation des baies [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le second sous-problème, dont le nom exact n'est que partiellement visible dans les extraits disponibles, complète cette décomposition en deux niveaux [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10].\n\nEnfin, la synthèse identifie des lacunes dans la modélisation de l'arrimage proprement dit : les forces d'arrimage (lashing forces) ne sont que faiblement explorées dans la littérature, et leur modélisation par capacité dynamique de pile n'a été réalisée que par El Yaagoubi et al. (2022) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29]. Les aspects tels que les forces d'arrimage n'ont pas encore été explorés dans le benchmark existant, qui se concentre sur le SPP spécifique aux blocs sous pont [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35]. La question de savoir dans quelle mesure le calcul mécanique des forces d'arrimage peut être simplifié pour faciliter la mise en œuvre d'algorithmes de résolution constitue un champ encore inexploré [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35].",
+   "consulted": [
+    "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+    "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques",
+    "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+    "réf:A_survey_on_the_complexity_of_learning_quantum_states",
+    "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "phrases non vérifiées",
+   "detail": "['(2022).', \"Les aspects tels que les forces d'arrimage n'ont pas encore été explorés dans le benchmark existant, qui se concentre sur le SPP spécifique aux blocs sous pont.\", \"La question de savoir dans quelle mesure le calcul mécanique des forces d'arrimage peut être simplifié pour faciliter la mise en œuvre d'algorithmes de résolution constitue un champ encore inexploré.\"]"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « **Note de synthèse — Référence la plus citée et décomposition du problème dans la synthèse sur l'arrimage des conteneurs** »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Parmi les références citées dans cette synthèse, celle qui revient le plus est Pacino et al. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Les travaux de Kang et Kim (2002) et de Delgado et al. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Le rôle joué par la référence la plus citée, Pacino et al. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Enfin, la synthèse identifie des lacunes dans la modélisation de l'arrimage proprement dit : les forces d'arrimage (lashing forces) ne sont que faiblement explorées dans la littérature, et leur modélisation par capacité dynamique de pile n'a été réalisée que par El Yaagoubi et al. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« La synthèse de référence identifiée est l'article « Literature Survey on the Container Stowage Planning Problem », rédigé par Jaike van Twiller, Agnieszka Sivertsen, Dario Pacino et Rune Møller Jensen, rattachés respectivement à l'AIT University of Copenhagen, Roskilde University et la Technical University of Denmark. » [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2] : L'affirmation omet l'affiliation de Jaike van Twiller à l'AIT University of Copenhagen en la regroupant incorrectement : le texte source indique que van Twiller et Jensen sont à l'AIT University of Copenhagen, Sivertsen à Roskilde University, et Pacino à la Technical University of Denmark, alors que l'affirmation attribue van Twiller à l'AIT mais sous-entend une répartition à trois entités seulement pour quatre auteurs, ce qui est trompeur et inexact dans la formulation 'rattachés respectivement'."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Viennent ensuite Larsen et Pacino (2021), « A heuristic and a benchmark for the stowage planning problem », avec 21 citations, puis Parreño-Torres et al. » [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem] : Le texte source confirme que Larsen et Pacino (2021) ont écrit « A heuristic and a benchmark for the stowage planning problem » avec 21 citations, mais ne mentionne en rien « Parreño-Torres et al. », dont la présence dans la séquence ne peut être vérifiée."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« L'auteur Dario Pacino figure par ailleurs parmi les co-auteurs de la synthèse elle-même, ce qui suggère une contribution fondatrice tant sur le plan scientifique que structurel. » [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2] : Le texte confirme que Dario Pacino est co-auteur de la synthèse (avec affiliation et email), mais l'affirmation va au-delà des données du texte en affirmant une 'contribution fondatrice tant sur le plan scientifique que structurel', ce qui n'est pas explicitement stated dans le texte source."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le problème est ainsi divisé en deux sous-problèmes : le premier est nommé « Master Planning Problem » (MPP), dont la solution constitue un « master plan » définissant l'affectation des baies. » [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10] : Le texte définit la solution du MPP comme l'affectation de groupes de conteneurs aux zones de stockage du navire (blocks), et non l'affectation des baies, ce qui rend l'affirmation inexacte sur ce point."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le second sous-problème, dont le nom exact n'est que partiellement visible dans les extraits disponibles, complète cette décomposition en deux niveaux. » [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10] : Le texte nomme explicitement le second sous-problème « Slot Planning Problem (SPP) » et décrit comment il complète la décomposition hiérarchique en deux niveaux avec le Master Planning Problem (MPP)."
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "read_page({'source': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem', 'page': '2'})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques : 25 pages\nA_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias : 20 pages\nA_survey_on_algebraic_dilatations : 33 pages\nA_survey_on_the_complexity_of_learning_quantum_states : 39 pages\nComplex_QA_and_language_models_hybrid_architectures_Survey : 47 pages\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 56 pages\nMacroeconomic_Effects_of_Inflation_Targeting_A_Survey_of_the_Empirical__Literature : 109 pages\nMulti-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges : 43 pages\nReconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey : 5 pages\nSketching_a_Model_on_Fisheries_Enforcement_and_Compliance_--_A_Survey : 9 pages\n\n[article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]\nLiterature Survey on the Container Stowage Planning Problem Jaike van Twillera, Agnieszka Sivertsenb, Dario Pacinoc,∗, Rune Møller Jensena aIT University of Copenhagen, Rued Langgaards Vej 7, Copenhagen, 2300, Denmark bRoskilde University, Universitetsvej 1, Roskilde, 4000, Denmark cTechnical University of Denmark, Bygningstorvet 116B, Kgs. Lyngby, 2800, Denmark Abstract Container shipping drives the global economy and is an eco-friendly mode of transportation. A key objective is to maximize the utilization of vessels, which is challenging due to the NP-hardness of stowage planning. This article surveys the literature on the Container Stowage Planning Problem (CSPP). We introduce a classification scheme to analyze single-port and multi-port CSPPs, as well as the hierarchical decomposition of CSPPs into the master and slot planning problem. Our survey shows that the area has a relatively small number of publications and that it is hard to evaluate the industrial applicability of many of the proposed solution methods due to the oversimplification of problem formulations. To address this issue, we propose a research agenda with directions for future work, including establishing a representative problem definition and providing new benchmark instances where needed. Keywords: OR in maritime industry, Literature survey, Container Stowage Planning, Benchmarks 1. Introduction Container shipping is an underappreciated business. Most people know little about container vessels and the media coverage often focuses on neg- ∗ Email address: darpa@dtu.dk (Dario Pacino) Preprint submitted to European Journal of Operational Research July 18, 2023"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'Larsen Pacino heuristic benchmark stowage planning problem', 'article': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "reference_stats({'article': 'Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem] (2021) : A heuristic and a benchmark for the stowage planning problem ; Larsen, Rune and Pacino, Dario [cité 21 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Li2012ModellingProblem] (2012) : Modelling and Tabu search heuristic for solving container stowage planning problem ; Li, Kun [cité 0 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2018CranePlanning] (2018) : Crane Intensity and Block Stowage Strategies in Stowage Planning ; Pacino, Dario [cité 10 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno2016AProblem] (2016) : A GRASP algorithm for the container stowage slot planning problem ; Parre n o, Francisco and Pacino, Dario and Alvarez-Valdes, Ramon [cité 11 fois]\n- [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Christensen2019AProblem] (2019) : A rolling horizon heuristic for the stochastic cargo mix problem ; Christensen, J. and Erera, A. and Pacino, D. [cité 2 fois]\n\nLiterature_Survey_on_the_Container_Stowage_Planning_Problem : 212 références, dont 88 citées dans le texte. Années : 1974-2023, médiane 2015."
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "**Note de synthèse — Référence la plus citée et décomposition du problème dans la synthèse sur l'arrimage des conteneurs**\n\nLa synthèse de référence identifiée est l'article « Literature Survey on the Container Stowage Planning Problem », rédigé par Jaike van Twiller et Rune Møller Jensen (IT University of Copenhagen), Agnieszka Sivertsen (Roskilde University) et Dario Pacino (Technical University of Denmark) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2]. Cet article dresse un panorama de la littérature sur le problème de planification de la stowage des conteneurs, dont la NP-difficulté rend la maximisation de l'utilisation des navires particulièrement complexe [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nParmi les références citées dans cette synthèse, celle qui revient le plus est Pacino et al. (2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », comptabilisée à 27 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Viennent ensuite Larsen et Pacino (2021), « A heuristic and a benchmark for the stowage planning problem », avec 21 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Larsen2021AProblem], puis Parreño-Torres et al. (2021), « Solving the generalized multi-port container stowage planning problem by a matheuristic algorithm », avec 13 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno-Torres2021SolvingAlgorithm]. Les travaux de Kang et Kim (2002) sont cités 12 fois [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Kang2002StowageTransportation], tout comme ceux de Delgado et al. (2012) [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Delgado2012ABays].\n\nLe rôle joué par la référence la plus citée, Pacino et al. (2011), est celui d'apport méthodologique dans la génération rapide de plans quasi optimaux pour le chargement éco-efficace des grands porte-conteneurs [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Dario Pacino figure parmi les co-auteurs de la synthèse elle-même [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nConcernant la décomposition du problème, le travail fondateur de Wilson et Roach (2000) a introduit une décomposition hiérarchique permettant d'obtenir une séquence de sous-problèmes interdépendants et traitables [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Cette approche est rapidement devenue populaire et largement utilisée dans plusieurs études, notamment par Kaisar (2006) et Pacino (2018) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le problème est ainsi divisé en deux sous-problèmes : le premier est nommé « Master Planning Problem » (MPP), dont la solution (un master plan) est l'affectation de groupes de conteneurs aux zones de stockage du navire [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le second sous-problème est le « Slot Planning Problem » (SPP), qui complète cette décomposition hiérarchique en deux niveaux [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 2].\n\nEnfin, la synthèse identifie des lacunes dans la modélisation de l'arrimage : les forces d'arrimage (lashing forces) ne sont que faiblement explorées dans la littérature, leur modélisation par capacité dynamique de pile n'ayant été réalisée que par El Yaagoubi et al. (2022) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 29]. Les aspects tels que les forces d'arrimage n'ont pas encore été explorés dans le benchmark existant, qui se concentre sur le SPP spécifique aux blocs sous pont [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35]. La question de savoir dans quelle mesure le calcul mécanique des forces d'arrimage peut être simplifié pour faciliter la mise en œuvre d'algorithmes de résolution constitue un champ encore inexploré [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 35].",
+   "consulted": [
+    "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+    "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques",
+    "réf:A_Survey_on_Blood_Pressure_Measurement_Technologies_Addressing__Potential_Sources_of_Bias",
+    "réf:A_survey_on_the_complexity_of_learning_quantum_states",
+    "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 221,
+   "new_tokens": 312,
+   "seconds": 1.8907222747802734
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 562,
+   "new_tokens": 113,
+   "seconds": 0.8673219680786133
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 567,
+   "new_tokens": 91,
+   "seconds": 1.0594923496246338
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 547,
+   "new_tokens": 94,
+   "seconds": 1.0862798690795898
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1400,
+   "new_tokens": 53,
+   "seconds": 0.9518439769744873
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1869,
+   "new_tokens": 53,
+   "seconds": 0.8850240707397461
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 550,
+   "new_tokens": 108,
+   "seconds": 2.9794347286224365
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1752,
+   "new_tokens": 50,
+   "seconds": 1.168370008468628
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2379,
+   "new_tokens": 1200,
+   "seconds": 6.869156360626221
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3632,
+   "new_tokens": 103,
+   "seconds": 0.876539945602417
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 3963,
+   "new_tokens": 96,
+   "seconds": 4.60943865776062
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 2597,
+   "new_tokens": 1200,
+   "seconds": 9.865780591964722
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 7312,
+   "new_tokens": 56,
+   "seconds": 0.7517867088317871
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 7771,
+   "new_tokens": 46,
+   "seconds": 0.6950078010559082
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 6281,
+   "new_tokens": 974,
+   "seconds": 10.450167417526245
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 6233,
+   "new_tokens": 1146,
+   "seconds": 17.721720218658447
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 537,
+   "new_tokens": 131,
+   "seconds": 1.1718974113464355
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 509,
+   "new_tokens": 53,
+   "seconds": 0.8639485836029053
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 209,
+   "new_tokens": 72,
+   "seconds": 3.4669156074523926
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 202,
+   "new_tokens": 80,
+   "seconds": 1.016083002090454
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 218,
+   "new_tokens": 52,
+   "seconds": 1.2248027324676514
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 251,
+   "new_tokens": 64,
+   "seconds": 0.8611845970153809
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 215,
+   "new_tokens": 126,
+   "seconds": 1.0593669414520264
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 502,
+   "new_tokens": 77,
+   "seconds": 0.952430248260498
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 637,
+   "new_tokens": 61,
+   "seconds": 0.6769168376922607
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 617,
+   "new_tokens": 79,
+   "seconds": 0.9094083309173584
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 630,
+   "new_tokens": 66,
+   "seconds": 1.0052220821380615
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 617,
+   "new_tokens": 58,
+   "seconds": 0.9544212818145752
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 597,
+   "new_tokens": 50,
+   "seconds": 0.9361989498138428
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 862,
+   "new_tokens": 52,
+   "seconds": 0.8309900760650635
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 588,
+   "new_tokens": 142,
+   "seconds": 2.603818893432617
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1314,
+   "new_tokens": 372,
+   "seconds": 2.6739182472229004
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1126,
+   "new_tokens": 459,
+   "seconds": 4.590888261795044
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 9585,
+   "new_tokens": 1119,
+   "seconds": 6.059986352920532
+  }
+ ]
+}

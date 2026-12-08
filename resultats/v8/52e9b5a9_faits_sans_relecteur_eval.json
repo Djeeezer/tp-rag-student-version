@@ -1,0 +1,84 @@
+{
+ "note": "**Note de synthèse — Référence la plus citée, rôle et décomposition du problème d'arrimage des conteneurs**\n\nL'article de synthèse sur l'arrimage des conteneurs est un survey écrit par Jaike van Twiller, Agnieszka Sivertsen, Dario Pacino et Rune Møller Jensen, qui fournit une revue de littérature et un schéma de classification pour le Container Stowage Planning Problem, identifiant quatre groupes significatifs de recherche [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 1].\n\n**Référence la plus citée — divergence entre les rapports**\n\nLes rapports des spécialistes ne convergent pas sur l'identité de la référence la plus citée. Le premier rapport d'articles désigne Avriel et al. (1998), « Stowage planning for container ships to reduce the number of shifts », publiée dans Annals of Operations Research, comme ayant proposé les premiers benchmarks (instances Mixed, Long et Short) et servant de référence comparative pour de nombreuses études ultérieures [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 48]. Le premier rapport de bibliographie identifie Pacino et al. (2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », avec 27 citations [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels]. Le second rapport de bibliographie, chargé de confirmer cette information, désigne Parreño et al. (2016), « A GRASP algorithm for the container stowage slot planning problem », citée 11 fois, comme la référence la plus citée dans la bibliographie de l'article de synthèse [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno2016AProblem]. Les auteurs de cette référence sont Francisco Parreño, Dario Pacino et Ramon Alvarez-Valdes, publiée en 2016 [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno2016AProblem]. La divergence entre les rapports (Avriel 1998, Pacino 2011, Parreño 2016) ne peut être tranchée sur la seule base des extraits fournis ; les critères de comptage (citations internes au survey vs. citations externes) ne sont pas explicités de manière cohérente.\n\n**Rôle de la référence dans la décomposition du problème**\n\nLe travail fondateur de Wilson et Roach (2000) a introduit une décomposition hiérarchique du problème de stowage de conteneurs (CSPP) afin d'obtenir une séquence de sous-problèmes interdépendants tractables [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Avriel et al. (1998) ont joué un rôle pionnier en proposant les premiers benchmarks du problème d'arrimage, nommés instances Mixed, Long et Short, se référant au temps attendu pendant lequel le fret est à bord du navire [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 18]. Parreño et al. (2016), quant à eux, se concentrent sur le Slot Planning Problem via un algorithme GRASP [réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno2016AProblem].\n\n**Décomposition du problème d'arrimage**\n\nLa décomposition hiérarchique (HD) divise le CSPP en deux sous-problèmes : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP) [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le MPP consiste à assigner des groupes de conteneurs aux zones de stockage du navire (blocks), en traitant les contraintes de haut niveau telles que la distribution globale du poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le SPP utilise le MPP comme entrée et, étant donné l'assignation de groupes de conteneurs à chaque block, assigne des conteneurs individuels aux slots dans le block pour chaque port séparément, en respectant uniquement des contraintes de bas niveau telles que les règles d'empilement, les contraintes de capacité et les contraintes de sur-stowage, afin de produire un plan de stowage complet multi-port [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Les auteurs de la revue ont regroupé les publications en fonction de cette décomposition hiérarchique, distinguant les travaux traitant le CSPP complet de ceux se concentrant sur un seul sous-problème, et au sein des premiers, le stowage multi-port et single-port [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10]. Le SPP présente des dépendances vis-à-vis de la solution du master plan, et des aspects comme les forces de lashing (lashing forces) n'ont pas encore été explorés [article:Literature_Survey_on_the_Container_Stowage_Planning_Problem",
+ "facts": {
+  "La référence la plus citée est Pacino et al. (2011), Fast generation of near-optimal plans for eco-efficient stowage of large container vessels": true,
+  "La synthèse reprend de Pacino et al. (2011) la figure de la décomposition hiérarchique du problème": false,
+  "Le problème est décomposé en planification maîtresse (master planning) et planification des emplacements (slot planning)": true,
+  "La planification de l'arrimage est un problème NP-difficile": false
+ },
+ "precision": 0.8333333333333334,
+ "citations": [
+  {
+   "phrase": "L'article de synthèse sur l'arrimage des conteneurs est un survey écrit par Jaike van Twiller, Agnieszka Sivertsen, Dario Pacino et Rune Møller Jensen, qui fournit une revue de littérature et un schéma de classification pour le Container Stowage Planning Problem, identifiant quatre groupes significatifs de recherche.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 1",
+   "supported": true,
+   "reason": "Le texte source confirme que les quatre auteurs mentionnés ont écrit un survey sur le Container Stowage Planning Problem, qu'il fournit une literature review et un classification scheme, et qu'il identifie quatre groupes significatifs de recherche (single-port, multiport, master planning, et slot planning)."
+  },
+  {
+   "phrase": "(1998), « Stowage planning for container ships to reduce the number of shifts », publiée dans Annals of Operations Research, comme ayant proposé les premiers benchmarks (instances Mixed, Long et Short) et servant de référence comparative pour de nombreuses études ultérieures.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 48",
+   "supported": false,
+   "reason": "Le texte source ne mentionne que la référence bibliographique d'Avriel et al. (1998) sans aucune information sur des benchmarks (instances Mixed, Long et Short) ni sur leur utilisation comme référence comparative."
+  },
+  {
+   "phrase": "(2011), « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels », avec 27 citations.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Pacino2011FastVessels",
+   "supported": true,
+   "reason": "Le texte source mentionne bien l'article de Pacino et al. (2011) intitulé « Fast generation of near-optimal plans for eco-efficient stowage of large container vessels » avec 27 citations, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "(2016), « A GRASP algorithm for the container stowage slot planning problem », citée 11 fois, comme la référence la plus citée dans la bibliographie de l'article de synthèse.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno2016AProblem",
+   "supported": false,
+   "reason": "Le texte source confirme que l'article de Parreno et al. (2016) est cité 11 fois, mais n'indique pas qu'il s'agit de la référence la plus citée de la bibliographie de l'article de synthèse."
+  },
+  {
+   "phrase": "Les auteurs de cette référence sont Francisco Parreño, Dario Pacino et Ramon Alvarez-Valdes, publiée en 2016.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno2016AProblem",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement les auteurs Francisco Parreño, Dario Pacino et Ramon Alvarez-Valdes, et la publication est datée de 2016, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Le travail fondateur de Wilson et Roach (2000) a introduit une décomposition hiérarchique du problème de stowage de conteneurs (CSPP) afin d'obtenir une séquence de sous-problèmes interdépendants tractables.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que « the seminal work of Wilson and Roach (2000) introduced a hierarchical decomposition to obtain a sequence of tractable interdependent sub-problems », ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "(1998) ont joué un rôle pionnier en proposant les premiers benchmarks du problème d'arrimage, nommés instances Mixed, Long et Short, se référant au temps attendu pendant lequel le fret est à bord du navire.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 18",
+   "supported": true,
+   "reason": "Le texte source indique qu'Avriel et al. (1998) ont proposé les premiers benchmarks (Mixed, Long et Short instances) qui se réfèrent au temps attendu pendant lequel le fret est à bord du navire, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "(2016), quant à eux, se concentrent sur le Slot Planning Problem via un algorithme GRASP.",
+   "citation": "réf:Literature_Survey_on_the_Container_Stowage_Planning_Problem/Parreno2016AProblem",
+   "supported": true,
+   "reason": "Le texte source indique clairement que Parreno et al. (2016) proposent un algorithme GRASP pour le container stowage slot planning problem, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La décomposition hiérarchique (HD) divise le CSPP en deux sous-problèmes : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP).",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte indique explicitement que les auteurs proposent une division du problème en deux sous-problèmes : le Master Planning Problem (MPP) et le Slot Planning Problem (SPP), dans le cadre de la décomposition hiérarchique introduite par Wilson and Roach (2000)."
+  },
+  {
+   "phrase": "Le MPP consiste à assigner des groupes de conteneurs aux zones de stockage du navire (blocks), en traitant les contraintes de haut niveau telles que la distribution globale du poids, l'utilisation des grues, les mouvements de hatch covers et la consolidation du fret.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source décrit explicitement le MPP comme l'assignation de groupes de conteneurs aux zones de stockage (blocks) du navire, en traitant les contraintes de haut niveau mentionnées : distribution globale du poids, utilisation des grues, mouvements de hatch covers et consolidation du fret."
+  },
+  {
+   "phrase": "Le SPP utilise le MPP comme entrée et, étant donné l'assignation de groupes de conteneurs à chaque block, assigne des conteneurs individuels aux slots dans le block pour chaque port séparément, en respectant uniquement des contraintes de bas niveau telles que les règles d'empilement, les contraintes de capacité et les contraintes de sur-stowage, afin de produire un plan de stowage complet multi-port.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "L'affirmation reprend fidèlement et intégralement la description du SPP telle qu'elle figure dans le texte source, qui indique exactement que le SPP utilise le MPP comme entrée, assigne des conteneurs individuels aux slots pour chaque port séparément, ne respecte que des contraintes de bas niveau (règles d'empilement, capacité, sur-stowage), et produit un plan de stowage complet multi-port."
+  },
+  {
+   "phrase": "Les auteurs de la revue ont regroupé les publications en fonction de cette décomposition hiérarchique, distinguant les travaux traitant le CSPP complet de ceux se concentrant sur un seul sous-problème, et au sein des premiers, le stowage multi-port et single-port.",
+   "citation": "article:Literature_Survey_on_the_Container_Stowage_Planning_Problem, p. 10",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les auteurs ont regroupé les publications en fonction de la décomposition hiérarchique, distinguant les travaux sur le CSPP complet de ceux sur un seul sous-problème, et que parmi les travaux sur le CSPP complet, ils distinguent le multi-port et le single-port."
+  }
+ ]
+}

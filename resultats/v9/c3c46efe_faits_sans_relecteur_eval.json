@@ -1,0 +1,37 @@
+{
+ "note": "# Note de synthèse — Bandes de fréquences ciblées par les surfaces reconfigurables (RIS) dans le contexte ferroviaire\n\n## Bande visée par l'article sur les RIS ferroviaires\n\nL'article identifie les **bandes mmWave (ondes millimétriques)** comme la cible des communications ferroviaires assistées par RIS, motivée par la multiplication des besoins de transmission de données à haut débit et faible latence dans le système ferroviaire, ce qui engendre des problèmes de rareté du spectre [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. L'objectif du RIS dans ce contexte est de fournir un environnement radio programmable entre un émetteur et un récepteur en modifiant les déphasages et l'amplitude de l'onde incidente, transformant la nature aléatoire du canal de propagation en un environnement contrôlable [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Les ondes mmWave souffrent d'une atténuation très élevée et d'une forte sensibilité aux effets de masquage (*blocking*), ce qui limite leur zone de couverture ; le RIS est présenté comme une solution prometteuse, efficace et à faible coût pour surmonter ces limitations [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1].\n\n## Bande visée par le brevet\n\n**Information manquante.** Aucun extrait relatif au brevet n'a été fourni dans le corpus transmis. Il est donc impossible de déterminer la bande de fréquences ciblée par le brevet, son objectif, ou de comparer les bandes avec celles de l'article.\n\n## Recouvrement des bandes\n\nEn l'absence du contenu du brevet, il n'est pas possible d'établir si les bandes de fréquences ciblées par le brevet se recouvrent avec les bandes mmWave identifiées dans l'article [article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1]. Une comparaison rigoureuse nécessiterait l'accès aux extraits du brevet.",
+ "facts": {
+  "La bande des ondes millimétriques (mmWave) va de 30 à 300 GHz": false,
+  "Les RIS servent à étendre la couverture, en particulier quand le lien direct est bloqué": true,
+  "Le brevet EP0600143 décrit un détecteur de rayonnement électromagnétique qui alerte d'un niveau dangereux": false,
+  "Le brevet indique une plage de fonctionnement de 0,5 à 40 GHz": false,
+  "Les deux bandes se recouvrent entre 30 et 40 GHz": false
+ },
+ "precision": 0.75,
+ "citations": [
+  {
+   "phrase": "L'article identifie les **bandes mmWave (ondes millimétriques)** comme la cible des communications ferroviaires assistées par RIS, motivée par la multiplication des besoins de transmission de données à haut débit et faible latence dans le système ferroviaire, ce qui engendre des problèmes de rareté du spectre.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que la multiplication des besoins de transmission (haut débit, faible latence) dans le système ferroviaire conduit à des problèmes de rareté du spectre, et que les bandes mmWave ouvrent de nouvelles opportunités dans ce contexte, ce qui motive l'utilisation du RIS en contexte mmWave pour les communications ferroviaires."
+  },
+  {
+   "phrase": "L'objectif du RIS dans ce contexte est de fournir un environnement radio programmable entre un émetteur et un récepteur en modifiant les déphasages et l'amplitude de l'onde incidente, transformant la nature aléatoire du canal de propagation en un environnement contrôlable.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source déclare explicitement que le RIS est une structure qui 'turns the random nature of the propagation channel into a controllable and programmable radio environment' et que son objectif principal est de 'provide a programmable radio environment between a transmitter (Tx) and a receiver (Rx) by changing the phase shifts and amplitude of the RIS incident wave', ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les ondes mmWave souffrent d'une atténuation très élevée et d'une forte sensibilité aux effets de masquage (*blocking*), ce qui limite leur zone de couverture; le RIS est présenté comme une solution prometteuse, efficace et à faible coût pour surmonter ces limitations.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que les mmWave souffrent d'une atténuation très élevée et d'une forte sensibilité aux effets de masquage (blocking), limitant leur couverture, et présente le RIS comme une solution prometteuse, efficace et à faible coût pour y remédier."
+  },
+  {
+   "phrase": "En l'absence du contenu du brevet, il n'est pas possible d'établir si les bandes de fréquences ciblées par le brevet se recouvrent avec les bandes mmWave identifiées dans l'article.",
+   "citation": "article:Reconfigurable_Intelligent_Surface_Assisted_Railway_Communications_A__survey, p. 1",
+   "supported": false,
+   "reason": "Le texte source est un article académique (survey) sur les RIS pour les communications ferroviaires et ne mentionne aucun brevet, ne permettant donc pas de vérifier la recouvrement des bandes de fréquences entre un brevet et les bandes mmWave de l'article."
+  }
+ ]
+}

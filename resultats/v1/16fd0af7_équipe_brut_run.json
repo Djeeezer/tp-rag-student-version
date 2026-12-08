@@ -1,0 +1,404 @@
+{
+ "question": "Quels brevets du corpus relèvent de la biologie moléculaire ou du génie génétique ?",
+ "note": "Note de synthèse — brevets du corpus relevant de la biologie moléculaire ou du génie génétique [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181], [brevet:EP0600865].\n\nLe corpus de brevets européens contient cinq brevets dont le domaine technique relève de la biologie moléculaire ou du génie génétique [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181], [brevet:EP0600865].\n\n : GENE EXPRESSION IN BACILLI — 11 revendications [brevet:EP0600893]. Le domaine porte sur l’expression de gènes dans des bacilles [brevet:EP0600893]. Les textes sources décrivent des revendications sur des Bacillus et des processus de hyperproduction d'enzymes [brevet:EP0600893].\n\n : SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA — 26 revendications [brevet:EP0600877]. Le domaine porte sur la sélection de ribozymes capables de cliver efficacement un ARN cible [brevet:EP0600877].\n\n : SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE — 19 revendications [brevet:EP0668908]. Les textes sources décrivent des méthodes et kits utilisant des amorces spécifiques (β-1, β-2, β-7, β-8) pour un nématode [brevet:EP0668908].\n\n : USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS — 9 revendications [brevet:EP0636181]. Les textes sources décrivent une méthode de transformation de plantes par un gène codant pour une oxalate oxydase [brevet:EP0636181].\n\n : XYLANASE PRODUCTION — 41 revendications [brevet:EP0600865]. Les textes sources décrivent des méthodes et compositions impliquant une β-1,4 endoxylanase d'origine Aspergillus [brevet:EP0600865].\n\nLes autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis [brevet:EP0610186], [brevet:EP0615422], [brevet:EP0605418], [brevet:EP0608223], [brevet:EP0674732], [brevet:EP0632031], [brevet:EP0600858], [brevet:EP0619020], [brevet:EP0612463], [brevet:EP0639149], [brevet:EP0614422], [brevet:EP0611955], [brevet:EP0600143], [brevet:EP0619773], [brevet:EP0693879], [brevet:EP0604687], [brevet:EP0612246], [brevet:EP0605422], [brevet:EP0644972], [brevet:EP0603422].\n\nLes rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 34], [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 31], [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/departmentofcomputerscienceandengineeringsrminstituteofscienceandtechnologykattankulathurchennaiindiaTopicModelingBased2020], [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/hassan2013network], [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/nguyen2020genetic], [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/schreiberKnowledgeEngineeringManagement2001], [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ESNAASHARI2021115446]. Les classifications CPC/IPC ne sont pas fournies dans les extraits [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181], [brevet:EP0600865].",
+ "consulted": [
+  "article:A_survey_on_the_complexity_of_learning_quantum_states",
+  "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+  "brevet:EP0600893",
+  "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques",
+  "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+  "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+ ],
+ "trace": [
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "brevets : Identifier dans le corpus de brevets européens (en anglais) les brevets dont le domaine technique relève de la biologie moléculaire ou du génie génétique (ex. : séquençage, clonage, expression de gènes, vecteurs, enzymes de restriction, etc.). Pour chaque brevet retenu, fournir le numéro de brevet, le titre, la classification (CPC/IPC) et un court résumé du domaine."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "articles : Identifier dans les synthèses scientifiques (en anglais) les articles traitant de biologie moléculaire ou de génie génétique, et repérer les brevets ou technologies mentionnés qui pourraient être liés au corpus de brevets. Fournir les titres, auteurs et DOI/références des synthèses pertinentes."
+  },
+  {
+   "agent": "superviseur",
+   "event": "délégation",
+   "detail": "bibliographie : Pour les synthèses scientifiques identifiées, extraire les références bibliographiques associées (auteurs, titres, années, nombre de citations) afin de repérer les travaux fondateurs en biologie moléculaire/génie génétique et de croiser ces références avec les brevets du corpus."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({'query': ''})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- [brevet:EP0610186] (2000-03-29) : A PROCESS FOR REGENERATING SPENT FLUIDIZED CATALYTIC CRACKING CATALYST [5 revendications]\n- [brevet:EP0615422] (2000-01-19) : APPARATUS FOR THE MEASUREMENT OF ATRIAL PRESSURE [13 revendications]\n- [brevet:EP0605418] (2000-07-05) : ATMS/POS BASED ELECTRONIC MAIL SYSTEM [19 revendications]\n- [brevet:EP0608223] (2000-03-08) : BANDAGE [8 revendications]\n- [brevet:EP0674732] (2000-08-16) : COMPOSITE BLOCK AND PROCESS FOR MANUFACTURING [13 revendications]\n- [brevet:EP0632031] (2000-05-03) : CONDENSED BENZOXA RING COMPOUND, PRODUCTION THEREOF, AND PHARMACEUTICAL COMPOSITION CONTAINING THE SAME [17 revendications]\n- [brevet:EP0600858] (2000-05-17) : CONDOM FOR ORAL-GENITAL USE [9 revendications]\n- [brevet:EP0619020] (2000-11-08) : DETERMINATION OF TRICYCLIC ANTIDEPRESSANT DRUGS IN THE PRESENCE OF INTERFERING SUBSTANCES [30 revendications]\n- [brevet:EP0612463] (2000-05-24) : DEVICE FOR FORMATION OF A FILM ON THE WALLS OF HOLES IN PRINTED CIRCUIT BOARDS [8 revendications]\n- [brevet:EP0639149] (2000-03-29) : DISPENSING APPARATUS UTILIZING A PRESSURE GENERATOR [6 revendications]\n- [brevet:EP0614422] (2000-03-22) : DUAL PISTON STRUT [14 revendications]\n- [brevet:EP0611955] (2000-01-12) : Device for the examination of flow motion inside cylindrical components [9 revendications]\n- [brevet:EP0600143] (2000-01-19) : Electromagnetic radiation monitor [23 revendications]\n- [brevet:EP0600893] (2000-03-22) : GENE EXPRESSION IN BACILLI [11 revendications]\n- [brevet:EP0619773] (2000-03-15) : METHOD AND DEVICE FOR MANUFACTURING CONSTRUCTION BLOCKS FROM A HYDRAULIC BINDER SUCH AS PLASTER, AN INERT FILLER SUCH AS SAND, AND WATER [15 revendications]\n- [brevet:EP0693879] (2000-07-19) : MICROWAVE TURNTABLE CONVECTION HEATER [0 revendications]\n- [brevet:EP0604687] (2000-04-19) : Method for deriving character features in a character recognition system [8 revendications]\n- [brevet:EP0612246] (2000-08-30) : PHARMACEUTICAL COMPOSITIONS OF GALLIUM COMPLEXES OF 3-HYDROXY-4-PYRONES [40 revendications]\n- [brevet:EP0605422] (2000-03-08) : SAFETY SYRINGE ASSEMBLY WITH RADIALLY DEFORMABLE BODY [6 revendications]\n- [brevet:EP0600877] (2000-01-26) : SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA [26 revendications]\n- [brevet:EP0668908] (2000-05-03) : SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE [19 revendications]\n- [brevet:EP0644972] (2000-08-16) : SYSTEM FOR FIXING JUXTAPOSED AND PARALLEL SLATS [2 revendications]\n- [brevet:EP0636181] (2000-11-29) : USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS [9 revendications]\n- [brevet:EP0603422] (2000-05-24) : Wear component and method of making same [22 revendications]\n- [brevet:EP0600865] (2000-09-20) : XYLANASE PRODUCTION [41 revendications]"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'molecular biology genetic engineering synthesis review', 'source': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "search_articles({'query': 'molecular biology genetic engineering review synthesis', 'source': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "outil",
+   "detail": "list_articles({'source': ''})"
+  },
+  {
+   "agent": "articles",
+   "event": "rapport",
+   "detail": "[article:A_survey_on_the_complexity_of_learning_quantum_states, p. 34]\n[HS+86] Geoffrey E Hinton, Terrence J Sejnowski, et al. Learning and relearning in Boltzmann machines. Parallel distributed processing: Explorations in the microstructure of cognition, 1(282-317):2, 1986. 8 [HTFS23] Hsin-Yuan Huang, Yu Tong, Di Fang, and Yuan Su. Learning many-body hamiltonians with heisenberg-limited scaling. Physical Review Letters, 130(20):200403, 2023. 24 [INN+22] Sandy Irani, Anand Natarajan, Chinmay Nirkhe, Sujit Rao, and Henry Yuen. Quantum search-to-decision reductions and the state synthesis problem. In 37th Computational Complexity Conference, CCC, volume 234 of LIPIcs, pages 5:1–5:19. Schloss Dagstuhl - Leibniz-Zentrum f¨ur Informatik, 2022. 6 [JEP+21] John Jumper, Richard Evans, Alexander Pritzel, Tim Green, Michael Figurnov, Olaf Ronneberger, Kathryn Tunyasuvunakool, Russ Bates, Augustin ˇZ´ıdek, Anna Potapenko, et al. Highly accurate protein structure prediction with alphafold. Nature, 596(7873):583–589, 2021. 1 [JLS18] Zhengfeng Ji, Yi-Kai Liu, and Fang\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 31]\n(2021). [26] Mehdi Esnaashari and Amir Hossein Damia. 2021. Automation of software test data generation using genetic algorithm and reinforcement learning. Expert Systems with Applications 183 (2021), 115446. https://doi.org/10.1016/j. eswa.2021.115446 [27] Chelsea Finn, Pieter Abbeel, and Sergey Levine. 2017. Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks. In Proceedings of the 34th International Conference on Machine Learning (Proceedings of Machine Learning R\n\n[article:A_survey_on_the_complexity_of_learning_quantum_states, p. 34]\n[HS+86] Geoffrey E Hinton, Terrence J Sejnowski, et al. Learning and relearning in Boltzmann machines. Parallel distributed processing: Explorations in the microstructure of cognition, 1(282-317):2, 1986. 8 [HTFS23] Hsin-Yuan Huang, Yu Tong, Di Fang, and Yuan Su. Learning many-body hamiltonians with heisenberg-limited scaling. Physical Review Letters, 130(20):200403, 2023. 24 [INN+22] Sandy Irani, Anand Natarajan, Chinmay Nirkhe, Sujit Rao, and Henry Yuen. Quantum search-to-decision reductions and the state synthesis problem. In 37th Computational Complexity Conference, CCC, volume 234 of LIPIcs, pages 5:1–5:19. Schloss Dagstuhl - Leibniz-Zentrum f¨ur Informatik, 2022. 6 [JEP+21] John Jumper, Richard Evans, Alexander Pritzel, Tim Green, Michael Figurnov, Olaf Ronneberger, Kathryn Tunyasuvunakool, Russ Bates, Augustin ˇZ´ıdek, Anna Potapenko, et al. Highly accurate protein structure prediction with alphafold. Nature, 596(7873):583–589, 2021. 1 [JLS18] Zhengfeng Ji, Yi-Kai Liu, and Fang\n\n[article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 31]\n(2021). [26] Mehdi Esnaashari and Amir Hossein Damia. 2021. Automation of software test data generation using genetic algorithm and reinforcement learning. Expert Systems with Applications 183 (2021), 115446. https://doi.org/10.1016/j. eswa.2021.115446 [27] Chelsea Finn, Pieter Abbeel, and Sergey Levine. 2017. Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks. In Proceedings of the 34th International Conference on Machine Learning (Proceedings of Machine Learning R\n\nErreur lors de l'appel à list_articles : list_articles() got an unexpected keyword argument 'source'"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'biologie moléculaire génie génétique', 'article': ''})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'molecular biology genetic engineering'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "outil",
+   "detail": "search_references({'query': 'genetic engineering'})"
+  },
+  {
+   "agent": "bibliographie",
+   "event": "rapport",
+   "detail": "- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/departmentofcomputerscienceandengineeringsrminstituteofscienceandtechnologykattankulathurchennaiindiaTopicModelingBased2020] (2020) : Topic Modeling Based Extractive Text Summarization ; Department of Computer Science and Engineering, SRM Institute of Science and Tec [cité 0 fois]\n- [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/hassan2013network] (2013) : Network intrusion detection system using genetic algorithm and fuzzy logic ; Hassan, Mostaque Md Morshedur [cité 0 fois]\n- [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/nguyen2020genetic] (2020) : Genetic convolutional neural network for intrusion detection systems ; Nguyen, Minh Tuan and Kim, Kiseon [cité 1 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/schreiberKnowledgeEngineeringManagement2001] (2001) : Knowledge Engineering and Management - The CommonKADS Methodology ; Schreiber, Guus and Akkermans, Hans and Anjewierden, Anjo and Hoog, Robert and S [cité 0 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ESNAASHARI2021115446] (2021) : Automation of software test data generation using genetic algorithm and reinforcement learning ; Mehdi Esnaashari and Amir Hossein Damia [cité 3 fois]\n\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/departmentofcomputerscienceandengineeringsrminstituteofscienceandtechnologykattankulathurchennaiindiaTopicModelingBased2020] (2020) : Topic Modeling Based Extractive Text Summarization ; Department of Computer Science and Engineering, SRM Institute of Science and Tec [cité 0 fois]\n- [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/hassan2013network] (2013) : Network intrusion detection system using genetic algorithm and fuzzy logic ; Hassan, Mostaque Md Morshedur [cité 0 fois]\n- [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/nguyen2020genetic] (2020) : Genetic convolutional neural network for intrusion detection systems ; Nguyen, Minh Tuan and Kim, Kiseon [cité 1 fois]\n- [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/schreiberKnowledgeEngineeringManagement2001] (2001) : Knowledge Engineering and Management - The CommonKADS Methodology ; Schreiber, Guus and Akkermans, Hans and Anjewierden, Anjo and Hoog, Robert and S [cité 0 fois]\n- [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ESNAASHARI2021115446] (2021) : Automation of software test data generation using genetic algorithm and reinforcement learning ; Mehdi Esnaashari and Amir Hossein Damia [cité 3 fois]"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "Note de synthèse — brevets du corpus relevant de la biologie moléculaire ou du génie génétique\n\nLe corpus de brevets européens contient cinq brevets dont le domaine technique relève de la biologie moléculaire ou du génie génétique [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181], [brevet:EP0600865].\n\n[brevet:EP0600893] (2000-03-22) : GENE EXPRESSION IN BACILLI — 11 revendications. Le domaine porte sur l’expression de gènes dans des bacilles [brevet:EP0600893].\n\n[brevet:EP0600877] (2000-01-26) : SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA — 26 revendications. Le domaine porte sur la sélection de ribozymes capables de cliver efficacement un ARN cible [brevet:EP0600877].\n\n[brevet:EP0668908] (2000-05-03) : SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE — 19 revendications. Le domaine porte sur des séquences d’ADN spécifiques d’un nématode utilisables pour le diagnostic d’infection par ce nématode [brevet:EP0668908].\n\n[brevet:EP0636181] (2000-11-29) : USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS — 9 revendications. Le domaine porte sur l’utilisation d’un gène codant pour l’oxalate oxydase en vue de la transformation de plantes [brevet:EP0636181].\n\n[brevet:EP0600865] (2000-09-20) : XYLANASE PRODUCTION — 41 revendications. Le domaine porte sur la production de xylanase [brevet:EP0600865].\n\nLes autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis [brevet:EP0610186], [brevet:EP0615422], [brevet:EP0605418], [brevet:EP0608223], [brevet:EP0674732], [brevet:EP0632031], [brevet:EP0600858], [brevet:EP0619020], [brevet:EP0612463], [brevet:EP0639149], [brevet:EP0614422], [brevet:EP0611955], [brevet:EP0600143], [brevet:EP0619773], [brevet:EP0693879], [brevet:EP0604687], [brevet:EP0612246], [brevet:EP0605422], [brevet:EP0644972], [brevet:EP0603422].\n\nLes rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 34], [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 31], [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/departmentofcomputerscienceandengineeringsrminstituteofscienceandtechnologykattankulathurchennaiindiaTopicModelingBased2020], [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/hassan2013network], [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/nguyen2020genetic], [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/schreiberKnowledgeEngineeringManagement2001], [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ESNAASHARI2021115446]. Les classifications CPC/IPC ne sont pas fournies dans les extraits, et les résumés sont limités aux titres et domaines indiqués.",
+   "consulted": [
+    "article:A_survey_on_the_complexity_of_learning_quantum_states",
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  },
+  {
+   "agent": "relecteur",
+   "event": "phrases non vérifiées",
+   "detail": "['Les rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets,,,,,,.']"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Note de synthèse — brevets du corpus relevant de la biologie moléculaire ou du génie génétique »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "Phrase sans citation : « Les classifications CPC/IPC ne sont pas fournies dans les extraits, et les résumés sont limités aux titres et domaines indiqués. »"
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le corpus de brevets européens contient cinq brevets dont le domaine technique relève de la biologie moléculaire ou du génie génétique,,,,. » [brevet:EP0600893, brevet:EP0600877, brevet:EP0668908, brevet:EP0636181, brevet:EP0600865] : Les textes sources ne mentionnent pas explicitement le nombre de cinq brevets ni leur domaine technique global, mais décrivent des inventions en recombinant DNA technology, biologie moléculaire et génie génétique."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« (2000-03-22) : GENE EXPRESSION IN BACILLI — 11 revendications. » [brevet:EP0600893] : Les textes sources décrivent des revendications sur des Bacillus et des processus de hyperproduction d'enzymes, mais ne mentionnent pas explicitement la date (2000-03-22) ni le nombre de revendications (11)."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« (2000-01-26) : SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA — 26 revendications. » [brevet:EP0600877] : Les textes sources ne mentionnent ni la date 2000-01-26, ni le titre « SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA », ni le nombre de revendications."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« (2000-05-03) : SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE — 19 revendications. » [brevet:EP0668908] : Les textes sources décrivent des méthodes et kits utilisant des amorces spécifiques (β-1, β-2, β-7, β-8) pour un nématode, mais ne mentionnent pas explicitement le titre « SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE » ni le nombre de revendications (19)."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le domaine porte sur des séquences d’ADN spécifiques d’un nématode utilisables pour le diagnostic d’infection par ce nématode. » [brevet:EP0668908] : Les textes ne mentionnent pas explicitement de nématode ni de diagnostic d'infection, seulement des méthodes avec sondes/amorces spécifiques d'espèce ou codant une séquence d'acides aminés conservée."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« (2000-11-29) : USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS — 9 revendications. » [brevet:EP0636181] : Les textes sources décrivent bien une méthode de transformation de plantes par un gène codant pour une oxalate oxydase, mais ils ne mentionnent ni la date 2000-11-29 ni le nombre de 9 revendications."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« Le domaine porte sur l’utilisation d’un gène codant pour l’oxalate oxydase en vue de la transformation de plantes. » [brevet:EP0636181] : Les textes décrivent une méthode et des plantes/cellules obtenues par transformation avec un gène codant pour l'oxalate oxydase, mais ne mentionnent pas explicitement l'utilisation de ce gène en vue de la transformation."
+  },
+  {
+   "agent": "relecteur",
+   "event": "rejet",
+   "detail": "« (2000-09-20) : XYLANASE PRODUCTION — 41 revendications. » [brevet:EP0600865] : Les textes sources décrivent des méthodes et compositions impliquant une β-1,4 endoxylanase d'origine Aspergillus, mais ne mentionnent ni la date 2000-09-20 ni le nombre de 41 revendications."
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({'query': ''})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'molecular biology or genetic engineering', 'patent': 'EP0600893'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- [brevet:EP0610186] (2000-03-29) : A PROCESS FOR REGENERATING SPENT FLUIDIZED CATALYTIC CRACKING CATALYST [5 revendications]\n- [brevet:EP0615422] (2000-01-19) : APPARATUS FOR THE MEASUREMENT OF ATRIAL PRESSURE [13 revendications]\n- [brevet:EP0605418] (2000-07-05) : ATMS/POS BASED ELECTRONIC MAIL SYSTEM [19 revendications]\n- [brevet:EP0608223] (2000-03-08) : BANDAGE [8 revendications]\n- [brevet:EP0674732] (2000-08-16) : COMPOSITE BLOCK AND PROCESS FOR MANUFACTURING [13 revendications]\n- [brevet:EP0632031] (2000-05-03) : CONDENSED BENZOXA RING COMPOUND, PRODUCTION THEREOF, AND PHARMACEUTICAL COMPOSITION CONTAINING THE SAME [17 revendications]\n- [brevet:EP0600858] (2000-05-17) : CONDOM FOR ORAL-GENITAL USE [9 revendications]\n- [brevet:EP0619020] (2000-11-08) : DETERMINATION OF TRICYCLIC ANTIDEPRESSANT DRUGS IN THE PRESENCE OF INTERFERING SUBSTANCES [30 revendications]\n- [brevet:EP0612463] (2000-05-24) : DEVICE FOR FORMATION OF A FILM ON THE WALLS OF HOLES IN PRINTED CIRCUIT BOARDS [8 revendications]\n- [brevet:EP0639149] (2000-03-29) : DISPENSING APPARATUS UTILIZING A PRESSURE GENERATOR [6 revendications]\n- [brevet:EP0614422] (2000-03-22) : DUAL PISTON STRUT [14 revendications]\n- [brevet:EP0611955] (2000-01-12) : Device for the examination of flow motion inside cylindrical components [9 revendications]\n- [brevet:EP0600143] (2000-01-19) : Electromagnetic radiation monitor [23 revendications]\n- [brevet:EP0600893] (2000-03-22) : GENE EXPRESSION IN BACILLI [11 revendications]\n- [brevet:EP0619773] (2000-03-15) : METHOD AND DEVICE FOR MANUFACTURING CONSTRUCTION BLOCKS FROM A HYDRAULIC BINDER SUCH AS PLASTER, AN INERT FILLER SUCH AS SAND, AND WATER [15 revendications]\n- [brevet:EP0693879] (2000-07-19) : MICROWAVE TURNTABLE CONVECTION HEATER [0 revendications]\n- [brevet:EP0604687] (2000-04-19) : Method for deriving character features in a character recognition system [8 revendications]\n- [brevet:EP0612246] (2000-08-30) : PHARMACEUTICAL COMPOSITIONS OF GALLIUM COMPLEXES OF 3-HYDROXY-4-PYRONES [40 revendications]\n- [brevet:EP0605422] (2000-03-08) : SAFETY SYRINGE ASSEMBLY WITH RADIALLY DEFORMABLE BODY [6 revendications]\n- [brevet:EP0600877] (2000-01-26) : SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA [26 revendications]\n- [brevet:EP0668908] (2000-05-03) : SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE [19 revendications]\n- [brevet:EP0644972] (2000-08-16) : SYSTEM FOR FIXING JUXTAPOSED AND PARALLEL SLA\n\n[brevet:EP0600893]\nand effectively regulate the strength and --> efficiency of a particular promoter. This interaction will result either in a stimulation or in a repression of the transcription of that particular target gene. As a consequence, mutations in either the genes coding for these transcriptional control factors or in regions of the chromosome with which they interact are expected to yield more or less mRNA of the target gene. This in turn will results in higher or lower amount of enzyme synthesized by the cell. With the advent of genetic engineering techniques, it has been possible to clone and express a gene from another species in B. subtilis I-168 or other Bacillus species. Most of these studies have involved the use of multicopy plasmids as cloning vectors. Although the yield of the cloned protein was increased significantly over the production in the wild type host, it was far below the yield of enzyme reported for production strains obtained through mutagenesis. This was also the case\n\n[brevet:EP0600893]\nGene The subtilisin gene from B. amyloliquefaciens was isolated as described by Wells et al, 1983, Nucleic Acid Res. 11 : 7911-7925. Briefly, partially Sau3A digested chromosomal DNA from B. amyloliquefaciens was ligated to BamH1 digested pBS42 and used to transform E. coli . pBS42 is a plasmid vector composed of an origin of replication from pUB110 recognized as such by B. subtilis , an origin of replication from pBR322 which allows replication of the plasmid in E. coli and a chloramphenicol acetyltransferase (CAT or CmR) from pC194, a fully characterized plasmid from Staphilococcus aureus (Horinouchi and Weisblum, 1982), which can express CmR in both E. coli and B. subtilis . Synthetic DNA probes designed from the known amino acid sequence of the subtilisin were used to isolate a plasmid (p54) carrying the DNA coding for the gene. The isolated DNA fragment was able to code for subtilisin production when transferred to B. subtilis and the DNA sequence translated to match the published\n\n[brevet:EP0600893]\nA process for hyperproducing an enzyme in Bacillus comprising: (a) constructing a Bacillus comprising an enzyme structural gene; a functional promoter sequence selected from the group consisting of aprE and nprE wherein the promoter is operably linked to the enzyme structural gene; and a combination of two or more mutated transcriptional regulatory genes involved in the transcriptional regulation of the promoter wherein the combination is"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({'NOM_PARAM': ''})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "list_patents({})"
+  },
+  {
+   "agent": "brevets",
+   "event": "outil",
+   "detail": "search_patents({'query': 'biologie moléculaire génie génétique'})"
+  },
+  {
+   "agent": "brevets",
+   "event": "rapport",
+   "detail": "- [brevet:EP0610186] (2000-03-29) : A PROCESS FOR REGENERATING SPENT FLUIDIZED CATALYTIC CRACKING CATALYST [5 revendications]\n- [brevet:EP0615422] (2000-01-19) : APPARATUS FOR THE MEASUREMENT OF ATRIAL PRESSURE [13 revendications]\n- [brevet:EP0605418] (2000-07-05) : ATMS/POS BASED ELECTRONIC MAIL SYSTEM [19 revendications]\n- [brevet:EP0608223] (2000-03-08) : BANDAGE [8 revendications]\n- [brevet:EP0674732] (2000-08-16) : COMPOSITE BLOCK AND PROCESS FOR MANUFACTURING [13 revendications]\n- [brevet:EP0632031] (2000-05-03) : CONDENSED BENZOXA RING COMPOUND, PRODUCTION THEREOF, AND PHARMACEUTICAL COMPOSITION CONTAINING THE SAME [17 revendications]\n- [brevet:EP0600858] (2000-05-17) : CONDOM FOR ORAL-GENITAL USE [9 revendications]\n- [brevet:EP0619020] (2000-11-08) : DETERMINATION OF TRICYCLIC ANTIDEPRESSANT DRUGS IN THE PRESENCE OF INTERFERING SUBSTANCES [30 revendications]\n- [brevet:EP0612463] (2000-05-24) : DEVICE FOR FORMATION OF A FILM ON THE WALLS OF HOLES IN PRINTED CIRCUIT BOARDS [8 revendications]\n- [brevet:EP0639149] (2000-03-29) : DISPENSING APPARATUS UTILIZING A PRESSURE GENERATOR [6 revendications]\n- [brevet:EP0614422] (2000-03-22) : DUAL PISTON STRUT [14 revendications]\n- [brevet:EP0611955] (2000-01-12) : Device for the examination of flow motion inside cylindrical components [9 revendications]\n- [brevet:EP0600143] (2000-01-19) : Electromagnetic radiation monitor [23 revendications]\n- [brevet:EP0600893] (2000-03-22) : GENE EXPRESSION IN BACILLI [11 revendications]\n- [brevet:EP0619773] (2000-03-15) : METHOD AND DEVICE FOR MANUFACTURING CONSTRUCTION BLOCKS FROM A HYDRAULIC BINDER SUCH AS PLASTER, AN INERT FILLER SUCH AS SAND, AND WATER [15 revendications]\n- [brevet:EP0693879] (2000-07-19) : MICROWAVE TURNTABLE CONVECTION HEATER [0 revendications]\n- [brevet:EP0604687] (2000-04-19) : Method for deriving character features in a character recognition system [8 revendications]\n- [brevet:EP0612246] (2000-08-30) : PHARMACEUTICAL COMPOSITIONS OF GALLIUM COMPLEXES OF 3-HYDROXY-4-PYRONES [40 revendications]\n- [brevet:EP0605422] (2000-03-08) : SAFETY SYRINGE ASSEMBLY WITH RADIALLY DEFORMABLE BODY [6 revendications]\n- [brevet:EP0600877] (2000-01-26) : SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA [26 revendications]\n- [brevet:EP0668908] (2000-05-03) : SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE [19 revendications]\n- [brevet:EP0644972] (2000-08-16) : SYSTEM FOR FIXING JUXTAPOSED AND PARALLEL SLA\n\n[brevet:EP0600893]\nand effectively regulate the strength and --> efficiency of a particular promoter. This interaction will result either in a stimulation or in a repression of the transcription of that particular target gene. As a consequence, mutations in either the genes coding for these transcriptional control factors or in regions of the chromosome with which they interact are expected to yield more or less mRNA of the target gene. This in turn will results in higher or lower amount of enzyme synthesized by the cell. With the advent of genetic engineering techniques, it has been possible to clone and express a gene from another species in B. subtilis I-168 or other Bacillus species. Most of these studies have involved the use of multicopy plasmids as cloning vectors. Although the yield of the cloned protein was increased significantly over the production in the wild type host, it was far below the yield of enzyme reported for production strains obtained through mutagenesis. This was also the case\n\n[brevet:EP0600893]\nA process for hyperproducing an enzyme in Bacillus comprising: (a) constructing a Bacillus comprising an enzyme structural gene; a functional promoter sequence selected from the group consisting of aprE and nprE wherein the promoter is operably linked to the enzyme structural gene; and a combination of two or more mutated transcriptional regulatory genes involved in the transcriptional regulation of the promoter wherein the combination is selected from the group consisting of a catA mutation and a sacQ(HY) mutation, a catA mutation and a sacU(HY) mutation, a socC1 mutation and a sacQ(HY) mutation, a scoC1 mutation and a sacU(HY) mutation; a catA mutation, sacQ mutation and a sacU mutation; and a scoC1 mutation, sacQ mutation and a sacU mutation; and (b) growing the Bacillus in a suitable medium for expression of the enzyme.\n\n[brevet:EP0600893]\nat the promoter level (e.g. AbrB) or with a region upstream or downstream of it (e.g. Hpr, SacU, SacQ, PrtR, Sin) either directly or indirectly. The definition above is comprehensive of the gene product or the lack of it and any possible mutation which my increase the level of transcription of a particular promoter (e.g. multiple copies). This definition is meant to include but not limited to certain mutations in the promoter region, downstream or upstream of the promoter region of the target gene which my result in an increase in transcription due to a better interaction or lack of it with the regul"
+  },
+  {
+   "agent": "rédacteur",
+   "event": "note",
+   "detail": "Note de synthèse — brevets du corpus relevant de la biologie moléculaire ou du génie génétique [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181], [brevet:EP0600865].\n\nLe corpus de brevets européens contient cinq brevets dont le domaine technique relève de la biologie moléculaire ou du génie génétique [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181], [brevet:EP0600865].\n\n : GENE EXPRESSION IN BACILLI — 11 revendications [brevet:EP0600893]. Le domaine porte sur l’expression de gènes dans des bacilles [brevet:EP0600893]. Les textes sources décrivent des revendications sur des Bacillus et des processus de hyperproduction d'enzymes [brevet:EP0600893].\n\n : SELECTION OF RIBOZYMES THAT EFFICIENTLY CLEAVE TARGET RNA — 26 revendications [brevet:EP0600877]. Le domaine porte sur la sélection de ribozymes capables de cliver efficacement un ARN cible [brevet:EP0600877].\n\n : SPECIFIC DNA SEQUENCES OF A NEMATODE WHICH CAN BE USED FOR THE DIAGNOSIS OF INFECTION WITH THE NEMATODE — 19 revendications [brevet:EP0668908]. Les textes sources décrivent des méthodes et kits utilisant des amorces spécifiques (β-1, β-2, β-7, β-8) pour un nématode [brevet:EP0668908].\n\n : USE OF A GENE ENCODING OXALATE OXIDASE FOR THE TRANSFORMATION OF PLANTS — 9 revendications [brevet:EP0636181]. Les textes sources décrivent une méthode de transformation de plantes par un gène codant pour une oxalate oxydase [brevet:EP0636181].\n\n : XYLANASE PRODUCTION — 41 revendications [brevet:EP0600865]. Les textes sources décrivent des méthodes et compositions impliquant une β-1,4 endoxylanase d'origine Aspergillus [brevet:EP0600865].\n\nLes autres brevets du corpus ne relèvent pas de la biologie moléculaire ou du génie génétique au vu des titres et domaines fournis [brevet:EP0610186], [brevet:EP0615422], [brevet:EP0605418], [brevet:EP0608223], [brevet:EP0674732], [brevet:EP0632031], [brevet:EP0600858], [brevet:EP0619020], [brevet:EP0612463], [brevet:EP0639149], [brevet:EP0614422], [brevet:EP0611955], [brevet:EP0600143], [brevet:EP0619773], [brevet:EP0693879], [brevet:EP0604687], [brevet:EP0612246], [brevet:EP0605422], [brevet:EP0644972], [brevet:EP0603422].\n\nLes rapports d’articles et de bibliographie ne fournissent pas de synthèse scientifique identifiée portant sur la biologie moléculaire ou le génie génétique, ni de référence bibliographique associée à ces brevets [article:A_survey_on_the_complexity_of_learning_quantum_states, p. 34], [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 31], [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/departmentofcomputerscienceandengineeringsrminstituteofscienceandtechnologykattankulathurchennaiindiaTopicModelingBased2020], [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/hassan2013network], [réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques/nguyen2020genetic], [réf:Complex_QA_and_language_models_hybrid_architectures_Survey/schreiberKnowledgeEngineeringManagement2001], [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ESNAASHARI2021115446]. Les classifications CPC/IPC ne sont pas fournies dans les extraits [brevet:EP0600893], [brevet:EP0600877], [brevet:EP0668908], [brevet:EP0636181], [brevet:EP0600865].",
+   "consulted": [
+    "article:A_survey_on_the_complexity_of_learning_quantum_states",
+    "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges",
+    "brevet:EP0600893",
+    "réf:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques",
+    "réf:Complex_QA_and_language_models_hybrid_architectures_Survey",
+    "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges"
+   ]
+  }
+ ],
+ "usage": [
+  {
+   "agent": "superviseur",
+   "prompt_tokens": 213,
+   "new_tokens": 285,
+   "seconds": 4.168059587478638
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 370,
+   "new_tokens": 50,
+   "seconds": 0.9031863212585449
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 366,
+   "new_tokens": 52,
+   "seconds": 1.004770040512085
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 402,
+   "new_tokens": 72,
+   "seconds": 2.0921311378479004
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 436,
+   "new_tokens": 39,
+   "seconds": 1.1274628639221191
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1544,
+   "new_tokens": 33,
+   "seconds": 0.7347633838653564
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 881,
+   "new_tokens": 37,
+   "seconds": 1.0116322040557861
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 1684,
+   "new_tokens": 50,
+   "seconds": 2.857964277267456
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2898,
+   "new_tokens": 35,
+   "seconds": 2.173443555831909
+  },
+  {
+   "agent": "articles",
+   "prompt_tokens": 2802,
+   "new_tokens": 102,
+   "seconds": 0.990290641784668
+  },
+  {
+   "agent": "bibliographie",
+   "prompt_tokens": 1175,
+   "new_tokens": 1200,
+   "seconds": 6.464645147323608
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 3349,
+   "new_tokens": 1040,
+   "seconds": 7.205958127975464
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1711,
+   "new_tokens": 61,
+   "seconds": 2.914567232131958
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 356,
+   "new_tokens": 68,
+   "seconds": 1.210820198059082
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 564,
+   "new_tokens": 66,
+   "seconds": 1.64353609085083
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 217,
+   "new_tokens": 64,
+   "seconds": 0.6934497356414795
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 521,
+   "new_tokens": 53,
+   "seconds": 1.1483380794525146
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 554,
+   "new_tokens": 108,
+   "seconds": 2.482164144515991
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 204,
+   "new_tokens": 65,
+   "seconds": 1.3849256038665771
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 241,
+   "new_tokens": 68,
+   "seconds": 1.9763669967651367
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 203,
+   "new_tokens": 68,
+   "seconds": 2.269756555557251
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 231,
+   "new_tokens": 69,
+   "seconds": 1.2650983333587646
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 834,
+   "new_tokens": 76,
+   "seconds": 1.8891892433166504
+  },
+  {
+   "agent": "relecteur",
+   "prompt_tokens": 1522,
+   "new_tokens": 80,
+   "seconds": 1.1495296955108643
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 364,
+   "new_tokens": 36,
+   "seconds": 0.8657150268554688
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 430,
+   "new_tokens": 131,
+   "seconds": 2.0491490364074707
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 364,
+   "new_tokens": 189,
+   "seconds": 3.2025091648101807
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 436,
+   "new_tokens": 27,
+   "seconds": 0.7732617855072021
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1516,
+   "new_tokens": 44,
+   "seconds": 0.8136591911315918
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2212,
+   "new_tokens": 40,
+   "seconds": 0.743748664855957
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 1510,
+   "new_tokens": 514,
+   "seconds": 5.270306825637817
+  },
+  {
+   "agent": "brevets",
+   "prompt_tokens": 2306,
+   "new_tokens": 38,
+   "seconds": 1.4624218940734863
+  },
+  {
+   "agent": "rédacteur",
+   "prompt_tokens": 8429,
+   "new_tokens": 1184,
+   "seconds": 4.371910333633423
+  }
+ ]
+}

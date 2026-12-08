@@ -1,0 +1,61 @@
+{
+ "note": "La synthèse identifie plusieurs menaces pour les réseaux électriques intelligents pilotés par logiciel (SD-SG) : les attaques par déni de service distribué (DDoS), où l'attaquant tente de consommer toutes les ressources du serveur pour qu'il ne puisse pas répondre aux requêtes légitimes ; les attaques contre les contrôleurs SD-SG, notamment le DoS, le hijacking et l'accès non autorisé, exploitant la centralisation du contrôle et pouvant servir de point de défaillance unique ; les attaques par intrusion (anomalie/intrusion) permettant à l'attaquant d'obtenir un accès non autorisé au système [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 8] ; les attaques par injection de fausses données (FDI) et les attaques de type homme du milieu (MITM) [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 9] ; ainsi que les attaques Hyperflow [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 6].\n\nLe brevet contrôle l'accès en exigeant que l'utilisateur insère sa carte (débit, crédit ou identification) dans un terminal ATM ou POS, le terminal et le processeur local acquièrent alors l'identité de l'utilisateur, ses informations de sécurité et son souhait de récupérer ou d'envoyer des messages, puis le processeur de l'institution financière confirme l'identité de l'utilisateur et l'autorise à accéder au service de messagerie électronique [brevet:EP0605418]. L'autorisation pour le commutateur de messages de transmettre ou de recevoir un message nécessite l'insertion d'une carte de débit ou de crédit suivie de la saisie d'un numéro d'identification personnel (PIN), et le commutateur de messages identifie les utilisateurs du système et leur mot de passe en transmettant une quantité minimale d'informations extraites des relevés de compte ou de la fonction de contrôle du service de messagerie, incluant le mot de passe ou le PIN du compte E-Mail [brevet:EP0605418].\n\nLa synthèse indique que Rehmani et al. présentent une revue de littérature complète sur l'utilisation de SDN dans les communications des réseaux électriques intelligents (SG), discutent des défis posés par les réseaux électriques intelligents et de la manière dont les SDN peuvent aider à les surmonter [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 3], examinent les avantages de la communication basée sur SDN pour les réseaux électriques intelligents, y compris la fiabilité du réseau et de l'alimentation, et soulignent l'importance de surmonter ces défis pour utiliser efficacement les SDWSNs dans les réseaux électriques intelligents [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 4]. Elle précise toutefois que, contrairement à cette synthèse, le travail de Rehmani et al. ne fournit qu'une discussion brève des attaques DDoS et de leurs techniques de défense, et néglige les autres menaces pour la sécurité des réseaux mentionnées dans cette synthèse, et qu'il se concentre sur les SDWSNs plutôt que sur les SD-SG en général [article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 4].",
+ "facts": {
+  "Les attaques par déni de service distribué (DDoS) menacent ces réseaux": true,
+  "L'injection de fausses données menace ces réseaux": true,
+  "Le contrôleur SDN est un point de défaillance unique": true,
+  "Le brevet EP0605418 contrôle l'accès avec une carte lisible par machine et un code secret (PIN) ou un mot de passe": true,
+  "Rehmani et al. ont publié une synthèse sur la communication des réseaux intelligents fondée sur le SDN": true
+ },
+ "precision": 0.25,
+ "citations": [
+  {
+   "phrase": "La synthèse identifie plusieurs menaces pour les réseaux électriques intelligents pilotés par logiciel (SD-SG) : les attaques par déni de service distribué (DDoS), où l'attaquant tente de consommer toutes les ressources du serveur pour qu'il ne puisse pas répondre aux requêtes légitimes; les attaques contre les contrôleurs SD-SG, notamment le DoS, le hijacking et l'accès non autorisé, exploitant la centralisation du contrôle et pouvant servir de point de défaillance unique; les attaques par intrusion (anomalie/intrusion) permettant à l'attaquant d'obtenir un accès non autorisé au système; les attaques par injection de fausses données (FDI) et les attaques de type homme du milieu (MITM); ainsi que les attaques Hyperflow.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 8",
+   "supported": false,
+   "reason": "Le texte source mentionne les attaques DDoS, les attaques contre les contrôleurs SD-SG et les attaques par intrusion, mais ne mentionne pas les attaques par injection de fausses données (FDI), les attaques MITM ni les attaques Hyperflow."
+  },
+  {
+   "phrase": "La synthèse identifie plusieurs menaces pour les réseaux électriques intelligents pilotés par logiciel (SD-SG) : les attaques par déni de service distribué (DDoS), où l'attaquant tente de consommer toutes les ressources du serveur pour qu'il ne puisse pas répondre aux requêtes légitimes; les attaques contre les contrôleurs SD-SG, notamment le DoS, le hijacking et l'accès non autorisé, exploitant la centralisation du contrôle et pouvant servir de point de défaillance unique; les attaques par intrusion (anomalie/intrusion) permettant à l'attaquant d'obtenir un accès non autorisé au système; les attaques par injection de fausses données (FDI) et les attaques de type homme du milieu (MITM); ainsi que les attaques Hyperflow.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 9",
+   "supported": false,
+   "reason": "Le texte source mentionne les attaques DDoS, les attaques contre les contrôleurs (DoS, hijacking, accès non autorisé), les attaques par intrusion, les attaques FDI et MITM, mais ne mentionne pas les attaques Hyperflow."
+  },
+  {
+   "phrase": "La synthèse identifie plusieurs menaces pour les réseaux électriques intelligents pilotés par logiciel (SD-SG) : les attaques par déni de service distribué (DDoS), où l'attaquant tente de consommer toutes les ressources du serveur pour qu'il ne puisse pas répondre aux requêtes légitimes; les attaques contre les contrôleurs SD-SG, notamment le DoS, le hijacking et l'accès non autorisé, exploitant la centralisation du contrôle et pouvant servir de point de défaillance unique; les attaques par intrusion (anomalie/intrusion) permettant à l'attaquant d'obtenir un accès non autorisé au système; les attaques par injection de fausses données (FDI) et les attaques de type homme du milieu (MITM); ainsi que les attaques Hyperflow.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 6",
+   "supported": false,
+   "reason": "Le tableau identifie bien les menaces DDoS/DoS, Controller, Intrusion, Multi-Attack et Hyperflow pour les SD-SG, mais il ne mentionne pas explicitement les attaques FDI et MITM pour cette catégorie (elles sont listées pour les Smart Grid Security traditionnels)."
+  },
+  {
+   "phrase": "Le brevet contrôle l'accès en exigeant que l'utilisateur insère sa carte (débit, crédit ou identification) dans un terminal ATM ou POS, le terminal et le processeur local acquièrent alors l'identité de l'utilisateur, ses informations de sécurité et son souhait de récupérer ou d'envoyer des messages, puis le processeur de l'institution financière confirme l'identité de l'utilisateur et l'autorise à accéder au service de messagerie électronique.",
+   "citation": "brevet:EP0605418",
+   "supported": true,
+   "reason": "Le texte décrit bien l'insertion de la carte dans un terminal ATM ou POS, l'acquisition de l'identité et des informations de sécurité par le terminal et le processeur local, puis la confirmation et l'autorisation par le processeur de l'institution financière."
+  },
+  {
+   "phrase": "L'autorisation pour le commutateur de messages de transmettre ou de recevoir un message nécessite l'insertion d'une carte de débit ou de crédit suivie de la saisie d'un numéro d'identification personnel (PIN), et le commutateur de messages identifie les utilisateurs du système et leur mot de passe en transmettant une quantité minimale d'informations extraites des relevés de compte ou de la fonction de contrôle du service de messagerie, incluant le mot de passe ou le PIN du compte E-Mail.",
+   "citation": "brevet:EP0605418",
+   "supported": false,
+   "reason": "Le texte source décrit l'identification des utilisateurs via une quantité minimale d'informations extraites de relevés de compte ou de la fonction de contrôle du service de messagerie (mot de passe/PIN), mais ne mentionne pas explicitement l'insertion d'une carte de débit/crédit suivie d'une saisie de PIN comme condition d'autorisation."
+  },
+  {
+   "phrase": "présentent une revue de littérature complète sur l'utilisation de SDN dans les communications des réseaux électriques intelligents (SG), discutent des défis posés par les réseaux électriques intelligents et de la manière dont les SDN peuvent aider à les surmonter, examinent les avantages de la communication basée sur SDN pour les réseaux électriques intelligents, y compris la fiabilité du réseau et de l'alimentation, et soulignent l'importance de surmonter ces défis pour utiliser efficacement les SDWSNs dans les réseaux électriques intelligents.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 3",
+   "supported": false,
+   "reason": "Le texte source mentionne que Rehmani et al. présentent une revue de littérature complète sur SDN dans les communications des SG, discutent des défis posés par les SG et des avantages de la communication basée sur SDN (performance, gestion des ressources, sécurité), mais il ne mentionne pas spécifiquement la fiabilité du réseau et de l'alimentation, ni l'importance de surmonter ces défis pour utiliser efficacement les SDWSNs."
+  },
+  {
+   "phrase": "présentent une revue de littérature complète sur l'utilisation de SDN dans les communications des réseaux électriques intelligents (SG), discutent des défis posés par les réseaux électriques intelligents et de la manière dont les SDN peuvent aider à les surmonter, examinent les avantages de la communication basée sur SDN pour les réseaux électriques intelligents, y compris la fiabilité du réseau et de l'alimentation, et soulignent l'importance de surmonter ces défis pour utiliser efficacement les SDWSNs dans les réseaux électriques intelligents.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 4",
+   "supported": false,
+   "reason": "Le texte source mentionne une revue de littérature sur SD-SG et les défis des réseaux électriques intelligents, mais il critique explicitement les autres papiers pour ne pas être complets et se concentre sur les SDWSNs plutôt que sur les SD-SG généraux, sans affirmer que le texte source lui-même présente une revue complète."
+  },
+  {
+   "phrase": "ne fournit qu'une discussion brève des attaques DDoS et de leurs techniques de défense, et néglige les autres menaces pour la sécurité des réseaux mentionnées dans cette synthèse, et qu'il se concentre sur les SDWSNs plutôt que sur les SD-SG en général.",
+   "citation": "article:A_Survey_of_Software-Defined_Smart_Grid_Networks_Security_Threats_and__Defense_Techniques, p. 4",
+   "supported": true,
+   "reason": "Le texte indique explicitement que cet article ne traite que brièvement les attaques DDoS et leurs techniques de défense, néglige les autres menaces mentionnées dans la synthèse et se concentre sur les SDWSNs plutôt que sur les SD-SG en général."
+  }
+ ]
+}

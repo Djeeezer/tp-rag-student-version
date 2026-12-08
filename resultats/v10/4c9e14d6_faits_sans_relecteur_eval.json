@@ -1,0 +1,88 @@
+{
+ "note": "# Note de synthèse : Référence la plus citée de la revue sur l'apprentissage par renforcement multi-agent\n\nLa synthèse scientifique la plus pertinente identifiée sur l'apprentissage par renforcement multi-agent est intitulée « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », publiée en mai 2023 en 43 pages [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Elle est rédigée par Ziyuan Zhou et Guanjun Liu (Tongji University, China) ainsi que Ying Tang (Rowan University, USA) [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n\nLa référence la plus citée dans la bibliographie de cette synthèse est Mnih et al. (2015), « Human-level control through deep reinforcement learning », citée 26 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn]. Les auteurs sont Mnih, Volodymyr ; Kavukcuoglu, Koray ; Silver, David ; Rusu, Andrei A [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn]. Cette référence propose le Deep Reinforcement Learning (DRL) combinant apprentissage par renforcement et deep learning, démontrant des performances supérieures à des joueurs humains dans divers jeux Atari [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].\n\nLe rôle de cette référence dans la synthèse est celui de **fondement méthodologique central** : elle sert de socle méthodologique à toute la revue [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1]. Dans le corps du texte, elle est mobilisée dans un cadre de revue exhaustive plutôt que comme baseline unique [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 35]. Les travaux connexes de Mnih et al., notamment A3C (2016), constituent un jalon méthodologique majeur dans le domaine du deep reinforcement learning et servent de référence fondatrice pour les approches multi-agent [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37].\n\nLes références suivantes se classent par nombre de citations décroissantes : Lowe et al. (2017), MADDPG, citée 14 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg] ; Schulman et al. (2017), PPO, citée 10 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo] ; Konda et Tsitsiklis (1999), Actor-Critic Algorithms, citée 9 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ac] ; et Lillicrap et al. (2015), DDPG, citée 6 fois [réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ddpg]. La synthèse identifie trois défis majeurs du MARL — la scalabilité, la non-stationnarité et la fiabilité — et prédit que le MARL fiable deviendra un sujet de recherche majeur dans la décennie suivante [article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1].",
+ "facts": {
+  "Human-level control through deep reinforcement learning (DQN), Mnih et al., 2015": true,
+  "Elle est citée 26 fois": true
+ },
+ "precision": 0.5384615384615384,
+ "citations": [
+  {
+   "phrase": "La synthèse scientifique la plus pertinente identifiée sur l'apprentissage par renforcement multi-agent est intitulée « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », publiée en mai 2023 en 43 pages.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": false,
+   "reason": "Le texte source confirme que le papier est intitulé « Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges », publié en mai 2023 et compte 43 pages, mais il ne le qualifie pas de « synthèse scientifique la plus pertinente », cette superlative ne pouvant être vérifiée à partir du texte seul."
+  },
+  {
+   "phrase": "Elle est rédigée par Ziyuan Zhou et Guanjun Liu (Tongji University, China) ainsi que Ying Tang (Rowan University, USA).",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique clairement que les auteurs sont Ziyuan Zhou et Guanjun Liu de Tongji University, China, ainsi que Ying Tang de Rowan University, USA."
+  },
+  {
+   "phrase": "(2015), « Human-level control through deep reinforcement learning », citée 26 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement l'article de 2015 intitulé « Human-level control through deep reinforcement learning » par Mnih et al., cité 26 fois, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "Les auteurs sont Mnih, Volodymyr; Kavukcuoglu, Koray; Silver, David; Rusu, Andrei A.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/dqn",
+   "supported": true,
+   "reason": "Le texte source liste bien Mnih, Volodymyr; Kavukcuoglu, Koray; Silver, David; Rusu, Andrei A comme auteurs de l'article DQN (2015)."
+  },
+  {
+   "phrase": "Cette référence propose le Deep Reinforcement Learning (DRL) combinant apprentissage par renforcement et deep learning, démontrant des performances supérieures à des joueurs humains dans divers jeux Atari.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source indique explicitement que Mnih et al. proposent le Deep Reinforcement Learning (DRL) combinant reinforcement learning et deep learning, et que les performances de l'agent entraîné surpassent celles de joueurs humains dans divers jeux Atari."
+  },
+  {
+   "phrase": "Le rôle de cette référence dans la synthèse est celui de **fondement méthodologique central** : elle sert de socle méthodologique à toute la revue.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": false,
+   "reason": "Le texte est lui-même un article de revue/survey (indiqué par 'Surveys and overviews' dans les CCS Concepts et la structure du résumé 'this paper aims to review methods and applications'), et non une référence servant de fondement méthodologique à une autre synthèse ; il ne peut donc pas jouer ce rôle dans sa propre synthèse."
+  },
+  {
+   "phrase": "Dans le corps du texte, elle est mobilisée dans un cadre de revue exhaustive plutôt que comme baseline unique.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 35",
+   "supported": true,
+   "reason": "Le texte source est une liste de références bibliographiques d'un article de survey ('Multi-Agent Reinforcement Learning: Methods, Applications, Visionary Prospects, and Challenges'), ce qui confirme que les références sont mobilisées dans un cadre de revue exhaustive plutôt que comme baseline unique."
+  },
+  {
+   "phrase": "Les travaux connexes de Mnih et al., notamment A3C (2016), constituent un jalon méthodologique majeur dans le domaine du deep reinforcement learning et servent de référence fondatrice pour les approches multi-agent.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 37",
+   "supported": false,
+   "reason": "Le texte source ne fait que lister les références bibliographiques de Mnih et al. (A3C 2016, DQN 2013, 2015) sans affirmer qu'elles constituent un jalon méthodologique majeur ni qu'elles servent de référence fondatrice pour les approches multi-agent."
+  },
+  {
+   "phrase": "(2017), MADDPG, citée 14 fois; Schulman et al.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/maddpg",
+   "supported": false,
+   "reason": "L'affirmation attribue MADDPG à Schulman et al., alors que le texte source indique clairement que les auteurs sont Lowe, Wu, Tamar, Harb et Pieter Abbeel d'OpenAI."
+  },
+  {
+   "phrase": "(2017), PPO, citée 10 fois; Konda et Tsitsiklis (1999), Actor-Critic Algorithms, citée 9 fois; et Lillicrap et al.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ppo",
+   "supported": false,
+   "reason": "Le texte source confirme uniquement que PPO (2017) est citée 10 fois, mais ne mentionne ni Konda et Tsitsiklis (1999) citée 9 fois, ni Lillicrap et al., ne permettant pas de vérifier l'ensemble de l'affirmation."
+  },
+  {
+   "phrase": "(2017), PPO, citée 10 fois; Konda et Tsitsiklis (1999), Actor-Critic Algorithms, citée 9 fois; et Lillicrap et al.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ac",
+   "supported": false,
+   "reason": "Le texte source ne mentionne que Konda et Tsitsiklis (1999) avec 9 citations, ce qui correspond partiellement à l'affirmation, mais il ne contient aucune information sur PPO (2017), Lillicrap et al., ni sur leurs nombres de citations respectifs."
+  },
+  {
+   "phrase": "(2015), DDPG, citée 6 fois.",
+   "citation": "réf:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges/ddpg",
+   "supported": true,
+   "reason": "Le texte source mentionne bien DDPG (2015) avec Lillicrap et al. et indique qu'il est cité 6 fois, ce qui correspond exactement à l'affirmation."
+  },
+  {
+   "phrase": "La synthèse identifie trois défis majeurs du MARL — la scalabilité, la non-stationnarité et la fiabilité — et prédit que le MARL fiable deviendra un sujet de recherche majeur dans la décennie suivante.",
+   "citation": "article:Multi-Agent_Reinforcement_Learning_Methods_Applications_Visionary__Prospects_and_Challenges, p. 1",
+   "supported": true,
+   "reason": "Le texte source mentionne explicitement que les études actuelles doivent adresser la scalabilité, la non-stationnarité et la fiabilité du MARL, et affirme que le MARL fiable deviendra un sujet de recherche majeur dans la prochaine décennie."
+  }
+ ]
+}
