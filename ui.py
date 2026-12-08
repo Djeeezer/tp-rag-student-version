@@ -1,22 +1,24 @@
-"""Étape 02 du devoir J6 : interface de configuration de l'optimisation.
+"""Étapes 02 et 03 du devoir J6 : interface de configuration ET de lancement de l'optimisation.
 
-Dérivée du guide UI de Trace-Bench (https://github.com/AgentOpt/Trace-Bench/blob/main/docs/ui-guide.md) : cette
-interface ne fait QUE construire et enregistrer une configuration (`OptimConfig`) — elle ne lance pas encore
-l'optimisation (étape 03). Elle couvre les 5 points demandés :
+Dérivée du guide UI de Trace-Bench (https://github.com/AgentOpt/Trace-Bench/blob/main/docs/ui-guide.md). Couvre :
     1. cible d'optimisation (prompt, variable)
     2. méthode de scoring
     3. méthode de feedback (+ suggestion d'une nouvelle)
     4. intervention humaine pour le feedback (+ saisie du feedback quand nécessaire)
     5. intervention humaine pour la sélection entre candidats
+    6. lancement réel de GEPA (étape 03) sur la config ci-dessus
 
 Lancement : `python ui.py` (ouvre sur http://127.0.0.1:7860).
 """
 
+import dataclasses
 import json
 from pathlib import Path
 
 import gradio as gr
 
+from optim_agent import retrieval
+from optim_agent.optimize import SYSTEM_RUNNERS, run_optimization
 from optim_agent.targets import (
     FEEDBACK_CATALOG,
     HUMAN_FEEDBACK_MODES,
@@ -29,6 +31,10 @@ from optim_agent.targets import (
 )
 
 CONFIG_DIR = Path("optim_configs")
+RESULTS_DIR = Path("resultats_optim")
+
+print("Chargement du corpus (nécessaire avant toute optimisation)...")
+retrieval.load_corpus()
 
 
 def build_config(targets, scoring, feedback, custom_feedback, human_feedback_mode, human_selection_mode, questions_text):
@@ -75,6 +81,86 @@ def save_config(config_json, manual_feedback):
     return f"Enregistré : {path}"
 
 
+def launch_optimization(targets, scoring, feedback, custom_feedback, human_feedback_mode,
+                         human_selection_mode, questions_text, system, budget):
+    """Construit la config courante et lance réellement GEPA (étape 03). Bloquant : un seul run à la fois."""
+    try:
+        questions = [int(n.strip()) for n in questions_text.split(",") if n.strip()]
+        feedback_label = feedback if not custom_feedback.strip() else f"personnalisé : {custom_feedback.strip()}"
+        cfg = OptimConfig(
+            targets=targets or [], scoring=scoring, feedback=feedback_label,
+            human_feedback_mode=human_feedback_mode, human_selection_mode=human_selection_mode,
+            questions=questions or [1],
+        )
+        cfg.validate()
+    except Exception as error:
+        yield f"❌ Config invalide : {error}", gr.update(visible=False), gr.update(visible=False), None
+        return
+
+    if cfg.human_feedback_mode != "jamais":
+        yield (
+            f"⚠️ Ce bouton ne gère que le mode de feedback « jamais » (automatique). Le mode « {cfg.human_feedback_mode} » "
+            "demande de relire/éditer le feedback entre chaque appel (via `input()`), ce qui suppose un terminal "
+            "interactif — incompatible avec un clic de bouton qui bloque la page pendant tout le run. Pour ce mode, "
+            "lance `run_optimization(...)` depuis un script exécuté dans un terminal.",
+            gr.update(visible=False), gr.update(visible=False), None,
+        )
+        return
+
+    yield (
+        f"⏳ Optimisation en cours — système « {system} », budget = {int(budget)} appels métrique sur "
+        f"{len(cfg.questions)} question(s). Le détail des itérations GEPA s'affiche dans le terminal où "
+        "`python ui.py` a été lancé. Ça peut prendre plusieurs minutes, la page reste bloquée pendant ce temps.",
+        gr.update(visible=False), gr.update(visible=False), None,
+    )
+
+    # Le choix humain du candidat (point 5) se fait après coup via l'UI, pas via input() : sinon ça bloquerait
+    # le run côté terminal sans qu'on puisse y répondre depuis le navigateur.
+    run_cfg = cfg if cfg.human_selection_mode != "toujours" else dataclasses.replace(cfg, human_selection_mode="jamais")
+    try:
+        result, idx, payload = run_optimization(run_cfg, system=system, max_metric_calls=int(budget), out_dir=RESULTS_DIR)
+    except Exception as error:
+        yield f"❌ Échec de l'optimisation : {error}", gr.update(visible=False), gr.update(visible=False), None
+        return
+
+    payload["config"]["human_selection_mode"] = cfg.human_selection_mode
+    state = {"result": result, "payload": payload}
+
+    if cfg.human_selection_mode == "toujours":
+        choices = [f"[{i}] score={s:.3f}" for i, s in enumerate(result.val_aggregate_scores)]
+        status = (
+            f"✅ Terminé : {payload['total_metric_calls']} appels métrique, {len(result.candidates)} candidats "
+            f"évalués en {payload['elapsed_seconds']:.0f}s. Choisis le candidat à retenir ci-dessous (point 5 du devoir)."
+        )
+        yield status, gr.update(choices=choices, value=choices[idx], visible=True), gr.update(visible=True), state
+    else:
+        name = next(iter(payload["best_candidate"]))
+        preview = payload["best_candidate"][name][:400]
+        status = (
+            f"✅ Terminé : meilleur score = {payload['best_score']:.3f} sur {payload['total_metric_calls']} "
+            f"appels métrique ({payload['elapsed_seconds']:.0f}s).\n\nMeilleur `{name}` :\n```\n{preview}\n```\n\n"
+            f"Écrit dans `{RESULTS_DIR}/results.json`."
+        )
+        yield status, gr.update(visible=False), gr.update(visible=False), state
+
+
+def confirm_pick(choice_label, state):
+    if not state or not choice_label:
+        return "Aucun résultat à valider : lance d'abord une optimisation."
+    idx = int(choice_label.split("]")[0].lstrip("["))
+    result = state["result"]
+    payload = dict(state["payload"])
+    payload["best_candidate"] = result.candidates[idx]
+    payload["best_score"] = result.val_aggregate_scores[idx]
+    payload["chosen_by"] = "humain (via l'interface)"
+    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    (RESULTS_DIR / "results.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    name = next(iter(payload["best_candidate"]))
+    preview = payload["best_candidate"][name][:400]
+    return (f"✅ Candidat {idx} retenu (score={payload['best_score']:.3f}).\n\n`{name}` :\n```\n{preview}\n```\n\n"
+            f"`{RESULTS_DIR}/results.json` mis à jour.")
+
+
 with gr.Blocks(title="Optimisation de l'équipe RAG — configuration") as demo:
     gr.Markdown("# Configurer un run d'optimisation (étape 02 — devoir J6)")
     gr.Markdown("Cette page construit la configuration ; l'optimisation elle-même (GEPA/OpenTrace) est l'étape 03.")
@@ -111,11 +197,33 @@ with gr.Blocks(title="Optimisation de l'équipe RAG — configuration") as demo:
             save_btn = gr.Button("Enregistrer cette configuration")
             save_status = gr.Markdown()
 
+    gr.Markdown("---")
+    gr.Markdown("### 6 · Lancer l'optimisation (étape 03 — vrais appels à l'API, ça prend du temps)")
+    with gr.Row():
+        system_choice = gr.Radio(choices=list(SYSTEM_RUNNERS), value="équipe faits", label="Système RAG évalué")
+        budget_box = gr.Number(value=12, precision=0, label="Budget (nb d'appels à la fonction de score)")
+    gr.Markdown(
+        "Repère de coût/temps mesuré sur ce PC : ~8 appels pour 1 question ≈ 10 minutes. "
+        "Le budget et le nombre de questions se multiplient directement dans le temps d'attente."
+    )
+    run_btn = gr.Button("🚀 Lancer l'optimisation", variant="primary")
+    run_status = gr.Markdown()
+    candidate_picker = gr.Dropdown(label="Candidat à retenir", visible=False)
+    confirm_pick_btn = gr.Button("Valider ce candidat", visible=False)
+    run_state = gr.State()
+
     inputs = [target_choice, scoring_choice, feedback_choice, custom_feedback, human_feedback_choice, human_selection_choice, questions_box]
     for component in inputs:
         component.change(build_config, inputs=inputs, outputs=[config_preview, target_preview])
     target_choice.change(show_target_value, inputs=[target_choice], outputs=[target_preview])
     save_btn.click(save_config, inputs=[config_preview, manual_feedback], outputs=[save_status])
+
+    run_btn.click(
+        launch_optimization,
+        inputs=inputs + [system_choice, budget_box],
+        outputs=[run_status, candidate_picker, confirm_pick_btn, run_state],
+    )
+    confirm_pick_btn.click(confirm_pick, inputs=[candidate_picker, run_state], outputs=[run_status])
 
     demo.load(build_config, inputs=inputs, outputs=[config_preview, target_preview])
     demo.load(show_target_value, inputs=[target_choice], outputs=[target_preview])
