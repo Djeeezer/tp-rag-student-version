@@ -23,11 +23,12 @@ BUDGET = 6
 
 def run(label, **overrides):
     print(f"\n=== {label} ===")
-    cfg = OptimConfig(
+    defaults = dict(
         targets=["writer_role"], scoring="combiné (moyenne précision + couverture)", feedback="texte libre du juge",
         human_feedback_mode="jamais", human_selection_mode="jamais", questions=TRAIN_QUESTIONS,
-        **overrides,
     )
+    defaults.update(overrides)
+    cfg = OptimConfig(**defaults)
     run_dir = next_run_dir()
     _, _, payload = run_optimization(cfg, system="équipe faits", max_metric_calls=BUDGET, out_dir=run_dir, val_questions=VAL_QUESTIONS)
     payload["chosen_by"] = "humain (feedback)" if cfg.human_feedback_mode != "jamais" else payload.get("chosen_by", "humain (sélection)")
