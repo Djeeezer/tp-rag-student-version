@@ -51,13 +51,24 @@ def _restore(previous: dict) -> None:
         set_prompt(name, value)
 
 
-def default_human_feedback_cb(candidate, score, feedback):
-    """Implémentation CLI du point 4 (devoir, étape 02) : un humain peut éditer le feedback avant l'optimiseur."""
-    print(f"\n--- Candidat (score={score:.2f}) ---")
+def default_human_feedback_cb(candidate, score, feedback, note="", question=""):
+    """Implémentation CLI du point 4 (devoir, étape 02) : un humain peut éditer le feedback avant l'optimiseur.
+
+    Le feedback édité ici est ce que lira le LLM de réflexion pour réécrire le prompt — il ne voit PAS la note
+    produite, seulement le prompt actuel + ce texte. D'où l'intérêt de montrer la note ici : sans la lire, un
+    humain ne peut pas juger si le feedback automatique (précision/couverture) raconte bien ce qui s'est passé.
+    """
+    print("\n" + "=" * 70, flush=True)
+    print(f"Question posée : {question}", flush=True)
+    print(f"\n--- Candidat évalué (score={score:.2f}) ---", flush=True)
     for name, value in candidate.items():
-        print(f"[{name}]\n{value[:300]}\n")
-    print(f"Feedback automatique :\n{feedback}\n")
-    edited = input("Éditer le feedback (Entrée pour garder tel quel, 'skip' pour l'ignorer) : ").strip()
+        print(f"[{name}]\n{value[:400]}\n", flush=True)
+    print(f"--- Note produite par ce candidat ---\n{note[:1500]}\n", flush=True)
+    print(f"--- Feedback automatique (ce que lira le réflecteur) ---\n{feedback}\n", flush=True)
+    print("=" * 70, flush=True)
+    edited = input(
+        "Éditer le feedback envoyé au réflecteur (Entrée pour garder tel quel, 'skip' pour l'ignorer) : "
+    ).strip()
     if edited.lower() == "skip":
         return ""
     return edited or feedback
@@ -90,7 +101,7 @@ def make_evaluator(system_name, scoring_choice, human_feedback_mode="jamais", hu
         feedback = "\n".join(lines)
 
         if human_feedback_mode != "jamais" and human_feedback_cb is not None:
-            feedback = human_feedback_cb(candidate, value, feedback) or feedback
+            feedback = human_feedback_cb(candidate, value, feedback, note, example["question"]) or feedback
         # GEPA attend un dict pour le side_info (pas une chaîne brute) : `dict(side_info)` sinon lève une erreur.
         return value, {"feedback": feedback, "precision": precision, "couverture": coverage}
 
@@ -138,7 +149,10 @@ def run_optimization(optim_config: OptimConfig, system="équipe faits", max_metr
     gepa_config = GEPAConfig(
         engine=EngineConfig(
             parallel=False, max_workers=1,  # le registre de prompts est un état global partagé (voir docstring)
-            max_metric_calls=max_metric_calls or max(8, len(dataset) * 4), display_progress_bar=True,
+            max_metric_calls=max_metric_calls or max(8, len(dataset) * 4),
+            # La barre de progression (tqdm, \r) s'emmêle visuellement avec les print()/input() de la relecture
+            # humaine du feedback : désactivée dès que ce mode est actif pour que l'invite reste lisible.
+            display_progress_bar=(optim_config.human_feedback_mode == "jamais"),
         ),
         reflection=ReflectionConfig(reflection_lm=REFLECTION_MODEL, reflection_lm_kwargs=REFLECTION_LM_KWARGS),
     )
