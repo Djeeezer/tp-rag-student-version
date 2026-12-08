@@ -179,11 +179,20 @@ def run_optimization(optim_config: OptimConfig, system="équipe faits", max_metr
 
 
 def next_run_dir(results_dir=Path("resultats_optim")):
-    """Un dossier par run (run_001, run_002, ...) pour ne jamais écraser un run précédent."""
+    """Réserve immédiatement un dossier run_NNN (le crée tout de suite, pas seulement son nom calculé) :
+    indispensable pour que deux process lancés en parallèle (ex. une démo interactive + le batch nocturne)
+    ne choisissent jamais le même dossier. `Path.mkdir(exist_ok=False)` est atomique au niveau du système de
+    fichiers : si un autre process vient de prendre ce numéro, on l'obtient en FileExistsError et on retente
+    avec le suivant, au lieu de se fier à un scan (`glob`) qui peut être périmé entre deux process."""
     results_dir.mkdir(parents=True, exist_ok=True)
-    existing = sorted(p for p in results_dir.glob("run_*") if p.is_dir())
-    next_id = int(existing[-1].name.split("_")[1]) + 1 if existing else 1
-    return results_dir / f"run_{next_id:03d}"
+    next_id = 1
+    while True:
+        candidate = results_dir / f"run_{next_id:03d}"
+        try:
+            candidate.mkdir(parents=True, exist_ok=False)
+            return candidate
+        except FileExistsError:
+            next_id += 1
 
 
 def append_index(payload, run_dir, results_dir=Path("resultats_optim")):
