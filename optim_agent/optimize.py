@@ -113,8 +113,15 @@ def best_index(result):
     return max(range(len(result.val_aggregate_scores)), key=lambda i: result.val_aggregate_scores[i])
 
 
-def run_optimization(optim_config: OptimConfig, system="équipe faits", max_metric_calls=None, out_dir=Path("resultats_optim")):
-    """Lance GEPA sur les cibles de `optim_config`. Renvoie `(result, best_idx, payload)` ; écrit `results.json`."""
+def run_optimization(optim_config: OptimConfig, system="équipe faits", max_metric_calls=None,
+                      out_dir=Path("resultats_optim"), val_questions=None):
+    """Lance GEPA sur les cibles de `optim_config`. Renvoie `(result, best_idx, payload)` ; écrit `results.json`.
+
+    `val_questions` : numéros de questions tenues à part pour la validation (mode « Generalization » de GEPA,
+    cf. doc de `optimize_anything`). Sans ça, `optim_config.questions` sert à la fois d'entraînement ET de
+    validation (mode « Multi-Task Search ») — avec 1 seule question, train = val = test, ce qui est exactement
+    le biais de « réglage sur le test » que la slide du cours met en garde. `val_questions` corrige ça.
+    """
     optim_config.validate()
     seed_candidate = {name: get_prompt(name) for name in optim_config.targets if name in PROMPT_REGISTRY}
     if not seed_candidate:
@@ -124,6 +131,7 @@ def run_optimization(optim_config: OptimConfig, system="équipe faits", max_metr
         )
 
     dataset = [QUESTIONS[n - 1] for n in optim_config.questions]
+    valset = [QUESTIONS[n - 1] for n in val_questions] if val_questions else None
     human_cb = default_human_feedback_cb if optim_config.human_feedback_mode != "jamais" else None
     evaluator = make_evaluator(system, optim_config.scoring, optim_config.human_feedback_mode, human_cb)
 
@@ -136,12 +144,14 @@ def run_optimization(optim_config: OptimConfig, system="équipe faits", max_metr
     )
 
     start = time.time()
-    result = optimize_anything(seed_candidate=seed_candidate, evaluator=evaluator, dataset=dataset, config=gepa_config)
+    result = optimize_anything(
+        seed_candidate=seed_candidate, evaluator=evaluator, dataset=dataset, valset=valset, config=gepa_config,
+    )
     idx = pick_candidate_interactively(result) if optim_config.human_selection_mode == "toujours" else best_index(result)
 
     out_dir.mkdir(parents=True, exist_ok=True)
     payload = {
-        "config": optim_config.to_dict(),
+        "config": {**optim_config.to_dict(), "val_questions": val_questions},
         "system": system,
         "seed_candidate": seed_candidate,
         "best_candidate": result.candidates[idx],
@@ -152,3 +162,34 @@ def run_optimization(optim_config: OptimConfig, system="équipe faits", max_metr
     }
     (out_dir / "results.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     return result, idx, payload
+
+
+def next_run_dir(results_dir=Path("resultats_optim")):
+    """Un dossier par run (run_001, run_002, ...) pour ne jamais écraser un run précédent."""
+    results_dir.mkdir(parents=True, exist_ok=True)
+    existing = sorted(p for p in results_dir.glob("run_*") if p.is_dir())
+    next_id = int(existing[-1].name.split("_")[1]) + 1 if existing else 1
+    return results_dir / f"run_{next_id:03d}"
+
+
+def append_index(payload, run_dir, results_dir=Path("resultats_optim")):
+    """Une ligne par run dans resultats_optim/index.jsonl : sert à comparer tous les runs (étape 04, benchmark)
+    sans avoir à rouvrir chaque results.json un par un."""
+    entry = {
+        "run_dir": str(run_dir),
+        "system": payload["system"],
+        "targets": payload["config"]["targets"],
+        "scoring": payload["config"]["scoring"],
+        "human_feedback_mode": payload["config"]["human_feedback_mode"],
+        "human_selection_mode": payload["config"]["human_selection_mode"],
+        "questions": payload["config"]["questions"],
+        "val_questions": payload["config"].get("val_questions"),
+        "seed_score": payload["all_scores"][0] if payload["all_scores"] else None,
+        "best_score": payload["best_score"],
+        "chosen_by": payload.get("chosen_by", "automatique (meilleur score)"),
+        "total_metric_calls": payload["total_metric_calls"],
+        "elapsed_seconds": payload["elapsed_seconds"],
+    }
+    results_dir.mkdir(parents=True, exist_ok=True)
+    with open(results_dir / "index.jsonl", "a", encoding="utf-8") as f:
+        f.write(json.dumps(entry, ensure_ascii=False) + "\n")

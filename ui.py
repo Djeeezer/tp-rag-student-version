@@ -18,7 +18,7 @@ from pathlib import Path
 import gradio as gr
 
 from optim_agent import retrieval
-from optim_agent.optimize import SYSTEM_RUNNERS, run_optimization
+from optim_agent.optimize import SYSTEM_RUNNERS, append_index, next_run_dir, run_optimization
 from optim_agent.targets import (
     FEEDBACK_CATALOG,
     HUMAN_FEEDBACK_MODES,
@@ -64,35 +64,6 @@ def show_target_value(targets):
         value = target_value(name)
         lines.append(f"### `{name}`\n```\n{value}\n```")
     return "\n\n".join(lines)
-
-
-def _next_run_dir():
-    """Un dossier par run (resultats_optim/run_001, run_002, ...) pour ne jamais écraser un run précédent."""
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
-    existing = sorted(p for p in RESULTS_DIR.glob("run_*") if p.is_dir())
-    next_id = int(existing[-1].name.split("_")[1]) + 1 if existing else 1
-    return RESULTS_DIR / f"run_{next_id:03d}"
-
-
-def _append_index(payload, run_dir):
-    """Une ligne par run dans resultats_optim/index.jsonl : sert à comparer tous les runs à l'étape 04 (benchmark)
-    sans avoir à rouvrir chaque results.json un par un."""
-    entry = {
-        "run_dir": str(run_dir),
-        "system": payload["system"],
-        "targets": payload["config"]["targets"],
-        "scoring": payload["config"]["scoring"],
-        "human_feedback_mode": payload["config"]["human_feedback_mode"],
-        "human_selection_mode": payload["config"]["human_selection_mode"],
-        "questions": payload["config"]["questions"],
-        "seed_score": payload["all_scores"][0] if payload["all_scores"] else None,
-        "best_score": payload["best_score"],
-        "chosen_by": payload.get("chosen_by", "automatique (meilleur score)"),
-        "total_metric_calls": payload["total_metric_calls"],
-        "elapsed_seconds": payload["elapsed_seconds"],
-    }
-    with open(RESULTS_DIR / "index.jsonl", "a", encoding="utf-8") as f:
-        f.write(json.dumps(entry, ensure_ascii=False) + "\n")
 
 
 def save_config(config_json, manual_feedback):
@@ -146,7 +117,7 @@ def launch_optimization(targets, scoring, feedback, custom_feedback, human_feedb
     # Le choix humain du candidat (point 5) se fait après coup via l'UI, pas via input() : sinon ça bloquerait
     # le run côté terminal sans qu'on puisse y répondre depuis le navigateur.
     run_cfg = cfg if cfg.human_selection_mode != "toujours" else dataclasses.replace(cfg, human_selection_mode="jamais")
-    run_dir = _next_run_dir()
+    run_dir = next_run_dir(RESULTS_DIR)
     try:
         result, idx, payload = run_optimization(run_cfg, system=system, max_metric_calls=int(budget), out_dir=run_dir)
     except Exception as error:
@@ -164,7 +135,7 @@ def launch_optimization(targets, scoring, feedback, custom_feedback, human_feedb
         )
         yield status, gr.update(choices=choices, value=choices[idx], visible=True), gr.update(visible=True), state
     else:
-        _append_index(payload, run_dir)
+        append_index(payload, run_dir, RESULTS_DIR)
         name = next(iter(payload["best_candidate"]))
         preview = payload["best_candidate"][name][:400]
         status = (
@@ -187,7 +158,7 @@ def confirm_pick(choice_label, state):
     payload["chosen_by"] = "humain (via l'interface)"
     run_dir.mkdir(parents=True, exist_ok=True)
     (run_dir / "results.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    _append_index(payload, run_dir)
+    append_index(payload, run_dir, RESULTS_DIR)
     name = next(iter(payload["best_candidate"]))
     preview = payload["best_candidate"][name][:400]
     return (f"✅ Candidat {idx} retenu (score={payload['best_score']:.3f}).\n\n`{name}` :\n```\n{preview}\n```\n\n"
