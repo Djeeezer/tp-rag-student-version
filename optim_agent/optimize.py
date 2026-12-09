@@ -74,9 +74,16 @@ def default_human_feedback_cb(candidate, score, feedback, note="", question=""):
     return edited or feedback
 
 
-def make_evaluator(system_name, scoring_choice, human_feedback_mode="jamais", human_feedback_cb=None):
-    """Construit `evaluator(candidate, example) -> (score, feedback)`, attendu par `optimize_anything`."""
+def make_evaluator(system_name, scoring_choice, human_feedback_mode="jamais", human_feedback_cb=None,
+                    human_feedback_turns=3):
+    """Construit `evaluator(candidate, example) -> (score, feedback)`, attendu par `optimize_anything`.
+
+    `human_feedback_turns` : pour le mode "début puis auto", nombre d'appels où l'humain intervient avant
+    de basculer automatiquement en "jamais". Sans ce compteur, "début puis auto" se comportait exactement
+    comme "toujours" (l'humain était sollicité à chaque appel, sans jamais s'arrêter) — repéré en pratique.
+    """
     runner = SYSTEM_RUNNERS[system_name]
+    calls_made = {"n": 0}
 
     def evaluator(candidate, example):
         previous = _apply_candidate(candidate)
@@ -100,8 +107,16 @@ def make_evaluator(system_name, scoring_choice, human_feedback_mode="jamais", hu
             lines.append(f"citation rejetée « {row.phrase[:100]} » [{row.citation}] : {row.reason}")
         feedback = "\n".join(lines)
 
-        if human_feedback_mode != "jamais" and human_feedback_cb is not None:
+        calls_made["n"] += 1
+        intervene = human_feedback_mode == "toujours" or (
+            human_feedback_mode == "début puis auto" and calls_made["n"] <= human_feedback_turns
+        )
+        if intervene and human_feedback_cb is not None:
+            if human_feedback_mode == "début puis auto":
+                print(f"\n(intervention {calls_made['n']}/{human_feedback_turns}, puis passage en automatique)", flush=True)
             feedback = human_feedback_cb(candidate, value, feedback, note, example["question"]) or feedback
+        elif human_feedback_mode == "début puis auto" and calls_made["n"] == human_feedback_turns + 1:
+            print(f"\n(bascule en automatique : {human_feedback_turns} interventions faites, feedback non édité désormais)\n", flush=True)
         # GEPA attend un dict pour le side_info (pas une chaîne brute) : `dict(side_info)` sinon lève une erreur.
         return value, {"feedback": feedback, "precision": precision, "couverture": coverage}
 
@@ -125,7 +140,7 @@ def best_index(result):
 
 
 def run_optimization(optim_config: OptimConfig, system="équipe faits", max_metric_calls=None,
-                      out_dir=Path("resultats_optim"), val_questions=None):
+                      out_dir=Path("resultats_optim"), val_questions=None, human_feedback_turns=3):
     """Lance GEPA sur les cibles de `optim_config`. Renvoie `(result, best_idx, payload)` ; écrit `results.json`.
 
     `val_questions` : numéros de questions tenues à part pour la validation (mode « Generalization » de GEPA,
@@ -144,7 +159,7 @@ def run_optimization(optim_config: OptimConfig, system="équipe faits", max_metr
     dataset = [QUESTIONS[n - 1] for n in optim_config.questions]
     valset = [QUESTIONS[n - 1] for n in val_questions] if val_questions else None
     human_cb = default_human_feedback_cb if optim_config.human_feedback_mode != "jamais" else None
-    evaluator = make_evaluator(system, optim_config.scoring, optim_config.human_feedback_mode, human_cb)
+    evaluator = make_evaluator(system, optim_config.scoring, optim_config.human_feedback_mode, human_cb, human_feedback_turns)
 
     gepa_config = GEPAConfig(
         engine=EngineConfig(
