@@ -13,6 +13,7 @@ Lancement : `python ui.py` (ouvre sur http://127.0.0.1:7860).
 """
 
 import dataclasses
+import html
 import json
 import queue
 import threading
@@ -186,11 +187,69 @@ def make_ui_feedback_cb(to_ui, from_ui):
     return cb
 
 
+LIVE_CSS = """
+<style>
+@keyframes live-pulse { 0% { opacity: 1; } 50% { opacity: .25; } 100% { opacity: 1; } }
+.live-dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:8px; vertical-align:middle; }
+.live-dot.pulsing { animation: live-pulse 1.1s infinite; }
+.live-card { border:1px solid var(--border-color-primary); border-radius:10px; padding:16px; }
+.live-card-head {
+    display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-color-primary);
+    padding-bottom:8px; margin-bottom:12px; font-weight:600;
+}
+.live-timer { font-size:0.85em; color:var(--body-text-color-subdued); font-weight:400; }
+.live-card pre {
+    background:var(--background-fill-secondary); padding:8px; border-radius:6px; white-space:pre-wrap;
+    max-height:280px; overflow:auto; margin:4px 0 12px 0;
+}
+</style>
+"""
+
+_PHASES = {
+    "start": ("Démarrage", "#f0ad4e", True),
+    "working": ("⏳ L'équipe d'agents travaille", "#f0ad4e", True),
+    "waiting_human": ("🧑 En attente de ton feedback", "#5bc0de", True),
+    "done": ("✅ Terminé", "#5cb85c", False),
+    "error": ("❌ Échec", "#d9534f", False),
+}
+
+
+def render_live_card(phase, elapsed, content_html):
+    label, color, pulsing = _PHASES[phase]
+    dot_class = "live-dot pulsing" if pulsing else "live-dot"
+    return (
+        f'{LIVE_CSS}<div class="live-card">'
+        f'<div class="live-card-head">'
+        f'<span><span class="{dot_class}" style="background:{color};"></span>{label}</span>'
+        f'<span class="live-timer">⏱ {elapsed:.0f}s</span>'
+        f"</div>{content_html}</div>"
+    )
+
+
+def feedback_request_html(item):
+    candidate_html = "".join(
+        f"<p><b>[{html.escape(name)}]</b></p><pre>{html.escape(value[:600])}</pre>"
+        for name, value in item["candidate"].items()
+    )
+    return (
+        f"<p><b>Question posée :</b> {html.escape(item['question'])}</p>"
+        f"<p><b>Score du candidat évalué :</b> {item['score']:.3f}</p>"
+        f"{candidate_html}"
+        f"<p><b>Note produite par ce candidat :</b></p><pre>{html.escape(item['note'][:1500])}</pre>"
+        f"<p><b>Feedback automatique (ce que lira le réflecteur) :</b></p><pre>{html.escape(item['feedback'])}</pre>"
+    )
+
+
 def run_live_feedback_optimization(targets, system, feedback_mode, turns, questions_text, val_questions_text, budget):
     """Section 7 : lance GEPA dans un thread à part, et pilote l'échange de feedback humain via deux files
     d'attente pendant que ce générateur reste ouvert pour streamer les mises à jour vers l'UI (le même
     mécanisme que `launch_optimization`, mais avec une boucle de sondage au lieu de yields séquentiels,
-    pour pouvoir s'arrêter autant de fois que GEPA le demande)."""
+    pour pouvoir s'arrêter autant de fois que GEPA le demande).
+
+    Le contenu affiché (question/candidat/note/feedback) est conservé dans `content_html` et réaffiché à
+    CHAQUE yield, y compris les battements de cœur entre deux événements réels — repéré en pratique : sans
+    ça, le battement de cœur (qui ne sert qu'à faire vivre le minuteur) écrasait le contenu que l'utilisateur
+    était justement en train de lire/éditer, après seulement 2 secondes."""
     try:
         questions = [int(n.strip()) for n in questions_text.split(",") if n.strip()] or [1]
         val_questions = [int(n.strip()) for n in val_questions_text.split(",") if n.strip()] or None
@@ -200,10 +259,10 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
         )
         cfg.validate()
     except Exception as error:
-        yield f"❌ Config invalide : {error}", gr.update(value="", visible=False), gr.update(visible=False), None
+        yield render_live_card("error", 0, f"<pre>{html.escape(str(error))}</pre>"), gr.update(visible=False), gr.update(visible=False), None
         return
     if not cfg.targets:
-        yield "❌ Choisis au moins une cible.", gr.update(visible=False), gr.update(visible=False), None
+        yield render_live_card("error", 0, "<p>Choisis au moins une cible.</p>"), gr.update(visible=False), gr.update(visible=False), None
         return
 
     to_ui, from_ui = queue.Queue(), queue.Queue()
@@ -222,58 +281,55 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
             to_ui.put({"type": "error", "error": repr(error)})
 
     threading.Thread(target=worker, daemon=True).start()
-    state = {"from_ui": from_ui}
-    yield (
-        f"⏳ Démarrage — système « {system} », mode « {feedback_mode} », budget={int(budget)}. "
-        "Le feedback automatique et la note produite vont s'afficher ici dès que GEPA en a besoin pour réfléchir.",
-        gr.update(visible=False), gr.update(visible=False), state,
-    )
+    state = {"from_ui": from_ui, "waiting_for_human": False}
 
-    spinner = "⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏"
-    start_time = time.time()
-    tick = 0
+    phase = "start"
+    content_html = (
+        f"<p>Système « {html.escape(system)} », mode « {html.escape(feedback_mode)} », budget={int(budget)}.</p>"
+        "<p>Le feedback automatique et la note produite s'afficheront ici dès que GEPA en a besoin.</p>"
+    )
+    phase_start = time.time()
+    yield render_live_card(phase, 0, content_html), gr.update(visible=False), gr.update(visible=False), state
+
     while True:
         try:
             item = to_ui.get(timeout=2)
         except queue.Empty:
-            # Rien de nouveau : on rafraîchit quand même le statut (spinner + temps écoulé) pour montrer que
-            # ça travaille toujours — repéré en pratique : sans ça, la page semble figée pendant les 3-8 min
-            # où l'équipe d'agents tourne réellement, entre deux demandes de feedback humain. On ne touche PAS
-            # à la visibilité de la zone de feedback (gr.update() sans argument = aucun changement) : sinon on
-            # risquerait de la cacher pendant que l'utilisateur est justement en train d'y répondre.
-            tick += 1
-            elapsed = time.time() - start_time
-            spin = spinner[tick % len(spinner)]
-            yield (
-                f"{spin} En cours depuis {elapsed:.0f}s — l'équipe d'agents travaille sur la question "
-                "(plusieurs minutes par échange, c'est normal).",
-                gr.update(), gr.update(), state,
-            )
+            # Rien de nouveau : on rafraîchit quand même le minuteur, mais le contenu (content_html) reste
+            # affiché à l'identique — c'est la correction du bug repéré par l'utilisateur (le contenu
+            # disparaissait après 2s). On ne touche pas non plus à la visibilité de la zone de feedback
+            # (gr.update() sans argument = aucun changement), au cas où l'utilisateur est en train d'y répondre.
+            if state["waiting_for_human"]:
+                phase = "waiting_human"
+            elif phase == "waiting_human":
+                phase = "working"  # l'utilisateur vient de valider : on repasse en mode "ça travaille"
+                phase_start = time.time()
+            yield render_live_card(phase, time.time() - phase_start, content_html), gr.update(), gr.update(), state
             continue
 
         if item["type"] == "feedback_request":
-            lines = [f"**Question posée :** {item['question']}", f"**Score du candidat évalué :** {item['score']:.3f}"]
-            for name, value in item["candidate"].items():
-                lines.append(f"\n**[{name}]**\n```\n{value[:600]}\n```")
-            lines.append(f"\n**Note produite par ce candidat :**\n{item['note'][:1500]}")
-            lines.append(f"\n**Feedback automatique (ce que lira le réflecteur) :**\n{item['feedback']}")
-            yield "\n".join(lines), gr.update(value="", visible=True), gr.update(visible=True), state
+            phase = "waiting_human"
+            state["waiting_for_human"] = True
+            content_html = feedback_request_html(item)
+            phase_start = time.time()
+            yield render_live_card(phase, 0, content_html), gr.update(value="", visible=True), gr.update(visible=True), state
 
         elif item["type"] == "done":
             payload = outcome["payload"]
             append_index(payload, run_dir, RESULTS_DIR)
             name = next(iter(payload["best_candidate"]))
             preview = payload["best_candidate"][name][:400]
-            status = (
-                f"✅ Terminé ({run_dir.name}) : meilleur score = {payload['best_score']:.3f} sur "
-                f"{payload['total_metric_calls']} appels métrique.\n\nMeilleur `{name}` :\n```\n{preview}\n```\n\n"
-                f"Écrit dans `{run_dir}/results.json` (et résumé ajouté à `{RESULTS_DIR}/index.jsonl`)."
+            content_html = (
+                f"<p><b>Meilleur score :</b> {payload['best_score']:.3f} sur {payload['total_metric_calls']} appels métrique.</p>"
+                f"<p><b>Meilleur <code>{html.escape(name)}</code> :</b></p><pre>{html.escape(preview)}</pre>"
+                f"<p>Écrit dans <code>{run_dir}/results.json</code> (résumé ajouté à <code>{RESULTS_DIR}/index.jsonl</code>).</p>"
             )
-            yield status, gr.update(visible=False), gr.update(visible=False), state
+            yield render_live_card("done", time.time() - phase_start, content_html), gr.update(visible=False), gr.update(visible=False), state
             return
 
         elif item["type"] == "error":
-            yield f"❌ Échec : {item['error']}", gr.update(visible=False), gr.update(visible=False), state
+            content_html = f"<pre>{html.escape(item['error'])}</pre>"
+            yield render_live_card("error", time.time() - phase_start, content_html), gr.update(visible=False), gr.update(visible=False), state
             return
 
 
@@ -281,6 +337,7 @@ def submit_live_feedback(text, state):
     """Clic sur « Valider ce feedback » : débloque le thread d'optimisation en attente sur `from_ui.get()`."""
     if not state or "from_ui" not in state:
         return ""
+    state["waiting_for_human"] = False
     state["from_ui"].put(text)
     return ""
 
@@ -369,7 +426,7 @@ with gr.Blocks(title="Optimisation de l'équipe RAG — configuration") as demo:
         live_val_questions = gr.Textbox(value="5", label="Question(s) de validation (laisser vide si aucune)")
         live_budget = gr.Number(value=8, precision=0, label="Budget (appels métrique)")
     live_start_btn = gr.Button("🧑‍💻 Démarrer la boucle avec feedback humain", variant="primary")
-    live_status = gr.Markdown()
+    live_status = gr.HTML()
     live_feedback_box = gr.Textbox(label="Éditer le feedback (vide = garder tel quel, 'skip' = l'ignorer)", lines=3, visible=False)
     live_submit_btn = gr.Button("✅ Valider ce feedback", visible=False)
     live_state = gr.State()
