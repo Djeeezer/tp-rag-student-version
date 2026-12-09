@@ -240,6 +240,30 @@ def feedback_request_html(item):
     )
 
 
+def render_history(history):
+    """Historique dépliable des étapes passées — demandé après coup : sans ça, valider un feedback ne donnait
+    aucune confirmation visible immédiate, et il était impossible de revoir une étape précédente une fois la
+    suivante arrivée. Chaque étape reste consultable (repliée), la dernière est dépliée par défaut."""
+    if not history:
+        return ""
+    n = len(history)
+    blocks = []
+    for h in history:
+        answered = h["human_feedback"] is not None
+        status = "✅ répondu" if answered else "⏳ en attente de ta réponse"
+        fb_shown = html.escape(h["human_feedback"]) if answered else "<i>(pas encore répondu)</i>"
+        open_attr = " open" if h["step"] == n else ""
+        blocks.append(
+            f'<details{open_attr} style="margin-bottom:8px; border:1px solid var(--border-color-primary); '
+            f'border-radius:8px; padding:6px 12px;">'
+            f'<summary style="cursor:pointer; font-weight:600;">Étape {h["step"]} — score {h["score"]:.3f} — {status}</summary>'
+            f'<div style="margin-top:8px;">{h["content_html"]}'
+            f"<p><b>Feedback humain envoyé :</b></p><pre>{fb_shown}</pre></div>"
+            f"</details>"
+        )
+    return '<div style="margin-top:14px;">' + "".join(blocks) + "</div>"
+
+
 def run_live_feedback_optimization(targets, system, feedback_mode, turns, questions_text, val_questions_text, budget):
     """Section 7 : lance GEPA dans un thread à part, et pilote l'échange de feedback humain via deux files
     d'attente pendant que ce générateur reste ouvert pour streamer les mises à jour vers l'UI (le même
@@ -259,10 +283,16 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
         )
         cfg.validate()
     except Exception as error:
-        yield render_live_card("error", 0, f"<pre>{html.escape(str(error))}</pre>"), gr.update(visible=False), gr.update(visible=False), None
+        yield (
+            render_live_card("error", 0, f"<pre>{html.escape(str(error))}</pre>"), "",
+            gr.update(visible=False), gr.update(visible=False), None,
+        )
         return
     if not cfg.targets:
-        yield render_live_card("error", 0, "<p>Choisis au moins une cible.</p>"), gr.update(visible=False), gr.update(visible=False), None
+        yield (
+            render_live_card("error", 0, "<p>Choisis au moins une cible.</p>"), "",
+            gr.update(visible=False), gr.update(visible=False), None,
+        )
         return
 
     to_ui, from_ui = queue.Queue(), queue.Queue()
@@ -281,7 +311,7 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
             to_ui.put({"type": "error", "error": repr(error)})
 
     threading.Thread(target=worker, daemon=True).start()
-    state = {"from_ui": from_ui, "waiting_for_human": False}
+    state = {"from_ui": from_ui, "waiting_for_human": False, "history": []}
 
     phase = "start"
     content_html = (
@@ -289,7 +319,7 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
         "<p>Le feedback automatique et la note produite s'afficheront ici dès que GEPA en a besoin.</p>"
     )
     phase_start = time.time()
-    yield render_live_card(phase, 0, content_html), gr.update(visible=False), gr.update(visible=False), state
+    yield render_live_card(phase, 0, content_html), "", gr.update(visible=False), gr.update(visible=False), state
 
     while True:
         try:
@@ -304,15 +334,25 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
             elif phase == "waiting_human":
                 phase = "working"  # l'utilisateur vient de valider : on repasse en mode "ça travaille"
                 phase_start = time.time()
-            yield render_live_card(phase, time.time() - phase_start, content_html), gr.update(), gr.update(), state
+            yield (
+                render_live_card(phase, time.time() - phase_start, content_html), render_history(state["history"]),
+                gr.update(), gr.update(), state,
+            )
             continue
 
         if item["type"] == "feedback_request":
             phase = "waiting_human"
             state["waiting_for_human"] = True
             content_html = feedback_request_html(item)
+            state["history"].append({
+                "step": len(state["history"]) + 1, "score": item["score"],
+                "content_html": content_html, "human_feedback": None,
+            })
             phase_start = time.time()
-            yield render_live_card(phase, 0, content_html), gr.update(value="", visible=True), gr.update(visible=True), state
+            yield (
+                render_live_card(phase, 0, content_html), render_history(state["history"]),
+                gr.update(value="", visible=True, interactive=True), gr.update(visible=True, interactive=True), state,
+            )
 
         elif item["type"] == "done":
             payload = outcome["payload"]
@@ -324,22 +364,37 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
                 f"<p><b>Meilleur <code>{html.escape(name)}</code> :</b></p><pre>{html.escape(preview)}</pre>"
                 f"<p>Écrit dans <code>{run_dir}/results.json</code> (résumé ajouté à <code>{RESULTS_DIR}/index.jsonl</code>).</p>"
             )
-            yield render_live_card("done", time.time() - phase_start, content_html), gr.update(visible=False), gr.update(visible=False), state
+            yield (
+                render_live_card("done", time.time() - phase_start, content_html), render_history(state["history"]),
+                gr.update(visible=False), gr.update(visible=False), state,
+            )
             return
 
         elif item["type"] == "error":
             content_html = f"<pre>{html.escape(item['error'])}</pre>"
-            yield render_live_card("error", time.time() - phase_start, content_html), gr.update(visible=False), gr.update(visible=False), state
+            yield (
+                render_live_card("error", time.time() - phase_start, content_html), render_history(state["history"]),
+                gr.update(visible=False), gr.update(visible=False), state,
+            )
             return
 
 
 def submit_live_feedback(text, state):
-    """Clic sur « Valider ce feedback » : débloque le thread d'optimisation en attente sur `from_ui.get()`."""
+    """Clic sur « Valider ce feedback » : débloque le thread d'optimisation en attente sur `from_ui.get()`, et
+    donne une confirmation IMMÉDIATE (zone grisée + historique mis à jour) — repéré en pratique : sans ça, rien
+    ne montrait que le clic avait eu un effet avant la prochaine mise à jour du générateur (jusqu'à 2s de lag)."""
     if not state or "from_ui" not in state:
-        return ""
+        return gr.update(), "", gr.update()
+    shown = text.strip() or "(Entrée — feedback automatique gardé tel quel)"
+    if state.get("history"):
+        state["history"][-1]["human_feedback"] = shown
     state["waiting_for_human"] = False
     state["from_ui"].put(text)
-    return ""
+    return (
+        gr.update(value="✓ Feedback envoyé — en attente de la prochaine étape...", interactive=False),
+        render_history(state["history"]),
+        gr.update(interactive=False),
+    )
 
 
 with gr.Blocks(title="Optimisation de l'équipe RAG — configuration") as demo:
@@ -430,13 +485,18 @@ with gr.Blocks(title="Optimisation de l'équipe RAG — configuration") as demo:
     live_feedback_box = gr.Textbox(label="Éditer le feedback (vide = garder tel quel, 'skip' = l'ignorer)", lines=3, visible=False)
     live_submit_btn = gr.Button("✅ Valider ce feedback", visible=False)
     live_state = gr.State()
+    gr.Markdown("#### Historique des étapes")
+    live_history = gr.HTML()
 
     live_start_btn.click(
         run_live_feedback_optimization,
         inputs=[live_targets, live_system, live_feedback_mode, live_turns, live_questions, live_val_questions, live_budget],
-        outputs=[live_status, live_feedback_box, live_submit_btn, live_state],
+        outputs=[live_status, live_history, live_feedback_box, live_submit_btn, live_state],
     )
-    live_submit_btn.click(submit_live_feedback, inputs=[live_feedback_box, live_state], outputs=[live_feedback_box])
+    live_submit_btn.click(
+        submit_live_feedback, inputs=[live_feedback_box, live_state],
+        outputs=[live_feedback_box, live_history, live_submit_btn],
+    )
 
     demo.load(build_config, inputs=inputs, outputs=[config_preview, target_preview])
     demo.load(show_target_value, inputs=[target_choice], outputs=[target_preview])
