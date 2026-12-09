@@ -24,12 +24,16 @@ Pour arrêter proprement : trouver le PID avec `pgrep -af run_batch.py` puis `ki
 cours se terminer avant de tuer, sinon son results.json ne sera pas écrit).
 """
 
+import json
 import sys
 import time
+from pathlib import Path
 
 from optim_agent import retrieval
 from optim_agent.optimize import append_index, next_run_dir, run_optimization
 from optim_agent.targets import OptimConfig
+
+INDEX_PATH = Path("resultats_optim/index.jsonl")
 
 TRAIN_QUESTIONS = [1, 2, 3, 4]
 VAL_QUESTIONS = [5, 6]
@@ -70,13 +74,33 @@ def log(msg):
     print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
 
 
+def already_done():
+    """Labels déjà réussis dans index.jsonl : permet de reprendre un batch coupé (panne, quota API épuisé...)
+    sans repayer les runs déjà faits. Les entrées d'avant ce mécanisme (sans "label") sont ignorées ici."""
+    if not INDEX_PATH.exists():
+        return set()
+    labels = set()
+    with open(INDEX_PATH, encoding="utf-8") as f:
+        for line in f:
+            label = json.loads(line).get("label")
+            if label:
+                labels.add(label)
+    return labels
+
+
 def main():
     log("Chargement du corpus...")
     retrieval.load_corpus()
+    done = already_done()
+    if done:
+        log(f"Reprise : {len(done)} run(s) déjà réussi(s), sauté(s) : {sorted(done)}")
     log(f"{len(RUNS)} runs prévus. Train={TRAIN_QUESTIONS} Val={VAL_QUESTIONS} Test réservé (non utilisé)={TEST_QUESTIONS}")
 
     batch_start = time.time()
     for i, run in enumerate(RUNS, start=1):
+        if run["label"] in done:
+            log(f"[{i}/{len(RUNS)}] {run['label']} → déjà fait, sauté")
+            continue
         cfg = OptimConfig(
             targets=run["targets"],
             scoring=run.get("scoring", DEFAULT_SCORING),
@@ -92,7 +116,7 @@ def main():
             _, _, payload = run_optimization(
                 cfg, system=run["system"], max_metric_calls=run["budget"], out_dir=run_dir, val_questions=VAL_QUESTIONS,
             )
-            append_index(payload, run_dir)
+            append_index(payload, run_dir, label=run["label"])
             log(f"  -> OK en {time.time() - start:.0f}s : seed={payload['all_scores'][0]:.3f} -> best={payload['best_score']:.3f}")
         except Exception as error:
             log(f"  -> ÉCHEC : {error!r} (run suivant)")

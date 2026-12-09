@@ -195,10 +195,12 @@ def next_run_dir(results_dir=Path("resultats_optim")):
             next_id += 1
 
 
-def append_index(payload, run_dir, results_dir=Path("resultats_optim")):
+def append_index(payload, run_dir, results_dir=Path("resultats_optim"), label=None):
     """Une ligne par run dans resultats_optim/index.jsonl : sert à comparer tous les runs (étape 04, benchmark)
-    sans avoir à rouvrir chaque results.json un par un."""
+    sans avoir à rouvrir chaque results.json un par un. `label`, quand fourni (run_batch.py), permet de savoir
+    quels runs ont déjà réussi pour reprendre un batch interrompu sans repayer les mêmes appels API."""
     entry = {
+        "label": label,
         "run_dir": str(run_dir),
         "system": payload["system"],
         "targets": payload["config"]["targets"],
