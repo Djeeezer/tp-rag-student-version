@@ -140,13 +140,19 @@ def best_index(result):
 
 
 def run_optimization(optim_config: OptimConfig, system="équipe faits", max_metric_calls=None,
-                      out_dir=Path("resultats_optim"), val_questions=None, human_feedback_turns=3):
+                      out_dir=Path("resultats_optim"), val_questions=None, human_feedback_turns=3,
+                      human_feedback_cb=None):
     """Lance GEPA sur les cibles de `optim_config`. Renvoie `(result, best_idx, payload)` ; écrit `results.json`.
 
     `val_questions` : numéros de questions tenues à part pour la validation (mode « Generalization » de GEPA,
     cf. doc de `optimize_anything`). Sans ça, `optim_config.questions` sert à la fois d'entraînement ET de
     validation (mode « Multi-Task Search ») — avec 1 seule question, train = val = test, ce qui est exactement
     le biais de « réglage sur le test » que la slide du cours met en garde. `val_questions` corrige ça.
+
+    `human_feedback_cb` : callback optionnel pour la relecture humaine du feedback (point 4). Par défaut
+    `default_human_feedback_cb`, basé sur `input()` (terminal). L'UI (`ui.py`, section 7) passe ici son propre
+    callback basé sur des files d'attente, pour afficher la demande et la réponse dans le navigateur au lieu
+    de bloquer un terminal auquel l'UI n'a pas accès.
     """
     optim_config.validate()
     seed_candidate = {name: get_prompt(name) for name in optim_config.targets if name in PROMPT_REGISTRY}
@@ -158,8 +164,9 @@ def run_optimization(optim_config: OptimConfig, system="équipe faits", max_metr
 
     dataset = [QUESTIONS[n - 1] for n in optim_config.questions]
     valset = [QUESTIONS[n - 1] for n in val_questions] if val_questions else None
-    human_cb = default_human_feedback_cb if optim_config.human_feedback_mode != "jamais" else None
-    evaluator = make_evaluator(system, optim_config.scoring, optim_config.human_feedback_mode, human_cb, human_feedback_turns)
+    if human_feedback_cb is None:
+        human_feedback_cb = default_human_feedback_cb if optim_config.human_feedback_mode != "jamais" else None
+    evaluator = make_evaluator(system, optim_config.scoring, optim_config.human_feedback_mode, human_feedback_cb, human_feedback_turns)
 
     gepa_config = GEPAConfig(
         engine=EngineConfig(

@@ -6,13 +6,16 @@ Dérivée du guide UI de Trace-Bench (https://github.com/AgentOpt/Trace-Bench/bl
     3. méthode de feedback (+ suggestion d'une nouvelle)
     4. intervention humaine pour le feedback (+ saisie du feedback quand nécessaire)
     5. intervention humaine pour la sélection entre candidats
-    6. lancement réel de GEPA (étape 03) sur la config ci-dessus
+    6. lancement réel de GEPA (étape 03) sur la config ci-dessus, en mode automatique (human_*="jamais")
+    7. boucle avec feedback humain EN DIRECT dans l'UI (human_feedback_mode="toujours"/"début puis auto")
 
 Lancement : `python ui.py` (ouvre sur http://127.0.0.1:7860).
 """
 
 import dataclasses
 import json
+import queue
+import threading
 from pathlib import Path
 
 import gradio as gr
@@ -165,6 +168,106 @@ def confirm_pick(choice_label, state):
             f"`{run_dir}/results.json` mis à jour, résumé ajouté à `{RESULTS_DIR}/index.jsonl`.")
 
 
+def make_ui_feedback_cb(to_ui, from_ui):
+    """Callback de feedback humain pour l'UI : remplace `default_human_feedback_cb` (qui utilise `input()`,
+    impossible à exposer dans un navigateur). Au lieu de bloquer sur un terminal, pose l'info sur `to_ui`
+    (lue par le générateur qui pilote l'UI) et attend la réponse sur `from_ui` (écrite par le bouton
+    « Valider ce feedback »). Tourne dans le thread d'arrière-plan de l'optimisation, pas dans celui de Gradio."""
+    def cb(candidate, score, feedback, note="", question=""):
+        to_ui.put({
+            "type": "feedback_request", "candidate": dict(candidate), "score": score,
+            "feedback": feedback, "note": note, "question": question,
+        })
+        answer = from_ui.get()  # bloque CE thread (pas celui de Gradio) jusqu'au clic sur « Valider »
+        if answer.strip().lower() == "skip":
+            return ""
+        return answer.strip() or feedback
+    return cb
+
+
+def run_live_feedback_optimization(targets, system, feedback_mode, turns, questions_text, val_questions_text, budget):
+    """Section 7 : lance GEPA dans un thread à part, et pilote l'échange de feedback humain via deux files
+    d'attente pendant que ce générateur reste ouvert pour streamer les mises à jour vers l'UI (le même
+    mécanisme que `launch_optimization`, mais avec une boucle de sondage au lieu de yields séquentiels,
+    pour pouvoir s'arrêter autant de fois que GEPA le demande)."""
+    try:
+        questions = [int(n.strip()) for n in questions_text.split(",") if n.strip()] or [1]
+        val_questions = [int(n.strip()) for n in val_questions_text.split(",") if n.strip()] or None
+        cfg = OptimConfig(
+            targets=targets or [], scoring="combiné (moyenne précision + couverture)", feedback="texte libre du juge",
+            human_feedback_mode=feedback_mode, human_selection_mode="jamais", questions=questions,
+        )
+        cfg.validate()
+    except Exception as error:
+        yield f"❌ Config invalide : {error}", gr.update(value="", visible=False), gr.update(visible=False), None
+        return
+    if not cfg.targets:
+        yield "❌ Choisis au moins une cible.", gr.update(visible=False), gr.update(visible=False), None
+        return
+
+    to_ui, from_ui = queue.Queue(), queue.Queue()
+    run_dir = next_run_dir(RESULTS_DIR)
+    outcome = {}
+
+    def worker():
+        try:
+            _, _, payload = run_optimization(
+                cfg, system=system, max_metric_calls=int(budget), out_dir=run_dir, val_questions=val_questions,
+                human_feedback_turns=int(turns), human_feedback_cb=make_ui_feedback_cb(to_ui, from_ui),
+            )
+            outcome["payload"] = payload
+            to_ui.put({"type": "done"})
+        except Exception as error:
+            to_ui.put({"type": "error", "error": repr(error)})
+
+    threading.Thread(target=worker, daemon=True).start()
+    state = {"from_ui": from_ui}
+    yield (
+        f"⏳ Démarrage — système « {system} », mode « {feedback_mode} », budget={int(budget)}. "
+        "Le feedback automatique et la note produite vont s'afficher ici dès que GEPA en a besoin pour réfléchir.",
+        gr.update(visible=False), gr.update(visible=False), state,
+    )
+
+    while True:
+        try:
+            item = to_ui.get(timeout=1)
+        except queue.Empty:
+            continue  # rien de nouveau : on reboucle sans spammer l'UI de mises à jour identiques
+
+        if item["type"] == "feedback_request":
+            lines = [f"**Question posée :** {item['question']}", f"**Score du candidat évalué :** {item['score']:.3f}"]
+            for name, value in item["candidate"].items():
+                lines.append(f"\n**[{name}]**\n```\n{value[:600]}\n```")
+            lines.append(f"\n**Note produite par ce candidat :**\n{item['note'][:1500]}")
+            lines.append(f"\n**Feedback automatique (ce que lira le réflecteur) :**\n{item['feedback']}")
+            yield "\n".join(lines), gr.update(value="", visible=True), gr.update(visible=True), state
+
+        elif item["type"] == "done":
+            payload = outcome["payload"]
+            append_index(payload, run_dir, RESULTS_DIR)
+            name = next(iter(payload["best_candidate"]))
+            preview = payload["best_candidate"][name][:400]
+            status = (
+                f"✅ Terminé ({run_dir.name}) : meilleur score = {payload['best_score']:.3f} sur "
+                f"{payload['total_metric_calls']} appels métrique.\n\nMeilleur `{name}` :\n```\n{preview}\n```\n\n"
+                f"Écrit dans `{run_dir}/results.json` (et résumé ajouté à `{RESULTS_DIR}/index.jsonl`)."
+            )
+            yield status, gr.update(visible=False), gr.update(visible=False), state
+            return
+
+        elif item["type"] == "error":
+            yield f"❌ Échec : {item['error']}", gr.update(visible=False), gr.update(visible=False), state
+            return
+
+
+def submit_live_feedback(text, state):
+    """Clic sur « Valider ce feedback » : débloque le thread d'optimisation en attente sur `from_ui.get()`."""
+    if not state or "from_ui" not in state:
+        return ""
+    state["from_ui"].put(text)
+    return ""
+
+
 with gr.Blocks(title="Optimisation de l'équipe RAG — configuration") as demo:
     gr.Markdown("# Configurer un run d'optimisation (étape 02 — devoir J6)")
     gr.Markdown("Cette page construit la configuration ; l'optimisation elle-même (GEPA/OpenTrace) est l'étape 03.")
@@ -228,6 +331,38 @@ with gr.Blocks(title="Optimisation de l'équipe RAG — configuration") as demo:
         outputs=[run_status, candidate_picker, confirm_pick_btn, run_state],
     )
     confirm_pick_btn.click(confirm_pick, inputs=[candidate_picker, run_state], outputs=[run_status])
+
+    gr.Markdown("---")
+    gr.Markdown(
+        "### 7 · Boucle avec feedback humain EN DIRECT (point 4, en direct dans l'UI)\n"
+        "Contrairement à la section 6, ce bouton gère « toujours » et « début puis auto » : la page "
+        "affichera la question, la note produite et le feedback automatique à chaque fois que GEPA a besoin "
+        "d'un avis humain — édite le texte puis clique « Valider ce feedback » pour continuer."
+    )
+    with gr.Row():
+        live_targets = gr.CheckboxGroup(
+            choices=[(f"{k} — {v}", k) for k, v in all_targets.items()], value=["writer_role"], label="Cible(s)",
+        )
+        with gr.Column():
+            live_system = gr.Radio(choices=list(SYSTEM_RUNNERS), value="équipe faits", label="Système")
+            live_feedback_mode = gr.Radio(choices=["toujours", "début puis auto"], value="toujours", label="Mode de feedback humain")
+            live_turns = gr.Number(value=2, precision=0, label="Interventions avant auto (si « début puis auto »)")
+    with gr.Row():
+        live_questions = gr.Textbox(value="1", label="Question(s) d'entraînement")
+        live_val_questions = gr.Textbox(value="5", label="Question(s) de validation (laisser vide si aucune)")
+        live_budget = gr.Number(value=8, precision=0, label="Budget (appels métrique)")
+    live_start_btn = gr.Button("🧑‍💻 Démarrer la boucle avec feedback humain", variant="primary")
+    live_status = gr.Markdown()
+    live_feedback_box = gr.Textbox(label="Éditer le feedback (vide = garder tel quel, 'skip' = l'ignorer)", lines=3, visible=False)
+    live_submit_btn = gr.Button("✅ Valider ce feedback", visible=False)
+    live_state = gr.State()
+
+    live_start_btn.click(
+        run_live_feedback_optimization,
+        inputs=[live_targets, live_system, live_feedback_mode, live_turns, live_questions, live_val_questions, live_budget],
+        outputs=[live_status, live_feedback_box, live_submit_btn, live_state],
+    )
+    live_submit_btn.click(submit_live_feedback, inputs=[live_feedback_box, live_state], outputs=[live_feedback_box])
 
     demo.load(build_config, inputs=inputs, outputs=[config_preview, target_preview])
     demo.load(show_target_value, inputs=[target_choice], outputs=[target_preview])
