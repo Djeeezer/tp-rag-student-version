@@ -25,15 +25,34 @@ cours se terminer avant de tuer, sinon son results.json ne sera pas écrit).
 """
 
 import json
+import os
 import sys
 import time
+import urllib.request
 from pathlib import Path
+
+from dotenv import load_dotenv
 
 from optim_agent import retrieval
 from optim_agent.optimize import append_index, next_run_dir, run_optimization
 from optim_agent.targets import OptimConfig
 
 INDEX_PATH = Path("resultats_optim/index.jsonl")
+
+
+def remaining_credit():
+    """Clé de cours partagée à budget serré : on vérifie le crédit OpenRouter restant après chaque run,
+    pour savoir en temps réel combien de runs supplémentaires sont réalistes avant extinction."""
+    try:
+        load_dotenv()
+        req = urllib.request.Request(
+            "https://openrouter.ai/api/v1/key", headers={"Authorization": f"Bearer {os.environ['OPENROUTER_API_KEY']}"}
+        )
+        with urllib.request.urlopen(req, timeout=10) as r:
+            data = json.load(r)["data"]
+        return data["limit_remaining"]
+    except Exception:
+        return None
 
 TRAIN_QUESTIONS = [1, 2, 3, 4]
 VAL_QUESTIONS = [5, 6]
@@ -46,35 +65,37 @@ DEFAULT_FEEDBACK = "texte libre du juge"
 # Ordre = priorité. Phase 1 (priorité absolue) : les 7 cibles du catalogue, chacune optimisée INDÉPENDAMMENT
 # (une seule à la fois), une fois chacune — c'est le plan validé avec le binôme. Phase 2 (si le temps le
 # permet seulement) : combinaisons de plusieurs cibles ensemble + ablations scoring/feedback.
+# Budgets réduits par rapport à la version initiale : clé de cours partagée, ~0,80 $ restants pour tout le
+# monde. Mieux vaut plus de cibles testées avec un budget modeste qu'un budget confortable sur 2-3 cibles.
 RUNS = [
     # --- Phase 1 : chaque cible indépendamment (7 cibles du catalogue = 7 runs) ---
-    dict(label="writer_role (équipe faits)", targets=["writer_role"], system="équipe faits", budget=16),
-    dict(label="reviewer_system (équipe faits)", targets=["reviewer_system"], system="équipe faits", budget=16),
-    dict(label="supervisor_system (équipe faits)", targets=["supervisor_system"], system="équipe faits", budget=16),
-    dict(label="specialist_role (équipe faits)", targets=["specialist_role"], system="équipe faits", budget=16),
-    dict(label="facts_extraction_system (équipe faits)", targets=["facts_extraction_system"], system="équipe faits", budget=16),
-    dict(label="note_rules (équipe faits)", targets=["note_rules"], system="équipe faits", budget=16),
-    dict(label="reference_role (référence)", targets=["reference_role"], system="référence", budget=16),
+    dict(label="writer_role (équipe faits)", targets=["writer_role"], system="équipe faits", budget=10),
+    dict(label="reviewer_system (équipe faits)", targets=["reviewer_system"], system="équipe faits", budget=10),
+    dict(label="supervisor_system (équipe faits)", targets=["supervisor_system"], system="équipe faits", budget=10),
+    dict(label="specialist_role (équipe faits)", targets=["specialist_role"], system="équipe faits", budget=10),
+    dict(label="facts_extraction_system (équipe faits)", targets=["facts_extraction_system"], system="équipe faits", budget=10),
+    dict(label="note_rules (équipe faits)", targets=["note_rules"], system="équipe faits", budget=10),
+    dict(label="reference_role (référence)", targets=["reference_role"], system="référence", budget=10),
 
-    # --- Phase 2 : combinaisons de plusieurs cibles + variantes système (si le temps le permet) ---
+    # --- Phase 2 : combinaisons de plusieurs cibles + variantes système (si le budget restant le permet) ---
     dict(label="JOINT tous les prompts (équipe faits)",
          targets=["supervisor_system", "specialist_role", "facts_extraction_system", "writer_role", "note_rules", "reviewer_system"],
-         system="équipe faits", budget=24),
+         system="équipe faits", budget=14),
     dict(label="JOINT tous les prompts (équipe brut)",
          targets=["supervisor_system", "specialist_role", "writer_role", "note_rules", "reviewer_system"],
-         system="équipe brut", budget=24),
-    dict(label="JOINT référence (reference_role + note_rules)", targets=["reference_role", "note_rules"], system="référence", budget=20),
-    dict(label="writer_role (équipe brut) — transfert cross-système", targets=["writer_role"], system="équipe brut", budget=16),
+         system="équipe brut", budget=14),
+    dict(label="JOINT référence (reference_role + note_rules)", targets=["reference_role", "note_rules"], system="référence", budget=12),
+    dict(label="writer_role (équipe brut) — transfert cross-système", targets=["writer_role"], system="équipe brut", budget=10),
 
     # --- Bonus : ablations méthode (scoring/feedback) sur writer_role, pour discuter le point "méthode" ---
     dict(label="writer_role — scoring précision seule", targets=["writer_role"], system="équipe faits",
-         scoring="précision des citations", budget=16),
+         scoring="précision des citations", budget=8),
     dict(label="writer_role — scoring couverture seule", targets=["writer_role"], system="équipe faits",
-         scoring="couverture des faits", budget=16),
+         scoring="couverture des faits", budget=8),
     dict(label="writer_role — feedback score seul", targets=["writer_role"], system="équipe faits",
-         feedback="score seul", budget=16),
+         feedback="score seul", budget=8),
     dict(label="writer_role — feedback citations rejetées", targets=["writer_role"], system="équipe faits",
-         feedback="citations rejetées", budget=16),
+         feedback="citations rejetées", budget=8),
 ]
 
 
@@ -128,6 +149,10 @@ def main():
             log(f"  -> OK en {time.time() - start:.0f}s : seed={payload['all_scores'][0]:.3f} -> best={payload['best_score']:.3f}")
         except Exception as error:
             log(f"  -> ÉCHEC : {error!r} (run suivant)")
+
+        credit = remaining_credit()
+        if credit is not None:
+            log(f"  Crédit OpenRouter restant : {credit:.3f} $")
 
     log(f"Batch terminé en {(time.time() - batch_start) / 60:.1f} min. Voir resultats_optim/index.jsonl pour le résumé.")
 
