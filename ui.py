@@ -198,9 +198,12 @@ LIVE_CSS = """
     padding-bottom:8px; margin-bottom:12px; font-weight:600;
 }
 .live-timer { font-size:0.85em; color:var(--body-text-color-subdued); font-weight:400; }
-.live-card pre {
+/* Non scopé à .live-card : utilisé aussi dans l'historique (render_history), qui est un conteneur séparé.
+   white-space:pre-wrap + word-break : le texte complet s'affiche toujours, sans scroll interne ni débordement
+   horizontal, même les longues citations/identifiants de documents sans espaces. */
+.live-pre {
     background:var(--background-fill-secondary); padding:8px; border-radius:6px; white-space:pre-wrap;
-    max-height:280px; overflow:auto; margin:4px 0 12px 0;
+    word-break:break-word; margin:4px 0 12px 0;
 }
 </style>
 """
@@ -227,16 +230,18 @@ def render_live_card(phase, elapsed, content_html):
 
 
 def feedback_request_html(item):
+    # Texte complet, non tronqué (demandé après coup) : même long, le CSS .live-pre (pre-wrap + break-word)
+    # l'affiche en entier sans scroll interne ni débordement horizontal.
     candidate_html = "".join(
-        f"<p><b>[{html.escape(name)}]</b></p><pre>{html.escape(value[:600])}</pre>"
+        f"<p><b>[{html.escape(name)}]</b></p><pre class='live-pre'>{html.escape(value)}</pre>"
         for name, value in item["candidate"].items()
     )
     return (
         f"<p><b>Question posée :</b> {html.escape(item['question'])}</p>"
         f"<p><b>Score du candidat évalué :</b> {item['score']:.3f}</p>"
         f"{candidate_html}"
-        f"<p><b>Note produite par ce candidat :</b></p><pre>{html.escape(item['note'][:1500])}</pre>"
-        f"<p><b>Feedback automatique (ce que lira le réflecteur) :</b></p><pre>{html.escape(item['feedback'])}</pre>"
+        f"<p><b>Note produite par ce candidat :</b></p><pre class='live-pre'>{html.escape(item['note'])}</pre>"
+        f"<p><b>Feedback automatique (ce que lira le réflecteur) :</b></p><pre class='live-pre'>{html.escape(item['feedback'])}</pre>"
     )
 
 
@@ -258,10 +263,10 @@ def render_history(history):
             f'border-radius:8px; padding:6px 12px;">'
             f'<summary style="cursor:pointer; font-weight:600;">Étape {h["step"]} — score {h["score"]:.3f} — {status}</summary>'
             f'<div style="margin-top:8px;">{h["content_html"]}'
-            f"<p><b>Feedback humain envoyé :</b></p><pre>{fb_shown}</pre></div>"
+            f"<p><b>Feedback humain envoyé :</b></p><pre class='live-pre'>{fb_shown}</pre></div>"
             f"</details>"
         )
-    return '<div style="margin-top:14px;">' + "".join(blocks) + "</div>"
+    return LIVE_CSS + '<div style="margin-top:14px;">' + "".join(blocks) + "</div>"
 
 
 def run_live_feedback_optimization(targets, system, feedback_mode, turns, questions_text, val_questions_text, budget):
@@ -284,7 +289,7 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
         cfg.validate()
     except Exception as error:
         yield (
-            render_live_card("error", 0, f"<pre>{html.escape(str(error))}</pre>"), "",
+            render_live_card("error", 0, f"<pre class='live-pre'>{html.escape(str(error))}</pre>"), "",
             gr.update(visible=False), gr.update(visible=False), None,
         )
         return
@@ -358,10 +363,10 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
             payload = outcome["payload"]
             append_index(payload, run_dir, RESULTS_DIR)
             name = next(iter(payload["best_candidate"]))
-            preview = payload["best_candidate"][name][:400]
+            preview = payload["best_candidate"][name]
             content_html = (
                 f"<p><b>Meilleur score :</b> {payload['best_score']:.3f} sur {payload['total_metric_calls']} appels métrique.</p>"
-                f"<p><b>Meilleur <code>{html.escape(name)}</code> :</b></p><pre>{html.escape(preview)}</pre>"
+                f"<p><b>Meilleur <code>{html.escape(name)}</code> :</b></p><pre class='live-pre'>{html.escape(preview)}</pre>"
                 f"<p>Écrit dans <code>{run_dir}/results.json</code> (résumé ajouté à <code>{RESULTS_DIR}/index.jsonl</code>).</p>"
             )
             yield (
@@ -371,7 +376,7 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
             return
 
         elif item["type"] == "error":
-            content_html = f"<pre>{html.escape(item['error'])}</pre>"
+            content_html = f"<pre class='live-pre'>{html.escape(item['error'])}</pre>"
             yield (
                 render_live_card("error", time.time() - phase_start, content_html), render_history(state["history"]),
                 gr.update(visible=False), gr.update(visible=False), state,
