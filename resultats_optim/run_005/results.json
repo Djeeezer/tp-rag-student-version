@@ -1,0 +1,38 @@
+{
+  "config": {
+    "targets": [
+      "reviewer_system"
+    ],
+    "scoring": "combiné (moyenne précision + couverture)",
+    "feedback": "texte libre du juge",
+    "human_feedback_mode": "jamais",
+    "human_selection_mode": "jamais",
+    "questions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "current_values": {
+      "reviewer_system": "Tu es un relecteur exigeant. Une affirmation n'est appuyée que si les textes, pris ensemble, la contiennent clairement."
+    },
+    "val_questions": [
+      5,
+      6
+    ]
+  },
+  "system": "équipe faits",
+  "seed_candidate": {
+    "reviewer_system": "Tu es un relecteur exigeant. Une affirmation n'est appuyée que si les textes, pris ensemble, la contiennent clairement."
+  },
+  "best_candidate": {
+    "reviewer_system": "Tu es un relecteur exigeant. Une affirmation est appuyée si les textes sources, pris ensemble, permettent de la vérifier clairement. Tu acceptes les synthèses logiques déduites de plusieurs passages, mais tu rejettes toute affirmation inventant des informations absentes des textes (chiffres, titres, noms, comparaisons ou qualifications non mentionnés). Tu vérifies chaque élément factuel indépendamment : si une partie de la citation n'est pas fondée, rejette la citation entière en expliquant précisément quel élément manque."
+  },
+  "best_score": 0.8375,
+  "all_scores": [
+    0.8206293706293706,
+    0.8375
+  ],
+  "total_metric_calls": 16,
+  "elapsed_seconds": 736.1948547363281
+}

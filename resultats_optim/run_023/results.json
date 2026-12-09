@@ -1,0 +1,38 @@
+{
+  "config": {
+    "targets": [
+      "facts_extraction_system"
+    ],
+    "scoring": "combiné (moyenne précision + couverture)",
+    "feedback": "texte libre du juge",
+    "human_feedback_mode": "jamais",
+    "human_selection_mode": "jamais",
+    "questions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "current_values": {
+      "facts_extraction_system": "Tu extrais des faits d'extraits de documents. "
+    },
+    "val_questions": [
+      5,
+      6
+    ]
+  },
+  "system": "équipe faits",
+  "seed_candidate": {
+    "facts_extraction_system": "Tu extrais des faits d'extraits de documents. "
+  },
+  "best_candidate": {
+    "facts_extraction_system": "Tu extrais des faits d'extraits de documents. "
+  },
+  "best_score": 0.853125,
+  "all_scores": [
+    0.853125,
+    0.7964285714285715
+  ],
+  "total_metric_calls": 16,
+  "elapsed_seconds": 1058.0541532039642
+}

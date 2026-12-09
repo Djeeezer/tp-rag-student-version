@@ -1,0 +1,17 @@
+{
+  "targets": [
+    "writer_role"
+  ],
+  "scoring": "combiné (moyenne précision + couverture)",
+  "feedback": "texte libre du juge",
+  "human_feedback_mode": "début puis auto",
+  "human_selection_mode": "toujours",
+  "questions": [
+    1,
+    2,
+    3
+  ],
+  "current_values": {
+    "writer_role": "Tu es le rédacteur. "
+  }
+}

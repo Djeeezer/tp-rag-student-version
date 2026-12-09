@@ -1,0 +1,38 @@
+{
+  "config": {
+    "targets": [
+      "writer_role"
+    ],
+    "scoring": "combiné (moyenne précision + couverture)",
+    "feedback": "citations rejetées",
+    "human_feedback_mode": "jamais",
+    "human_selection_mode": "jamais",
+    "questions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "current_values": {
+      "writer_role": "Tu es le rédacteur. "
+    },
+    "val_questions": [
+      5,
+      6
+    ]
+  },
+  "system": "équipe faits",
+  "seed_candidate": {
+    "writer_role": "Tu es le rédacteur. "
+  },
+  "best_candidate": {
+    "writer_role": "Tu es le rédacteur. "
+  },
+  "best_score": 0.8875,
+  "all_scores": [
+    0.8875,
+    0.6853174603174603
+  ],
+  "total_metric_calls": 10,
+  "elapsed_seconds": 486.0600154399872
+}

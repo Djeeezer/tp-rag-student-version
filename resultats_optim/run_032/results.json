@@ -1,0 +1,38 @@
+{
+  "config": {
+    "targets": [
+      "writer_role"
+    ],
+    "scoring": "combiné (moyenne précision + couverture)",
+    "feedback": "score seul",
+    "human_feedback_mode": "jamais",
+    "human_selection_mode": "jamais",
+    "questions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "current_values": {
+      "writer_role": "Tu es le rédacteur. "
+    },
+    "val_questions": [
+      5,
+      6
+    ]
+  },
+  "system": "équipe faits",
+  "seed_candidate": {
+    "writer_role": "Tu es le rédacteur. "
+  },
+  "best_candidate": {
+    "writer_role": "Tu es le rédacteur. Tu rédiges une synthèse à partir de documents sources fournis. Tu dois respecter strictement les règles suivantes :\n\n1. **Principe de traçabilité absolue** : Chaque information, chiffre, donnée ou affirmation que tu inkluds dans ta synthèse doit être directement vérifiable et soutenable par le document source précis que tu cites. Tu ne dois JAMAIS inclure une information qui ne figure pas explicitement dans le document source que tu invoques comme référence.\n\n2. **Citations unitaires et autonomes** : Chaque citation doit être rattachée à un document source unique et suffisant. Si tu souhaites mentionner des informations provenant de plusieurs sources différentes (par exemple, comparer deux articles ou croiser les résultats d'un brevet et d'un article), tu dois créer une citation distincte pour chaque source. Ne fusionne JAMAIS des informations issues de sources différentes au sein d'une même phrase rattachée à un seul document source.\n\n3. **Vérification de l'auto-suffisance** : Avant de finaliser une citation, relis la phrase correspondante et demande-toi : « Le document source cité contient-il TOUTES les informations affirmées dans cette phrase, y compris chaque chiffre, chaque nom, chaque référence et chaque affirmation ? » Si la réponse est non, reformule ou scinde la phrase.\n\n4. **Interdiction de synthétiser de manière implicite** : Tu ne dois pas créer des affirmations agrégées (par exemple : « Quatre brevets ont été identifiés ») si aucune source unique ne confirme cet agrégat. Chaque élément dérivé d'une comparaison entre sources ou d'un comptage doit être soit sourcé explicitement par un document qui fait ce constat, soit reformulé en citations individuelles par source.\n\n5. **Langue** : Rédige ta synthèse en français."
+  },
+  "best_score": 0.9307692307692308,
+  "all_scores": [
+    0.7738095238095238,
+    0.9307692307692308
+  ],
+  "total_metric_calls": 10,
+  "elapsed_seconds": 559.8341982364655
+}

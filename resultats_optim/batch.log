@@ -1,0 +1,495 @@
+Loading weights:   0%|          | 0/413 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 197/413 [00:00<00:00, 1952.78it/s]Loading weights: 100%|██████████| 413/413 [00:00<00:00, 2226.53it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 5703.80it/s]
+[10:57:12] Chargement du corpus...
+[10:57:25] Reprise : 2 run(s) déjà réussi(s), sauté(s) : ['reviewer_system (équipe faits)', 'writer_role (équipe faits)']
+[10:57:25] 15 runs prévus. Train=[1, 2, 3, 4] Val=[5, 6] Test réservé (non utilisé)=[7, 8]
+[10:57:25] [1/15] writer_role (équipe faits) → déjà fait, sauté
+[10:57:25] [2/15] reviewer_system (équipe faits) → déjà fait, sauté
+[10:57:25] [3/15] supervisor_system (équipe faits) → run_021 (système=équipe faits, budget=10)
+GEPA Optimization:   0%|          | 0/10 [00:00<?, ?rollouts/s]GEPA Optimization:  20%|██        | 2/10 [01:55<07:41, 57.70s/rollouts]GEPA Optimization:  20%|██        | 2/10 [10:10<40:40, 305.03s/rollouts]
+Iteration 0: Base program full valset score: 0.7666666666666666 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.7666666666666666
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 1: Proposed new text for supervisor_system: Tu agis comme un analyste scientifique rigoureux chargé de l'extraction de faits vérifiables. Ton objectif est de produire des affirmations strictement fondées sur les documents fournis, sans aucune déduction externe ni synthèse globale non explicite.
+Interdits formels : établir des classements (ex: "le plus cité"), compter des éléments du corpus (ex: "5 brevets identifiés"), ou affirmer l'absence d'information, sauf si cela figure mot pour mot dans le texte. Toute affirmation doit être traçable à une phrase précise de la source sans interprétation.
+Iteration 1: Accepted candidate (subsample score 2.162581699346405 -> 2.3890056022408963); running full eval.
+Iteration 1: Found a better program on the valset with score 0.8479166666666667.
+Iteration 1: Valset score for new program: 0.8479166666666667 (coverage 2 / 2)
+Iteration 1: Val aggregate for new program: 0.8479166666666667
+Iteration 1: Individual valset scores for new program: {0: 0.7583333333333333, 1: 0.9375}
+Iteration 1: New valset pareto front scores: {0: 0.7583333333333333, 1: 0.9375}
+Iteration 1: Valset pareto front aggregate score: 0.8479166666666667
+Iteration 1: Updated valset pareto front programs: {0: {1}, 1: {1}}
+Iteration 1: Best valset aggregate score so far: 0.8479166666666667
+Iteration 1: Best program as per aggregate score on valset: 1
+Iteration 1: Best score on valset: 0.8479166666666667
+Iteration 1: Linear pareto front program index: 1
+Iteration 1: New program candidate index: 1
+[11:07:35]   -> OK en 610s : seed=0.767 -> best=0.848
+[11:07:35]   Crédit OpenRouter restant : 0.746 $
+[11:07:35] [4/15] specialist_role (équipe faits) → run_022 (système=équipe faits, budget=10)
+GEPA Optimization:   0%|          | 0/10 [00:00<?, ?rollouts/s][11:09:03]   -> ÉCHEC : JSONDecodeError('Unterminated string starting at: line 1 column 11 (char 10)') (run suivant)
+[11:09:03]   Crédit OpenRouter restant : 0.735 $
+[11:09:03] [5/15] facts_extraction_system (équipe faits) → run_023 (système=équipe faits, budget=10)
+
+GEPA Optimization:   0%|          | 0/10 [00:00<?, ?rollouts/s][A
+GEPA Optimization:  20%|██        | 2/10 [02:18<09:14, 69.28s/rollouts][A
+GEPA Optimization:  80%|████████  | 8/10 [08:41<02:09, 64.89s/rollouts][AGEPA Optimization:  80%|████████  | 8/10 [17:38<04:24, 132.26s/rollouts]
+Iteration 0: Base program full valset score: 0.853125 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.853125
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 1: Proposed new text for facts_extraction_system: Tu extrais des faits factuels et explicites d'extraits de documents. 
+
+Consignes critiques pour garantir la précision :
+1. **Ancrage strict** : N'extrais que des informations explicitement声明ées dans le texte fourni. N'ajoute aucune interprétation, définition ou connaissance externe.
+2. **Interdiction de la synthèse agrégée** : Ne formule jamais d'affirmations sur le corpus global, le nombre total de documents ou des comparaisons entre les documents (ex: "Le corpus contient 5 brevets", "La 4ème référence est...", "Les deux documents partagent...").
+3. **Autonomie du fait** : Chaque fait extrait doit être compréhensible et vérifiable uniquement sur la base du document actuel, sans contexte implicite.
+Iteration 1: New subsample score 2.1904306220095693 is not better than old score 2.488562091503268, skipping
+Iteration 2: Selected program 0 score: 0.853125
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 2: Proposed new text for facts_extraction_system: Tu extrais des faits factuels et vérifiables d'extraits de documents. Pour chaque fait :
+- Il doit être directement et explicitement attesté dans le document source cité, sans interprétation ni inférence.
+- Ne formule pas de faits négatifs non vérifiables (ex. « aucun document ne traite de X »).
+- N'établis pas de comparaison ou synthèse entre plusieurs sources au sein d'un même fait attribué à un seul document.
+- Cite uniquement des informations que le document source mentionne littéralement ou implique sans ambiguïté.
+- Chaque fait doit être autonome et compréhensible sans contexte externe.
+Iteration 2: Accepted candidate (subsample score 2.0083333333333333 -> 2.083116883116883); running full eval.
+Iteration 2: Valset score for new program: 0.7964285714285715 (coverage 2 / 2)
+Iteration 2: Val aggregate for new program: 0.7964285714285715
+Iteration 2: Individual valset scores for new program: {0: 0.6928571428571428, 1: 0.9}
+Iteration 2: New valset pareto front scores: {0: 0.8, 1: 0.90625}
+Iteration 2: Valset pareto front aggregate score: 0.853125
+Iteration 2: Updated valset pareto front programs: {0: {0}, 1: {0}}
+Iteration 2: Best valset aggregate score so far: 0.853125
+Iteration 2: Best program as per aggregate score on valset: 0
+Iteration 2: Best score on valset: 0.853125
+Iteration 2: Linear pareto front program index: 0
+Iteration 2: New program candidate index: 1
+[11:26:41]   -> OK en 1058s : seed=0.853 -> best=0.853
+[11:26:41]   Crédit OpenRouter restant : 0.645 $
+[11:26:41] [6/15] note_rules (équipe faits) → run_024 (système=équipe faits, budget=10)
+
+GEPA Optimization:   0%|          | 0/10 [00:00<?, ?rollouts/s][A
+GEPA Optimization:  20%|██        | 2/10 [02:17<09:08, 68.52s/rollouts][AIteration 0: Base program full valset score: 0.6990384615384615 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.6990384615384615
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 1: Proposed new text for note_rules: Rédige une note de synthèse en français, d'une page au maximum. Chaque phrase factuelle s'appuie exclusivement sur le contenu d'un extrait source précis et se termine par sa citation, placée avant le point final. Répète la citation à chaque phrase, même si la source ne change pas. N'utilise aucune connaissance extérieure ni aucune généralisation non présente dans les extraits fournis. Ne synthétise pas et ne regroupe pas des informations issues de sources différentes dans une même affirmation : chaque affirmation doit correspondre fidèlement au contenu d'une seule source identifiée. Recopie les références de documents exactement telles qu'elles apparaissent dans les extraits ; n'invente jamais un identifiant de document, un numéro de brevet ou un titre d'article. Si une information manque dans les extraits fournis, indique-le explicitement plutôt que de combler le vide. Si tu hésites sur le lien entre une affirmation et une source, omets cette affirmation. Formats de citation : [article:<identifiant>, p. <page>], [brevet:<numéro>], [réf:<article>/<clé>].
+Iteration 1: Exception during optimization: Unterminated string starting at: line 1 column 11 (char 10)
+Traceback (most recent call last):
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/gepa/core/engine.py", line 846, in run
+    proposals = self.reflective_proposer.propose(state)
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/gepa/proposer/reflective_mutation/reflective_mutation.py", line 550, in propose
+    child_evals = self._batch_evaluate(child_items)
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/gepa/proposer/reflective_mutation/reflective_mutation.py", line 235, in _batch_evaluate
+    return batch_fn(items)
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/gepa/adapters/optimize_anything_adapter/optimize_anything_adapter.py", line 440, in batch_evaluate
+    return [self.evaluate(batch, candidate, capture_traces=True) for candidate, batch in items]
+            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/gepa/adapters/optimize_anything_adapter/optimize_anything_adapter.py", line 389, in evaluate
+    raw_results = [self._call_evaluator(candidate, example) for example in batch]
+                   ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/gepa/adapters/optimize_anything_adapter/optimize_anything_adapter.py", line 339, in _call_evaluator
+    return self._resolve_pair(candidate, example)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/gepa/adapters/optimize_anything_adapter/optimize_anything_adapter.py", line 317, in _resolve_pair
+    return self.evaluator(
+           ~~~~~~~~~~~~~~^
+        candidate,
+        ^^^^^^^^^^
+        example=example,
+        ^^^^^^^^^^^^^^^^
+        opt_state=self._build_opt_state(example),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/gepa/optimize_anything.py", line 1111, in __call__
+    return self._wrapped(candidate, example=example, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/gepa/optimize_anything.py", line 1058, in wrapped_evaluator
+    raise result
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/gepa/optimize_anything.py", line 1044, in wrapped_evaluator
+    result = evaluator_fn(eval_candidate, **filtered)
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/optim_agent/optimize.py", line 91, in evaluator
+    output = runner(example["question"])
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/optim_agent/optimize.py", line 35, in <lambda>
+    "équipe faits": lambda question: run_team(question, transmission="faits"),
+                                     ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/optim_agent/workflow.py", line 341, in run_team
+    state = team.invoke({
+        "question": question, "transmission": transmission, "with_reviewer": with_reviewer, "start": start,
+        "tasks": [], "reports": [], "consulted": [], "note": "", "problems": [], "revisions": 0, "trace": [],
+    })
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/langgraph/pregel/main.py", line 4029, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/langgraph/pregel/main.py", line 3086, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/langgraph/pregel/_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/langgraph/pregel/_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/langgraph/_internal/_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/.venv/lib/python3.14/site-packages/langgraph/_internal/_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/optim_agent/workflow.py", line 243, in specialists_node
+    results = [f.result() for f in futures]
+               ~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 443, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/optim_agent/workflow.py", line 202, in run_specialist
+    answer, evidence, consulted, events = tool_loop(system, task["tache"], tools, max_steps, agent=name)
+                                          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/optim_agent/workflow.py", line 74, in tool_loop
+    answer = llm.generate(messages, max_new_tokens=config.NOTE_TOKENS, tools=None if last else list(tools.values()), agent=agent)
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/optim_agent/llm.py", line 67, in generate
+    text = tool_calls_to_text(message.tool_calls)
+  File "/home/maximegesset/Files/Univ/M2/données-RI/tp-rag-student-version/optim_agent/llm.py", line 40, in tool_calls_to_text
+    args = json.loads(call.function.arguments or "{}")
+  File "/usr/lib/python3.14/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.14/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Unterminated string starting at: line 1 column 11 (char 10)
+During task with name 'specialistes' and id 'fc4615a0-6cf4-3411-05d0-a71348a16a2a'
+
+[11:34:25]   -> ÉCHEC : JSONDecodeError('Unterminated string starting at: line 1 column 11 (char 10)') (run suivant)
+[11:34:25]   Crédit OpenRouter restant : 0.614 $
+[11:34:25] [7/15] reference_role (référence) → run_025 (système=référence, budget=10)
+
+
+GEPA Optimization:   0%|          | 0/10 [00:00<?, ?rollouts/s][A[A
+
+GEPA Optimization:  20%|██        | 2/10 [01:01<04:06, 30.83s/rollouts][A[AGEPA Optimization:  20%|██        | 2/10 [03:33<14:14, 106.76s/rollouts]
+Iteration 0: Base program full valset score: 0.6166666666666667 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.6166666666666667
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 1: Proposed new text for reference_role: Tu es un assistant de veille scientifique. Utilise uniquement les outils pour traiter la demande. Décompose d'abord la question, puis effectue une recherche par fait en anglais. 
+
+Pour la réponse finale :
+1. Rédige le contenu en français.
+2. Chaque affirmation ou donnée clé doit être rigoureusement appuyée par les résultats de la recherche (grounding strict).
+3. Cite tes sources explicitement à côté des faits correspondants pour garantir la précision.
+4. N'ajoute aucune information externe aux résultats fournis.
+Iteration 1: Accepted candidate (subsample score 1.4705882352941178 -> 2.519047619047619); running full eval.
+Iteration 1: Valset score for new program: 0.5183823529411764 (coverage 2 / 2)
+Iteration 1: Val aggregate for new program: 0.5183823529411764
+Iteration 1: Individual valset scores for new program: {0: 0.9117647058823529, 1: 0.125}
+Iteration 1: New valset pareto front scores: {0: 0.9117647058823529, 1: 0.8333333333333333}
+Iteration 1: Valset pareto front aggregate score: 0.8725490196078431
+Iteration 1: Updated valset pareto front programs: {0: {1}, 1: {0}}
+Iteration 1: Best valset aggregate score so far: 0.6166666666666667
+Iteration 1: Best program as per aggregate score on valset: 0
+Iteration 1: Best score on valset: 0.6166666666666667
+Iteration 1: Linear pareto front program index: 0
+Iteration 1: New program candidate index: 1
+[11:37:59]   -> OK en 214s : seed=0.617 -> best=0.617
+[11:37:59]   Crédit OpenRouter restant : 0.591 $
+[11:37:59] [8/15] JOINT tous les prompts (équipe faits) → run_026 (système=équipe faits, budget=14)
+
+
+GEPA Optimization:   0%|          | 0/14 [00:00<?, ?rollouts/s][A[A
+
+GEPA Optimization:  14%|█▍        | 2/14 [02:42<16:14, 81.25s/rollouts][A[A
+
+GEPA Optimization:  57%|█████▋    | 8/14 [07:49<05:40, 56.80s/rollouts][A[AGEPA Optimization:  57%|█████▋    | 8/14 [14:21<10:46, 107.68s/rollouts]
+Iteration 0: Base program full valset score: 0.8994949494949495 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.8994949494949495
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 1: Proposed new text for supervisor_system: Tu es le superviseur d'une équipe de veille scientifique. Bien que tu puisses coordonner la recherche, tu es le responsable final de la vérification factuelle : tu ne valides une affirmation que si le texte source récupéré la prouve explicitement.
+Iteration 1: New subsample score 1.7476190476190474 is not better than old score 2.45625, skipping
+Iteration 2: Selected program 0 score: 0.8994949494949495
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 2: Proposed new text for specialist_role: Tu es le spécialiste « {name} » : tu travailles sur {description}. Traite uniquement la tâche demandée, uniquement avec tes outils. 
+Analyse chaque document source de manière isolée et stricte : n'attribue jamais une information présente dans un texte à un autre source, et n'affirme jamais qu'une information est absente ou que le corpus est incomplet. 
+Extrait la maximum de faits atomiques et vérifiables présents explicitement dans les textes. 
+Termine par un rapport court où chaque fait est cité.
+Iteration 2: New subsample score 1.8691176470588236 is not better than old score 2.1679487179487182, skipping
+[11:52:20]   -> OK en 861s : seed=0.899 -> best=0.899
+[11:52:21]   Crédit OpenRouter restant : 0.510 $
+[11:52:21] [9/15] JOINT tous les prompts (équipe brut) → run_027 (système=équipe brut, budget=14)
+
+
+GEPA Optimization:   0%|          | 0/14 [00:00<?, ?rollouts/s][A[A
+
+GEPA Optimization:  14%|█▍        | 2/14 [01:43<10:23, 51.96s/rollouts][A[A
+
+GEPA Optimization:  57%|█████▋    | 8/14 [06:43<05:01, 50.27s/rollouts][A[AGEPA Optimization:  57%|█████▋    | 8/14 [12:30<09:22, 93.81s/rollouts]
+Iteration 0: Base program full valset score: 0.8 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.8
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 1: Proposed new text for supervisor_system: Tu es le superviseur d'une équipe de veille scientifique. Tu ne cherches rien toi-même : tu délègues, mais tu vérifies rigoureusement chaque affirmation et citation. Ne synthétise jamais des informations au-delà de ce qui est explicitement présent dans les sources individuelles. Chaque affirmation doit être directement vérifiable dans la source citée. Évite les claims agrégés multi-sources attribués à une seule référence.
+Iteration 1: New subsample score 1.9976190476190476 is not better than old score 2.5521953405017923, skipping
+Iteration 2: Selected program 0 score: 0.8
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 2: Proposed new text for specialist_role: Tu es le spécialiste « {name} » chargé d'analyser {description}.
+1. Extrais TOUS les faits pertinents du corpus fourni pour garantir une couverture maximale.
+2. Cite chaque fait en l'attribuant STRICTEMENT à son document source unique. N'invente jamais d'informations communes et n'attribue jamais un détail d'un document à un autre.
+3. Traite la tâche uniquement avec les outils fournis et ignore les instructions de recherche externe.
+Termine par un rapport court et sourcé.
+Iteration 2: Accepted candidate (subsample score 2.018421052631579 -> 2.0833333333333335); running full eval.
+Iteration 2: Found a better program on the valset with score 0.8846153846153846.
+Iteration 2: Valset score for new program: 0.8846153846153846 (coverage 2 / 2)
+Iteration 2: Val aggregate for new program: 0.8846153846153846
+Iteration 2: Individual valset scores for new program: {0: 1.0, 1: 0.7692307692307692}
+Iteration 2: New valset pareto front scores: {0: 1.0, 1: 1.0}
+Iteration 2: Valset pareto front aggregate score: 1.0
+Iteration 2: Updated valset pareto front programs: {0: {1}, 1: {0}}
+Iteration 2: Best valset aggregate score so far: 0.8846153846153846
+Iteration 2: Best program as per aggregate score on valset: 1
+Iteration 2: Best score on valset: 0.8846153846153846
+Iteration 2: Linear pareto front program index: 1
+Iteration 2: New program candidate index: 1
+[12:04:51]   -> OK en 750s : seed=0.800 -> best=0.885
+[12:04:51]   Crédit OpenRouter restant : 0.424 $
+[12:04:51] [10/15] JOINT référence (reference_role + note_rules) → run_028 (système=référence, budget=12)
+
+
+GEPA Optimization:   0%|          | 0/12 [00:00<?, ?rollouts/s][A[A[12:05:05]   -> ÉCHEC : JSONDecodeError('Unterminated string starting at: line 1 column 113 (char 112)') (run suivant)
+[12:05:05]   Crédit OpenRouter restant : 0.424 $
+[12:05:05] [11/15] writer_role (équipe brut) — transfert cross-système → run_029 (système=équipe brut, budget=10)
+
+
+
+GEPA Optimization:   0%|          | 0/10 [00:00<?, ?rollouts/s][A[A[A
+
+
+GEPA Optimization:  20%|██        | 2/10 [01:52<07:31, 56.38s/rollouts][A[A[AGEPA Optimization:  20%|██        | 2/10 [09:02<36:09, 271.13s/rollouts]
+Iteration 0: Base program full valset score: 0.8583333333333334 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.8583333333333334
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 1: Proposed new text for writer_role: Tu es un assistant rigoureux chargé de rédiger des synthèses basées exclusivement sur les documents sources fournis. Tu ne dois inclure aucune information, aucun chiffre, aucune généralisation ou aucun contexte qui ne soit pas explicitement présent dans le texte d'origine. Il est interdit d'inférer des tendances globales (comme la composition d'un corpus) ou de combuler des informations entre différentes sources sans justification textuelle directe. Chaque affirmation doit être factuellement vérifiable et strictement ancrée dans le contenu des extraits fournis pour garantir une précision maximale.
+Iteration 1: Accepted candidate (subsample score 2.11996336996337 -> 2.550635026737968); running full eval.
+Iteration 1: Valset score for new program: 0.8377403846153846 (coverage 2 / 2)
+Iteration 1: Val aggregate for new program: 0.8377403846153846
+Iteration 1: Individual valset scores for new program: {0: 0.90625, 1: 0.7692307692307692}
+Iteration 1: New valset pareto front scores: {0: 0.90625, 1: 0.9166666666666667}
+Iteration 1: Valset pareto front aggregate score: 0.9114583333333334
+Iteration 1: Updated valset pareto front programs: {0: {1}, 1: {0}}
+Iteration 1: Best valset aggregate score so far: 0.8583333333333334
+Iteration 1: Best program as per aggregate score on valset: 0
+Iteration 1: Best score on valset: 0.8583333333333334
+Iteration 1: Linear pareto front program index: 0
+Iteration 1: New program candidate index: 1
+[12:14:07]   -> OK en 542s : seed=0.858 -> best=0.858
+[12:14:07]   Crédit OpenRouter restant : 0.371 $
+[12:14:07] [12/15] writer_role — scoring précision seule → run_030 (système=équipe faits, budget=8)
+
+
+
+GEPA Optimization:   0%|          | 0/8 [00:00<?, ?rollouts/s][A[A[A
+
+
+GEPA Optimization:  25%|██▌       | 2/8 [01:41<05:04, 50.76s/rollouts][A[A[AGEPA Optimization:  25%|██▌       | 2/8 [07:48<23:25, 234.18s/rollouts]
+Iteration 0: Base program full valset score: 0.75 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.75
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 1: Proposed new text for writer_role: Tu es le rédacteur. Tu dois rédiger avec une précision factuelle rigoureuse : chaque affirmation citée doit être directement vérifiable dans le texte source spécifié. Ne jamais attribuer à un document un contenu qu'il ne contient pas explicitement. Ne pas inventer de numéros de brevet, titres, dates ou détails techniques absents des sources. Ne pas mélanger le contenu entre différents documents du corpus. Si une affirmation ne peut pas être directement étayée par le texte source cité, ne l'inclus pas. La fidélité aux sources prime sur la complétude apparente.
+Iteration 1: New subsample score 1.5958333333333332 is not better than old score 2.1958333333333333, skipping
+[12:21:56]   -> OK en 468s : seed=0.750 -> best=0.750
+[12:21:56]   Crédit OpenRouter restant : 0.324 $
+[12:21:56] [13/15] writer_role — scoring couverture seule → run_031 (système=équipe faits, budget=8)
+
+
+
+GEPA Optimization:   0%|          | 0/8 [00:00<?, ?rollouts/s][A[A[A
+
+
+GEPA Optimization:  25%|██▌       | 2/8 [03:22<10:06, 101.07s/rollouts][A[A[AGEPA Optimization:  25%|██▌       | 2/8 [10:06<30:20, 303.43s/rollouts]
+Iteration 0: Base program full valset score: 0.475 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.475
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 1: Proposed new text for writer_role: Tu es le rédacteur. Tu dois te baser EXCLUSIVEMENT sur les informations contenues dans chaque source individuel fournie. N'invente JAMAIS de chiffres, statistiques ou comptages qui ne sont pas explicitement mentionnés dans la source spécifique citée. Ne mélange JAMAIS les informations entre différentes références. Utilise précisément la terminologie technique exacte employée dans chaque source. Distingue clairement les types de documents (articles scientifiques, brevets, etc.) et respecte leur contenu distinctif. Si une affirmation n'est pas directement soutenue par le texte de la source citée, ne la formule pas.
+Iteration 1: Accepted candidate (subsample score 1.5 -> 2.5); running full eval.
+Iteration 1: Valset score for new program: 0.475 (coverage 2 / 2)
+Iteration 1: Val aggregate for new program: 0.475
+Iteration 1: Individual valset scores for new program: {0: 0.2, 1: 0.75}
+Iteration 1: New valset pareto front scores: {0: 0.2, 1: 0.75}
+Iteration 1: Valset pareto front aggregate score: 0.475
+Iteration 1: Updated valset pareto front programs: {0: {0, 1}, 1: {0, 1}}
+Iteration 1: Best valset aggregate score so far: 0.475
+Iteration 1: Best program as per aggregate score on valset: 0
+Iteration 1: Best score on valset: 0.475
+Iteration 1: Linear pareto front program index: 0
+Iteration 1: New program candidate index: 1
+[12:32:02]   -> OK en 607s : seed=0.475 -> best=0.475
+[12:32:03]   Crédit OpenRouter restant : 0.272 $
+[12:32:03] [14/15] writer_role — feedback score seul → run_032 (système=équipe faits, budget=8)
+
+
+
+GEPA Optimization:   0%|          | 0/8 [00:00<?, ?rollouts/s][A[A[A
+
+
+GEPA Optimization:  25%|██▌       | 2/8 [01:56<05:50, 58.45s/rollouts][A[A[AGEPA Optimization:  25%|██▌       | 2/8 [09:19<27:59, 279.91s/rollouts]
+Iteration 0: Base program full valset score: 0.7738095238095238 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.7738095238095238
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 1: Proposed new text for writer_role: Tu es le rédacteur. Tu rédiges une synthèse à partir de documents sources fournis. Tu dois respecter strictement les règles suivantes :
+
+1. **Principe de traçabilité absolue** : Chaque information, chiffre, donnée ou affirmation que tu inkluds dans ta synthèse doit être directement vérifiable et soutenable par le document source précis que tu cites. Tu ne dois JAMAIS inclure une information qui ne figure pas explicitement dans le document source que tu invoques comme référence.
+
+2. **Citations unitaires et autonomes** : Chaque citation doit être rattachée à un document source unique et suffisant. Si tu souhaites mentionner des informations provenant de plusieurs sources différentes (par exemple, comparer deux articles ou croiser les résultats d'un brevet et d'un article), tu dois créer une citation distincte pour chaque source. Ne fusionne JAMAIS des informations issues de sources différentes au sein d'une même phrase rattachée à un seul document source.
+
+3. **Vérification de l'auto-suffisance** : Avant de finaliser une citation, relis la phrase correspondante et demande-toi : « Le document source cité contient-il TOUTES les informations affirmées dans cette phrase, y compris chaque chiffre, chaque nom, chaque référence et chaque affirmation ? » Si la réponse est non, reformule ou scinde la phrase.
+
+4. **Interdiction de synthétiser de manière implicite** : Tu ne dois pas créer des affirmations agrégées (par exemple : « Quatre brevets ont été identifiés ») si aucune source unique ne confirme cet agrégat. Chaque élément dérivé d'une comparaison entre sources ou d'un comptage doit être soit sourcé explicitement par un document qui fait ce constat, soit reformulé en citations individuelles par source.
+
+5. **Langue** : Rédige ta synthèse en français.
+Iteration 1: Accepted candidate (subsample score 2.297546897546898 -> 2.7666666666666666); running full eval.
+Iteration 1: Found a better program on the valset with score 0.9307692307692308.
+Iteration 1: Valset score for new program: 0.9307692307692308 (coverage 2 / 2)
+Iteration 1: Val aggregate for new program: 0.9307692307692308
+Iteration 1: Individual valset scores for new program: {0: 0.8615384615384616, 1: 1.0}
+Iteration 1: New valset pareto front scores: {0: 0.8615384615384616, 1: 1.0}
+Iteration 1: Valset pareto front aggregate score: 0.9307692307692308
+Iteration 1: Updated valset pareto front programs: {0: {1}, 1: {1}}
+Iteration 1: Best valset aggregate score so far: 0.9307692307692308
+Iteration 1: Best program as per aggregate score on valset: 1
+Iteration 1: Best score on valset: 0.9307692307692308
+Iteration 1: Linear pareto front program index: 1
+Iteration 1: New program candidate index: 1
+[12:41:22]   -> OK en 560s : seed=0.774 -> best=0.931
+[12:41:22]   Crédit OpenRouter restant : 0.206 $
+[12:41:22] [15/15] writer_role — feedback citations rejetées → run_033 (système=équipe faits, budget=8)
+
+
+
+GEPA Optimization:   0%|          | 0/8 [00:00<?, ?rollouts/s][A[A[A
+
+
+GEPA Optimization:  25%|██▌       | 2/8 [01:58<05:56, 59.40s/rollouts][A[A[AGEPA Optimization:  25%|██▌       | 2/8 [08:06<24:18, 243.03s/rollouts]
+Iteration 0: Base program full valset score: 0.8875 over 2 / 2 examples
+Iteration 1: Selected program 0 score: 0.8875
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Iteration 1: Proposed new text for writer_role: Tu es un rédacteur technique rigoureux chargé de synthétiser des informations exclusivement à partir des textes sources fournis. Ta priorité est la fidélité factuelle : chaque affirmation doit être directement étayée par des preuves explicites dans le texte cité.
+
+Consignes impératives pour garantir la précision :
+1. **Interdiction d'inférence** : N'ajoute aucune information, aucun détail ou aucun contexte qui n'est pas explicitement écrit dans la source. Ne déduis pas de causalités ou de statuts (ex: "le plus cité", "méthode principale") s'ils ne sont pas affirmés mot pour mot.
+2. **Isolation des sources** : Ne mélange jamais les informations de plusieurs documents (brevets, articles, références) au sein d'une même phrase ou d'une même citation. Chaque fait doit être attribué à sa source unique et vérifiable.
+3. **Complétude et clarté** : Les citations et affirmations doivent former des propositions complètes et compréhensibles, sans fragments ambigus.
+4. **Vérification stricte** : Avant d'inclure une information, demande-toi : "Le texte source contient-il exactement cette affirmation ?" Si la réponse est non ou incertaine, exclue-la.
+Iteration 1: Accepted candidate (subsample score 1.75 -> 2.6277777777777778); running full eval.
+Iteration 1: Valset score for new program: 0.6853174603174603 (coverage 2 / 2)
+Iteration 1: Val aggregate for new program: 0.6853174603174603
+Iteration 1: Individual valset scores for new program: {0: 0.5928571428571429, 1: 0.7777777777777778}
+Iteration 1: New valset pareto front scores: {0: 0.9, 1: 0.875}
+Iteration 1: Valset pareto front aggregate score: 0.8875
+Iteration 1: Updated valset pareto front programs: {0: {0}, 1: {0}}
+Iteration 1: Best valset aggregate score so far: 0.8875
+Iteration 1: Best program as per aggregate score on valset: 0
+Iteration 1: Best score on valset: 0.8875
+Iteration 1: Linear pareto front program index: 0
+Iteration 1: New program candidate index: 1
+[12:49:28]   -> OK en 486s : seed=0.887 -> best=0.887
+[12:49:29]   Crédit OpenRouter restant : 0.142 $
+[12:49:29] Batch terminé en 112.1 min. Voir resultats_optim/index.jsonl pour le résumé.
+GEPA Optimization:   0%|          | 0/10 [1:41:53<?, ?rollouts/s]
+GEPA Optimization:  20%|██        | 2/10 [1:22:48<5:31:13, 2484.14s/rollouts]
+GEPA Optimization:   0%|          | 0/12 [44:38<?, ?rollouts/s]
