@@ -1,2 +1,35 @@
-Loading weights:   0%|          | 0/413 [00:00<?, ?it/s]Loading weights:  38%|███▊      | 158/413 [00:00<00:00, 1570.11it/s]Loading weights: 100%|██████████| 413/413 [00:00<00:00, 2066.37it/s]
-Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 6640.76it/s]
+Loading weights:   0%|          | 0/413 [00:00<?, ?it/s]Loading weights:  36%|███▌      | 148/413 [00:00<00:00, 1412.23it/s]Loading weights:  70%|███████   | 290/413 [00:00<00:00, 984.97it/s] Loading weights:  96%|█████████▌| 396/413 [00:00<00:00, 485.19it/s]Loading weights: 100%|██████████| 413/413 [00:00<00:00, 574.28it/s]
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-13628-yiozw7xx'}
+  warnings.warn(
+(delta val = +0.047)
+  - resultats_optim/run_002 (delta val = +0.225)
+  - supervisor_system (équipe faits) (delta val = +0.081)
+  - JOINT tous les prompts (équipe brut) (delta val = +0.085)
+  - writer_role — feedback score seul (delta val = +0.157)
+
+=== run_001 (équipe faits) ===
+  val (Q[1]/None) : seed=0.853 best=0.900 (delta=+0.047)
+  test (Q7-8, jamais vues)                 : seed=0.627 best=0.876 (delta=+0.250)
+  -> généralise
+
+=== run_002 (équipe faits) ===
+  val (Q[1]/[5]) : seed=0.675 best=0.900 (delta=+0.225)
+  test (Q7-8, jamais vues)                 : seed=0.776 best=0.672 (delta=-0.104)
+  -> overfit (ne généralise pas)
+
+=== supervisor_system (équipe faits) (équipe faits) ===
+  val (Q[1, 2, 3, 4]/[5, 6]) : seed=0.767 best=0.848 (delta=+0.081)
+  test (Q7-8, jamais vues)                 : seed=0.737 best=0.800 (delta=+0.063)
+  -> généralise
+
+=== JOINT tous les prompts (équipe brut) (équipe brut) ===
+  val (Q[1, 2, 3, 4]/[5, 6]) : seed=0.800 best=0.885 (delta=+0.085)
+  test (Q7-8, jamais vues)                 : seed=0.771 best=0.831 (delta=+0.060)
+  -> généralise
+
+=== writer_role — feedback score seul (équipe faits) ===
+  val (Q[1, 2, 3, 4]/[5, 6]) : seed=0.774 best=0.931 (delta=+0.157)
+  test (Q7-8, jamais vues)                 : seed=0.638 best=0.661 (delta=+0.023)
+  -> généralise
+
+Terminé. Résultats dans resultats_optim/test_verification.jsonl

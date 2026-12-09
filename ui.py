@@ -16,6 +16,7 @@ import dataclasses
 import json
 import queue
 import threading
+import time
 from pathlib import Path
 
 import gradio as gr
@@ -228,11 +229,27 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
         gr.update(visible=False), gr.update(visible=False), state,
     )
 
+    spinner = "⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏"
+    start_time = time.time()
+    tick = 0
     while True:
         try:
-            item = to_ui.get(timeout=1)
+            item = to_ui.get(timeout=2)
         except queue.Empty:
-            continue  # rien de nouveau : on reboucle sans spammer l'UI de mises à jour identiques
+            # Rien de nouveau : on rafraîchit quand même le statut (spinner + temps écoulé) pour montrer que
+            # ça travaille toujours — repéré en pratique : sans ça, la page semble figée pendant les 3-8 min
+            # où l'équipe d'agents tourne réellement, entre deux demandes de feedback humain. On ne touche PAS
+            # à la visibilité de la zone de feedback (gr.update() sans argument = aucun changement) : sinon on
+            # risquerait de la cacher pendant que l'utilisateur est justement en train d'y répondre.
+            tick += 1
+            elapsed = time.time() - start_time
+            spin = spinner[tick % len(spinner)]
+            yield (
+                f"{spin} En cours depuis {elapsed:.0f}s — l'équipe d'agents travaille sur la question "
+                "(plusieurs minutes par échange, c'est normal).",
+                gr.update(), gr.update(), state,
+            )
+            continue
 
         if item["type"] == "feedback_request":
             lines = [f"**Question posée :** {item['question']}", f"**Score du candidat évalué :** {item['score']:.3f}"]
