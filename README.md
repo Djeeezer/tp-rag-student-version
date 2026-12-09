@@ -1,3 +1,12 @@
+## Organisation du dépôt
+
+Ce dépôt a deux branches :
+
+- **`main`** : le TP de base et le mini-projet (équipe d'agents de veille scientifique) tels que décrits ci-dessous, adaptés pour tourner en local via l'API OpenRouter au lieu de Colab.
+- **`devoir-j6`** (cette branche) : le devoir J6 qui prolonge le mini-projet — optimisation automatique des prompts de l'équipe avec [GEPA](https://github.com/gepa-ai/gepa), feedback humain et sélection humaine des candidats, interface Gradio (`ui.py`) permettant de lancer un run et d'intervenir en direct, résultats d'un batch de comparaison et vérification sur un jeu de questions tenu à l'écart (Q7-Q8) pour détecter le sur-apprentissage.
+
+Le rapport (PDF) et la vidéo de démonstration de la boucle de feedback humain accompagnent cette branche en dehors du dépôt.
+
 # TP RAG agentique
 
 Dans ce TP, vous allez construire un agent qui explore un corpus d'articles scientifiques pour répondre à des questions, et mesurer ce qu'il apporte par rapport à un RAG classique. Tout s'exécute sur le GPU gratuit de Google Colab.
