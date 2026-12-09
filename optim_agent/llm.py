@@ -37,7 +37,13 @@ def tool_calls_to_text(tool_calls):
     structures (fiables) renvoyes par l'API en function-calling natif."""
     blocks = []
     for call in tool_calls:
-        args = json.loads(call.function.arguments or "{}")
+        try:
+            args = json.loads(call.function.arguments or "{}")
+        except json.JSONDecodeError:
+            # Le modèle a coupé les arguments en plein milieu (max_tokens atteint avant la fin de la chaîne JSON).
+            # Un appel sans paramètres (qui échouera proprement côté outil) vaut mieux qu'un crash qui ferait perdre
+            # tout un run GEPA déjà payé en appels API (observé en pratique : plusieurs runs du batch perdus ainsi).
+            args = {}
         params = "".join(f"<parameter={k}>{v}</parameter>" for k, v in args.items())
         blocks.append(f"<tool_call>\n<function={call.function.name}>{params}</function>\n</tool_call>")
     return "\n".join(blocks)
