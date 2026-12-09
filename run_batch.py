@@ -43,22 +43,30 @@ TEST_QUESTIONS = [7, 8]
 DEFAULT_SCORING = "combiné (moyenne précision + couverture)"
 DEFAULT_FEEDBACK = "texte libre du juge"
 
-# Ordre = priorité : si la nuit ne suffit pas, les premiers runs (les plus informatifs) sont déjà faits.
+# Ordre = priorité. Phase 1 (priorité absolue) : les 7 cibles du catalogue, chacune optimisée INDÉPENDAMMENT
+# (une seule à la fois), une fois chacune — c'est le plan validé avec le binôme. Phase 2 (si le temps le
+# permet seulement) : combinaisons de plusieurs cibles ensemble + ablations scoring/feedback.
 RUNS = [
+    # --- Phase 1 : chaque cible indépendamment (7 cibles du catalogue = 7 runs) ---
     dict(label="writer_role (équipe faits)", targets=["writer_role"], system="équipe faits", budget=16),
     dict(label="reviewer_system (équipe faits)", targets=["reviewer_system"], system="équipe faits", budget=16),
     dict(label="supervisor_system (équipe faits)", targets=["supervisor_system"], system="équipe faits", budget=16),
     dict(label="specialist_role (équipe faits)", targets=["specialist_role"], system="équipe faits", budget=16),
     dict(label="facts_extraction_system (équipe faits)", targets=["facts_extraction_system"], system="équipe faits", budget=16),
     dict(label="note_rules (équipe faits)", targets=["note_rules"], system="équipe faits", budget=16),
+    dict(label="reference_role (référence)", targets=["reference_role"], system="référence", budget=16),
+
+    # --- Phase 2 : combinaisons de plusieurs cibles + variantes système (si le temps le permet) ---
     dict(label="JOINT tous les prompts (équipe faits)",
          targets=["supervisor_system", "specialist_role", "facts_extraction_system", "writer_role", "note_rules", "reviewer_system"],
          system="équipe faits", budget=24),
-    dict(label="writer_role (équipe brut) — transfert cross-système", targets=["writer_role"], system="équipe brut", budget=16),
     dict(label="JOINT tous les prompts (équipe brut)",
          targets=["supervisor_system", "specialist_role", "writer_role", "note_rules", "reviewer_system"],
          system="équipe brut", budget=24),
     dict(label="JOINT référence (reference_role + note_rules)", targets=["reference_role", "note_rules"], system="référence", budget=20),
+    dict(label="writer_role (équipe brut) — transfert cross-système", targets=["writer_role"], system="équipe brut", budget=16),
+
+    # --- Bonus : ablations méthode (scoring/feedback) sur writer_role, pour discuter le point "méthode" ---
     dict(label="writer_role — scoring précision seule", targets=["writer_role"], system="équipe faits",
          scoring="précision des citations", budget=16),
     dict(label="writer_role — scoring couverture seule", targets=["writer_role"], system="équipe faits",
