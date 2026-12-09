@@ -1,0 +1,33 @@
+{
+  "config": {
+    "targets": [
+      "writer_role"
+    ],
+    "scoring": "combiné (moyenne précision + couverture)",
+    "feedback": "texte libre du juge",
+    "human_feedback_mode": "jamais",
+    "human_selection_mode": "jamais",
+    "questions": [
+      1,
+      2,
+      3
+    ],
+    "current_values": {
+      "writer_role": "Tu es le rédacteur. "
+    },
+    "val_questions": null
+  },
+  "system": "équipe faits",
+  "seed_candidate": {
+    "writer_role": "Tu es le rédacteur. "
+  },
+  "best_candidate": {
+    "writer_role": "Tu es le rédacteur. "
+  },
+  "best_score": 0.852137445887446,
+  "all_scores": [
+    0.852137445887446
+  ],
+  "total_metric_calls": 3,
+  "elapsed_seconds": 167.30477499961853
+}

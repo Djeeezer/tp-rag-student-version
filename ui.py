@@ -136,7 +136,7 @@ _PHASES = {
 def render_live_card(phase, elapsed, content_html, step_label=""):
     label, color, pulsing = _PHASES[phase]
     if step_label:
-        label = f"{label} — {step_label}"
+        label = f"{label} - {step_label}"
     dot_class = "live-dot pulsing" if pulsing else "live-dot"
     return (
         f'{LIVE_CSS}<div class="live-card">'
@@ -179,7 +179,7 @@ def render_history(history):
         blocks.append(
             f'<details{open_attr} style="margin-bottom:8px; border:1px solid var(--border-color-primary); '
             f'border-radius:8px; padding:6px 12px;">'
-            f'<summary style="cursor:pointer; font-weight:600;">Étape {h["step"]} — score {h["score"]:.3f} — {status}</summary>'
+            f'<summary style="cursor:pointer; font-weight:600;">Étape {h["step"]} - score {h["score"]:.3f} - {status}</summary>'
             f'<div style="margin-top:8px;">{h["content_html"]}'
             f"<p><b>Feedback humain envoyé :</b></p><pre class='live-pre'>{fb_shown}</pre></div>"
             f"</details>"
@@ -363,28 +363,27 @@ def submit_live_feedback(text, state):
     ne montrait que le clic avait eu un effet avant la prochaine mise à jour du générateur (jusqu'à 2s de lag)."""
     if not state or "from_ui" not in state:
         return gr.update(), "", gr.update()
-    shown = text.strip() or "(Entrée — feedback automatique gardé tel quel)"
+    shown = text.strip() or "(Entrée - feedback automatique gardé tel quel)"
     if state.get("history"):
         state["history"][-1]["human_feedback"] = shown
     state["waiting_for_human"] = False
     state["from_ui"].put(text)
     return (
-        gr.update(value="✓ Feedback envoyé — en attente de la prochaine étape...", interactive=False),
+        gr.update(value="✓ Feedback envoyé - en attente de la prochaine étape...", interactive=False),
         render_history(state["history"]),
         gr.update(interactive=False),
     )
 
 
-with gr.Blocks(title="Optimisation de l'équipe RAG — configuration") as demo:
-    gr.Markdown("# Configurer un run d'optimisation (étape 02 — devoir J6)")
-    gr.Markdown("Cette page construit la configuration ; l'optimisation elle-même (GEPA/OpenTrace) est l'étape 03.")
+with gr.Blocks(title="Optimisation de l'équipe RAG - configuration") as demo:
+    gr.Markdown("# Configurer un run d'optimisation")
 
     with gr.Row():
         with gr.Column():
             gr.Markdown("### 1 · Cible(s) d'optimisation")
             all_targets = {**TARGET_CATALOG, **VARIABLE_TARGETS}
             target_choice = gr.CheckboxGroup(
-                choices=[(f"{k} — {v}", k) for k, v in all_targets.items()],
+                choices=[(f"{k} - {v}", k) for k, v in all_targets.items()],
                 value=["writer_role"], label="Prompts et variables à optimiser",
             )
             target_preview = gr.Markdown()
@@ -397,11 +396,11 @@ with gr.Blocks(title="Optimisation de l'équipe RAG — configuration") as demo:
             custom_feedback = gr.Textbox(label="Suggérer une nouvelle méthode (laisser vide sinon)", placeholder="ex. : diff entre la note et la meilleure note précédente")
 
         with gr.Column():
-            gr.Markdown("### 4 · Intervention humaine — feedback")
+            gr.Markdown("### 4 · Intervention humaine - feedback")
             human_feedback_choice = gr.Radio(choices=list(HUMAN_FEEDBACK_MODES), value="jamais", label="Quand un humain relit/édite le feedback")
             manual_feedback = gr.Textbox(label="Feedback humain (si le mode l'exige)", lines=3, placeholder="Saisir ici la remarque humaine sur le dernier candidat")
 
-            gr.Markdown("### 5 · Intervention humaine — sélection")
+            gr.Markdown("### 5 · Intervention humaine - sélection")
             human_selection_choice = gr.Radio(choices=list(HUMAN_SELECTION_MODES), value="jamais", label="Qui choisit le candidat retenu")
 
             gr.Markdown("### Questions concernées")
@@ -412,23 +411,13 @@ with gr.Blocks(title="Optimisation de l'équipe RAG — configuration") as demo:
             save_status = gr.Markdown()
 
     gr.Markdown("---")
-    gr.Markdown(
-        "### 6 · Lancer l'optimisation (étape 03 — vrais appels à l'API, ça prend du temps)\n"
-        "Un seul bouton pour toutes les combinaisons choisies ci-dessus (points 1 à 5) : en automatique "
-        "(« jamais » / « jamais »), la progression s'affiche quand même en direct ; si le feedback humain "
-        "(point 4) est activé, l'UI demandera ta réponse au moment voulu ; si la sélection humaine (point 5) "
-        "est activée, un sélecteur de candidat apparaîtra à la fin au lieu de finaliser tout seul."
-    )
+    gr.Markdown("### 6 · Lancer l'optimisation")
     with gr.Row():
         system_choice = gr.Radio(choices=list(SYSTEM_RUNNERS), value="équipe faits", label="Système RAG évalué")
         budget_box = gr.Number(value=12, precision=0, label="Budget (nb d'appels à la fonction de score)")
         turns_box = gr.Number(value=2, precision=0, label="Interventions avant auto (si feedback = « début puis auto »)")
     val_questions_box = gr.Textbox(
-        value="", label="Question(s) de validation (laisser vide si aucune — idéalement distinctes des questions d'entraînement ci-dessus)",
-    )
-    gr.Markdown(
-        "Repère de coût/temps mesuré sur ce PC : ~8 appels pour 1 question ≈ 10 minutes. "
-        "Le budget et le nombre de questions se multiplient directement dans le temps d'attente."
+        value="", label="Question(s) de validation (laisser vide si aucune - idéalement distinctes des questions d'entraînement ci-dessus)",
     )
     run_btn = gr.Button("🚀 Lancer l'optimisation", variant="primary")
     run_status = gr.HTML()

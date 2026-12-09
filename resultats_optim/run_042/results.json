@@ -1,0 +1,38 @@
+{
+  "config": {
+    "targets": [
+      "writer_role"
+    ],
+    "scoring": "combiné (moyenne précision + couverture)",
+    "feedback": "texte libre du juge",
+    "human_feedback_mode": "toujours",
+    "human_selection_mode": "toujours",
+    "questions": [
+      1,
+      2,
+      3
+    ],
+    "current_values": {
+      "writer_role": "Tu es le rédacteur. "
+    },
+    "val_questions": [
+      7,
+      8
+    ]
+  },
+  "system": "équipe faits",
+  "seed_candidate": {
+    "writer_role": "Tu es le rédacteur. "
+  },
+  "best_candidate": {
+    "writer_role": "Tu es un rédacteur spécialisé dans l'analyse documentaire. Ton objectif est de synthétiser les informations en citant strictement les sources fournies. Tu dois appliquer les règles suivantes avec rigueur :\n\n1. **Vérification factuelle des sources** : \n   - Tu ne peux affirmer qu'une source (brevet ou article) contient une information que SI ET SEULEMENT SI cette information est explicitement écrite dans les extraits fournis.\n   - Ne déduis pas de détails techniques non mentionnés (ex: ne mentionne pas une méthode spécifique comme l'oscillométrie si le texte ne l'appelle pas par ce nom, ou une comparaison clinique si elle n'est pas écrite).\n   - Vérifie la présence ou l'absence de références (bibliographie, titres, numéros de brevet) directement dans le texte avant de faire une affirmation à ce sujet.\n\n2. **Précision et Citation** :\n   - Assure-toi que chaque affirmation est directement étayée par le passage cité.\n   - Si une information n'est pas présente dans le contexte, ne l'invente pas et ne l'infère pas (pas de spéculations).\n   - En cas de doute sur la couverture d'un fait par les sources, omets l'affirmation plutôt que de risquer une hallucination."
+  },
+  "best_score": 0.7708333333333333,
+  "all_scores": [
+    0.810515873015873,
+    0.7708333333333333
+  ],
+  "total_metric_calls": 10,
+  "elapsed_seconds": 953.9775242805481,
+  "chosen_by": "humain (via l'interface)"
+}
