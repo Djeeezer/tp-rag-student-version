@@ -217,8 +217,10 @@ _PHASES = {
 }
 
 
-def render_live_card(phase, elapsed, content_html):
+def render_live_card(phase, elapsed, content_html, step_label=""):
     label, color, pulsing = _PHASES[phase]
+    if step_label:
+        label = f"{label} — {step_label}"
     dot_class = "live-dot pulsing" if pulsing else "live-dot"
     return (
         f'{LIVE_CSS}<div class="live-card">'
@@ -339,8 +341,9 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
             elif phase == "waiting_human":
                 phase = "working"  # l'utilisateur vient de valider : on repasse en mode "ça travaille"
                 phase_start = time.time()
+            step_label = f"étape {len(state['history'])}/~{int(budget)}" if state["history"] else ""
             yield (
-                render_live_card(phase, time.time() - phase_start, content_html), render_history(state["history"]),
+                render_live_card(phase, time.time() - phase_start, content_html, step_label), render_history(state["history"]),
                 gr.update(), gr.update(), state,
             )
             continue
@@ -354,8 +357,9 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
                 "content_html": content_html, "human_feedback": None,
             })
             phase_start = time.time()
+            step_label = f"étape {len(state['history'])}/~{int(budget)} (budget approximatif, GEPA peut le dépasser un peu)"
             yield (
-                render_live_card(phase, 0, content_html), render_history(state["history"]),
+                render_live_card(phase, 0, content_html, step_label), render_history(state["history"]),
                 gr.update(value="", visible=True, interactive=True), gr.update(visible=True, interactive=True), state,
             )
 
@@ -365,7 +369,8 @@ def run_live_feedback_optimization(targets, system, feedback_mode, turns, questi
             name = next(iter(payload["best_candidate"]))
             preview = payload["best_candidate"][name]
             content_html = (
-                f"<p><b>Meilleur score :</b> {payload['best_score']:.3f} sur {payload['total_metric_calls']} appels métrique.</p>"
+                f"<p><b>Meilleur score :</b> {payload['best_score']:.3f} sur {payload['total_metric_calls']} appels métrique "
+                f"({len(state['history'])} étape(s) de feedback humain).</p>"
                 f"<p><b>Meilleur <code>{html.escape(name)}</code> :</b></p><pre class='live-pre'>{html.escape(preview)}</pre>"
                 f"<p>Écrit dans <code>{run_dir}/results.json</code> (résumé ajouté à <code>{RESULTS_DIR}/index.jsonl</code>).</p>"
             )
