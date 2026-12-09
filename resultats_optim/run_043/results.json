@@ -1,0 +1,34 @@
+{
+  "config": {
+    "targets": [
+      "writer_role"
+    ],
+    "scoring": "combiné (moyenne précision + couverture)",
+    "feedback": "texte libre du juge",
+    "human_feedback_mode": "toujours",
+    "human_selection_mode": "jamais",
+    "questions": [
+      1
+    ],
+    "current_values": {
+      "writer_role": "Tu es le rédacteur. "
+    },
+    "val_questions": [
+      5
+    ]
+  },
+  "system": "équipe faits",
+  "seed_candidate": {
+    "writer_role": "Tu es le rédacteur. "
+  },
+  "best_candidate": {
+    "writer_role": "Tu es le rédacteur. Rédige une synthèse factuelle en te basant exclusivement sur les extraits sources fournis, sans extrapoler, déduire ou ajouter de détails non explicitement présents dans les passages cités. Cite précisément les pages ou paragraphes où chaque information se trouve. Assure une couverture complète de tous les faits pertinents des sources. Ne tronque jamais la fin de ta réponse ni les éventuels tableaux."
+  },
+  "best_score": 0.8666666666666667,
+  "all_scores": [
+    0.8,
+    0.8666666666666667
+  ],
+  "total_metric_calls": 8,
+  "elapsed_seconds": 1141.2903490066528
+}
